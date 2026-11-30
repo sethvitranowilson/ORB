@@ -107,3 +107,47 @@ a.fn {
 a.fn::after {
   content: counter(footnote, lower-alpha);
 }
+/* 3. Bottom footnotes container */
+.notes-section {
+  font-size: 15px !important;
+  line-height: 1.6 !important;
+  color: #404246;
+  border-top: 1px solid #dadce0;
+  padding-top: 16px;
+  margin-top: 2.5em;
+}
+
+.notes-section h2 {
+  font-size: 1.15em !important;
+  margin-top: 0;
+  margin-bottom: 0.6em;
+  color: #202124;
+}
+
+/* 4. Bottom footnote list (each <ol> automatically starts at a, b, c...) */
+ol.footnotes {
+  list-style-type: lower-alpha;
+  padding-left: 1.6em;
+  margin-top: 0;
+  margin-bottom: 1.2em;
+}
+
+ol.footnotes li {
+  margin-bottom: 0.35em;
+}
+
+/* Optional: subtle label before each chapter's list if you don't use <h3> */
+p.fn-chapter-label {
+  font-weight: bold;
+  text-indent: 0;
+  margin-top: 1em;
+  margin-bottom: 0.25em;
+  color: #5f6368;
+}
+
+/* Return arrow link back to verse */
+a.fn-back {
+  text-decoration: none;
+  margin-left: 0.3em;
+  font-size: 0.9em !important;
+}
