@@ -29,16 +29,56 @@
       border-radius: 0;
     }
   }
-  p {
-    margin-top: 0 !important;
-    margin-bottom: 0.2em !important;
-  }
+ p {
+  margin-top: 0;
+  margin-bottom: 0.25em;
+  text-indent: 1.5em;
+}
   p, div, span, font {
     font-size: inherit !important;
     font-family: inherit !important;
     line-height: inherit !important;
   }
-  a {
+p.no-indent {
+  text-indent: 0;
+}
+p.section-break {
+  margin-top: 1.5em;
+}
+p.inscription {
+  text-align: center;
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+  text-indent: 0;
+  margin-top: 1.5em;
+  margin-bottom: 1.5em;
+}
+	p.poetry {
+margin-left: 5.5em;
+  text-indent: -2.5em;
+  margin-bottom: 0.2em;
+}
+
+/* Indent levels (each step indents ~0.25in deeper) */
+p.poetry.l2 {
+  margin-left: 7em;
+}
+
+p.poetry.l3 {
+  margin-left: 8.5em;
+}
+p.poetry.stanza-break {
+  margin-top: 0.8em;
+}
+/* Automatic spacing entering and exiting poetry */
+p:not(.poetry) + p.poetry,
+p.poetry + p:not(.poetry) {
+  margin-top: 1em;
+}
+	.center {
+  text-align: center;
+}
+	a {
     color: #1a73e8;
     text-decoration: none;
   }
