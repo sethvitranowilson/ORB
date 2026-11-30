@@ -1,0 +1,95 @@
+  body {
+    background-color: #f8f9fa;
+    color: #202124;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 19px !important;
+    line-height: 1.8 !important;
+    max-width: 720px;
+    margin: 30px auto;
+    padding: 40px 50px;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    border-radius: 8px;
+  }
+  @media (max-width: 600px) {
+    body {
+      margin: 0;
+      padding: 20px 18px;
+      box-shadow: none;
+      border-radius: 0;
+    }
+  }
+ p {
+  margin-top: 0;
+  margin-bottom: 0.25em;
+  text-indent: 1.5em;
+}
+  p, div, span, font {
+    font-size: inherit !important;
+    font-family: inherit !important;
+    line-height: inherit !important;
+  }
+p.no-indent {
+  text-indent: 0;
+}
+p.section-break {
+  margin-top: 1.5em;
+}
+p.inscription {
+  text-align: center;
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+  text-indent: 0;
+  margin-top: 1.5em;
+  margin-bottom: 1.5em;
+}
+	p.poetry {
+margin-left: 5.5em;
+  text-indent: -2.5em;
+  margin-bottom: 0.2em;
+}
+
+/* Indent levels (each step indents ~0.25in deeper) */
+p.poetry.l2 {
+  margin-left: 7em;
+}
+
+p.poetry.l3 {
+  margin-left: 8.5em;
+}
+p.poetry.stanza-break {
+  margin-top: 0.8em;
+}
+/* Automatic spacing entering and exiting poetry */
+p:not(.poetry) + p.poetry,
+p.poetry + p:not(.poetry) {
+  margin-top: 1em;
+}
+	.center {
+  text-align: center;
+}
+	a {
+    color: #1a73e8;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  sup font[size="1"] {
+    font-size: 9px !important;
+  }
+  .sdfootnote, .sdendnote {
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    color: #404246;
+    border-top: 1px solid #dadce0;
+    padding-top: 10px;
+    margin-top: 16px;
+  }
+	h1 {
+  text-align: center;
+  margin-bottom: 0.8em;
+}
+	[id^="chapter"] {
+      counter-reset: footnote;
+    }
