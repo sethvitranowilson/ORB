@@ -78,14 +78,6 @@ p.poetry + p:not(.poetry) {
   sup font[size="1"] {
     font-size: 0.5em !important;
   }
-  .sdfootnote, .sdendnote {
-    font-size: 0.9em !important;
-    line-height: 1.6 !important;
-    color: #404246;
-    border-top: 1px solid #dadce0;
-    padding-top: 10px;
-    margin-top: 16px;
-  }
 	h1 {
   text-align: center;
   margin-bottom: 0.8em;
@@ -109,7 +101,7 @@ a.fn::after {
 }
 /* 3. Bottom footnotes container */
 .notes-section {
-  font-size: 1em !important;
+  font-size: 1.1em !important;
   line-height: 1.6 !important;
   color: #404246;
   border-top: 1px solid #dadce0;
