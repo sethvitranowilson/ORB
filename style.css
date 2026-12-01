@@ -85,7 +85,8 @@ p.poetry + p:not(.poetry) {
 	[id^="chapter"] {
       counter-reset: footnote;
     }
-#chapter12 {
+#chapter12,
+b:has(#chapter12) {
   counter-reset: footnote 0 !important;
 }
 /* Style the clickable superscript marker */
