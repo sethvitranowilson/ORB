@@ -94,10 +94,14 @@ a.fn {
   text-decoration: none;
   padding-left: 0.1em;
 }
-
-/* Automatically insert a, b, c... */
+@counter-style footnote-cycle {
+  system: cyclic;
+  symbols: "a" "b" "c" "d" "e" "f" "g" "h" "i" "j" "k" "l" "m"
+           "n" "o" "p" "q" "r" "s" "t" "u" "v" "w" "x" "y" "z";
+}
+/* Update a.fn::after to use footnote-cycle instead of lower-alpha */
 a.fn::after {
-  content: counter(footnote, lower-alpha);
+  content: counter(footnote, footnote-cycle);
 }
 /* 3. Bottom footnotes container */
 .notes-section {
