@@ -161,3 +161,10 @@ a.fn-back {
   color: ##c00000 !important;
   font-weight: bold !important;
 }
+
+/* second person plural marker */
+sup.2pl {
+  font-size: 0.65em !important;
+  line-height: 0 !important;
+  vertical-align: super;
+}
