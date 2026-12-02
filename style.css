@@ -164,7 +164,7 @@ a.fn-back {
 
 /* second person plural marker */
 sup.2pl {
- font-size: 0.5em !important;
+ font-size: 0.2em !important;
   line-height: 0 !important;
   vertical-align: super;
 }
