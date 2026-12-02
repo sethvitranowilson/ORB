@@ -159,6 +159,11 @@ a.fn-back {
   font-weight: bold !important;
 }
 
+/* USFM \sc ... \sc* — small caps */
+.sc {
+  font-variant: small-caps
+}
+
 /* second person plural marker */
 .youpl {
  font-size: 0.5em !important;
