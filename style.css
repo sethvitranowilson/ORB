@@ -126,7 +126,7 @@ a.fn::after {
 
 /* 4. Bottom footnote list (each <ol> automatically starts at a, b, c...) */
 ol.footnotes {
-  list-style-type: lower-alpha;
+  list-style-type: footnote-cycle;
   padding-left: 1.6em;
   margin-top: 0;
   margin-bottom: 1.2em;
