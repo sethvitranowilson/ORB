@@ -150,3 +150,14 @@ a.fn-back {
   margin-left: 0.3em;
   font-size: 0.9em !important;
 }
+
+/* USFM \add ... \add* — translator additions */
+.add {
+  color: #a8a8a8 !important;
+}
+
+/* USFM \nd ... \nd* — Name of God (YHWH / LORD) */
+.nd {
+  color: ##c00000 !important;
+  font-weight: bold !important;
+}
