@@ -106,7 +106,7 @@ a.fn::after {
 }
 /* 3. Bottom footnotes container */
 .notes-section {
-  font-size: 1.1em !important;
+  font-size: 0.85em !important;
   line-height: 1.6 !important;
   color: #404246;
   border-top: 1px solid #dadce0;
