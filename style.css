@@ -170,6 +170,10 @@ span.youpl {
   line-height: 0 !important;
   vertical-align: super;
 }
+/* chapter markers */
+.chaptermarker {
+  font-weight: bold !important;
+}
 h4 {
   margin-bottom: 1.25rem;
 }
