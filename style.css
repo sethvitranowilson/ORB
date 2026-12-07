@@ -155,7 +155,7 @@ a.fn-back {
 
 /* USFM \nd ... \nd* — Name of God (YHWH / LORD) */
 .nd {
-  color: ##c00000 !important;
+  color: #c00000 !important;
   font-weight: bold !important;
 }
 
