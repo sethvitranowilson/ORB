@@ -288,3 +288,180 @@ def convert_html(raw_html: str, book_name: str = "Haggai") -> str:
     css_link = out_soup.new_tag("link", rel="stylesheet", href="../style.css")
     meta_vp = out_soup.new_tag("meta", attrs={"name": "viewport", "content": "width=device-width, initial-scale=1.0"})
     for tag in [meta_ct, title_tag, css_link, meta_vp]:
+        head.append("\n    ")
+        head.append(tag)
+    head.append("\n")
+
+    h1 = out_soup.new_tag("h1")
+    h1.string = "Open Roots Bible 1.0"
+
+    p_cc0 = out_soup.new_tag("p", **{"class": "center"})
+    p_cc0.string = "CC0 - Public domain"
+
+    p_exp1 = out_soup.new_tag("p", **{"class": "center"})
+    a_exp1 = out_soup.new_tag("a", href="../Introduction.html", target="_blank", rel="noopener noreferrer")
+    a_exp1.string = "Explanation of Translation Approach and Departures from Tradition"
+    p_exp1.append(a_exp1)
+
+    p_exp2 = out_soup.new_tag("p", **{"class": "center"})
+    a_exp2 = out_soup.new_tag("a", href="../Introduction.html#symbols", target="_blank", rel="noopener noreferrer")
+    a_exp2.string = "Explanation of Symbols and Usage"
+    p_exp2.append(a_exp2)
+
+    h2_book = out_soup.new_tag("h2", **{"class": "center"})
+    h2_book.string = book_name
+
+    p_nav = out_soup.new_tag("p", **{"class": "center no-indent"})
+    p_nav.append("Chapter ")
+    for i, c_num in enumerate(chap_nums):
+        a_c = out_soup.new_tag("a", href=f"#chapter{c_num}")
+        a_c.string = c_num
+        p_nav.append(a_c)
+        if i < len(chap_nums) - 1:
+            p_nav.append(" ")
+
+    for block in [h1, p_cc0, p_exp1, p_exp2, h2_book, p_nav]:
+        body.append("\n")
+        body.append(block)
+
+    for idx, c_div in enumerate(chapter_divs, start=1):
+        cm = c_div.find("span", class_="chaptermarker")
+        c_num = cm.get_text(strip=True) if cm and cm.get_text(strip=True) else str(idx)
+        if cm:
+            cm.decompose()
+
+        mark_stanza_breaks_in_chapter(c_div)
+
+        for br in c_div.find_all("br"):
+            br.decompose()
+
+        for v_sup in c_div.find_all("sup", class_="versemarker"):
+            v_num = v_sup.get_text(strip=True)
+            v_span = out_soup.new_tag("span", id=f"{c_num}-{v_num}", **{"class": "versemarker"})
+            v_span.append(f"{to_superscript(v_num)}\u200b")
+            v_sup.replace_with(v_span)
+
+        first_h4 = c_div.find("h4")
+        if first_h4:
+            first_h4["id"] = f"chapter{c_num}"
+
+        flatten_poetry_divs(c_div, out_soup)
+
+        body.append("\n\n")
+        current_p = None
+        is_first_prose_in_chap = True
+
+        for node in list(c_div.contents):
+            if isinstance(node, NavigableString):
+                txt = " ".join(str(node).split())
+                if not txt:
+                    continue
+                if current_p is None:
+                    p_cls = "no-indent" if is_first_prose_in_chap else None
+                    current_p = out_soup.new_tag("p", **({"class": p_cls} if p_cls else {}))
+                    if is_first_prose_in_chap:
+                        c_span = out_soup.new_tag("span", **{"class": "cmarker"})
+                        c_span.string = c_num
+                        current_p.append(c_span)
+                        current_p.append(" ")
+                        is_first_prose_in_chap = False
+                    body.append(current_p)
+                    body.append("\n")
+                current_p.append(txt)
+            elif isinstance(node, Tag):
+                classes = node.get("class") or []
+                if node.name == "h4" or (node.name == "div" and "section-reference" in classes):
+                    current_p = None
+                    body.append("\n")
+                    body.append(node.extract())
+                    body.append("\n")
+                elif node.name == "p" and "poetry" in classes:
+                    current_p = None
+                    body.append(node.extract())
+                    body.append("\n")
+                elif node.name == "div":
+                    current_p = None
+                    p_block = out_soup.new_tag("p")
+                    for child in list(node.contents):
+                        p_block.append(child.extract())
+                    body.append(p_block)
+                    body.append("\n")
+                else:
+                    if current_p is None:
+                        p_cls = "no-indent" if is_first_prose_in_chap else None
+                        current_p = out_soup.new_tag("p", **({"class": p_cls} if p_cls else {}))
+                        if is_first_prose_in_chap:
+                            c_span = out_soup.new_tag("span", **{"class": "cmarker"})
+                            c_span.string = c_num
+                            current_p.append(c_span)
+                            current_p.append(" ")
+                            is_first_prose_in_chap = False
+                        body.append(current_p)
+                        body.append("\n")
+                    current_p.append(node.extract())
+
+    if notes_by_chapter:
+        sec = out_soup.new_tag("section", **{"class": "notes-section"})
+        h2_notes = out_soup.new_tag("h2")
+        h2_notes.string = "Footnotes"
+        sec.append("\n  ")
+        sec.append(h2_notes)
+
+        for c_num, items in notes_by_chapter.items():
+            p_lbl = out_soup.new_tag("p", **{"class": "fn-chapter-label"})
+            p_lbl.string = f"Chapter {c_num}"
+            sec.append("\n\n  ")
+            sec.append(p_lbl)
+
+            ol = out_soup.new_tag("ol", **{"class": "footnotes"})
+            for item in items:
+                li = out_soup.new_tag("li", id=item["new_id"])
+                b_ref = out_soup.new_tag("b")
+                b_ref.string = f" {item['ref_label']} " if item["ref_label"] else " "
+                li.append("\n    ")
+                li.append(b_ref)
+
+                frag = BeautifulSoup(item["note_html"], "html.parser")
+                for f_node in list(frag.contents):
+                    li.append(f_node.extract())
+
+                back_a = out_soup.new_tag("a", **{"class": "fn-back", "href": f"#{item['ref_id']}"})
+                back_a.string = "↩"
+                li.append(" ")
+                li.append(back_a)
+                li.append("\n  ")
+
+                ol.append("\n    ")
+                ol.append(li)
+            ol.append("\n  ")
+            sec.append(ol)
+
+        sec.append("\n")
+        body.append("\n\n")
+        body.append(sec)
+
+    wrap_lord_nd(body, out_soup)
+
+    html_out = str(out_soup)
+    html_out = html_out.replace("\u200b", "&#8203;")
+    html_out = html_out.replace("<!doctype html>", "<!DOCTYPE html>", 1)
+    return html_out
+
+
+def main() -> None:
+    if len(sys.argv) < 3:
+        print("Usage: python convert_book.py <input_html> <output_html> [BookName]")
+        sys.exit(1)
+
+    in_path = Path(sys.argv[1])
+    out_path = Path(sys.argv[2])
+    book_name = sys.argv[3] if len(sys.argv) > 3 else "Haggai"
+
+    raw_html = in_path.read_text(encoding="utf-8")
+    result = convert_html(raw_html, book_name=book_name)
+    out_path.write_text(result, encoding="utf-8")
+    print(f"Wrote {out_path}")
+
+
+if __name__ == "__main__":
+    main()
