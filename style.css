@@ -174,12 +174,13 @@ h4 {
   margin-bottom: 1.25rem;
 }
 
-h4 + .section-reference {
-  margin-top: -1rem;
-  margin-bottom: 1.25rem;
+h4:has(+ .section-reference) {
+  margin-bottom: 0.25rem;
 }
-/* reference sections for 1.0 */
+
 .section-reference {
   font-style: italic;
   font-weight: normal;
+  margin-top: 0;
+  margin-bottom: 1.25rem;
 }
