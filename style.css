@@ -148,15 +148,29 @@ a.fn-back {
   font-size: 0.9em !important;
 }
 
-/* USFM \add ... \add* — translator additions */
-.add {
-  color: #a8a8a8 !important;
+h4 {
+  margin-bottom: 1.25rem;
+}
+
+h4:has(+ .section-reference) {
+  margin-bottom: 0.25rem;
+}
+
+.section-reference {
+  font-style: italic;
+  font-weight: normal;
+  margin-top: 0;
+  margin-bottom: 1.25rem;
 }
 
 /* USFM \nd ... \nd* — Name of God (YHWH / LORD) */
 span.nd {
   color: #c00000 !important;
   font-weight: bold !important;
+}
+/* USFM \add ... \add* — translator additions */
+.add {
+  color: #a8a8a8 !important;
 }
 
 /* USFM \sc ... \sc* — small caps */
@@ -174,17 +188,4 @@ span.youpl {
 .chaptermarker {
   font-weight: bold !important;
 }
-h4 {
-  margin-bottom: 1.25rem;
-}
 
-h4:has(+ .section-reference) {
-  margin-bottom: 0.25rem;
-}
-
-.section-reference {
-  font-style: italic;
-  font-weight: normal;
-  margin-top: 0;
-  margin-bottom: 1.25rem;
-}
