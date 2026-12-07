@@ -1,5 +1,4 @@
   body {
-    background-color: #f8f9fa;
     color: #202124;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
     font-size: 1.25em !important;
@@ -91,7 +90,7 @@ a.fn {
   counter-increment: footnote;
   vertical-align: super;
   font-size: 0.72em !important;
-  line-height: 0 !important;
+  line-height: normal;
   text-decoration: none;
   padding-left: 0.1em;
 }
@@ -175,13 +174,13 @@ span.nd {
 
 /* USFM \sc ... \sc* — small caps */
 .sc {
-  font-variant: small-caps
+  font-variant: small-caps;
 }
 
 /* second person plural marker */
 span.youpl {
  font-size: 0.4em !important;
-  line-height: 0 !important;
+  line-height: normal;
   vertical-align: super;
 }
 /* chapter markers */
