@@ -11,7 +11,7 @@ def to_superscript(num_str: str) -> str:
 
 
 def wrap_lord_nd(container: Tag, soup: BeautifulSoup) -> None:
-    """Wrap 'LORD' in <span class="nd">LORD</span> outside links, headings-as-needed, and existing .nd spans."""
+    """Wrap 'LORD' in <span class="nd">LORD</span> outside links, code, and existing .nd spans."""
     skip_tags = {"script", "style", "a", "code", "pre", "b"}
     for node in list(container.descendants):
         if not isinstance(node, NavigableString):
@@ -104,7 +104,6 @@ def mark_stanza_breaks_in_chapter(c_div: Tag) -> None:
                 br_count += 1
             prev = prev.previous_sibling
 
-        # Also check if <br><br> appears right before a verse marker inside this poetry div
         if br_count < 2:
             first_vm = p_div.find("sup", class_="versemarker")
             if first_vm:
@@ -130,7 +129,6 @@ def flatten_poetry_divs(c_div: Tag, out_soup: BeautifulSoup) -> list[Tag]:
     Convert <div class="poetry-1"> / <div class="poetry-2"> trees into a flat sequence
     of <p class="poetry..."> elements so <p> tags are never nested inside one another.
     """
-    # Process outermost poetry divs first
     outer_poetry = [
         d for d in c_div.find_all("div", class_=re.compile(r"^poetry-\d+$"))
         if not any(
@@ -143,7 +141,7 @@ def flatten_poetry_divs(c_div: Tag, out_soup: BeautifulSoup) -> list[Tag]:
 
     for p_outer in outer_poetry:
         stanza_flag = p_outer.get("data-stanza-break") == "1"
-        lines: list[tuple[str, list]] = []  # (level, content_nodes)
+        lines: list[tuple[str, list]] = []
         current_level = next(
             (c.split("-")[1] for c in (p_outer.get("class") or []) if c.startswith("poetry-")),
             "1",
@@ -151,7 +149,6 @@ def flatten_poetry_divs(c_div: Tag, out_soup: BeautifulSoup) -> list[Tag]:
         current_nodes: list = []
 
         def flush_line(lvl: str, nodes: list) -> None:
-            # Trim leading/trailing whitespace-only NavigableStrings
             while nodes and isinstance(nodes[0], NavigableString) and not str(nodes[0]).strip():
                 nodes.pop(0)
             while nodes and isinstance(nodes[-1], NavigableString) and not str(nodes[-1]).strip():
@@ -163,7 +160,6 @@ def flatten_poetry_divs(c_div: Tag, out_soup: BeautifulSoup) -> list[Tag]:
             nonlocal current_nodes
             if isinstance(node, NavigableString):
                 raw = str(node)
-                # Split on newlines if a line break separates lines in raw HTML
                 chunks = raw.splitlines()
                 if len(chunks) <= 1:
                     if raw.strip():
@@ -212,7 +208,6 @@ def flatten_poetry_divs(c_div: Tag, out_soup: BeautifulSoup) -> list[Tag]:
 
         p_outer.replace_with(marker)
 
-    # Unwrap helper markers so <p class="poetry..."> sit directly in c_div
     for m in c_div.find_all("div", **{"data-flattened-poetry": "1"}):
         m.unwrap()
 
@@ -220,7 +215,6 @@ def flatten_poetry_divs(c_div: Tag, out_soup: BeautifulSoup) -> list[Tag]:
 
 
 def convert_html(raw_html: str, book_name: str = "Haggai") -> str:
-    # Remove Word/Office footer block if present
     raw_html = re.sub(
         r'<div\s+class=["\']?FooterSection["\']?[\s\S]*?</body>',
         "</body>",
@@ -230,14 +224,12 @@ def convert_html(raw_html: str, book_name: str = "Haggai") -> str:
 
     soup = BeautifulSoup(raw_html, "html.parser")
 
-    # Remove converter header/TOC boilerplate and stray <hr/>
     for selector in ["div.toc", "div.header", "div.toc2-ref", "div.majortitle-1"]:
         for el in soup.select(selector):
             el.decompose()
     for hr in soup.find_all("hr"):
         hr.decompose()
 
-    # Unwrap non-semantic layout wrappers
     for cls in ["single-space", "med-text", "resetmargin", "verse"]:
         for el in soup.find_all("div", class_=cls):
             el.unwrap()
@@ -255,7 +247,6 @@ def convert_html(raw_html: str, book_name: str = "Haggai") -> str:
         for item in extracted:
             notes_by_chapter.setdefault(item["chap"], []).append(item)
 
-    # Map old footnote target IDs -> new IDs ("fn-C-N" and "ref-C-N")
     old_to_new_fn: dict[str, tuple[str, str]] = {}
     for c_num, items in notes_by_chapter.items():
         for n_idx, item in enumerate(items, start=1):
@@ -266,7 +257,6 @@ def convert_html(raw_html: str, book_name: str = "Haggai") -> str:
             if item["target_id"]:
                 old_to_new_fn[item["target_id"]] = (new_id, ref_id)
 
-    # Rewrite inline footnote callers
     for sup in soup.find_all("sup", class_="caller"):
         link = sup.find("a")
         href = link.get("href", "") if link else ""
@@ -278,13 +268,11 @@ def convert_html(raw_html: str, book_name: str = "Haggai") -> str:
         else:
             sup.decompose()
 
-    # Convert section headings to <h4>
     for div_head in soup.find_all("div", class_="sectionhead-1"):
         h4 = soup.new_tag("h4")
         h4.string = " ".join(div_head.get_text().split())
         div_head.replace_with(h4)
 
-    # Build clean output document
     out_soup = BeautifulSoup("<!DOCTYPE html>\n<html>\n<head></head>\n<body></body>\n</html>", "html.parser")
     head = out_soup.head
     body = out_soup.body
@@ -298,186 +286,5 @@ def convert_html(raw_html: str, book_name: str = "Haggai") -> str:
     title_tag = out_soup.new_tag("title")
     title_tag.string = f"{book_name} — Open Roots Bible v1.0"
     css_link = out_soup.new_tag("link", rel="stylesheet", href="../style.css")
-    meta_vp = out_soup.new_tag("meta", name="viewport", content="width=device-width, initial-scale=1.0")
+    meta_vp = out_soup.new_tag("meta", attrs={"name": "viewport", "content": "width=device-width, initial-scale=1.0"})
     for tag in [meta_ct, title_tag, css_link, meta_vp]:
-        head.append("\n    ")
-        head.append(tag)
-    head.append("\n")
-
-    h1 = out_soup.new_tag("h1")
-    h1.string = "Open Roots Bible 1.0"
-
-    p_cc0 = out_soup.new_tag("p", **{"class": "center"})
-    p_cc0.string = "CC0 - Public domain"
-
-    p_exp1 = out_soup.new_tag("p", **{"class": "center"})
-    a_exp1 = out_soup.new_tag("a", href="../Introduction.html", target="_blank", rel="noopener noreferrer")
-    a_exp1.string = "Explanation of Translation Approach and Departures from Tradition"
-    p_exp1.append(a_exp1)
-
-    p_exp2 = out_soup.new_tag("p", **{"class": "center"})
-    a_exp2 = out_soup.new_tag("a", href="../Introduction.html#symbols", target="_blank", rel="noopener noreferrer")
-    a_exp2.string = "Explanation of Symbols and Usage"
-    p_exp2.append(a_exp2)
-
-    h2_book = out_soup.new_tag("h2", **{"class": "center"})
-    h2_book.string = book_name
-
-    p_nav = out_soup.new_tag("p", **{"class": "center no-indent"})
-    p_nav.append("Chapter ")
-    for i, c_num in enumerate(chap_nums):
-        a_c = out_soup.new_tag("a", href=f"#chapter{c_num}")
-        a_c.string = c_num
-        p_nav.append(a_c)
-        if i < len(chap_nums) - 1:
-            p_nav.append(" ")
-
-    for block in [h1, p_cc0, p_exp1, p_exp2, h2_book, p_nav]:
-        body.append("\n")
-        body.append(block)
-
-    for idx, c_div in enumerate(chapter_divs, start=1):
-        cm = c_div.find("span", class_="chaptermarker")
-        c_num = cm.get_text(strip=True) if cm and cm.get_text(strip=True) else str(idx)
-        if cm:
-            cm.decompose()
-
-        mark_stanza_breaks_in_chapter(c_div)
-
-        for br in c_div.find_all("br"):
-            br.decompose()
-
-        # Convert <sup class="versemarker">N</sup> -> <span id="C-V" class="versemarker">ⁿ&#8203;</span>
-        for v_sup in c_div.find_all("sup", class_="versemarker"):
-            v_num = v_sup.get_text(strip=True)
-            v_span = out_soup.new_tag("span", id=f"{c_num}-{v_num}", **{"class": "versemarker"})
-            v_span.append(f"{to_superscript(v_num)}\u200b")
-            v_sup.replace_with(v_span)
-
-        # Attach id="chapterN" to the first <h4> in the chapter
-        first_h4 = c_div.find("h4")
-        if first_h4:
-            first_h4["id"] = f"chapter{c_num}"
-
-        # Flatten poetry divs into clean sibling <p class="poetry..."> tags
-        flatten_poetry_divs(c_div, out_soup)
-
-        body.append("\n\n")
-        current_p = None
-        is_first_prose_in_chap = True
-
-        for node in list(c_div.contents):
-            if isinstance(node, NavigableString):
-                txt = " ".join(str(node).split())
-                if not txt:
-                    continue
-                if current_p is None:
-                    p_cls = "no-indent" if is_first_prose_in_chap else None
-                    current_p = out_soup.new_tag("p", **({"class": p_cls} if p_cls else {}))
-                    if is_first_prose_in_chap:
-                        c_span = out_soup.new_tag("span", **{"class": "cmarker"})
-                        c_span.string = c_num
-                        current_p.append(c_span)
-                        current_p.append(" ")
-                        is_first_prose_in_chap = False
-                    body.append(current_p)
-                    body.append("\n")
-                current_p.append(txt)
-            elif isinstance(node, Tag):
-                classes = node.get("class") or []
-                if node.name == "h4" or (node.name == "div" and "section-reference" in classes):
-                    current_p = None
-                    body.append("\n")
-                    body.append(node.extract())
-                    body.append("\n")
-                elif node.name == "p" and "poetry" in classes:
-                    current_p = None
-                    body.append(node.extract())
-                    body.append("\n")
-                elif node.name == "div":
-                    current_p = None
-                    p_block = out_soup.new_tag("p")
-                    for child in list(node.contents):
-                        p_block.append(child.extract())
-                    body.append(p_block)
-                    body.append("\n")
-                else:
-                    if current_p is None:
-                        p_cls = "no-indent" if is_first_prose_in_chap else None
-                        current_p = out_soup.new_tag("p", **({"class": p_cls} if p_cls else {}))
-                        if is_first_prose_in_chap:
-                            c_span = out_soup.new_tag("span", **{"class": "cmarker"})
-                            c_span.string = c_num
-                            current_p.append(c_span)
-                            current_p.append(" ")
-                            is_first_prose_in_chap = False
-                        body.append(current_p)
-                        body.append("\n")
-                    current_p.append(node.extract())
-
-    # Append end-of-book <section class="notes-section">
-    if notes_by_chapter:
-        sec = out_soup.new_tag("section", **{"class": "notes-section"})
-        h2_notes = out_soup.new_tag("h2")
-        h2_notes.string = "Footnotes"
-        sec.append("\n  ")
-        sec.append(h2_notes)
-
-        for c_num, items in notes_by_chapter.items():
-            p_lbl = out_soup.new_tag("p", **{"class": "fn-chapter-label"})
-            p_lbl.string = f"Chapter {c_num}"
-            sec.append("\n\n  ")
-            sec.append(p_lbl)
-
-            ol = out_soup.new_tag("ol", **{"class": "footnotes"})
-            for item in items:
-                li = out_soup.new_tag("li", id=item["new_id"])
-                b_ref = out_soup.new_tag("b")
-                b_ref.string = f" {item['ref_label']} " if item["ref_label"] else " "
-                li.append("\n    ")
-                li.append(b_ref)
-
-                frag = BeautifulSoup(item["note_html"], "html.parser")
-                for f_node in list(frag.contents):
-                    li.append(f_node.extract())
-
-                back_a = out_soup.new_tag("a", **{"class": "fn-back", "href": f"#{item['ref_id']}"})
-                back_a.string = "↩"
-                li.append(" ")
-                li.append(back_a)
-                li.append("\n  ")
-
-                ol.append("\n    ")
-                ol.append(li)
-            ol.append("\n  ")
-            sec.append(ol)
-
-        sec.append("\n")
-        body.append("\n\n")
-        body.append(sec)
-
-    wrap_lord_nd(body, out_soup)
-
-    html_out = str(out_soup)
-    html_out = html_out.replace("\u200b", "&#8203;")
-    html_out = html_out.replace("<!doctype html>", "<!DOCTYPE html>", 1)
-    return html_out
-
-
-def main() -> None:
-    if len(sys.argv) < 3:
-        print("Usage: python convert_book.py <input_html> <output_html> [BookName]")
-        sys.exit(1)
-
-    in_path = Path(sys.argv[1])
-    out_path = Path(sys.argv[2])
-    book_name = sys.argv[3] if len(sys.argv) > 3 else "Haggai"
-
-    raw_html = in_path.read_text(encoding="utf-8")
-    result = convert_html(raw_html, book_name=book_name)
-    out_path.write_text(result, encoding="utf-8")
-    print(f"Wrote {out_path}")
-
-
-if __name__ == "__main__":
-    main()
