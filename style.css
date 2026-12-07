@@ -170,3 +170,8 @@ span.youpl {
   line-height: 0 !important;
   vertical-align: super;
 }
+/* reference sections for 1.0 */
+.section-reference {
+  font-style: italic;
+  font-weight: normal;
+}
