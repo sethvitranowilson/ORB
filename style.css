@@ -170,6 +170,14 @@ span.youpl {
   line-height: 0 !important;
   vertical-align: super;
 }
+h4 {
+  margin-bottom: 1.25rem;
+}
+
+h4 + .section-reference {
+  margin-top: -1rem;
+  margin-bottom: 1.25rem;
+}
 /* reference sections for 1.0 */
 .section-reference {
   font-style: italic;
