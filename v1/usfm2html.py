@@ -282,12 +282,23 @@ LEADING_LANG_PATTERN = re.compile(
     r"^((?:Greek|Hebrew)\b[^;.(]*?)(\s+)([^;.(]+?)([;.(]|$)"
 )
 
+# Text-critical witnesses other than Hebrew/Hebrew manuscripts
+OTHER_OT_WITNESS_PATTERN = re.compile(
+    r"\b(?:(?:Most|Many|Some|A\s+few|All)\s+)?(?:"
+    r"SP|Samaritan(?:\s+Pentateuch)?|"
+    r"LXX|Vulgate|Syriac|Masoretic(?:\s+Text)?|"
+    r"Dead\s+Sea\s+Scrolls?|DSS|Targum|Peshitta|"
+    r"Aquila|Symmachus|Theodotion|Old\s+Latin|manuscripts?|MSS?"
+    r")\b",
+    re.IGNORECASE,
+)
+
 # Recognizes an individual OT textual/manuscript source so we can target only the last one
 OT_WITNESS_PATTERN = re.compile(
     r"\b(?:(?:Most|Many|Some|A\s+few|All)\s+)?(?:"
     r"Hebrew\s+manuscripts?|Hebrew|SP|Samaritan(?:\s+Pentateuch)?|"
     r"LXX|Vulgate|Syriac|Masoretic(?:\s+Text)?|"
-    r"Dead\s+Sea\s+Scrolls?|Targum|Peshitta|"
+    r"Dead\s+Sea\s+Scrolls?|DSS|Targum|Peshitta|"
     r"Aquila|Symmachus|Theodotion|Old\s+Latin|manuscripts?|MSS?"
     r")\b",
     re.IGNORECASE,
@@ -400,10 +411,22 @@ def _split_trailing_period(reading: str, delimiter: str, rest: str) -> tuple[str
     return f"{reading}{delimiter}" if delimiter else reading, "", rest
 
 
+def _has_other_ot_witnesses(text: str) -> bool:
+    return bool(OTHER_OT_WITNESS_PATTERN.search(text))
+
+
 def _fqa_after_last_ot_witness(text: str) -> str:
     # Find the very last OT text-critical source in text and wrap the reading
     # immediately after it in <span class="fqa">...</span>.
-    matches = list(OT_WITNESS_PATTERN.finditer(text))
+    # Only treat "Hebrew" as a text-critical witness when other witnesses are also present.
+    include_hebrew_witness = _has_other_ot_witnesses(text)
+    matches = []
+    for m in OT_WITNESS_PATTERN.finditer(text):
+        token = m.group(0).strip().lower()
+        if not include_hebrew_witness and token.startswith("hebrew"):
+            continue
+        matches.append(m)
+
     if not matches:
         return text
 
