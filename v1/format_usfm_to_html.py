@@ -150,7 +150,7 @@ def resolve_book_file(raw_book: str) -> str | None:
 
 def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
     """
-    Convert verse/section references into ORB v1.0 HTML links.
+    Convert verse/section references into ORB v1.0 HTML links that open in a new tab.
     In section_mode:
       - If a chapter:verse is present (e.g., "2 Peter 3:1–7" or "Romans 16:25–27"),
         links to "<BookFile>.html#<chapter>-<verse>".
@@ -166,7 +166,10 @@ def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
                     return m.group(0)
                 chap = m.group(2)
                 verse = m.group(3)
-                return f'<a href="{book_file}#{chap}-{verse}">{m.group(0)}</a>'
+                return (
+                    f'<a href="{book_file}#{chap}-{verse}" '
+                    f'target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
+                )
 
             return SECTION_VERSE_RANGE_PATTERN.sub(repl_sec_verse, text)
 
@@ -175,7 +178,10 @@ def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
             if not book_file:
                 return m.group(0)
             chap = m.group(2)
-            return f'<a href="{book_file}#chapter{chap}">{m.group(0)}</a>'
+            return (
+                f'<a href="{book_file}#chapter{chap}" '
+                f'target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
+            )
 
         return SECTION_CHAPTER_ONLY_PATTERN.sub(repl_sec_chap, text)
 
@@ -185,7 +191,10 @@ def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
             return m.group(0)
         chap = m.group(2)
         verse = m.group(3)
-        return f'<a href="{book_file}#{chap}-{verse}">{m.group(0)}</a>'
+        return (
+            f'<a href="{book_file}#{chap}-{verse}" '
+            f'target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
+        )
 
     return VERSE_REF_PATTERN.sub(repl_fn_verse, text)
 
@@ -738,7 +747,6 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
     html_out = str(soup)
     html_out = html_out.replace("\u2060", "&#8288;")
-    # Remove spaces between en-dash/em-dash and a following versemarker span
     html_out = re.sub(
         r"([–—])\s+(<span\b[^>]*class=\"versemarker\"[^>]*>)",
         r"\1\2",
