@@ -6,6 +6,76 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 SUPERSCRIPT_DIGITS = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
 ND_PATTERN = re.compile(r"\b(?:the\s+LORD|LORD)\b")
 
+# Update filenames to match your repository's generated HTML files
+BIBLE_BOOKS: list[tuple[str, str]] = [
+    ("Genesis", "Genesis.html"),
+    ("Exodus", "Exodus.html"),
+    ("Leviticus", "Leviticus.html"),
+    ("Numbers", "Numbers.html"),
+    ("Deuteronomy", "Deuteronomy.html"),
+    ("Joshua", "Joshua.html"),
+    ("Judges", "Judges.html"),
+    ("Ruth", "Ruth.html"),
+    ("1 Samuel", "1_Samuel.html"),
+    ("2 Samuel", "2_Samuel.html"),
+    ("1 Kings", "1_Kings.html"),
+    ("2 Kings", "2_Kings.html"),
+    ("1 Chronicles", "1_Chronicles.html"),
+    ("2 Chronicles", "2_Chronicles.html"),
+    ("Ezra", "Ezra.html"),
+    ("Nehemiah", "Nehemiah.html"),
+    ("Esther", "Esther.html"),
+    ("Job", "Job.html"),
+    ("Psalms", "Psalms.html"),
+    ("Proverbs", "Proverbs.html"),
+    ("Ecclesiastes", "Ecclesiastes.html"),
+    ("Song of Solomon", "Song_of_Solomon.html"),
+    ("Isaiah", "Isaiah.html"),
+    ("Jeremiah", "Jeremiah.html"),
+    ("Lamentations", "Lamentations.html"),
+    ("Ezekiel", "Ezekiel.html"),
+    ("Daniel", "Daniel.html"),
+    ("Hosea", "Hosea.html"),
+    ("Joel", "Joel.html"),
+    ("Amos", "Amos.html"),
+    ("Obadiah", "Obadiah.html"),
+    ("Jonah", "Jonah.html"),
+    ("Micah", "Micah.html"),
+    ("Nahum", "Nahum.html"),
+    ("Habakkuk", "Habakkuk.html"),
+    ("Zephaniah", "Zephaniah.html"),
+    ("Haggai", "Haggai_formatted.html"),
+    ("Zechariah", "Zechariah.html"),
+    ("Malachi", "Malachi.html"),
+    ("Matthew", "Matthew.html"),
+    ("Mark", "Mark.html"),
+    ("Luke", "Luke.html"),
+    ("John", "John.html"),
+    ("Acts", "Acts.html"),
+    ("Romans", "Romans.html"),
+    ("1 Corinthians", "1_Corinthians.html"),
+    ("2 Corinthians", "2_Corinthians.html"),
+    ("Galatians", "Galatians.html"),
+    ("Ephesians", "Ephesians.html"),
+    ("Philippians", "Philippians.html"),
+    ("Colossians", "Colossians.html"),
+    ("1 Thessalonians", "1_Thessalonians.html"),
+    ("2 Thessalonians", "2_Thessalonians.html"),
+    ("1 Timothy", "1_Timothy.html"),
+    ("2 Timothy", "2_Timothy.html"),
+    ("Titus", "Titus.html"),
+    ("Philemon", "Philemon.html"),
+    ("Hebrews", "Hebrews.html"),
+    ("James", "James.html"),
+    ("1 Peter", "1_Peter.html"),
+    ("2 Peter", "2_Peter.html"),
+    ("1 John", "1_John.html"),
+    ("2 John", "2_John.html"),
+    ("3 John", "3_John.html"),
+    ("Jude", "Jude.html"),
+    ("Revelation", "Revelation.html"),
+]
+
 
 def to_superscript(num_str: str) -> str:
     return num_str.translate(SUPERSCRIPT_DIGITS)
@@ -272,7 +342,38 @@ def append_spaced_text(parent, text: str, after_fn: bool = False) -> None:
     parent.append(text)
 
 
-def render_html(parsed: dict) -> str:
+def build_book_picker(soup: BeautifulSoup, book_name: str, output_filename: str) -> Tag:
+    """Build a native <select> Book picker that navigates to the selected book HTML file."""
+    p_picker = soup.new_tag("p", **{"class": "center no-indent"})
+
+    label = soup.new_tag("label", **{"for": "book-select"})
+    label.string = "Book: "
+    p_picker.append(label)
+
+    select = soup.new_tag(
+        "select",
+        id="book-select",
+        onchange="if (this.value) window.location.href = this.value;",
+    )
+
+    placeholder = soup.new_tag("option", value="", disabled="disabled")
+    if not any(fname == output_filename or title == book_name for title, fname in BIBLE_BOOKS):
+        placeholder["selected"] = "selected"
+    placeholder.string = "Select a book..."
+    select.append(placeholder)
+
+    for title, fname in BIBLE_BOOKS:
+        opt = soup.new_tag("option", value=fname)
+        if fname == output_filename or title.lower() == book_name.lower():
+            opt["selected"] = "selected"
+        opt.string = title
+        select.append(opt)
+
+    p_picker.append(select)
+    return p_picker
+
+
+def render_html(parsed: dict, output_filename: str = "") -> str:
     book_name = parsed["book_name"]
     chapters = parsed["chapters"]
     chap_nums = list(dict.fromkeys(c["num"] for c in chapters))
@@ -324,6 +425,8 @@ def render_html(parsed: dict) -> str:
     a_exp2.string = "Explanation of Symbols and Usage"
     p_exp2.append(a_exp2)
 
+    p_picker = build_book_picker(soup, book_name, output_filename)
+
     h2_book = soup.new_tag("h2", **{"class": "center"})
     h2_book.string = book_name
 
@@ -336,7 +439,7 @@ def render_html(parsed: dict) -> str:
         if i < len(chap_nums) - 1:
             p_nav.append(" ")
 
-    for header_block in [h1, p_cc0, p_exp1, p_exp2, h2_book, p_nav]:
+    for header_block in [h1, p_cc0, p_exp1, p_exp2, p_picker, h2_book, p_nav]:
         body.append("\n")
         body.append(header_block)
 
@@ -497,7 +600,7 @@ def main() -> None:
 
     usfm_text = args.usfm_file.read_text(encoding="utf-8")
     parsed = parse_usfm(usfm_text)
-    result = render_html(parsed)
+    result = render_html(parsed, output_filename=args.output_html.name)
     args.output_html.write_text(result, encoding="utf-8")
     print(f"Wrote {args.output_html}")
 
