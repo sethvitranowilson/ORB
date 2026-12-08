@@ -13,6 +13,7 @@ PARAGRAPH_MARKERS = (
     "pmc",
     "pmr",
     "pm",
+    "pi4",
     "pi3",
     "pi2",
     "pi1",
@@ -25,6 +26,7 @@ PARAGRAPH_MARKERS = (
     "qm2",
     "qm1",
     "qm",
+    "q5",
     "q4",
     "q3",
     "q2",
@@ -32,12 +34,15 @@ PARAGRAPH_MARKERS = (
     "qr",
     "qc",
     "qd",
+    "qs",
+    "qa",
     "q",
     "lim4",
     "lim3",
     "lim2",
     "lim1",
     "lim",
+    "li5",
     "li4",
     "li3",
     "li2",
@@ -98,6 +103,7 @@ CHAR_MARKERS = (
     "pn",
     "png",
     "qt",
+    "rq",
     "sig",
     "sls",
     "tl",
@@ -111,6 +117,10 @@ CHAR_MARKERS = (
     "ndx",
     "rb",
     "pro",
+    "va",
+    "vp",
+    "ca",
+    "cp",
     "w",
     "wg",
     "wh",
@@ -294,14 +304,14 @@ def clean_text(text: str) -> str:
 
 def normalize_inline_char_markers(text: str) -> str:
     """
-    Convert inline USFM character markers (e.g., \\add ... \\add*, \\fqa ... \\fqa*,
+    Convert inline USFM character markers (including nested '+' variants and
     \\w lemma="foo"|word\\w*) into HTML <span class="<tag>">...</span> elements.
     """
     cleaned = re.sub(r"\\x\s+.*?\\x\*", "", text)
     cleaned = re.sub(r"\\fig\s+.*?\\fig\*", "", cleaned)
 
     cleaned = re.sub(
-        r"\\fqa\s+(.+?)(?=\\(?:fqa\*|f\*|[a-z]+\d*\b)|$)",
+        r"\\\+?fqa\s+(.+?)(?=\\\+?(?:fqa\*|f\*|[a-z]+\d*\b)|$)",
         lambda m: f'<span class="fqa">{m.group(1).strip()}</span>',
         cleaned,
     )
@@ -314,11 +324,11 @@ def normalize_inline_char_markers(text: str) -> str:
         return f'<span class="{tag}">{inner.strip()}</span>'
 
     cleaned = re.sub(
-        rf"\\({CHAR_MARKER_ALT})\s+(.*?)\\\1\*",
+        rf"\\\+?({CHAR_MARKER_ALT})\s+(.*?)\\\+?\1\*",
         repl_char,
         cleaned,
     )
-    cleaned = re.sub(rf"\\(?:{CHAR_MARKER_ALT})\*", "", cleaned)
+    cleaned = re.sub(rf"\\\+?(?:{CHAR_MARKER_ALT})\*", "", cleaned)
     return clean_text(cleaned)
 
 
