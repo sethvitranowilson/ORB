@@ -342,34 +342,63 @@ def append_spaced_text(parent, text: str, after_fn: bool = False) -> None:
     parent.append(text)
 
 
-def build_book_picker(soup: BeautifulSoup, book_name: str, output_filename: str) -> Tag:
-    """Build a native <select> Book picker that navigates to the selected book HTML file."""
+def build_nav_pickers(
+    soup: BeautifulSoup,
+    book_name: str,
+    output_filename: str,
+    chap_nums: list[str],
+) -> Tag:
+    """Build native <select> pickers for Book and Chapter."""
     p_picker = soup.new_tag("p", **{"class": "center no-indent"})
 
-    label = soup.new_tag("label", **{"for": "book-select"})
-    label.string = "Book: "
-    p_picker.append(label)
+    # Book selector
+    book_label = soup.new_tag("label", **{"for": "book-select"})
+    book_label.string = "Book: "
+    p_picker.append(book_label)
 
-    select = soup.new_tag(
+    book_select = soup.new_tag(
         "select",
         id="book-select",
         onchange="if (this.value) window.location.href = this.value;",
     )
 
-    placeholder = soup.new_tag("option", value="", disabled="disabled")
+    book_placeholder = soup.new_tag("option", value="", disabled="disabled")
     if not any(fname == output_filename or title == book_name for title, fname in BIBLE_BOOKS):
-        placeholder["selected"] = "selected"
-    placeholder.string = "Select a book..."
-    select.append(placeholder)
+        book_placeholder["selected"] = "selected"
+    book_placeholder.string = "Select a book..."
+    book_select.append(book_placeholder)
 
     for title, fname in BIBLE_BOOKS:
         opt = soup.new_tag("option", value=fname)
         if fname == output_filename or title.lower() == book_name.lower():
             opt["selected"] = "selected"
         opt.string = title
-        select.append(opt)
+        book_select.append(opt)
 
-    p_picker.append(select)
+    p_picker.append(book_select)
+    p_picker.append(" ")
+
+    # Chapter selector
+    chap_label = soup.new_tag("label", **{"for": "chapter-select"})
+    chap_label.string = "Chapter: "
+    p_picker.append(chap_label)
+
+    chap_select = soup.new_tag(
+        "select",
+        id="chapter-select",
+        onchange="if (this.value) window.location.hash = this.value;",
+    )
+
+    chap_placeholder = soup.new_tag("option", value="", disabled="disabled", selected="selected")
+    chap_placeholder.string = "Select a chapter..."
+    chap_select.append(chap_placeholder)
+
+    for c_num in chap_nums:
+        opt = soup.new_tag("option", value=f"chapter{c_num}")
+        opt.string = c_num
+        chap_select.append(opt)
+
+    p_picker.append(chap_select)
     return p_picker
 
 
@@ -425,21 +454,12 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     a_exp2.string = "Explanation of Symbols and Usage"
     p_exp2.append(a_exp2)
 
-    p_picker = build_book_picker(soup, book_name, output_filename)
+    p_picker = build_nav_pickers(soup, book_name, output_filename, chap_nums)
 
     h2_book = soup.new_tag("h2", **{"class": "center"})
     h2_book.string = book_name
 
-    p_nav = soup.new_tag("p", **{"class": "center no-indent"})
-    p_nav.append("Chapter ")
-    for i, c_num in enumerate(chap_nums):
-        a_c = soup.new_tag("a", href=f"#chapter{c_num}")
-        a_c.string = c_num
-        p_nav.append(a_c)
-        if i < len(chap_nums) - 1:
-            p_nav.append(" ")
-
-    for header_block in [h1, p_cc0, p_exp1, p_exp2, p_picker, h2_book, p_nav]:
+    for header_block in [h1, p_cc0, p_exp1, p_exp2, p_picker, h2_book]:
         body.append("\n")
         body.append(header_block)
 
