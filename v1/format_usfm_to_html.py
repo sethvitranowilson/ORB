@@ -1,9 +1,10 @@
 import argparse
 import re
 from pathlib import Path
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, NavigableString, Tag
 
 SUPERSCRIPT_DIGITS = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
+ND_PATTERN = re.compile(r"\b(?:the\s+LORD|LORD)\b")
 
 
 def to_superscript(num_str: str) -> str:
@@ -11,8 +12,64 @@ def to_superscript(num_str: str) -> str:
 
 
 def clean_text(text: str) -> str:
-    """Normalize internal spaces/tabs without altering your wording or punctuation."""
+    """Normalize internal spaces/tabs without altering wording or punctuation."""
     return re.sub(r"[ \t]+", " ", text).strip()
+
+
+def format_footnote_text(note_text: str) -> str:
+    """
+    Step 5: Wrap text after 'Or' or 'Literally' in <i>...</i> until ';', '.', '(',
+    or the end of the note.
+    Step 6: Replace 'Literally' with 'More literally' afterward.
+    """
+    def wrap_match(match: re.Match) -> str:
+        prefix = match.group(1)  # e.g. "Or " or "Literally "
+        body = match.group(2)
+        trailing = match.group(3)  # ';', '.', '(', or ''
+        # Avoid double-wrapping if already inside <i>...</i>
+        if body.startswith("<i>") and body.endswith("</i>"):
+            return f"{prefix}{body}{trailing}"
+        return f"{prefix}<i>{body}</i>{trailing}"
+
+    italics_applied = re.sub(
+        r"\b(Or|Literally)(\s+)([^;.(]*?)([;.(]|$)",
+        wrap_match,
+        note_text,
+    )
+    return re.sub(r"\bLiterally\b", "More literally", italics_applied)
+
+
+def wrap_nd_in_element(container: Tag, soup: BeautifulSoup) -> None:
+    """Wrap 'the LORD' and 'LORD' in <span class="nd">...</span> on text nodes."""
+    skip_tags = {"script", "style", "a", "code", "pre"}
+    for node in list(container.descendants):
+        if not isinstance(node, NavigableString):
+            continue
+        if any(
+            parent.name in skip_tags or ("nd" in (parent.get("class") or []))
+            for parent in node.parents
+        ):
+            continue
+        text = str(node)
+        if "LORD" not in text:
+            continue
+        parts = ND_PATTERN.split(text)
+        matches = ND_PATTERN.findall(text)
+        if not matches:
+            continue
+
+        new_nodes = []
+        for idx, chunk in enumerate(parts):
+            if chunk:
+                new_nodes.append(NavigableString(chunk))
+            if idx < len(matches):
+                span = soup.new_tag("span", **{"class": "nd"})
+                span.string = matches[idx]
+                new_nodes.append(span)
+
+        for n in new_nodes:
+            node.insert_before(n)
+        node.extract()
 
 
 def parse_usfm(usfm_text: str) -> dict:
@@ -26,12 +83,19 @@ def parse_usfm(usfm_text: str) -> dict:
     current_chapter: dict | None = None
     current_verse: str = ""
     pending_stanza_break = False
-    mode = "prose"  # "prose" or "poetry"
+    mode = "prose"
     poetry_level = "1"
     current_block: dict | None = None
 
     def ensure_chapter(c_num: str) -> dict:
         nonlocal current_chapter, current_verse, current_block, pending_stanza_break
+        for existing in chapters:
+            if existing["num"] == c_num:
+                current_chapter = existing
+                current_verse = ""
+                current_block = None
+                pending_stanza_break = False
+                return current_chapter
         current_chapter = {
             "num": c_num,
             "items": [],
@@ -48,7 +112,7 @@ def parse_usfm(usfm_text: str) -> dict:
             "type": kind,  # "prose" or "poetry"
             "level": level,
             "stanza_break": stanza_break,
-            "parts": [],  # list of ("verse", (c_num, v_num)) | ("text", str) | ("fn", (c_num, ref_label, note_text))
+            "parts": [],
         }
         if current_chapter is not None:
             current_chapter["items"].append(blk)
@@ -60,12 +124,14 @@ def parse_usfm(usfm_text: str) -> dict:
         if not line:
             continue
 
-        # Book title metadata (prefer \h, fallback to \mt1)
+        # Book title & header metadata
         if line.startswith("\\h "):
             book_name = clean_text(line[3:])
             continue
-        if line.startswith("\\mt1 ") and not book_name:
-            book_name = clean_text(line[5:])
+        if re.match(r"^\\mt\d*\b", line):
+            title_txt = clean_text(re.sub(r"^\\mt\d*\s*", "", line))
+            if title_txt and not book_name:
+                book_name = title_txt
             continue
         if line.startswith("\\id ") or re.match(r"^\\toc\d*\b", line):
             continue
@@ -78,8 +144,9 @@ def parse_usfm(usfm_text: str) -> dict:
             poetry_level = "1"
             continue
 
+        # Skip stray header/intro lines before the first chapter starts
         if current_chapter is None:
-            ensure_chapter("1")
+            continue
 
         # Section heading (\s, \s1, \s2, ...)
         s_match = re.match(r"^\\s\d*\s+(.*)$", line)
@@ -156,7 +223,8 @@ def parse_usfm(usfm_text: str) -> dict:
                 fr_match = re.search(r"\\fr\s+([^\s\\]+)", fn_raw)
                 ref_label = fr_match.group(1).strip() if fr_match else current_verse
                 ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
-                note_body = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
+                raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
+                note_body = format_footnote_text(raw_note)
                 if current_block is None:
                     current_block = start_block(
                         "poetry" if mode == "poetry" else "prose",
@@ -183,13 +251,17 @@ def parse_usfm(usfm_text: str) -> dict:
     }
 
 
-def append_spaced_text(parent, text: str) -> None:
-    """Append text without doubling spaces or sticking words together across tokens."""
+def append_spaced_text(parent, text: str, after_fn: bool = False) -> None:
+    """Append text cleanly, adding a space after a mid-line footnote marker when needed."""
     if not text:
         return
-    if parent.contents and isinstance(parent.contents[-1], str):
+    if after_fn and not text.startswith((" ", ",", ".", ";", ":", "!", "?", "’", "”", ")", "]")):
+        parent.append(" ")
+    elif parent.contents and isinstance(parent.contents[-1], str):
         prev = parent.contents[-1]
-        if not prev.endswith((" ", "\n")) and not text.startswith((" ", ",", ".", ";", ":", "!", "?", "’", "”", ")", "]", "—")):
+        if not prev.endswith((" ", "\n")) and not text.startswith(
+            (" ", ",", ".", ";", ":", "!", "?", "’", "”", ")", "]", "—")
+        ):
             parent.append(" ")
     parent.append(text)
 
@@ -197,7 +269,7 @@ def append_spaced_text(parent, text: str) -> None:
 def render_html(parsed: dict) -> str:
     book_name = parsed["book_name"]
     chapters = parsed["chapters"]
-    chap_nums = [c["num"] for c in chapters]
+    chap_nums = list(dict.fromkeys(c["num"] for c in chapters))
 
     soup = BeautifulSoup(
         "<!DOCTYPE html>\n<html>\n<head></head>\n<body></body>\n</html>",
@@ -291,7 +363,6 @@ def render_html(parsed: dict) -> str:
                 body.append("\n")
 
             elif kind in ("prose", "poetry"):
-                # Skip completely empty blocks so no blank duplicate <p> tags appear
                 has_content = any(
                     seg_type in ("verse", "text", "fn") for seg_type, _ in item["parts"]
                 )
@@ -317,19 +388,26 @@ def render_html(parsed: dict) -> str:
                     p_tag.append(" ")
                     is_first_prose = False
 
+                just_inserted_fn = False
                 for seg_type, payload in item["parts"]:
                     if seg_type == "verse":
                         cv_c, cv_v = payload
-                        if p_tag.contents and isinstance(p_tag.contents[-1], str) and not p_tag.contents[-1].endswith((" ", "\n")):
+                        if (
+                            p_tag.contents
+                            and isinstance(p_tag.contents[-1], str)
+                            and not p_tag.contents[-1].endswith((" ", "\n"))
+                        ):
                             p_tag.append(" ")
                         v_span = soup.new_tag(
                             "span", id=f"{cv_c}-{cv_v}", **{"class": "versemarker"}
                         )
                         v_span.append(f"{to_superscript(cv_v)}\u200b")
                         p_tag.append(v_span)
+                        just_inserted_fn = False
 
                     elif seg_type == "text":
-                        append_spaced_text(p_tag, payload)
+                        append_spaced_text(p_tag, payload, after_fn=just_inserted_fn)
+                        just_inserted_fn = False
 
                     elif seg_type == "fn":
                         fn_chap, ref_label, note_body = payload
@@ -341,6 +419,7 @@ def render_html(parsed: dict) -> str:
                             "a", **{"class": "fn", "id": ref_id, "href": f"#{fn_id}"}
                         )
                         p_tag.append(a_fn)
+                        just_inserted_fn = True
 
                         footnotes_by_chapter.setdefault(fn_chap, []).append({
                             "fn_id": fn_id,
@@ -372,7 +451,10 @@ def render_html(parsed: dict) -> str:
                 b_ref.string = f" {note['ref_label']} "
                 li.append("\n    ")
                 li.append(b_ref)
-                li.append(note["note_body"])
+
+                note_frag = BeautifulSoup(note["note_body"], "html.parser")
+                for f_node in list(note_frag.contents):
+                    li.append(f_node.extract())
 
                 back_a = soup.new_tag(
                     "a", **{"class": "fn-back", "href": f"#{note['ref_id']}"}
@@ -390,6 +472,8 @@ def render_html(parsed: dict) -> str:
         sec.append("\n")
         body.append("\n\n")
         body.append(sec)
+
+    wrap_nd_in_element(body, soup)
 
     html_out = str(soup)
     html_out = html_out.replace("\u200b", "&#8203;")
