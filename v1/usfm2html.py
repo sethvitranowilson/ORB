@@ -1053,19 +1053,62 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     return soup.encode(formatter="html").decode("utf-8")
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser(description="Convert USFM Bible files to ORB HTML.")
-    parser.add_argument("input_sfm", type=Path, help="Path to input .SFM file")
-    parser.add_argument("output_pos", nargs="?", type=Path, help="Optional output .html file")
-    parser.add_argument("-o", "--output", dest="output_opt", type=Path, help="Path to output .html file")
-    args = parser.parse_args()
+BOOK_TITLE_TO_FILE: dict[str, str] = {
+    title.lower(): fname for title, fname in BIBLE_BOOKS
+}
 
-    usfm_text = args.input_sfm.read_text(encoding="utf-8")
+
+def resolve_output_html_path(
+    input_sfm: Path,
+    parsed: dict,
+    output_dir: Path | None = None,
+) -> Path:
+    book_key = (parsed.get("picker_book_name") or parsed.get("book_name") or "").strip().lower()
+    mapped_name = BOOK_TITLE_TO_FILE.get(book_key)
+    out_name = mapped_name or input_sfm.with_suffix(".html").name
+    target_dir = output_dir or input_sfm.parent
+    return target_dir / out_name
+
+
+def convert_one(
+    input_sfm: Path,
+    explicit_out: Path | None = None,
+    output_dir: Path | None = None,
+) -> Path:
+    usfm_text = input_sfm.read_text(encoding="utf-8")
     parsed = parse_usfm(usfm_text)
-    out_path = args.output_opt or args.output_pos or args.input_sfm.with_suffix(".html")
+    if explicit_out is not None:
+        out_path = explicit_out
+    else:
+        out_path = resolve_output_html_path(input_sfm, parsed, output_dir=output_dir)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
     html_out = render_html(parsed, output_filename=out_path.name)
     out_path.write_text(html_out, encoding="utf-8")
     print(f"Wrote {out_path}")
+    return out_path
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Convert USFM Bible files to ORB HTML.")
+    parser.add_argument("input_sfm", type=Path, help="Path to input .SFM file or folder")
+    parser.add_argument("output_pos", nargs="?", type=Path, help="Optional output .html file")
+    parser.add_argument("-o", "--output", dest="output_opt", type=Path, help="Path to output .html file")
+    parser.add_argument(
+        "-d", "--output-dir", type=Path, help="Optional directory for batch output .html files"
+    )
+    args = parser.parse_args()
+
+    if args.input_sfm.is_dir():
+        sfm_files = sorted(
+            p for p in args.input_sfm.iterdir()
+            if p.is_file() and p.suffix.lower() == ".sfm"
+        )
+        for sfm_file in sfm_files:
+            convert_one(sfm_file, output_dir=args.output_dir)
+        return
+
+    explicit_out = args.output_opt or args.output_pos
+    convert_one(args.input_sfm, explicit_out=explicit_out, output_dir=args.output_dir)
 
 
 if __name__ == "__main__":
