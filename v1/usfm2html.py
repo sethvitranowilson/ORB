@@ -616,13 +616,15 @@ def parse_usfm(usfm_text: str) -> dict:
             continue
 
         # Section heading (\s, \s1, \s2, ...)
-        s_match = re.match(r"^\\s\d*\s+(.*)$", line)
+        s_match = re.match(r"^\\s(\d*)\s+(.*)$", line)
         if s_match:
             current_block = None
             pending_stanza_break = False
+            level = 2 if s_match.group(1) == "2" else 1
             current_chapter["items"].append({
                 "type": "heading",
-                "text": clean_text(s_match.group(1)),
+                "level": level,
+                "text": clean_text(s_match.group(2)),
             })
             continue
 
@@ -911,13 +913,14 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
             kind = item["type"]
 
             if kind == "heading":
-                h4 = soup.new_tag("h4")
+                heading_tag = "h5" if item.get("level") == 2 else "h4"
+                h_el = soup.new_tag(heading_tag)
                 if not seen_first_heading:
-                    h4["id"] = f"chapter{c_num}"
+                    h_el["id"] = f"chapter{c_num}"
                     seen_first_heading = True
-                h4.string = item["text"]
+                h_el.string = item["text"]
                 body.append("\n")
-                body.append(h4)
+                body.append(h_el)
                 body.append("\n")
 
             elif kind == "section_ref":
