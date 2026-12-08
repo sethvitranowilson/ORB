@@ -149,15 +149,14 @@ LEADING_LANG_PATTERN = re.compile(
     r"^((?:Greek|Hebrew)\b[^;.(]*?)(\s+)([^;.(]+?)([;.(]|$)"
 )
 
-# Recognizes textual/manuscript sources and italicizes text after the last source
-WITNESS_TERMS = (
-    r"(?:Hebrew\s+manuscripts?|LXX|Vulgate|Syriac|Masoretic(?:\s+Text)?|"
+# Recognizes an individual OT textual/manuscript source so we can target only the last one
+OT_WITNESS_PATTERN = re.compile(
+    r"\b(?:(?:Most|Many|Some|A\s+few|All)\s+)?(?:"
+    r"Hebrew\s+manuscripts?|LXX|Vulgate|Syriac|Masoretic(?:\s+Text)?|"
     r"Dead\s+Sea\s+Scrolls?|Samaritan(?:\s+Pentateuch)?|Targum|Peshitta|"
-    r"Aquila|Symmachus|Theodotion|Old\s+Latin|manuscripts?|MSS?)"
-)
-WITNESS_ITEM = rf"(?:(?:Most|Many|Some|A\s+few|All)\s+)?{WITNESS_TERMS}"
-WITNESS_LIST_PATTERN = re.compile(
-    rf"(?:^|(?<=[\s(;]))({WITNESS_ITEM}(?:\s*,\s*{WITNESS_ITEM})*(?:,?\s+(?:and|or)\s+{WITNESS_ITEM})?)(\s+)([^;.(]+?)([;.(]|$)"
+    r"Aquila|Symmachus|Theodotion|Old\s+Latin|manuscripts?|MSS?"
+    r")\b",
+    re.IGNORECASE,
 )
 
 
@@ -235,6 +234,32 @@ def _wrap_segment_italic(prefix: str, body: str, delimiter: str) -> str:
     return f"{prefix}<i>{cleaned_body}</i>{delimiter}"
 
 
+def _italicize_after_last_ot_witness(text: str) -> str:
+    """
+    Find the very last OT text-critical source in `text` and wrap the reading
+    immediately after it in <i>...</i> up to ';', '.', '(', or end of string.
+    """
+    matches = list(OT_WITNESS_PATTERN.finditer(text))
+    if not matches:
+        return text
+
+    last_match = matches[-1]
+    after_witness = text[last_match.end():]
+    reading_match = re.match(r"^(\s+)([^;.(]+?)([;.(]|$)", after_witness)
+    if not reading_match:
+        return text
+
+    sep_space = reading_match.group(1)
+    reading = reading_match.group(2).strip()
+    delimiter = reading_match.group(3)
+    rest = after_witness[reading_match.end():]
+
+    if not reading or reading.startswith("<") or "<i>" in reading or "</i>" in reading:
+        return text
+
+    return f"{text[:last_match.end()]}{sep_space}<i>{reading}</i>{delimiter}{rest}"
+
+
 def format_footnote_text(note_text: str) -> str:
     """
     Format footnote text with italicization, 'More literally' replacement,
@@ -272,18 +297,7 @@ def format_footnote_text(note_text: str) -> str:
 
     italics_applied = ACRONYM_LIST_PATTERN.sub(wrap_acronyms, italics_applied)
 
-    # Wrap reading after the last source in a manuscript/witness list
-    def wrap_after_last_witness(match: re.Match) -> str:
-        witness_list = match.group(1)
-        sep_space = match.group(2)
-        reading = match.group(3)
-        delimiter = match.group(4)
-        if "<i>" in reading:
-            return match.group(0)
-        prefix = f"{witness_list}{sep_space}"
-        return _wrap_segment_italic(prefix, reading, delimiter)
-
-    italics_applied = WITNESS_LIST_PATTERN.sub(wrap_after_last_witness, italics_applied)
+    italics_applied = _italicize_after_last_ot_witness(italics_applied)
 
     italics_applied = re.sub(r"\bLiterally\b", "More literally", italics_applied)
     return linkify_verse_refs_in_text(italics_applied, section_mode=False)
