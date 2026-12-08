@@ -174,27 +174,59 @@ h4:has(+ .section-reference) {
   margin-bottom: 1.25rem;
 }
 
-/* USFM \nd ... \nd* — Name of God (YHWH / LORD) */
-span.nd {
-  color: #c00000 !important;
-  font-weight: bold !important;
-}
-/* USFM \add ... \add* — translator additions */
-.add {
-  color: #a8a8a8 !important;
-}
-
-/* USFM \sc ... \sc* — small caps */
-.sc {
-  font-variant: small-caps;
-}
-
 /* second person plural marker */
 span.youpl {
  font-size: 0.4em !important;
   line-height: normal;
   vertical-align: super;
 }
+
+/* various USFM markers */
+
+span.fqa,
+span.fq,
+span.tl,
+span.bk,
+span.it {
+  font-style: italic;
+}
+
+span.bd {
+  font-weight: bold;
+}
+
+span.bdit {
+  font-weight: bold;
+  font-style: italic;
+}
+
+span.sc {
+  font-variant: small-caps;
+}
+
+span.add {
+  color: #a8a8a8 !important;
+}
+
+span.sup {
+  vertical-align: super;
+  font-size: 0.75em;
+}
+/* USFM \nd ... \nd* — Name of God (YHWH / LORD) */
+span.nd {
+  color: #c00000 !important;
+  font-weight: bold !important;
+}
+
+p.m,
+p.nb {
+  text-indent: 0;
+}
+
+p.pc {
+  text-align: center;
+}
+
 /* chapter markers */
 .cmarker {
   font-weight: bold !important;
