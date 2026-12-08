@@ -133,6 +133,33 @@ ACRONYM_LIST_PATTERN = re.compile(
     r"(?:^|(?<=[\s(;]))([A-Z]{2,3}(?:\s*,\s*[A-Z]{2,3})*(?:,?\s+(?:and|or)\s+[A-Z]{2,3}))(\s+)([^;.(]+?)([;.(]|$)"
 )
 
+# Matches "translated as <text>" or "translated <words> as <text>"
+TRANSLATED_AS_PATTERN = re.compile(
+    r"(\btranslated\b(?:[^;.(]*?)\bas\s+)([^;.(]+?)([;.(]|$)",
+    re.IGNORECASE,
+)
+
+# Matches "<CapitalizedWord> means <text>"
+CAPITALIZED_MEANS_PATTERN = re.compile(
+    r"(\b[A-Z][A-Za-z’'-]*\s+means\s+)([^;.(]+?)([;.(]|$)"
+)
+
+# Matches a footnote starting with "Greek" or "Hebrew"
+LEADING_LANG_PATTERN = re.compile(
+    r"^((?:Greek|Hebrew)\b[^;.(]*?)(\s+)([^;.(]+?)([;.(]|$)"
+)
+
+# Recognizes textual/manuscript sources and italicizes text after the last source
+WITNESS_TERMS = (
+    r"(?:Hebrew\s+manuscripts?|LXX|Vulgate|Syriac|Masoretic(?:\s+Text)?|"
+    r"Dead\s+Sea\s+Scrolls?|Samaritan(?:\s+Pentateuch)?|Targum|Peshitta|"
+    r"Aquila|Symmachus|Theodotion|Old\s+Latin|manuscripts?|MSS?)"
+)
+WITNESS_ITEM = rf"(?:(?:Most|Many|Some|A\s+few|All)\s+)?{WITNESS_TERMS}"
+WITNESS_LIST_PATTERN = re.compile(
+    rf"(?:^|(?<=[\s(;]))({WITNESS_ITEM}(?:\s*,\s*{WITNESS_ITEM})*(?:,?\s+(?:and|or)\s+{WITNESS_ITEM})?)(\s+)([^;.(]+?)([;.(]|$)"
+)
+
 
 def to_superscript(num_str: str) -> str:
     return num_str.translate(SUPERSCRIPT_DIGITS)
@@ -199,28 +226,23 @@ def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
     return VERSE_REF_PATTERN.sub(repl_fn_verse, text)
 
 
+def _wrap_segment_italic(prefix: str, body: str, delimiter: str) -> str:
+    cleaned_body = body.strip()
+    if not cleaned_body:
+        return f"{prefix}{delimiter}"
+    if cleaned_body.startswith("<i>") and cleaned_body.endswith("</i>"):
+        return f"{prefix}{cleaned_body}{delimiter}"
+    return f"{prefix}<i>{cleaned_body}</i>{delimiter}"
+
+
 def format_footnote_text(note_text: str) -> str:
     """
-    1. Wrap text after 'Or' or 'Literally' in <i>...</i> until ';', '.', '(',
-       or the end of the note (preserving the delimiter).
-    2. Wrap text after lists of 2-3 letter uppercase acronyms (e.g.,
-       'NE, WH, BYZ, and TR the Lord') in <i>...</i> until ';', '.', '(',
-       or the end of the note (preserving the delimiter).
-    3. Replace 'Literally' with 'More literally'.
-    4. Linkify verse references (e.g., '2 Peter 3:3' -> '2_Peter.html#3-3').
+    Format footnote text with italicization, 'More literally' replacement,
+    and verse-reference hyperlinks.
     """
     def wrap_or_lit(match: re.Match) -> str:
-        lead_space = match.group(1)
-        keyword = match.group(2)
-        sep_space = match.group(3)
-        italic_body = match.group(4).strip()
-        delimiter = match.group(5)
-
-        if not italic_body:
-            return f"{lead_space}{keyword}{sep_space}{delimiter}"
-        if italic_body.startswith("<i>") and italic_body.endswith("</i>"):
-            return f"{lead_space}{keyword}{sep_space}{italic_body}{delimiter}"
-        return f"{lead_space}{keyword}{sep_space}<i>{italic_body}</i>{delimiter}"
+        prefix = f"{match.group(1)}{match.group(2)}{match.group(3)}"
+        return _wrap_segment_italic(prefix, match.group(4), match.group(5))
 
     italics_applied = re.sub(
         r"(^|[\s(>])(Or|Literally)(\s+)([^;.(]*?)([;.(]|$)",
@@ -228,19 +250,41 @@ def format_footnote_text(note_text: str) -> str:
         note_text,
     )
 
-    def wrap_acronyms(match: re.Match) -> str:
-        acronyms = match.group(1)
-        sep_space = match.group(2)
-        reading = match.group(3).strip()
-        delimiter = match.group(4)
+    def wrap_translated_as(match: re.Match) -> str:
+        return _wrap_segment_italic(match.group(1), match.group(2), match.group(3))
 
-        if not reading:
-            return f"{acronyms}{sep_space}{delimiter}"
-        if reading.startswith("<i>") and reading.endswith("</i>"):
-            return f"{acronyms}{sep_space}{reading}{delimiter}"
-        return f"{acronyms}{sep_space}<i>{reading}</i>{delimiter}"
+    italics_applied = TRANSLATED_AS_PATTERN.sub(wrap_translated_as, italics_applied)
+
+    def wrap_means(match: re.Match) -> str:
+        return _wrap_segment_italic(match.group(1), match.group(2), match.group(3))
+
+    italics_applied = CAPITALIZED_MEANS_PATTERN.sub(wrap_means, italics_applied)
+
+    def wrap_leading_lang(match: re.Match) -> str:
+        prefix = f"{match.group(1)}{match.group(2)}"
+        return _wrap_segment_italic(prefix, match.group(3), match.group(4))
+
+    italics_applied = LEADING_LANG_PATTERN.sub(wrap_leading_lang, italics_applied)
+
+    def wrap_acronyms(match: re.Match) -> str:
+        prefix = f"{match.group(1)}{match.group(2)}"
+        return _wrap_segment_italic(prefix, match.group(3), match.group(4))
 
     italics_applied = ACRONYM_LIST_PATTERN.sub(wrap_acronyms, italics_applied)
+
+    # Wrap reading after the last source in a manuscript/witness list
+    def wrap_after_last_witness(match: re.Match) -> str:
+        witness_list = match.group(1)
+        sep_space = match.group(2)
+        reading = match.group(3)
+        delimiter = match.group(4)
+        if "<i>" in reading:
+            return match.group(0)
+        prefix = f"{witness_list}{sep_space}"
+        return _wrap_segment_italic(prefix, reading, delimiter)
+
+    italics_applied = WITNESS_LIST_PATTERN.sub(wrap_after_last_witness, italics_applied)
+
     italics_applied = re.sub(r"\bLiterally\b", "More literally", italics_applied)
     return linkify_verse_refs_in_text(italics_applied, section_mode=False)
 
