@@ -6,6 +6,130 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 SUPERSCRIPT_DIGITS = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
 ND_PATTERN = re.compile(r"\b(?:the\s+LORD|LORD)\b")
 
+# Paragraph/line USFM markers mapped directly to <p class="<marker>">
+# Ordered longest-first within prefixes so markers like pmo, pi1, li1, q1 match cleanly.
+PARAGRAPH_MARKERS = (
+    "pmo",
+    "pmc",
+    "pmr",
+    "pm",
+    "pi3",
+    "pi2",
+    "pi1",
+    "pi",
+    "ph3",
+    "ph2",
+    "ph1",
+    "ph",
+    "qm3",
+    "qm2",
+    "qm1",
+    "qm",
+    "q4",
+    "q3",
+    "q2",
+    "q1",
+    "qr",
+    "qc",
+    "qd",
+    "q",
+    "lim4",
+    "lim3",
+    "lim2",
+    "lim1",
+    "lim",
+    "li4",
+    "li3",
+    "li2",
+    "li1",
+    "li",
+    "lh",
+    "lf",
+    "ili2",
+    "ili1",
+    "ili",
+    "io4",
+    "io3",
+    "io2",
+    "io1",
+    "iot",
+    "io",
+    "is2",
+    "is1",
+    "is",
+    "ipi",
+    "ipq",
+    "imq",
+    "ip",
+    "im",
+    "iq3",
+    "iq2",
+    "iq1",
+    "iq",
+    "ib",
+    "po",
+    "pr",
+    "cls",
+    "mi",
+    "nb",
+    "pc",
+    "m",
+    "p",
+)
+PARAGRAPH_MARKER_ALT = "|".join(PARAGRAPH_MARKERS)
+
+# Inline character USFM markers mapped to <span class="<marker>">...</span>
+CHAR_MARKERS = (
+    "addpn",
+    "bdit",
+    "fqa",
+    "litl",
+    "liv3",
+    "liv2",
+    "liv1",
+    "liv",
+    "add",
+    "bk",
+    "dc",
+    "k",
+    "lit",
+    "nd",
+    "ord",
+    "pn",
+    "png",
+    "qt",
+    "sig",
+    "sls",
+    "tl",
+    "wj",
+    "em",
+    "bd",
+    "it",
+    "no",
+    "sc",
+    "sup",
+    "ndx",
+    "rb",
+    "pro",
+    "w",
+    "wg",
+    "wh",
+    "wa",
+    "lik",
+    "fq",
+    "fk",
+    "fl",
+    "fw",
+    "fp",
+    "fv",
+    "ft",
+    "xo",
+    "xt",
+    "xk",
+    "xq",
+)
+CHAR_MARKER_ALT = "|".join(CHAR_MARKERS)
+
 # Update filenames to match your repository's generated HTML files
 BIBLE_BOOKS: list[tuple[str, str]] = [
     ("Genesis", "Genesis.html"),
@@ -28,7 +152,6 @@ BIBLE_BOOKS: list[tuple[str, str]] = [
     ("Job", "Job.html"),
     ("Psalms", "Psalms.html"),
     ("Proverbs", "Proverbs.html"),
-    ("Ecclesiastes", "Ecclesiastes.html"),
     ("Song of Solomon", "Song_of_Solomon.html"),
     ("Isaiah", "Isaiah.html"),
     ("Jeremiah", "Jeremiah.html"),
@@ -110,9 +233,9 @@ BOOK_NAME_TO_FILE.update(BOOK_ALIASES)
 _BOOK_NAMES_SORTED = sorted(BOOK_NAME_TO_FILE.keys(), key=len, reverse=True)
 _BOOK_REGEX_ALT = "|".join(re.escape(name) for name in _BOOK_NAMES_SORTED)
 
-# Matches e.g. "2 Peter 3:3", "Romans 16:25", "Jude 1:9"
+# Matches e.g. "2 Peter 3:3", "Leviticus 25:25–55", "Jude 1:9"
 VERSE_REF_PATTERN = re.compile(
-    rf"\b({_BOOK_REGEX_ALT})\s+(\d+):(\d+)\b",
+    rf"\b({_BOOK_REGEX_ALT})\s+(\d+):(\d+)(?:\s*[–—-]\s*\d+)?",
     re.IGNORECASE,
 )
 
@@ -169,6 +292,38 @@ def clean_text(text: str) -> str:
     return re.sub(r"[ \t]+", " ", text).strip()
 
 
+def normalize_inline_char_markers(text: str) -> str:
+    """
+    Convert inline USFM character markers (e.g., \\add ... \\add*, \\fqa ... \\fqa*,
+    \\w lemma="foo"|word\\w*) into HTML <span class="<tag>">...</span> elements.
+    """
+    # Strip cross-reference blocks \x ... \x* and illustration blocks \fig ... \fig*
+    cleaned = re.sub(r"\\x\s+.*?\\x\*", "", text)
+    cleaned = re.sub(r"\\fig\s+.*?\\fig\*", "", cleaned)
+
+    # Handle open-ended \fqa up to the next USFM marker or end of note
+    cleaned = re.sub(
+        r"\\fqa\s+(.+?)(?=\\(?:fqa\*|f\*|[a-z]+\d*\b)|$)",
+        lambda m: f'<span class="fqa">{m.group(1).strip()}</span>',
+        cleaned,
+    )
+
+    def repl_char(m: re.Match) -> str:
+        tag = m.group(1)
+        inner = m.group(2)
+        if "|" in inner:
+            inner = inner.split("|", 1)[1]
+        return f'<span class="{tag}">{inner.strip()}</span>'
+
+    cleaned = re.sub(
+        rf"\\({CHAR_MARKER_ALT})\s+(.*?)\\\1\*",
+        repl_char,
+        cleaned,
+    )
+    cleaned = re.sub(rf"\\(?:{CHAR_MARKER_ALT})\*", "", cleaned)
+    return clean_text(cleaned)
+
+
 def resolve_book_file(raw_book: str) -> str | None:
     key = re.sub(r"\s+", " ", raw_book.strip().lower())
     return BOOK_NAME_TO_FILE.get(key)
@@ -182,7 +337,8 @@ def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
         links to "<BookFile>.html#<chapter>-<verse>".
       - Otherwise (e.g., "2 Peter 3"), links to "<BookFile>.html#chapter<chapter>".
     In footnote mode:
-      - Links "<Book> <chapter>:<verse>" to "<BookFile>.html#<chapter>-<verse>".
+      - Links "<Book> <chapter>:<verse>" (including any trailing range like "–55")
+        to "<BookFile>.html#<chapter>-<verse>".
     """
     if section_mode:
         if re.search(VERSE_REF_PATTERN, text):
@@ -225,19 +381,20 @@ def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
     return VERSE_REF_PATTERN.sub(repl_fn_verse, text)
 
 
-def _wrap_segment_italic(prefix: str, body: str, delimiter: str) -> str:
+def _wrap_segment_fqa(prefix: str, body: str, delimiter: str) -> str:
     cleaned_body = body.strip()
     if not cleaned_body:
         return f"{prefix}{delimiter}"
-    if cleaned_body.startswith("<i>") and cleaned_body.endswith("</i>"):
+    if cleaned_body.startswith('<span class="fqa">') and cleaned_body.endswith("</span>"):
         return f"{prefix}{cleaned_body}{delimiter}"
-    return f"{prefix}<i>{cleaned_body}</i>{delimiter}"
+    return f'{prefix}<span class="fqa">{cleaned_body}</span>{delimiter}'
 
 
-def _italicize_after_last_ot_witness(text: str) -> str:
+def _fqa_after_last_ot_witness(text: str) -> str:
     """
     Find the very last OT text-critical source in `text` and wrap the reading
-    immediately after it in <i>...</i> up to ';', '.', '(', or end of string.
+    immediately after it in <span class="fqa">...</span> up to ';', '.', '(',
+    or end of string.
     """
     matches = list(OT_WITNESS_PATTERN.finditer(text))
     if not matches:
@@ -254,53 +411,54 @@ def _italicize_after_last_ot_witness(text: str) -> str:
     delimiter = reading_match.group(3)
     rest = after_witness[reading_match.end():]
 
-    if not reading or reading.startswith("<") or "<i>" in reading or "</i>" in reading:
+    if not reading or reading.startswith("<") or 'class="fqa"' in reading or "</span>" in reading:
         return text
 
-    return f"{text[:last_match.end()]}{sep_space}<i>{reading}</i>{delimiter}{rest}"
+    return f'{text[:last_match.end()]}{sep_space}<span class="fqa">{reading}</span>{delimiter}{rest}'
 
 
 def format_footnote_text(note_text: str) -> str:
     """
-    Format footnote text with italicization, 'More literally' replacement,
-    and verse-reference hyperlinks.
+    Format footnote text by wrapping alternate/variant readings in
+    <span class="fqa">...</span>, replacing 'Literally' with 'More literally',
+    and linkifying verse references.
     """
     def wrap_or_lit(match: re.Match) -> str:
         prefix = f"{match.group(1)}{match.group(2)}{match.group(3)}"
-        return _wrap_segment_italic(prefix, match.group(4), match.group(5))
+        return _wrap_segment_fqa(prefix, match.group(4), match.group(5))
 
-    italics_applied = re.sub(
+    fqa_applied = re.sub(
         r"(^|[\s(>])(Or|Literally)(\s+)([^;.(]*?)([;.(]|$)",
         wrap_or_lit,
         note_text,
     )
 
     def wrap_translated_as(match: re.Match) -> str:
-        return _wrap_segment_italic(match.group(1), match.group(2), match.group(3))
+        return _wrap_segment_fqa(match.group(1), match.group(2), match.group(3))
 
-    italics_applied = TRANSLATED_AS_PATTERN.sub(wrap_translated_as, italics_applied)
+    fqa_applied = TRANSLATED_AS_PATTERN.sub(wrap_translated_as, fqa_applied)
 
     def wrap_means(match: re.Match) -> str:
-        return _wrap_segment_italic(match.group(1), match.group(2), match.group(3))
+        return _wrap_segment_fqa(match.group(1), match.group(2), match.group(3))
 
-    italics_applied = CAPITALIZED_MEANS_PATTERN.sub(wrap_means, italics_applied)
+    fqa_applied = CAPITALIZED_MEANS_PATTERN.sub(wrap_means, fqa_applied)
 
     def wrap_leading_lang(match: re.Match) -> str:
         prefix = f"{match.group(1)}{match.group(2)}"
-        return _wrap_segment_italic(prefix, match.group(3), match.group(4))
+        return _wrap_segment_fqa(prefix, match.group(3), match.group(4))
 
-    italics_applied = LEADING_LANG_PATTERN.sub(wrap_leading_lang, italics_applied)
+    fqa_applied = LEADING_LANG_PATTERN.sub(wrap_leading_lang, fqa_applied)
 
     def wrap_acronyms(match: re.Match) -> str:
         prefix = f"{match.group(1)}{match.group(2)}"
-        return _wrap_segment_italic(prefix, match.group(3), match.group(4))
+        return _wrap_segment_fqa(prefix, match.group(3), match.group(4))
 
-    italics_applied = ACRONYM_LIST_PATTERN.sub(wrap_acronyms, italics_applied)
+    fqa_applied = ACRONYM_LIST_PATTERN.sub(wrap_acronyms, fqa_applied)
 
-    italics_applied = _italicize_after_last_ot_witness(italics_applied)
+    fqa_applied = _fqa_after_last_ot_witness(fqa_applied)
 
-    italics_applied = re.sub(r"\bLiterally\b", "More literally", italics_applied)
-    return linkify_verse_refs_in_text(italics_applied, section_mode=False)
+    fqa_applied = re.sub(r"\bLiterally\b", "More literally", fqa_applied)
+    return linkify_verse_refs_in_text(fqa_applied, section_mode=False)
 
 
 def wrap_nd_in_element(container: Tag, soup: BeautifulSoup) -> None:
@@ -310,7 +468,9 @@ def wrap_nd_in_element(container: Tag, soup: BeautifulSoup) -> None:
         if not isinstance(node, NavigableString):
             continue
         if any(
-            parent.name in skip_tags or ("nd" in (parent.get("class") or []))
+            parent.name in skip_tags
+            or ("nd" in (parent.get("class") or []))
+            or any(c in CHAR_MARKERS for c in (parent.get("class") or []))
             for parent in node.parents
         ):
             continue
@@ -336,11 +496,18 @@ def wrap_nd_in_element(container: Tag, soup: BeautifulSoup) -> None:
         node.extract()
 
 
+def append_parsed_html_fragment(parent: Tag, html_fragment: str) -> None:
+    """Append a text/HTML fragment (such as <span class="add">...</span>) into parent."""
+    frag = BeautifulSoup(html_fragment, "html.parser")
+    for child in list(frag.contents):
+        parent.append(child.extract())
+
+
 def parse_usfm(usfm_text: str) -> dict:
     """
     Single-pass parser that preserves USFM text verbatim while organizing
-    chapters, headings, section references, prose/poetry lines, stanza breaks,
-    verse markers, and footnotes in exact document order.
+    chapters, headings, section references, paragraph/line blocks with their
+    USFM marker classes, verse markers, and footnotes in exact document order.
     """
     picker_book_name = ""
     display_book_name = ""
@@ -348,8 +515,7 @@ def parse_usfm(usfm_text: str) -> dict:
     current_chapter: dict | None = None
     current_verse: str = ""
     pending_stanza_break = False
-    mode = "prose"
-    poetry_level = "1"
+    current_marker = "p"
     current_block: dict | None = None
 
     def ensure_chapter(c_num: str) -> dict:
@@ -371,11 +537,11 @@ def parse_usfm(usfm_text: str) -> dict:
         pending_stanza_break = False
         return current_chapter
 
-    def start_block(kind: str, level: str = "1", stanza_break: bool = False) -> dict:
+    def start_block(marker: str, stanza_break: bool = False) -> dict:
         nonlocal current_block
         blk = {
-            "type": kind,  # "prose", "poetry", or "list"
-            "level": level,
+            "type": "para",
+            "marker": marker,
             "stanza_break": stanza_break,
             "parts": [],
         }
@@ -405,8 +571,7 @@ def parse_usfm(usfm_text: str) -> dict:
         if line.startswith("\\c "):
             c_num = clean_text(line[3:]).split()[0]
             ensure_chapter(c_num)
-            mode = "prose"
-            poetry_level = "1"
+            current_marker = "p"
             continue
 
         # Skip stray header/intro lines before the first chapter starts
@@ -439,38 +604,14 @@ def parse_usfm(usfm_text: str) -> dict:
             current_block = None
             continue
 
-        # Prose paragraph markers (\m, \p, \pi, \nb, \pc, \pm)
-        if re.match(r"^\\(m|p|pi|nb|pc|pm)\b", line):
-            mode = "prose"
-            poetry_level = "1"
-            rest = re.sub(r"^\\(m|p|pi|nb|pc|pm)\s*", "", line).strip()
-            current_block = start_block("prose", level="1", stanza_break=False)
-            pending_stanza_break = False
-            if not rest:
-                continue
-            line = rest
-
-        # List item markers (\li, \li1, \li2, ...)
-        li_match = re.match(r"^\\li(\d*)\s*(.*)$", line)
-        if li_match:
-            lvl = li_match.group(1) or "1"
-            rest = li_match.group(2).strip()
-            mode = "list"
-            poetry_level = lvl
-            current_block = start_block("list", level=lvl, stanza_break=pending_stanza_break)
-            pending_stanza_break = False
-            if not rest:
-                continue
-            line = rest
-
-        # Poetry line markers (\q1, \q2, \q3, \q)
-        q_match = re.match(r"^\\q(\d*)\s*(.*)$", line)
-        if q_match:
-            lvl = q_match.group(1) or "1"
-            rest = q_match.group(2).strip()
-            mode = "poetry"
-            poetry_level = lvl
-            current_block = start_block("poetry", level=lvl, stanza_break=pending_stanza_break)
+        # Paragraph / line USFM markers (\pmo, \pm, \li1, \q1, \q2, \p, \m, etc.)
+        para_match = re.match(rf"^\\({PARAGRAPH_MARKER_ALT})\b\s*(.*)$", line)
+        if para_match:
+            marker = para_match.group(1)
+            rest = para_match.group(2).strip()
+            current_marker = marker
+            use_break = pending_stanza_break if marker.startswith(("q", "li", "pm", "ph", "iq", "io")) else False
+            current_block = start_block(marker=marker, stanza_break=use_break)
             pending_stanza_break = False
             if not rest:
                 continue
@@ -487,8 +628,7 @@ def parse_usfm(usfm_text: str) -> dict:
                 current_verse = v_match.group(1)
                 if current_block is None:
                     current_block = start_block(
-                        mode if mode in ("poetry", "list") else "prose",
-                        level=poetry_level,
+                        marker=current_marker,
                         stanza_break=pending_stanza_break,
                     )
                     pending_stanza_break = False
@@ -502,22 +642,21 @@ def parse_usfm(usfm_text: str) -> dict:
                 ref_label = fr_match.group(1).strip() if fr_match else current_verse
                 ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
                 raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
+                raw_note = normalize_inline_char_markers(raw_note)
                 note_body = format_footnote_text(raw_note)
                 if current_block is None:
                     current_block = start_block(
-                        mode if mode in ("poetry", "list") else "prose",
-                        level=poetry_level,
+                        marker=current_marker,
                         stanza_break=False,
                     )
                 current_block["parts"].append(("fn", (current_chapter["num"], ref_label, note_body)))
                 continue
 
-            txt = clean_text(tok)
+            txt = normalize_inline_char_markers(tok)
             if txt:
                 if current_block is None:
                     current_block = start_block(
-                        mode if mode in ("poetry", "list") else "prose",
-                        level=poetry_level,
+                        marker=current_marker,
                         stanza_break=pending_stanza_break,
                     )
                     pending_stanza_break = False
@@ -532,19 +671,42 @@ def parse_usfm(usfm_text: str) -> dict:
     }
 
 
-def append_spaced_text(parent, text: str, after_fn: bool = False) -> None:
-    """Append text cleanly, adding a space after a mid-line footnote marker when needed."""
+def append_spaced_text(parent: Tag, text: str, after_fn: bool = False) -> None:
+    """Append text or inline HTML fragment cleanly, spacing after mid-line footnotes."""
     if not text:
         return
+    needs_space = False
     if after_fn and not text.startswith((" ", ",", ".", ";", ":", "!", "?", "’", "”", ")", "]")):
-        parent.append(" ")
-    elif parent.contents and isinstance(parent.contents[-1], str):
-        prev = parent.contents[-1]
-        if not prev.endswith((" ", "\n")) and not text.startswith(
-            (" ", ",", ".", ";", ":", "!", "?", "’", "”", ")", "]", "—")
+        needs_space = True
+    elif parent.contents and isinstance(parent.contents[-1], NavigableString) and not isinstance(parent.contents[-1], Tag):
+        prev = str(parent.contents[-1])
+        first_char = re.sub(r"^<[^>]+>", "", text).lstrip()[:1]
+        if not prev.endswith((" ", "\n")) and first_char and first_char not in (
+            ",",
+            ".",
+            ";",
+            ":",
+            "!",
+            "?",
+            "’",
+            "”",
+            ")",
+            "]",
+            "—",
         ):
-            parent.append(" ")
-    parent.append(text)
+            needs_space = True
+    elif parent.contents and isinstance(parent.contents[-1], Tag):
+        first_char = re.sub(r"^<[^>]+>", "", text).lstrip()[:1]
+        if first_char and first_char not in (",", ".", ";", ":", "!", "?", "’", "”", ")", "]", "—"):
+            needs_space = True
+
+    if needs_space:
+        parent.append(" ")
+
+    if "<span" in text:
+        append_parsed_html_fragment(parent, text)
+    else:
+        parent.append(text)
 
 
 def build_nav_pickers(
@@ -701,30 +863,25 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                 body.append(div_ref)
                 body.append("\n")
 
-            elif kind in ("prose", "poetry", "list"):
+            elif kind == "para":
                 has_content = any(
                     seg_type in ("verse", "text", "fn") for seg_type, _ in item["parts"]
                 )
                 if not has_content:
                     continue
 
+                marker = item["marker"]
                 classes: list[str] = []
-                if kind == "poetry":
-                    classes.append("poetry")
-                    if item["level"] != "1":
-                        classes.append("l2")
-                    if item["stanza_break"]:
-                        classes.append("stanza-break")
-                elif kind == "list":
-                    classes.append("list")
-                    if item["stanza_break"]:
-                        classes.append("stanza-break")
-                elif is_first_prose:
+                if marker != "p":
+                    classes.append(marker)
+                if item["stanza_break"]:
+                    classes.append("stanza-break")
+                if marker == "p" and is_first_prose:
                     classes.append("no-indent")
 
                 p_tag = soup.new_tag("p", **({"class": " ".join(classes)} if classes else {}))
 
-                if kind == "prose" and is_first_prose:
+                if marker == "p" and is_first_prose:
                     c_span = soup.new_tag("span", **{"class": "cmarker"})
                     c_span.string = c_num
                     p_tag.append(c_span)
@@ -739,8 +896,9 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                             p_tag.append(" ")
                         elif (
                             p_tag.contents
-                            and isinstance(p_tag.contents[-1], str)
-                            and not p_tag.contents[-1].endswith((" ", "\n"))
+                            and isinstance(p_tag.contents[-1], NavigableString)
+                            and not isinstance(p_tag.contents[-1], Tag)
+                            and not str(p_tag.contents[-1]).endswith((" ", "\n"))
                         ):
                             p_tag.append(" ")
                         v_span = soup.new_tag(
