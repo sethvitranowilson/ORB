@@ -1,0 +1,416 @@
+import argparse
+import re
+from pathlib import Path
+from bs4 import BeautifulSoup
+
+SUPERSCRIPT_DIGITS = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
+
+
+def to_superscript(num_str: str) -> str:
+    return num_str.translate(SUPERSCRIPT_DIGITS)
+
+
+def clean_text(text: str) -> str:
+    """Normalize internal spaces/tabs without altering your wording or punctuation."""
+    return re.sub(r"[ \t]+", " ", text).strip()
+
+
+def parse_usfm(usfm_text: str) -> dict:
+    """
+    Single-pass parser that preserves USFM text verbatim while organizing
+    chapters, headings, section references, prose/poetry lines, stanza breaks,
+    verse markers, and footnotes in exact document order.
+    """
+    book_name = ""
+    chapters: list[dict] = []
+    current_chapter: dict | None = None
+    current_verse: str = ""
+    pending_stanza_break = False
+    mode = "prose"  # "prose" or "poetry"
+    poetry_level = "1"
+    current_block: dict | None = None
+
+    def ensure_chapter(c_num: str) -> dict:
+        nonlocal current_chapter, current_verse, current_block, pending_stanza_break
+        current_chapter = {
+            "num": c_num,
+            "items": [],
+        }
+        chapters.append(current_chapter)
+        current_verse = ""
+        current_block = None
+        pending_stanza_break = False
+        return current_chapter
+
+    def start_block(kind: str, level: str = "1", stanza_break: bool = False) -> dict:
+        nonlocal current_block
+        blk = {
+            "type": kind,  # "prose" or "poetry"
+            "level": level,
+            "stanza_break": stanza_break,
+            "parts": [],  # list of ("verse", (c_num, v_num)) | ("text", str) | ("fn", (c_num, ref_label, note_text))
+        }
+        if current_chapter is not None:
+            current_chapter["items"].append(blk)
+        current_block = blk
+        return blk
+
+    for raw_line in usfm_text.splitlines():
+        line = raw_line.strip()
+        if not line:
+            continue
+
+        # Book title metadata (prefer \h, fallback to \mt1)
+        if line.startswith("\\h "):
+            book_name = clean_text(line[3:])
+            continue
+        if line.startswith("\\mt1 ") and not book_name:
+            book_name = clean_text(line[5:])
+            continue
+        if line.startswith("\\id ") or re.match(r"^\\toc\d*\b", line):
+            continue
+
+        # New chapter
+        if line.startswith("\\c "):
+            c_num = clean_text(line[3:]).split()[0]
+            ensure_chapter(c_num)
+            mode = "prose"
+            poetry_level = "1"
+            continue
+
+        if current_chapter is None:
+            ensure_chapter("1")
+
+        # Section heading (\s, \s1, \s2, ...)
+        s_match = re.match(r"^\\s\d*\s+(.*)$", line)
+        if s_match:
+            current_block = None
+            pending_stanza_break = False
+            current_chapter["items"].append({
+                "type": "heading",
+                "text": clean_text(s_match.group(1)),
+            })
+            continue
+
+        # Section reference (\r ...)
+        if line.startswith("\\r "):
+            current_block = None
+            current_chapter["items"].append({
+                "type": "section_ref",
+                "text": clean_text(line[3:]),
+            })
+            continue
+
+        # Blank line / stanza break (\b)
+        if line == "\\b":
+            pending_stanza_break = True
+            current_block = None
+            continue
+
+        # Prose paragraph markers (\m, \p, \pi, \nb, \pc, \pm)
+        if re.match(r"^\\(m|p|pi|nb|pc|pm)\b", line):
+            mode = "prose"
+            poetry_level = "1"
+            rest = re.sub(r"^\\(m|p|pi|nb|pc|pm)\s*", "", line).strip()
+            current_block = start_block("prose", level="1", stanza_break=False)
+            pending_stanza_break = False
+            if not rest:
+                continue
+            line = rest
+
+        # Poetry line markers (\q1, \q2, \q3, \q)
+        q_match = re.match(r"^\\q(\d*)\s*(.*)$", line)
+        if q_match:
+            lvl = q_match.group(1) or "1"
+            rest = q_match.group(2).strip()
+            mode = "poetry"
+            poetry_level = lvl
+            current_block = start_block("poetry", level=lvl, stanza_break=pending_stanza_break)
+            pending_stanza_break = False
+            if not rest:
+                continue
+            line = rest
+
+        # Tokenize inline \v and \f ... \f*
+        tokens = re.split(r"(\\v\s+\d+\s*|\\f\s+.*?\\f\*)", line)
+        for tok in tokens:
+            if not tok:
+                continue
+
+            v_match = re.match(r"^\\v\s+(\d+)\s*$", tok)
+            if v_match:
+                current_verse = v_match.group(1)
+                if current_block is None:
+                    current_block = start_block(
+                        "poetry" if mode == "poetry" else "prose",
+                        level=poetry_level,
+                        stanza_break=pending_stanza_break,
+                    )
+                    pending_stanza_break = False
+                current_block["parts"].append(("verse", (current_chapter["num"], current_verse)))
+                continue
+
+            fn_match = re.match(r"^\\f\s+(.*?)\\f\*$", tok)
+            if fn_match:
+                fn_raw = fn_match.group(1)
+                fr_match = re.search(r"\\fr\s+([^\s\\]+)", fn_raw)
+                ref_label = fr_match.group(1).strip() if fr_match else current_verse
+                ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
+                note_body = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
+                if current_block is None:
+                    current_block = start_block(
+                        "poetry" if mode == "poetry" else "prose",
+                        level=poetry_level,
+                        stanza_break=False,
+                    )
+                current_block["parts"].append(("fn", (current_chapter["num"], ref_label, note_body)))
+                continue
+
+            txt = clean_text(tok)
+            if txt:
+                if current_block is None:
+                    current_block = start_block(
+                        "poetry" if mode == "poetry" else "prose",
+                        level=poetry_level,
+                        stanza_break=pending_stanza_break,
+                    )
+                    pending_stanza_break = False
+                current_block["parts"].append(("text", txt))
+
+    return {
+        "book_name": book_name or "Haggai",
+        "chapters": chapters,
+    }
+
+
+def append_spaced_text(parent, text: str) -> None:
+    """Append text without doubling spaces or sticking words together across tokens."""
+    if not text:
+        return
+    if parent.contents and isinstance(parent.contents[-1], str):
+        prev = parent.contents[-1]
+        if not prev.endswith((" ", "\n")) and not text.startswith((" ", ",", ".", ";", ":", "!", "?", "’", "”", ")", "]", "—")):
+            parent.append(" ")
+    parent.append(text)
+
+
+def render_html(parsed: dict) -> str:
+    book_name = parsed["book_name"]
+    chapters = parsed["chapters"]
+    chap_nums = [c["num"] for c in chapters]
+
+    soup = BeautifulSoup(
+        "<!DOCTYPE html>\n<html>\n<head></head>\n<body></body>\n</html>",
+        "html.parser",
+    )
+    head = soup.head
+    body = soup.body
+    body["lang"] = "en-US"
+    body["text"] = "#000000"
+    body["link"] = "#000080"
+    body["vlink"] = "#800000"
+    body["dir"] = "ltr"
+
+    meta_ct = soup.new_tag(
+        "meta", **{"http-equiv": "content-type", "content": "text/html; charset=utf-8"}
+    )
+    title_tag = soup.new_tag("title")
+    title_tag.string = f"{book_name} — Open Roots Bible v1.0"
+    css_link = soup.new_tag("link", rel="stylesheet", href="../style.css")
+    meta_vp = soup.new_tag(
+        "meta",
+        attrs={"name": "viewport", "content": "width=device-width, initial-scale=1.0"},
+    )
+    for tag in [meta_ct, title_tag, css_link, meta_vp]:
+        head.append("\n    ")
+        head.append(tag)
+    head.append("\n")
+
+    h1 = soup.new_tag("h1")
+    h1.string = "Open Roots Bible 1.0"
+
+    p_cc0 = soup.new_tag("p", **{"class": "center"})
+    p_cc0.string = "CC0 - Public domain"
+
+    p_exp1 = soup.new_tag("p", **{"class": "center"})
+    a_exp1 = soup.new_tag(
+        "a", href="../Introduction.html", target="_blank", rel="noopener noreferrer"
+    )
+    a_exp1.string = "Explanation of Translation Approach and Departures from Tradition"
+    p_exp1.append(a_exp1)
+
+    p_exp2 = soup.new_tag("p", **{"class": "center"})
+    a_exp2 = soup.new_tag(
+        "a", href="../Introduction.html#symbols", target="_blank", rel="noopener noreferrer"
+    )
+    a_exp2.string = "Explanation of Symbols and Usage"
+    p_exp2.append(a_exp2)
+
+    h2_book = soup.new_tag("h2", **{"class": "center"})
+    h2_book.string = book_name
+
+    p_nav = soup.new_tag("p", **{"class": "center no-indent"})
+    p_nav.append("Chapter ")
+    for i, c_num in enumerate(chap_nums):
+        a_c = soup.new_tag("a", href=f"#chapter{c_num}")
+        a_c.string = c_num
+        p_nav.append(a_c)
+        if i < len(chap_nums) - 1:
+            p_nav.append(" ")
+
+    for header_block in [h1, p_cc0, p_exp1, p_exp2, h2_book, p_nav]:
+        body.append("\n")
+        body.append(header_block)
+
+    footnotes_by_chapter: dict[str, list[dict]] = {}
+
+    for ch in chapters:
+        c_num = ch["num"]
+        body.append("\n\n")
+        seen_first_heading = False
+        is_first_prose = True
+
+        for item in ch["items"]:
+            kind = item["type"]
+
+            if kind == "heading":
+                h4 = soup.new_tag("h4")
+                if not seen_first_heading:
+                    h4["id"] = f"chapter{c_num}"
+                    seen_first_heading = True
+                h4.string = item["text"]
+                body.append("\n")
+                body.append(h4)
+                body.append("\n")
+
+            elif kind == "section_ref":
+                div_ref = soup.new_tag("div", **{"class": "section-reference"})
+                div_ref.string = item["text"]
+                body.append("\n")
+                body.append(div_ref)
+                body.append("\n")
+
+            elif kind in ("prose", "poetry"):
+                # Skip completely empty blocks so no blank duplicate <p> tags appear
+                has_content = any(
+                    seg_type in ("verse", "text", "fn") for seg_type, _ in item["parts"]
+                )
+                if not has_content:
+                    continue
+
+                classes: list[str] = []
+                if kind == "poetry":
+                    classes.append("poetry")
+                    if item["level"] != "1":
+                        classes.append("l2")
+                    if item["stanza_break"]:
+                        classes.append("stanza-break")
+                elif is_first_prose:
+                    classes.append("no-indent")
+
+                p_tag = soup.new_tag("p", **({"class": " ".join(classes)} if classes else {}))
+
+                if kind == "prose" and is_first_prose:
+                    c_span = soup.new_tag("span", **{"class": "cmarker"})
+                    c_span.string = c_num
+                    p_tag.append(c_span)
+                    p_tag.append(" ")
+                    is_first_prose = False
+
+                for seg_type, payload in item["parts"]:
+                    if seg_type == "verse":
+                        cv_c, cv_v = payload
+                        if p_tag.contents and isinstance(p_tag.contents[-1], str) and not p_tag.contents[-1].endswith((" ", "\n")):
+                            p_tag.append(" ")
+                        v_span = soup.new_tag(
+                            "span", id=f"{cv_c}-{cv_v}", **{"class": "versemarker"}
+                        )
+                        v_span.append(f"{to_superscript(cv_v)}\u200b")
+                        p_tag.append(v_span)
+
+                    elif seg_type == "text":
+                        append_spaced_text(p_tag, payload)
+
+                    elif seg_type == "fn":
+                        fn_chap, ref_label, note_body = payload
+                        n_idx = len(footnotes_by_chapter.get(fn_chap, [])) + 1
+                        fn_id = f"fn-{fn_chap}-{n_idx}"
+                        ref_id = f"ref-{fn_chap}-{n_idx}"
+
+                        a_fn = soup.new_tag(
+                            "a", **{"class": "fn", "id": ref_id, "href": f"#{fn_id}"}
+                        )
+                        p_tag.append(a_fn)
+
+                        footnotes_by_chapter.setdefault(fn_chap, []).append({
+                            "fn_id": fn_id,
+                            "ref_id": ref_id,
+                            "ref_label": ref_label,
+                            "note_body": note_body,
+                        })
+
+                body.append(p_tag)
+                body.append("\n")
+
+    if footnotes_by_chapter:
+        sec = soup.new_tag("section", **{"class": "notes-section"})
+        h2_notes = soup.new_tag("h2")
+        h2_notes.string = "Footnotes"
+        sec.append("\n  ")
+        sec.append(h2_notes)
+
+        for c_num, notes in footnotes_by_chapter.items():
+            p_lbl = soup.new_tag("p", **{"class": "fn-chapter-label"})
+            p_lbl.string = f"Chapter {c_num}"
+            sec.append("\n\n  ")
+            sec.append(p_lbl)
+
+            ol = soup.new_tag("ol", **{"class": "footnotes"})
+            for note in notes:
+                li = soup.new_tag("li", id=note["fn_id"])
+                b_ref = soup.new_tag("b")
+                b_ref.string = f" {note['ref_label']} "
+                li.append("\n    ")
+                li.append(b_ref)
+                li.append(note["note_body"])
+
+                back_a = soup.new_tag(
+                    "a", **{"class": "fn-back", "href": f"#{note['ref_id']}"}
+                )
+                back_a.string = "↩"
+                li.append(" ")
+                li.append(back_a)
+                li.append("\n  ")
+
+                ol.append("\n    ")
+                ol.append(li)
+            ol.append("\n  ")
+            sec.append(ol)
+
+        sec.append("\n")
+        body.append("\n\n")
+        body.append(sec)
+
+    html_out = str(soup)
+    html_out = html_out.replace("\u200b", "&#8203;")
+    html_out = html_out.replace("<!doctype html>", "<!DOCTYPE html>", 1)
+    return html_out
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(
+        description="Format a USFM file into Open Roots Bible HTML while keeping text intact."
+    )
+    parser.add_argument("usfm_file", type=Path, help="Input USFM/SFM file")
+    parser.add_argument("output_html", type=Path, help="Output HTML file path")
+    args = parser.parse_args()
+
+    usfm_text = args.usfm_file.read_text(encoding="utf-8")
+    parsed = parse_usfm(usfm_text)
+    result = render_html(parsed)
+    args.output_html.write_text(result, encoding="utf-8")
+    print(f"Wrote {args.output_html}")
+
+
+if __name__ == "__main__":
+    main()
