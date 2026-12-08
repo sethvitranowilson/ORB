@@ -374,7 +374,7 @@ def parse_usfm(usfm_text: str) -> dict:
     def start_block(kind: str, level: str = "1", stanza_break: bool = False) -> dict:
         nonlocal current_block
         blk = {
-            "type": kind,  # "prose" or "poetry"
+            "type": kind,  # "prose", "poetry", or "list"
             "level": level,
             "stanza_break": stanza_break,
             "parts": [],
@@ -450,6 +450,19 @@ def parse_usfm(usfm_text: str) -> dict:
                 continue
             line = rest
 
+        # List item markers (\li, \li1, \li2, ...)
+        li_match = re.match(r"^\\li(\d*)\s*(.*)$", line)
+        if li_match:
+            lvl = li_match.group(1) or "1"
+            rest = li_match.group(2).strip()
+            mode = "list"
+            poetry_level = lvl
+            current_block = start_block("list", level=lvl, stanza_break=pending_stanza_break)
+            pending_stanza_break = False
+            if not rest:
+                continue
+            line = rest
+
         # Poetry line markers (\q1, \q2, \q3, \q)
         q_match = re.match(r"^\\q(\d*)\s*(.*)$", line)
         if q_match:
@@ -474,7 +487,7 @@ def parse_usfm(usfm_text: str) -> dict:
                 current_verse = v_match.group(1)
                 if current_block is None:
                     current_block = start_block(
-                        "poetry" if mode == "poetry" else "prose",
+                        mode if mode in ("poetry", "list") else "prose",
                         level=poetry_level,
                         stanza_break=pending_stanza_break,
                     )
@@ -492,7 +505,7 @@ def parse_usfm(usfm_text: str) -> dict:
                 note_body = format_footnote_text(raw_note)
                 if current_block is None:
                     current_block = start_block(
-                        "poetry" if mode == "poetry" else "prose",
+                        mode if mode in ("poetry", "list") else "prose",
                         level=poetry_level,
                         stanza_break=False,
                     )
@@ -503,7 +516,7 @@ def parse_usfm(usfm_text: str) -> dict:
             if txt:
                 if current_block is None:
                     current_block = start_block(
-                        "poetry" if mode == "poetry" else "prose",
+                        mode if mode in ("poetry", "list") else "prose",
                         level=poetry_level,
                         stanza_break=pending_stanza_break,
                     )
@@ -688,7 +701,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                 body.append(div_ref)
                 body.append("\n")
 
-            elif kind in ("prose", "poetry"):
+            elif kind in ("prose", "poetry", "list"):
                 has_content = any(
                     seg_type in ("verse", "text", "fn") for seg_type, _ in item["parts"]
                 )
@@ -700,6 +713,10 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                     classes.append("poetry")
                     if item["level"] != "1":
                         classes.append("l2")
+                    if item["stanza_break"]:
+                        classes.append("stanza-break")
+                elif kind == "list":
+                    classes.append("list")
                     if item["stanza_break"]:
                         classes.append("stanza-break")
                 elif is_first_prose:
@@ -805,8 +822,15 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
     html_out = str(soup)
     html_out = html_out.replace("\u2060", "&#8288;")
+    # Put footnote links after a closing quote mark when placed right before one
     html_out = re.sub(
-        r"([–—])\s+(<span\b[^>]*class=\"versemarker\"[^>]*>)",
+        r'(<a\b[^>]*class="fn"[^>]*></a>)([”"])',
+        r"\2\1",
+        html_out,
+    )
+    # Remove spaces between en-dash/em-dash and a following versemarker span
+    html_out = re.sub(
+        r'([–—])\s+(<span\b[^>]*class="versemarker"[^>]*>)',
         r"\1\2",
         html_out,
     )
