@@ -688,14 +688,35 @@ def append_spaced_text(parent: Tag, text: str, after_fn: bool = False) -> None:
         and "versemarker" in (prev_el.get("class") or [])
     )
 
+    stripped_leading_tags = re.sub(r"^(?:<[^>]+>)+", "", text).lstrip()
+    no_space_after_fn_prefixes = (
+        " ",
+        ",",
+        ".",
+        ";",
+        ":",
+        "!",
+        "?",
+        "’",
+        "”",
+        '"',
+        "'",
+        ")",
+        "]",
+        "—",
+        "–",
+        "&mdash;",
+        "&ndash;",
+    )
+
     needs_space = False
     if after_versemarker:
         needs_space = False
-    elif after_fn and not text.startswith((" ", ",", ".", ";", ":", "!", "?", "’", "”", ")", "]")):
+    elif after_fn and not stripped_leading_tags.startswith(no_space_after_fn_prefixes):
         needs_space = True
     elif isinstance(prev_el, NavigableString) and not isinstance(prev_el, Tag):
         prev = str(prev_el)
-        first_char = re.sub(r"^<[^>]+>", "", text).lstrip()[:1]
+        first_char = stripped_leading_tags[:1]
         if not prev.endswith((" ", "\n")) and first_char and first_char not in (
             ",",
             ".",
@@ -711,7 +732,7 @@ def append_spaced_text(parent: Tag, text: str, after_fn: bool = False) -> None:
         ):
             needs_space = True
     elif isinstance(prev_el, Tag):
-        first_char = re.sub(r"^<[^>]+>", "", text).lstrip()[:1]
+        first_char = stripped_leading_tags[:1]
         if first_char and first_char not in (",", ".", ";", ":", "!", "?", "’", "”", ")", "]", "—"):
             needs_space = True
 
