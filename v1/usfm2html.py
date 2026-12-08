@@ -623,13 +623,13 @@ def parse_usfm(usfm_text: str) -> dict:
                 continue
             line = rest
 
-        # Tokenize inline \v and \f ... \f*
-        tokens = re.split(r"(\\v\s+\d+\s*|\\f\s+.*?\\f\*)", line)
+        # Tokenize inline \v (consuming trailing spaces/tabs) and \f ... \f*
+        tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", line)
         for tok in tokens:
             if not tok:
                 continue
 
-            v_match = re.match(r"^\\v\s+(\d+)\s*$", tok)
+            v_match = re.match(r"^\\v\s+(\d+)$", tok)
             if v_match:
                 current_verse = v_match.group(1)
                 if current_block is None:
@@ -994,7 +994,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
         body.append(sec)
 
     body.append("\n")
-    return soup.prettify(formatter="html")
+    return soup.encode(formatter="html").decode("utf-8")
 
 
 def main() -> None:
