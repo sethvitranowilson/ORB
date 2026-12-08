@@ -4,7 +4,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString, Tag
 
 SUPERSCRIPT_DIGITS = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
-ND_PATTERN = re.compile(r"\b(?:the\s+LORD|LORD)\b")
+ND_PATTERN = re.compile(r"\b(?:the\s+LORD|LORD)\b|(?<=\bLord\s+)GOD\b")
 
 # Paragraph/line USFM markers mapped directly to <p class="<marker>">
 # Ordered longest-first within prefixes so markers like pmo, pi1, li1, q1 match cleanly.
@@ -470,7 +470,7 @@ def format_footnote_text(note_text: str) -> str:
 
 
 def wrap_nd_in_element(container: Tag, soup: BeautifulSoup) -> None:
-    # Wrap 'the LORD' and 'LORD' in <span class="nd">...</span> on text nodes.
+    # Wrap 'the LORD', 'LORD', and 'GOD' in 'Lord GOD' in <span class="nd">...</span> on text nodes.
     skip_tags = {"script", "style", "a", "code", "pre"}
     for node in list(container.descendants):
         if not isinstance(node, NavigableString):
@@ -483,7 +483,7 @@ def wrap_nd_in_element(container: Tag, soup: BeautifulSoup) -> None:
         ):
             continue
         text = str(node)
-        if "LORD" not in text:
+        if "LORD" not in text and "GOD" not in text:
             continue
         parts = ND_PATTERN.split(text)
         matches = ND_PATTERN.findall(text)
