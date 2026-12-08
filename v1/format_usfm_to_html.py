@@ -18,21 +18,27 @@ def clean_text(text: str) -> str:
 
 def format_footnote_text(note_text: str) -> str:
     """
-    Step 5: Wrap text after 'Or' or 'Literally' in <i>...</i> until ';', '.', '(',
-    or the end of the note.
-    Step 6: Replace 'Literally' with 'More literally' afterward.
+    Wrap text after 'Or' or 'Literally' in <i>...</i> until ';', '.', '(',
+    or the end of the note (preserving the delimiter), then replace
+    'Literally' with 'More literally'.
     """
     def wrap_match(match: re.Match) -> str:
-        prefix = match.group(1)  # e.g. "Or " or "Literally "
-        body = match.group(2)
-        trailing = match.group(3)  # ';', '.', '(', or ''
-        # Avoid double-wrapping if already inside <i>...</i>
-        if body.startswith("<i>") and body.endswith("</i>"):
-            return f"{prefix}{body}{trailing}"
-        return f"{prefix}<i>{body}</i>{trailing}"
+        lead_space = match.group(1)
+        keyword = match.group(2)
+        sep_space = match.group(3)
+        italic_body = match.group(4).strip()
+        delimiter = match.group(5)
+
+        if not italic_body:
+            return f"{lead_space}{keyword}{sep_space}{delimiter}"
+
+        if italic_body.startswith("<i>") and italic_body.endswith("</i>"):
+            return f"{lead_space}{keyword}{sep_space}{italic_body}{delimiter}"
+
+        return f"{lead_space}{keyword}{sep_space}<i>{italic_body}</i>{delimiter}"
 
     italics_applied = re.sub(
-        r"\b(Or|Literally)(\s+)([^;.(]*?)([;.(]|$)",
+        r"(^|[\s(>])(Or|Literally)(\s+)([^;.(]*?)([;.(]|$)",
         wrap_match,
         note_text,
     )
