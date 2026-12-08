@@ -297,11 +297,9 @@ def normalize_inline_char_markers(text: str) -> str:
     Convert inline USFM character markers (e.g., \\add ... \\add*, \\fqa ... \\fqa*,
     \\w lemma="foo"|word\\w*) into HTML <span class="<tag>">...</span> elements.
     """
-    # Strip cross-reference blocks \x ... \x* and illustration blocks \fig ... \fig*
     cleaned = re.sub(r"\\x\s+.*?\\x\*", "", text)
     cleaned = re.sub(r"\\fig\s+.*?\\fig\*", "", cleaned)
 
-    # Handle open-ended \fqa up to the next USFM marker or end of note
     cleaned = re.sub(
         r"\\fqa\s+(.+?)(?=\\(?:fqa\*|f\*|[a-z]+\d*\b)|$)",
         lambda m: f'<span class="fqa">{m.group(1).strip()}</span>',
@@ -672,14 +670,23 @@ def parse_usfm(usfm_text: str) -> dict:
 
 
 def append_spaced_text(parent: Tag, text: str, after_fn: bool = False) -> None:
-    """Append text or inline HTML fragment cleanly, spacing after mid-line footnotes."""
+    """Append text or inline HTML fragment cleanly, keeping verse markers flush with the first word."""
     if not text:
         return
+    prev_el = parent.contents[-1] if parent.contents else None
+    after_versemarker = (
+        isinstance(prev_el, Tag)
+        and prev_el.name == "span"
+        and "versemarker" in (prev_el.get("class") or [])
+    )
+
     needs_space = False
-    if after_fn and not text.startswith((" ", ",", ".", ";", ":", "!", "?", "’", "”", ")", "]")):
+    if after_versemarker:
+        needs_space = False
+    elif after_fn and not text.startswith((" ", ",", ".", ";", ":", "!", "?", "’", "”", ")", "]")):
         needs_space = True
-    elif parent.contents and isinstance(parent.contents[-1], NavigableString) and not isinstance(parent.contents[-1], Tag):
-        prev = str(parent.contents[-1])
+    elif isinstance(prev_el, NavigableString) and not isinstance(prev_el, Tag):
+        prev = str(prev_el)
         first_char = re.sub(r"^<[^>]+>", "", text).lstrip()[:1]
         if not prev.endswith((" ", "\n")) and first_char and first_char not in (
             ",",
@@ -695,7 +702,7 @@ def append_spaced_text(parent: Tag, text: str, after_fn: bool = False) -> None:
             "—",
         ):
             needs_space = True
-    elif parent.contents and isinstance(parent.contents[-1], Tag):
+    elif isinstance(prev_el, Tag):
         first_char = re.sub(r"^<[^>]+>", "", text).lstrip()[:1]
         if first_char and first_char not in (",", ".", ";", ":", "!", "?", "’", "”", ")", "]", "—"):
             needs_space = True
@@ -980,13 +987,11 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
     html_out = str(soup)
     html_out = html_out.replace("\u2060", "&#8288;")
-    # Put footnote links after a closing quote mark when placed right before one
     html_out = re.sub(
         r'(<a\b[^>]*class="fn"[^>]*></a>)([”"])',
         r"\2\1",
         html_out,
     )
-    # Remove spaces between en-dash/em-dash and a following versemarker span
     html_out = re.sub(
         r'([–—])\s+(<span\b[^>]*class="versemarker"[^>]*>)',
         r"\1\2",
