@@ -1014,6 +1014,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
         body.append("\n")
         body.append(sec)
 
+    wrap_nd_in_element(body, soup)
     body.append("\n")
     return soup.encode(formatter="html").decode("utf-8")
 
