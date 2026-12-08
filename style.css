@@ -31,7 +31,11 @@
 p.no-indent {
   text-indent: 0;
 }
-
+p.m {
+  margin-top: 0;
+  margin-bottom: 0.25em;
+  text-indent: 1.5em;
+}
 p.section-break {
   margin-top: 1.5em;
 }
