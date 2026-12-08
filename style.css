@@ -47,6 +47,11 @@ margin-left: 5.5em;
   text-indent: -2.5em;
   margin-bottom: 0.2em;
 }
+	p.list {
+margin-left: 5.5em;
+  text-indent: -2.5em;
+  margin-bottom: 0.2em;
+}
 
 /* Indent levels (each step indents ~0.25in deeper) */
 p.poetry.l2 {
