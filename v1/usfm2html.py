@@ -4,7 +4,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString, Tag
 
 SUPERSCRIPT_DIGITS = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
-ND_PATTERN = re.compile(r"\b(?:the\s+LORD|LORD)\b|(?<=\bLord\s+)GOD\b")
+ND_PATTERN = re.compile(r"\b(?:the\s+LORD|LORD|Lord\s+GOD)\b")
 
 # Paragraph/line USFM markers mapped directly to <p class="<marker>">
 # Ordered longest-first within prefixes so markers like pmo, pi1, li1, q1 match cleanly.
@@ -495,9 +495,17 @@ def wrap_nd_in_element(container: Tag, soup: BeautifulSoup) -> None:
             if chunk:
                 new_nodes.append(NavigableString(chunk))
             if idx < len(matches):
-                span = soup.new_tag("span", **{"class": "nd"})
-                span.string = matches[idx]
-                new_nodes.append(span)
+                matched = matches[idx]
+                lord_god_match = re.match(r"^(Lord\s+)(GOD)$", matched)
+                if lord_god_match:
+                    new_nodes.append(NavigableString(lord_god_match.group(1)))
+                    span = soup.new_tag("span", **{"class": "nd"})
+                    span.string = lord_god_match.group(2)
+                    new_nodes.append(span)
+                else:
+                    span = soup.new_tag("span", **{"class": "nd"})
+                    span.string = matched
+                    new_nodes.append(span)
 
         for n in new_nodes:
             node.insert_before(n)
