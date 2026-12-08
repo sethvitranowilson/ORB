@@ -76,6 +76,63 @@ BIBLE_BOOKS: list[tuple[str, str]] = [
     ("Revelation", "Revelation.html"),
 ]
 
+# Build lookup from normalized book names and aliases to target HTML filename
+BOOK_NAME_TO_FILE: dict[str, str] = {}
+for _title, _fname in BIBLE_BOOKS:
+    BOOK_NAME_TO_FILE[_title.lower()] = _fname
+    BOOK_NAME_TO_FILE[_title.lower().replace(" ", "")] = _fname
+
+BOOK_ALIASES: dict[str, str] = {
+    "song of songs": "Song_of_Solomon.html",
+    "song": "Song_of_Solomon.html",
+    "psalm": "Psalms.html",
+    "1 sam": "1_Samuel.html",
+    "2 sam": "2_Samuel.html",
+    "1 kgs": "1_Kings.html",
+    "2 kgs": "2_Kings.html",
+    "1 chr": "1_Chronicles.html",
+    "2 chr": "2_Chronicles.html",
+    "1 cor": "1_Corinthians.html",
+    "2 cor": "2_Corinthians.html",
+    "1 thess": "1_Thessalonians.html",
+    "2 thess": "2_Thessalonians.html",
+    "1 tim": "1_Timothy.html",
+    "2 tim": "2_Timothy.html",
+    "1 pet": "1_Peter.html",
+    "2 pet": "2_Peter.html",
+    "1 jn": "1_John.html",
+    "2 jn": "2_John.html",
+    "3 jn": "3_John.html",
+    "rev": "Revelation.html",
+}
+BOOK_NAME_TO_FILE.update(BOOK_ALIASES)
+
+_BOOK_NAMES_SORTED = sorted(BOOK_NAME_TO_FILE.keys(), key=len, reverse=True)
+_BOOK_REGEX_ALT = "|".join(re.escape(name) for name in _BOOK_NAMES_SORTED)
+
+# Matches e.g. "2 Peter 3:3", "Romans 16:25", "Jude 1:9"
+VERSE_REF_PATTERN = re.compile(
+    rf"\b({_BOOK_REGEX_ALT})\s+(\d+):(\d+)\b",
+    re.IGNORECASE,
+)
+
+# Matches e.g. "(2 Peter 3:1–7)" or "(2 Peter 3:1-7)" or "(Romans 16:25–27)"
+SECTION_VERSE_RANGE_PATTERN = re.compile(
+    rf"\b({_BOOK_REGEX_ALT})\s+(\d+):(\d+)(?:\s*[–—-]\s*\d+)?",
+    re.IGNORECASE,
+)
+
+# Matches e.g. "(2 Peter 3)" or "(2 Peter 3:1–7)" when no verse is given
+SECTION_CHAPTER_ONLY_PATTERN = re.compile(
+    rf"\b({_BOOK_REGEX_ALT})\s+(\d+)\b",
+    re.IGNORECASE,
+)
+
+# Matches lists of 2-3 letter uppercase acronyms like "NE, WH, BYZ, and TR"
+ACRONYM_LIST_PATTERN = re.compile(
+    r"(?:^|(?<=[\s(;]))([A-Z]{2,3}(?:\s*,\s*[A-Z]{2,3})*(?:,?\s+(?:and|or)\s+[A-Z]{2,3}))(\s+)([^;.(]+?)([;.(]|$)"
+)
+
 
 def to_superscript(num_str: str) -> str:
     return num_str.translate(SUPERSCRIPT_DIGITS)
@@ -86,13 +143,64 @@ def clean_text(text: str) -> str:
     return re.sub(r"[ \t]+", " ", text).strip()
 
 
+def resolve_book_file(raw_book: str) -> str | None:
+    key = re.sub(r"\s+", " ", raw_book.strip().lower())
+    return BOOK_NAME_TO_FILE.get(key)
+
+
+def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
+    """
+    Convert verse/section references into ORB v1.0 HTML links.
+    In section_mode:
+      - If a chapter:verse is present (e.g., "2 Peter 3:1–7" or "Romans 16:25–27"),
+        links to "<BookFile>.html#<chapter>-<verse>".
+      - Otherwise (e.g., "2 Peter 3"), links to "<BookFile>.html#chapter<chapter>".
+    In footnote mode:
+      - Links "<Book> <chapter>:<verse>" to "<BookFile>.html#<chapter>-<verse>".
+    """
+    if section_mode:
+        if re.search(VERSE_REF_PATTERN, text):
+            def repl_sec_verse(m: re.Match) -> str:
+                book_file = resolve_book_file(m.group(1))
+                if not book_file:
+                    return m.group(0)
+                chap = m.group(2)
+                verse = m.group(3)
+                return f'<a href="{book_file}#{chap}-{verse}">{m.group(0)}</a>'
+
+            return SECTION_VERSE_RANGE_PATTERN.sub(repl_sec_verse, text)
+
+        def repl_sec_chap(m: re.Match) -> str:
+            book_file = resolve_book_file(m.group(1))
+            if not book_file:
+                return m.group(0)
+            chap = m.group(2)
+            return f'<a href="{book_file}#chapter{chap}">{m.group(0)}</a>'
+
+        return SECTION_CHAPTER_ONLY_PATTERN.sub(repl_sec_chap, text)
+
+    def repl_fn_verse(m: re.Match) -> str:
+        book_file = resolve_book_file(m.group(1))
+        if not book_file:
+            return m.group(0)
+        chap = m.group(2)
+        verse = m.group(3)
+        return f'<a href="{book_file}#{chap}-{verse}">{m.group(0)}</a>'
+
+    return VERSE_REF_PATTERN.sub(repl_fn_verse, text)
+
+
 def format_footnote_text(note_text: str) -> str:
     """
-    Wrap text after 'Or' or 'Literally' in <i>...</i> until ';', '.', '(',
-    or the end of the note (preserving the delimiter), then replace
-    'Literally' with 'More literally'.
+    1. Wrap text after 'Or' or 'Literally' in <i>...</i> until ';', '.', '(',
+       or the end of the note (preserving the delimiter).
+    2. Wrap text after lists of 2-3 letter uppercase acronyms (e.g.,
+       'NE, WH, BYZ, and TR the Lord') in <i>...</i> until ';', '.', '(',
+       or the end of the note (preserving the delimiter).
+    3. Replace 'Literally' with 'More literally'.
+    4. Linkify verse references (e.g., '2 Peter 3:3' -> '2_Peter.html#3-3').
     """
-    def wrap_match(match: re.Match) -> str:
+    def wrap_or_lit(match: re.Match) -> str:
         lead_space = match.group(1)
         keyword = match.group(2)
         sep_space = match.group(3)
@@ -101,18 +209,31 @@ def format_footnote_text(note_text: str) -> str:
 
         if not italic_body:
             return f"{lead_space}{keyword}{sep_space}{delimiter}"
-
         if italic_body.startswith("<i>") and italic_body.endswith("</i>"):
             return f"{lead_space}{keyword}{sep_space}{italic_body}{delimiter}"
-
         return f"{lead_space}{keyword}{sep_space}<i>{italic_body}</i>{delimiter}"
 
     italics_applied = re.sub(
         r"(^|[\s(>])(Or|Literally)(\s+)([^;.(]*?)([;.(]|$)",
-        wrap_match,
+        wrap_or_lit,
         note_text,
     )
-    return re.sub(r"\bLiterally\b", "More literally", italics_applied)
+
+    def wrap_acronyms(match: re.Match) -> str:
+        acronyms = match.group(1)
+        sep_space = match.group(2)
+        reading = match.group(3).strip()
+        delimiter = match.group(4)
+
+        if not reading:
+            return f"{acronyms}{sep_space}{delimiter}"
+        if reading.startswith("<i>") and reading.endswith("</i>"):
+            return f"{acronyms}{sep_space}{reading}{delimiter}"
+        return f"{acronyms}{sep_space}<i>{reading}</i>{delimiter}"
+
+    italics_applied = ACRONYM_LIST_PATTERN.sub(wrap_acronyms, italics_applied)
+    italics_applied = re.sub(r"\bLiterally\b", "More literally", italics_applied)
+    return linkify_verse_refs_in_text(italics_applied, section_mode=False)
 
 
 def wrap_nd_in_element(container: Tag, soup: BeautifulSoup) -> None:
@@ -154,7 +275,8 @@ def parse_usfm(usfm_text: str) -> dict:
     chapters, headings, section references, prose/poetry lines, stanza breaks,
     verse markers, and footnotes in exact document order.
     """
-    book_name = ""
+    picker_book_name = ""
+    display_book_name = ""
     chapters: list[dict] = []
     current_chapter: dict | None = None
     current_verse: str = ""
@@ -202,12 +324,12 @@ def parse_usfm(usfm_text: str) -> dict:
 
         # Book title & header metadata
         if line.startswith("\\h "):
-            book_name = clean_text(line[3:])
+            picker_book_name = clean_text(line[3:])
             continue
         if re.match(r"^\\mt\d*\b", line):
             title_txt = clean_text(re.sub(r"^\\mt\d*\s*", "", line))
-            if title_txt and not book_name:
-                book_name = title_txt
+            if title_txt and not display_book_name:
+                display_book_name = title_txt
             continue
         if line.startswith("\\id ") or re.match(r"^\\toc\d*\b", line):
             continue
@@ -321,8 +443,11 @@ def parse_usfm(usfm_text: str) -> dict:
                     pending_stanza_break = False
                 current_block["parts"].append(("text", txt))
 
+    final_display = display_book_name or picker_book_name or "Haggai"
+    final_picker = picker_book_name or final_display
     return {
-        "book_name": book_name or "Haggai",
+        "book_name": final_display,
+        "picker_book_name": final_picker,
         "chapters": chapters,
     }
 
@@ -344,14 +469,13 @@ def append_spaced_text(parent, text: str, after_fn: bool = False) -> None:
 
 def build_nav_pickers(
     soup: BeautifulSoup,
-    book_name: str,
+    picker_book_name: str,
     output_filename: str,
     chap_nums: list[str],
 ) -> Tag:
     """Build native <select> pickers for Book and Chapter."""
     p_picker = soup.new_tag("p", **{"class": "center no-indent"})
 
-    # Book selector
     book_label = soup.new_tag("label", **{"for": "book-select"})
     book_label.string = "Book: "
     p_picker.append(book_label)
@@ -363,14 +487,17 @@ def build_nav_pickers(
     )
 
     book_placeholder = soup.new_tag("option", value="", disabled="disabled")
-    if not any(fname == output_filename or title == book_name for title, fname in BIBLE_BOOKS):
+    if not any(
+        fname == output_filename or title.lower() == picker_book_name.lower()
+        for title, fname in BIBLE_BOOKS
+    ):
         book_placeholder["selected"] = "selected"
     book_placeholder.string = "Select a book..."
     book_select.append(book_placeholder)
 
     for title, fname in BIBLE_BOOKS:
         opt = soup.new_tag("option", value=fname)
-        if fname == output_filename or title.lower() == book_name.lower():
+        if fname == output_filename or title.lower() == picker_book_name.lower():
             opt["selected"] = "selected"
         opt.string = title
         book_select.append(opt)
@@ -378,7 +505,6 @@ def build_nav_pickers(
     p_picker.append(book_select)
     p_picker.append(" ")
 
-    # Chapter selector
     chap_label = soup.new_tag("label", **{"for": "chapter-select"})
     chap_label.string = "Chapter: "
     p_picker.append(chap_label)
@@ -404,6 +530,7 @@ def build_nav_pickers(
 
 def render_html(parsed: dict, output_filename: str = "") -> str:
     book_name = parsed["book_name"]
+    picker_book_name = parsed.get("picker_book_name", book_name)
     chapters = parsed["chapters"]
     chap_nums = list(dict.fromkeys(c["num"] for c in chapters))
 
@@ -454,7 +581,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     a_exp2.string = "Explanation of Symbols and Usage"
     p_exp2.append(a_exp2)
 
-    p_picker = build_nav_pickers(soup, book_name, output_filename, chap_nums)
+    p_picker = build_nav_pickers(soup, picker_book_name, output_filename, chap_nums)
 
     h2_book = soup.new_tag("h2", **{"class": "center"})
     h2_book.string = book_name
@@ -486,7 +613,10 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
             elif kind == "section_ref":
                 div_ref = soup.new_tag("div", **{"class": "section-reference"})
-                div_ref.string = item["text"]
+                sec_html = linkify_verse_refs_in_text(item["text"], section_mode=True)
+                sec_frag = BeautifulSoup(sec_html, "html.parser")
+                for s_node in list(sec_frag.contents):
+                    div_ref.append(s_node.extract())
                 body.append("\n")
                 body.append(div_ref)
                 body.append("\n")
@@ -521,7 +651,9 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                 for seg_type, payload in item["parts"]:
                     if seg_type == "verse":
                         cv_c, cv_v = payload
-                        if (
+                        if just_inserted_fn:
+                            p_tag.append(" ")
+                        elif (
                             p_tag.contents
                             and isinstance(p_tag.contents[-1], str)
                             and not p_tag.contents[-1].endswith((" ", "\n"))
@@ -530,7 +662,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                         v_span = soup.new_tag(
                             "span", id=f"{cv_c}-{cv_v}", **{"class": "versemarker"}
                         )
-                        v_span.append(f"{to_superscript(cv_v)}\u200b")
+                        v_span.append(f"{to_superscript(cv_v)}\u2060")
                         p_tag.append(v_span)
                         just_inserted_fn = False
 
@@ -605,7 +737,13 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     wrap_nd_in_element(body, soup)
 
     html_out = str(soup)
-    html_out = html_out.replace("\u200b", "&#8203;")
+    html_out = html_out.replace("\u2060", "&#8288;")
+    # Remove spaces between en-dash/em-dash and a following versemarker span
+    html_out = re.sub(
+        r"([–—])\s+(<span\b[^>]*class=\"versemarker\"[^>]*>)",
+        r"\1\2",
+        html_out,
+    )
     html_out = html_out.replace("<!doctype html>", "<!DOCTYPE html>", 1)
     return html_out
 
