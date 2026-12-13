@@ -186,12 +186,12 @@ _BULLET_ANY = f"[{BULLET_CHARS}]"
 
 # Double bullet before a target word -> strip both bullets, keep word.
 DOUBLE_BULLET_PATTERN = re.compile(
-    rf"{_BULLET_ANY}{{2}}(?=(?:<[^>]+>|[\s\u00a0\u200b\"“'‘(])*?(?:{_BULLET_WORDS_ALT})\b)"
+    rf"{_BULLET_ANY}{{2}}(?=(?:{_BULLET_WORDS_ALT})\b)"
 )
 
-# Single bullet before a target word -> capture bullet and word separately.
-SINGLE_BULLET_PATTERN = re.compile(
-    rf"({_BULLET_ANY})(?=(?:<[^>]+>|[\s\u00a0\u200b\"“'‘(])*?(?:{_BULLET_WORDS_ALT})\b)"
+# Single bullet immediately before a target word -> replace bullet with <a href="BulletNotes.html#<anchor>">•</a>
+SINGLE_BULLET_WORD_PATTERN = re.compile(
+    rf"({_BULLET_ANY})({_BULLET_WORDS_ALT})\b"
 )
 
 # Update filenames to match your repository's generated HTML files
@@ -352,21 +352,15 @@ def linkify_bullet_notes(text: str) -> str:
     )
 
     # 2. Wrap only the single bullet (•) in <a href="BulletNotes.html#<anchor>">•</a>
-    #    before any mapped word, leaving the word outside the <a> tag.
-    word_lookup_re = re.compile(rf"\b({_BULLET_WORDS_ALT})\b")
-
+    #    before any mapped word, keeping the word right after it untouched.
     def _repl_single(m: re.Match) -> str:
-        after_bullet = without_double[m.end():]
-        after_plain = re.sub(r"<[^>]+>", "", after_bullet).lstrip(" \t\u00a0\u200b\"“'‘(")
-        w_match = word_lookup_re.match(after_plain)
-        if not w_match:
-            return m.group(1)
-        anchor = BULLET_WORD_TO_ANCHOR.get(w_match.group(1))
+        word = m.group(2)
+        anchor = BULLET_WORD_TO_ANCHOR.get(word)
         if not anchor:
-            return m.group(1)
-        return f'<a href="BulletNotes.html#{anchor}">•</a>'
+            return m.group(0)
+        return f'<a href="BulletNotes.html#{anchor}">•</a>{word}'
 
-    return _replace_outside_tags(without_double, SINGLE_BULLET_PATTERN, _repl_single)
+    return _replace_outside_tags(without_double, SINGLE_BULLET_WORD_PATTERN, _repl_single)
 
 
 def normalize_inline_char_markers(text: str) -> str:
