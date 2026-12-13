@@ -4,7 +4,6 @@ from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString, Tag
 
 SUPERSCRIPT_DIGITS = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
-ND_PATTERN = re.compile(r"\b(?:[Tt]he\s+LORD|LORD|Lord\s+GOD)\b")
 
 # Paragraph/line USFM markers mapped directly to <p class="<marker>">
 # Ordered longest-first within prefixes so markers like pmo, pi1, li1, q1 match cleanly.
@@ -261,49 +260,6 @@ SECTION_CHAPTER_ONLY_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
-# Matches lists of 2-3 letter uppercase acronyms like "NE, WH, BYZ, and TR"
-ACRONYM_LIST_PATTERN = re.compile(
-    r"(?:^|(?<=[\s(;]))([A-Z]{2,3}(?:\s*,\s*[A-Z]{2,3})*(?:,?\s+(?:and|or)\s+[A-Z]{2,3}))(\s+)([^;.(]+?)([;.(]|$)"
-)
-
-# Matches "translated as <text>" or "translated <words> as <text>"
-TRANSLATED_AS_PATTERN = re.compile(
-    r"(\btranslated\b(?:[^;.(]*?)\bas\s+)([^;.(]+?)([;.(]|$)",
-    re.IGNORECASE,
-)
-
-# Matches "<CapitalizedWord> means <text>"
-CAPITALIZED_MEANS_PATTERN = re.compile(
-    r"(\b[A-Z][A-Za-z’'-]*\s+means\s+)([^;.(]+?)([;.(]|$)"
-)
-
-# Matches a footnote starting with "Greek" or "Hebrew"
-LEADING_LANG_PATTERN = re.compile(
-    r"^((?:Greek|Hebrew)\b[^;.(]*?)(\s+)([^;.(]+?)([;.(]|$)"
-)
-
-# Text-critical witnesses other than Hebrew/Hebrew manuscripts
-OTHER_OT_WITNESS_PATTERN = re.compile(
-    r"\b(?:(?:Most|Many|Some|A\s+few|All)\s+)?(?:"
-    r"SP|Samaritan(?:\s+Pentateuch)?|"
-    r"LXX|Vulgate|Syriac|Masoretic(?:\s+Text)?|"
-    r"Dead\s+Sea\s+Scrolls?|DSS|Targum|Peshitta|"
-    r"Aquila|Symmachus|Theodotion|Old\s+Latin|manuscripts?|MSS?"
-    r")\b",
-    re.IGNORECASE,
-)
-
-# Recognizes an individual OT textual/manuscript source so we can target only the last one
-OT_WITNESS_PATTERN = re.compile(
-    r"\b(?:(?:Most|Many|Some|A\s+few|All)\s+)?(?:"
-    r"Hebrew\s+manuscripts?|Hebrew|SP|Samaritan(?:\s+Pentateuch)?|"
-    r"LXX|Vulgate|Syriac|Masoretic(?:\s+Text)?|"
-    r"Dead\s+Sea\s+Scrolls?|DSS|Targum|Peshitta|"
-    r"Aquila|Symmachus|Theodotion|Old\s+Latin|manuscripts?|MSS?"
-    r")\b",
-    re.IGNORECASE,
-)
-
 
 def to_superscript(num_str: str) -> str:
     return num_str.translate(SUPERSCRIPT_DIGITS)
@@ -389,150 +345,9 @@ def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
     return VERSE_REF_PATTERN.sub(repl_fn_verse, text)
 
 
-def _wrap_segment_fqa(prefix: str, body: str, delimiter: str) -> str:
-    cleaned_body = body.strip()
-    if not cleaned_body:
-        return f"{prefix}{delimiter}"
-    if cleaned_body.startswith('<span class="fqa">') and cleaned_body.endswith("</span>"):
-        return f"{prefix}{cleaned_body}{delimiter}"
-    return f'{prefix}<span class="fqa">{cleaned_body}</span>{delimiter}'
-
-
-def _split_trailing_period(reading: str, delimiter: str, rest: str) -> tuple[str, str, str]:
-    # Keep trailing periods outside </span> when a reading ends a sentence cleanly,
-    # while preserving closing quotes/colons inside </span>.
-    if (
-        delimiter == "."
-        and not rest.strip()
-        and not reading.endswith(('"', "”", "'", "’", ":", "?", "!"))
-        and not re.search(r"\b(?:v|vv|cf|e\.g|i\.e|etc)\.$", reading, re.IGNORECASE)
-    ):
-        return reading, ".", rest
-    return f"{reading}{delimiter}" if delimiter else reading, "", rest
-
-
-def _has_other_ot_witnesses(text: str) -> bool:
-    return bool(OTHER_OT_WITNESS_PATTERN.search(text))
-
-
-def _fqa_after_last_ot_witness(text: str) -> str:
-    # Find the very last OT text-critical source in text and wrap the reading
-    # immediately after it in <span class="fqa">...</span>.
-    # Only treat "Hebrew" as a text-critical witness when other witnesses are also present.
-    include_hebrew_witness = _has_other_ot_witnesses(text)
-    matches = []
-    for m in OT_WITNESS_PATTERN.finditer(text):
-        token = m.group(0).strip().lower()
-        if not include_hebrew_witness and token.startswith("hebrew"):
-            continue
-        matches.append(m)
-
-    if not matches:
-        return text
-
-    last_match = matches[-1]
-    after_witness = text[last_match.end():]
-    reading_match = re.match(r"^(\s+)([^;.(]+?)([;.(]|$)", after_witness)
-    if not reading_match:
-        return text
-
-    sep_space = reading_match.group(1)
-    raw_reading = reading_match.group(2).strip()
-    delimiter = reading_match.group(3)
-    rest = after_witness[reading_match.end():]
-
-    if not raw_reading or raw_reading.startswith("<") or 'class="fqa"' in raw_reading or "</span>" in raw_reading:
-        return text
-
-    wrapped_inner, outer_delim, remaining = _split_trailing_period(raw_reading, delimiter, rest)
-    return (
-        f'{text[:last_match.end()]}{sep_space}'
-        f'<span class="fqa">{wrapped_inner}</span>{outer_delim}{remaining}'
-    )
-
-
 def format_footnote_text(note_text: str) -> str:
-    # Format footnote text by wrapping alternate/variant readings in <span class="fqa">...</span>,
-    # replacing 'Literally' with 'More literally', and linkifying verse references.
-    def wrap_or_lit(match: re.Match) -> str:
-        prefix = f"{match.group(1)}{match.group(2)}{match.group(3)}"
-        return _wrap_segment_fqa(prefix, match.group(4), match.group(5))
-
-    fqa_applied = re.sub(
-        r"(^|[\s(>])(Or|Literally)(\s+)([^;.(]*?)([;.(]|$)",
-        wrap_or_lit,
-        note_text,
-    )
-
-    def wrap_translated_as(match: re.Match) -> str:
-        return _wrap_segment_fqa(match.group(1), match.group(2), match.group(3))
-
-    fqa_applied = TRANSLATED_AS_PATTERN.sub(wrap_translated_as, fqa_applied)
-
-    def wrap_means(match: re.Match) -> str:
-        return _wrap_segment_fqa(match.group(1), match.group(2), match.group(3))
-
-    fqa_applied = CAPITALIZED_MEANS_PATTERN.sub(wrap_means, fqa_applied)
-
-    def wrap_leading_lang(match: re.Match) -> str:
-        prefix = f"{match.group(1)}{match.group(2)}"
-        return _wrap_segment_fqa(prefix, match.group(3), match.group(4))
-
-    fqa_applied = LEADING_LANG_PATTERN.sub(wrap_leading_lang, fqa_applied)
-
-    def wrap_acronyms(match: re.Match) -> str:
-        prefix = f"{match.group(1)}{match.group(2)}"
-        return _wrap_segment_fqa(prefix, match.group(3), match.group(4))
-
-    fqa_applied = ACRONYM_LIST_PATTERN.sub(wrap_acronyms, fqa_applied)
-
-    fqa_applied = _fqa_after_last_ot_witness(fqa_applied)
-
-    fqa_applied = re.sub(r"\bLiterally\b", "More literally", fqa_applied)
-    return linkify_verse_refs_in_text(fqa_applied, section_mode=False)
-
-
-def wrap_nd_in_element(container: Tag, soup: BeautifulSoup) -> None:
-    # Wrap 'the LORD', 'The LORD', 'LORD', and 'GOD' in 'Lord GOD' in <span class="nd">...</span> on text nodes.
-    skip_tags = {"script", "style", "a", "code", "pre"}
-    for node in list(container.descendants):
-        if not isinstance(node, NavigableString):
-            continue
-        if any(
-            parent.name in skip_tags
-            or ("nd" in (parent.get("class") or []))
-            or any(c in CHAR_MARKERS for c in (parent.get("class") or []))
-            for parent in node.parents
-        ):
-            continue
-        text = str(node)
-        if "LORD" not in text and "GOD" not in text:
-            continue
-        parts = ND_PATTERN.split(text)
-        matches = ND_PATTERN.findall(text)
-        if not matches:
-            continue
-
-        new_nodes = []
-        for idx, chunk in enumerate(parts):
-            if chunk:
-                new_nodes.append(NavigableString(chunk))
-            if idx < len(matches):
-                matched = matches[idx]
-                lord_god_match = re.match(r"^(Lord\s+)(GOD)$", matched)
-                if lord_god_match:
-                    new_nodes.append(NavigableString(lord_god_match.group(1)))
-                    span = soup.new_tag("span", **{"class": "nd"})
-                    span.string = lord_god_match.group(2)
-                    new_nodes.append(span)
-                else:
-                    span = soup.new_tag("span", **{"class": "nd"})
-                    span.string = matched
-                    new_nodes.append(span)
-
-        for n in new_nodes:
-            node.insert_before(n)
-        node.extract()
+    # Linkify verse references in footnote text without altering manually authored tags/wording.
+    return linkify_verse_refs_in_text(note_text, section_mode=False)
 
 
 def append_parsed_html_fragment(parent: Tag, html_fragment: str) -> None:
@@ -907,7 +722,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
         c_num = ch["num"]
         body.append("\n\n")
         seen_first_heading = False
-        is_first_prose = True
+        inserted_chapter_bold = False
 
         for item in ch["items"]:
             kind = item["type"]
@@ -946,23 +761,20 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                     classes.append(marker)
                 if item["stanza_break"]:
                     classes.append("stanza-break")
-                if marker == "p" and is_first_prose:
-                    classes.append("no-indent")
 
                 p_tag = soup.new_tag("p", **({"class": " ".join(classes)} if classes else {}))
-
-                if marker == "p" and is_first_prose:
-                    c_span = soup.new_tag("span", **{"class": "cmarker"})
-                    c_span.string = c_num
-                    p_tag.append(c_span)
-                    p_tag.append(" ")
-                    is_first_prose = False
 
                 just_inserted_fn = False
                 for seg_type, payload in item["parts"]:
                     if seg_type == "verse":
                         cv_c, cv_v = payload
-                        if just_inserted_fn:
+                        if cv_v == "1" and not inserted_chapter_bold:
+                            b_chap = soup.new_tag("b")
+                            b_chap.string = cv_c
+                            p_tag.append(b_chap)
+                            p_tag.append(" ")
+                            inserted_chapter_bold = True
+                        elif just_inserted_fn:
                             p_tag.append(" ")
                         elif (
                             p_tag.contents
@@ -1048,7 +860,6 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
         body.append("\n")
         body.append(sec)
 
-    wrap_nd_in_element(body, soup)
     body.append("\n")
     return soup.encode(formatter="html").decode("utf-8")
 
