@@ -339,23 +339,20 @@ def linkify_bullet_notes(text: str) -> str:
     # 1. Strip double bullet notes (••word -> word).
     without_double = _replace_outside_tags(text, DOUBLE_BULLET_PATTERN, lambda _m: "")
 
-    # 2. Wrap only the single bullet (•) in <a href="BulletNotes.html#<anchor>" ...>•</a>
+    # 2. Wrap only the single bullet (•) in <a href="BulletNotes.html#<anchor>">•</a>
     #    immediately before any mapped word, leaving the word outside the <a> tag.
     word_lookup_re = re.compile(rf"\b({_BULLET_WORDS_ALT})\b")
 
     def _repl_single(m: re.Match) -> str:
         after_bullet = without_double[m.end():]
-        after_plain = re.sub(r"<[^>]+>", "", after_bullet)
+        after_plain = re.sub(r"<[^>]+>", "", after_bullet).lstrip(" \"“'‘(")
         w_match = word_lookup_re.match(after_plain)
         if not w_match:
             return m.group(1)
         anchor = BULLET_WORD_TO_ANCHOR.get(w_match.group(1))
         if not anchor:
             return m.group(1)
-        return (
-            f'<a href="BulletNotes.html#{anchor}" '
-            f'target="_blank" rel="noopener noreferrer">•</a>'
-        )
+        return f'<a href="BulletNotes.html#{anchor}">•</a>'
 
     return _replace_outside_tags(without_double, SINGLE_BULLET_PATTERN, _repl_single)
 
@@ -464,8 +461,9 @@ def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
 
 
 def format_footnote_text(note_text: str) -> str:
-    # Linkify verse references in footnote text without altering manually authored tags/wording.
-    return linkify_verse_refs_in_text(note_text, section_mode=False)
+    # Apply bullet-note handling and linkify verse references in footnote text.
+    with_bullets = linkify_bullet_notes(note_text)
+    return linkify_verse_refs_in_text(with_bullets, section_mode=False)
 
 
 def append_parsed_html_fragment(parent: Tag, html_fragment: str) -> None:
@@ -626,6 +624,7 @@ def parse_usfm(usfm_text: str) -> dict:
 
             txt = normalize_inline_char_markers(tok)
             if txt:
+                txt = linkify_bullet_notes(txt)
                 if current_block is None:
                     current_block = start_block(
                         marker=current_marker,
