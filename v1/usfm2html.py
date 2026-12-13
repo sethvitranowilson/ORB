@@ -345,7 +345,6 @@ def linkify_bullet_notes(text: str) -> str:
 
     def _repl_single(m: re.Match) -> str:
         after_bullet = without_double[m.end():]
-        # Strip any leading tags before the word to inspect the word itself.
         after_plain = re.sub(r"<[^>]+>", "", after_bullet)
         w_match = word_lookup_re.match(after_plain)
         if not w_match:
@@ -362,9 +361,10 @@ def linkify_bullet_notes(text: str) -> str:
 
 
 def normalize_inline_char_markers(text: str) -> str:
-    # Convert inline USFM character markers into HTML <span class="<tag>">...</span> elements.
-    cleaned = re.sub(r"\\x\s+.*?\\x\*", "", text)
-    cleaned = re.sub(r"\\fig\s+.*?\\fig\*", "", cleaned)
+    # Convert inline USFM character markers (including nested \+... markers)
+    # into HTML <span class="<tag>">...</span> elements.
+    cleaned = re.sub(r"\\\+?x\s+.*?\\\+?x\*", "", text)
+    cleaned = re.sub(r"\\\+?fig\s+.*?\\\+?fig\*", "", cleaned)
 
     cleaned = re.sub(
         r"\\\+?fqa\s+(.+?)(?=\\\+?(?:fqa\*|f\*|[a-z]+\d*\b)|$)",
@@ -379,12 +379,37 @@ def normalize_inline_char_markers(text: str) -> str:
             inner = inner.split("|", 1)[1]
         return f'<span class="{tag}">{inner.strip()}</span>'
 
+    # Run iteratively so nested markers like \+nd ... \+nd* inside \add ... \add* unwrap cleanly.
+    for _ in range(4):
+        updated = re.sub(
+            rf"\\\+?({CHAR_MARKER_ALT})\s+((?:(?!\\\+?(?:{CHAR_MARKER_ALT})\b|\\[a-z]+\d*\b).)*?)\\\+?\1\*",
+            repl_char,
+            cleaned,
+        )
+        if updated == cleaned:
+            break
+        cleaned = updated
+
+    # Catch any remaining paired char markers (including those spanning other tags).
+    for _ in range(4):
+        updated = re.sub(
+            rf"\\\+?({CHAR_MARKER_ALT})\s+(.*?)\\\+?\1\*",
+            repl_char,
+            cleaned,
+        )
+        if updated == cleaned:
+            break
+        cleaned = updated
+
+    # Handle any stray/unclosed \nd or \+nd up to sentence/clause or end, then clean remaining marker tags.
     cleaned = re.sub(
-        rf"\\\+?({CHAR_MARKER_ALT})\s+(.*?)\\\+?\1\*",
-        repl_char,
+        r"\\\+?nd\s+([^<\\\n]+?)(?=\\\+?nd\*|[.,:;?!]|$)",
+        lambda m: f'<span class="nd">{m.group(1).strip()}</span>',
         cleaned,
     )
     cleaned = re.sub(rf"\\\+?(?:{CHAR_MARKER_ALT})\*", "", cleaned)
+    cleaned = re.sub(rf"\\\+?(?:{CHAR_MARKER_ALT})\b\s*", "", cleaned)
+
     cleaned = strip_numbered_names(cleaned)
     cleaned = linkify_bullet_notes(cleaned)
     return clean_text(cleaned)
@@ -596,7 +621,7 @@ def parse_usfm(usfm_text: str) -> dict:
                         marker=current_marker,
                         stanza_break=False,
                     )
-                current_block["parts"].append(("fn", (current_chapter["num"], ref_label, note_body)))
+                current_block["parts"].append(("fn", (current_chapter["num"], current_verse or ref_label, ref_label, note_body)))
                 continue
 
             txt = normalize_inline_char_markers(tok)
@@ -810,12 +835,14 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
         body.append(header_block)
 
     footnotes_by_chapter: dict[str, list[dict]] = {}
+    verse_fn_counts: dict[tuple[str, str], int] = {}
 
     for ch in chapters:
         c_num = ch["num"]
         body.append("\n\n")
         seen_first_heading = False
         inserted_chapter_bold = False
+        seen_first_para_in_chapter = False
 
         for item in ch["items"]:
             kind = item["type"]
@@ -854,6 +881,9 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                     classes.append(marker)
                 if item["stanza_break"]:
                     classes.append("stanza-break")
+                if not seen_first_para_in_chapter:
+                    classes.append("no-indent")
+                    seen_first_para_in_chapter = True
 
                 p_tag = soup.new_tag("p", **({"class": " ".join(classes)} if classes else {}))
 
@@ -888,10 +918,13 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                         just_inserted_fn = False
 
                     elif seg_type == "fn":
-                        fn_chap, ref_label, note_body = payload
-                        n_idx = len(footnotes_by_chapter.get(fn_chap, [])) + 1
-                        fn_id = f"fn-{fn_chap}-{n_idx}"
-                        ref_id = f"ref-{fn_chap}-{n_idx}"
+                        fn_chap, fn_verse, ref_label, note_body = payload
+                        key = (fn_chap, fn_verse)
+                        occurrence = verse_fn_counts.get(key, 0) + 1
+                        verse_fn_counts[key] = occurrence
+                        suffix = "" if occurrence == 1 else chr(ord("a") + occurrence - 1)
+                        fn_id = f"fn-{fn_chap}-{fn_verse}{suffix}"
+                        ref_id = f"ref-{fn_chap}-{fn_verse}{suffix}"
 
                         a_fn = soup.new_tag(
                             "a", **{"class": "fn", "id": ref_id, "href": f"#{fn_id}"}
@@ -954,7 +987,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
         body.append(sec)
 
     body.append("\n")
-    return soup.encode(formatter="html").decode("utf-8")
+    return soup.encode("utf-8").decode("utf-8")
 
 
 BOOK_TITLE_TO_FILE: dict[str, str] = {
