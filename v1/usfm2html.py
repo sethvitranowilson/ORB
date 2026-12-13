@@ -139,6 +139,54 @@ CHAR_MARKERS = (
 )
 CHAR_MARKER_ALT = "|".join(CHAR_MARKERS)
 
+# Strip trailing disambiguation numbers from specific names while preserving the name.
+NUMBERED_NAME_PATTERN = re.compile(
+    r"\b(Jacob)2\b|\b(Nazareth)[12]\b|\b(Nazarene)1\b"
+)
+
+# Map bulleted word forms (case-sensitive) to BulletNotes.html#<anchor>.
+# Ordered longest-first so longer forms match before shorter ones.
+BULLET_WORD_TO_ANCHOR: dict[str, str] = {
+    "community": "community",
+    "gathering": "community",
+    "assembly": "community",
+    "Judeans": "Jews",
+    "Judean": "Jews",
+    "Jewish": "Jews",
+    "Jews": "Jews",
+    "Jew": "Jews",
+    "depths": "deep",
+    "deep": "deep",
+    "Accuser": "Accuser",
+    "accuser": "Accuser",
+    "Satan": "Accuser",
+    "satan": "Accuser",
+    "cleanses": "cleanse",
+    "cleansed": "cleanse",
+    "cleansing": "cleanse",
+    "cleanse": "cleanse",
+    "homes": "home",
+    "home": "home",
+    "Jacob": "Jacob",
+    "Judea": "Judea",
+    "kerubs": "kerub",
+    "kerub": "kerub",
+    "Miriam": "Miriam",
+    "monsters": "monster",
+    "monster": "monster",
+    "Rock": "Rock",
+    "Underworld": "Underworld",
+}
+
+_BULLET_WORDS_SORTED = sorted(BULLET_WORD_TO_ANCHOR.keys(), key=len, reverse=True)
+_BULLET_WORDS_ALT = "|".join(re.escape(w) for w in _BULLET_WORDS_SORTED)
+
+# Double bullet before a target word -> strip both bullets, keep word.
+DOUBLE_BULLET_PATTERN = re.compile(rf"••(?=(?:{_BULLET_WORDS_ALT})\b)")
+
+# Single bullet before a target word -> capture bullet and word separately.
+SINGLE_BULLET_PATTERN = re.compile(rf"(•)(?=(?:{_BULLET_WORDS_ALT})\b)")
+
 # Update filenames to match your repository's generated HTML files
 BIBLE_BOOKS: list[tuple[str, str]] = [
     ("Genesis", "Genesis.html"),
@@ -270,6 +318,49 @@ def clean_text(text: str) -> str:
     return re.sub(r"[ \t]+", " ", text).strip()
 
 
+def strip_numbered_names(text: str) -> str:
+    # Strip trailing disambiguation digits from Jacob2, Nazareth1/2, and Nazarene1.
+    def _repl_name(m: re.Match) -> str:
+        return m.group(1) or m.group(2) or m.group(3) or m.group(0)
+
+    return NUMBERED_NAME_PATTERN.sub(_repl_name, text)
+
+
+def _replace_outside_tags(html_or_text: str, pattern: re.Pattern, repl_fn) -> str:
+    # Apply regex replacement only to text segments outside existing HTML tags.
+    tokens = re.split(r"(<[^>]+>)", html_or_text)
+    for i, tok in enumerate(tokens):
+        if tok and not tok.startswith("<"):
+            tokens[i] = pattern.sub(repl_fn, tok)
+    return "".join(tokens)
+
+
+def linkify_bullet_notes(text: str) -> str:
+    # 1. Strip double bullet notes (••word -> word).
+    without_double = _replace_outside_tags(text, DOUBLE_BULLET_PATTERN, lambda _m: "")
+
+    # 2. Wrap only the single bullet (•) in <a href="BulletNotes.html#<anchor>" ...>•</a>
+    #    immediately before any mapped word, leaving the word outside the <a> tag.
+    word_lookup_re = re.compile(rf"\b({_BULLET_WORDS_ALT})\b")
+
+    def _repl_single(m: re.Match) -> str:
+        after_bullet = without_double[m.end():]
+        # Strip any leading tags before the word to inspect the word itself.
+        after_plain = re.sub(r"<[^>]+>", "", after_bullet)
+        w_match = word_lookup_re.match(after_plain)
+        if not w_match:
+            return m.group(1)
+        anchor = BULLET_WORD_TO_ANCHOR.get(w_match.group(1))
+        if not anchor:
+            return m.group(1)
+        return (
+            f'<a href="BulletNotes.html#{anchor}" '
+            f'target="_blank" rel="noopener noreferrer">•</a>'
+        )
+
+    return _replace_outside_tags(without_double, SINGLE_BULLET_PATTERN, _repl_single)
+
+
 def normalize_inline_char_markers(text: str) -> str:
     # Convert inline USFM character markers into HTML <span class="<tag>">...</span> elements.
     cleaned = re.sub(r"\\x\s+.*?\\x\*", "", text)
@@ -294,6 +385,8 @@ def normalize_inline_char_markers(text: str) -> str:
         cleaned,
     )
     cleaned = re.sub(rf"\\\+?(?:{CHAR_MARKER_ALT})\*", "", cleaned)
+    cleaned = strip_numbered_names(cleaned)
+    cleaned = linkify_bullet_notes(cleaned)
     return clean_text(cleaned)
 
 
@@ -351,7 +444,7 @@ def format_footnote_text(note_text: str) -> str:
 
 
 def append_parsed_html_fragment(parent: Tag, html_fragment: str) -> None:
-    # Append a text/HTML fragment (such as <span class="add">...</span>) into parent.
+    # Append a text/HTML fragment (such as <span class="add">...</span> or <a ...>•</a>) into parent.
     frag = BeautifulSoup(html_fragment, "html.parser")
     for child in list(frag.contents):
         parent.append(child.extract())
@@ -587,7 +680,7 @@ def append_spaced_text(parent: Tag, text: str, after_fn: bool = False) -> None:
     if needs_space:
         parent.append(" ")
 
-    if "<span" in text:
+    if "<span" in text or "<a " in text:
         append_parsed_html_fragment(parent, text)
     else:
         parent.append(text)
