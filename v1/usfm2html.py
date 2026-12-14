@@ -194,7 +194,9 @@ SINGLE_BULLET_WORD_PATTERN = re.compile(
     rf"({_BULLET_ANY})({_BULLET_WORDS_ALT})\b"
 )
 
-CLOSING_QUOTES = ("”", '"', "’", "'")
+# Closing quotes, closing parentheses, and sentence-ending punctuation that
+# footnote markers should appear after when at the end of a quote/sentence.
+TRAILING_AFTER_FN = ("”", '"', "’", "'", ")", ".", "!", "?")
 
 FOOTNOTE_COUNTER_SCRIPT = """<script>
   document.addEventListener("DOMContentLoaded", () => {
@@ -395,25 +397,26 @@ def linkify_bullet_notes(text: str) -> str:
 
 
 def move_footnotes_outside_closing_quotes(soup: BeautifulSoup) -> None:
-    # Move <a class="fn" ...></a> past any immediately following closing quote mark(s).
+    # Move <a class="fn" ...></a> past any immediately following closing quotes,
+    # closing parentheses, and sentence-ending punctuation (e.g., ”).
     for fn_link in list(soup.find_all("a", class_="fn")):
         nxt = fn_link.next_sibling
         if not isinstance(nxt, NavigableString) or isinstance(nxt, Tag):
             continue
         raw_str = str(nxt)
-        quote_len = 0
-        while quote_len < len(raw_str) and raw_str[quote_len] in CLOSING_QUOTES:
-            quote_len += 1
-        if quote_len == 0:
+        trail_len = 0
+        while trail_len < len(raw_str) and raw_str[trail_len] in TRAILING_AFTER_FN:
+            trail_len += 1
+        if trail_len == 0:
             continue
 
-        quotes_part = raw_str[:quote_len]
-        remainder_part = raw_str[quote_len:]
+        trail_part = raw_str[:trail_len]
+        remainder_part = raw_str[trail_len:]
         if nxt.parent is None:
             continue
 
         fn_link.extract()
-        nxt.insert_before(quotes_part)
+        nxt.insert_before(trail_part)
         nxt.insert_before(fn_link)
         if remainder_part:
             nxt.replace_with(remainder_part)
