@@ -8051,5 +8051,28 @@ what had happened.</p>
 	“home” (that is, to where they are staying).
 <a class="fn-back" href="#ref-24-12">↩</a></li>
 </ol>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const alphabet = "abcdefghijklmnopqrstuvwxyz";
+    let count = 0;
+
+    // Walk all elements in document order
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_ELEMENT);
+    let node = walker.currentNode;
+
+    while (node) {
+      if (node.id && node.id.startsWith("chapter")) {
+        count = 0; // Reset at each chapter marker
+      } else if (node.matches && node.matches("a.fn")) {
+        const letter = alphabet[count % alphabet.length];
+        node.textContent = letter;
+        count++;
+      }
+      node = walker.nextNode();
+    }
+  });
+</script>
+	
 </body>
 </html>
