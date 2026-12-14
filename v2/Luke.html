@@ -3312,9 +3312,6 @@ what had happened.</p>
 		<b>1.5</b> More literally <i>And a wife to him was from the daughters of Aaron, and her name was
 	Elizabeth</i> (Elizabeth in Hebrew probably means “my God has promised”). Zechariah, being a priest, was also descended from Aaron.
 		<a class="fn-back" href="#ref-1-5d">↩</a></li>
-  	<li id="fn-1-6">
-		<b>1.6</b> More literally <i>righteous before God, walking in</i>
-		<a class="fn-back" href="#ref-1-6">↩</a></li>
   	<li id="fn-1-7">
 		<b>1.7</b> More literally <i>in	their days</i>
 		<a class="fn-back" href="#ref-1-7">↩</a></li>
@@ -8054,5 +8051,28 @@ what had happened.</p>
 	“home” (that is, to where they are staying).
 <a class="fn-back" href="#ref-24-12">↩</a></li>
 </ol>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const alphabet = "abcdefghijklmnopqrstuvwxyz";
+    let count = 0;
+
+    // Walk all elements in document order
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_ELEMENT);
+    let node = walker.currentNode;
+
+    while (node) {
+      if (node.id && node.id.startsWith("chapter")) {
+        count = 0; // Reset at each chapter marker
+      } else if (node.matches && node.matches("a.fn")) {
+        const letter = alphabet[count % alphabet.length];
+        node.textContent = letter;
+        count++;
+      }
+      node = walker.nextNode();
+    }
+  });
+</script>
+	
 </body>
 </html>
