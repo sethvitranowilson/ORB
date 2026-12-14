@@ -405,18 +405,16 @@ def move_footnotes_outside_closing_quotes(soup: BeautifulSoup) -> None:
 
         quotes_part = raw_str[:quote_len]
         remainder_part = raw_str[quote_len:]
-        parent = fn_link.parent
-        if parent is None:
+        if nxt.parent is None:
             continue
 
         fn_link.extract()
+        nxt.insert_before(quotes_part)
+        nxt.insert_before(fn_link)
         if remainder_part:
             nxt.replace_with(remainder_part)
-            nxt.insert_before(quotes_part)
-            nxt.insert_before(fn_link)
         else:
-            nxt.replace_with(quotes_part)
-            nxt.insert_after(fn_link)
+            nxt.extract()
 
 
 def normalize_inline_char_markers(text: str) -> str:
