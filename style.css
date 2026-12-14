@@ -118,8 +118,8 @@ a.fn::after {
 */
 a.fn::after {
   content: counter(footnote);
+  color: red;
 }
-
 /* 3. Bottom footnotes container */
 .notes-section {
   font-size: 0.85em !important;
