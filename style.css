@@ -49,9 +49,11 @@ p.inscription {
   margin-bottom: 1.5em;
 }
 
-p.poetry {
-  margin-left: 5.5em;
-  text-indent: -2.5em;
+p.poetry,
+p.q,
+p.q1 {
+  margin-left: 6.5em;
+  text-indent: -1.5em;
   margin-bottom: 0.2em;
 }
 
@@ -66,24 +68,55 @@ p.li1 {
     margin-left: 2em;
     text-indent: -1em;
   }
+
+  p.poetry,
+  p.q,
+  p.q1 {
+    margin-left: 2.5em;
+    text-indent: -1em;
+  }
+
+  p.poetry.l2,
+  p.q2 {
+    margin-left: 3.5em;
+  }
+
+  p.poetry.l3,
+  p.q3 {
+    margin-left: 4.5em;
+  }
 }
 
 /* Indent levels (each step indents ~0.25in deeper) */
-p.poetry.l2 {
-  margin-left: 7em;
+p.poetry.l2,
+p.q2 {
+  margin-left: 8em;
 }
 
-p.poetry.l3 {
-  margin-left: 8.5em;
+p.poetry.l3,
+p.q3 {
+  margin-left: 9.5em;
 }
 
-p.poetry.stanza-break {
+p.poetry.stanza-break,
+p.q.stanza-break,
+p.q1.stanza-break,
+p.q2.stanza-break,
+p.q3.stanza-break {
   margin-top: 0.8em;
 }
 
 /* Automatic spacing entering and exiting poetry */
-p:not(.poetry) + p.poetry,
-p.poetry + p:not(.poetry) {
+p:not(.poetry):not(.q):not(.q1):not(.q2):not(.q3) + p.poetry,
+p:not(.poetry):not(.q):not(.q1):not(.q2):not(.q3) + p.q,
+p:not(.poetry):not(.q):not(.q1):not(.q2):not(.q3) + p.q1,
+p:not(.poetry):not(.q):not(.q1):not(.q2):not(.q3) + p.q2,
+p:not(.poetry):not(.q):not(.q1):not(.q2):not(.q3) + p.q3,
+p.poetry + p:not(.poetry):not(.q):not(.q1):not(.q2):not(.q3),
+p.q + p:not(.poetry):not(.q):not(.q1):not(.q2):not(.q3),
+p.q1 + p:not(.poetry):not(.q):not(.q1):not(.q2):not(.q3),
+p.q2 + p:not(.poetry):not(.q):not(.q1):not(.q2):not(.q3),
+p.q3 + p:not(.poetry):not(.q):not(.q1):not(.q2):not(.q3) {
   margin-top: 1em;
 }
 
