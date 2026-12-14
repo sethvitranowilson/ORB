@@ -243,6 +243,7 @@ BIBLE_BOOKS: list[tuple[str, str]] = [
     ("Job", "Job.html"),
     ("Psalms", "Psalms.html"),
     ("Proverbs", "Proverbs.html"),
+    ("Ecclesiastes", "Ecclesiastes.html"),
     ("Song of Solomon", "Song_of_Solomon.html"),
     ("Isaiah", "Isaiah.html"),
     ("Jeremiah", "Jeremiah.html"),
@@ -258,7 +259,7 @@ BIBLE_BOOKS: list[tuple[str, str]] = [
     ("Nahum", "Nahum.html"),
     ("Habakkuk", "Habakkuk.html"),
     ("Zephaniah", "Zephaniah.html"),
-    ("Haggai", "Haggai_formatted.html"),
+    ("Haggai", "Haggai.html"),
     ("Zechariah", "Zechariah.html"),
     ("Malachi", "Malachi.html"),
     ("Matthew", "Matthew.html"),
@@ -297,8 +298,11 @@ for _title, _fname in BIBLE_BOOKS:
     BOOK_NAME_TO_FILE[_title.lower().replace(" ", "")] = _fname
 
 BOOK_ALIASES: dict[str, str] = {
+    "ecclesiastes": "Ecclesiastes.html",
+    "ecc": "Ecclesiastes.html",
     "song of songs": "Song_of_Solomon.html",
     "song": "Song_of_Solomon.html",
+    "sng": "Song_of_Solomon.html",
     "psalm": "Psalms.html",
     "1 sam": "1_Samuel.html",
     "2 sam": "2_Samuel.html",
@@ -1067,9 +1071,20 @@ def resolve_output_html_path(
     parsed: dict,
     output_dir: Path | None = None,
 ) -> Path:
-    book_key = (parsed.get("picker_book_name") or parsed.get("book_name") or "").strip().lower()
-    mapped_name = BOOK_TITLE_TO_FILE.get(book_key)
-    out_name = mapped_name or input_sfm.with_suffix(".html").name
+    for candidate in (
+        parsed.get("picker_book_name"),
+        parsed.get("book_name"),
+    ):
+        key = re.sub(r"\s+", " ", (candidate or "").strip().lower())
+        if not key:
+            continue
+        mapped_name = BOOK_NAME_TO_FILE.get(key) or BOOK_NAME_TO_FILE.get(key.replace(" ", ""))
+        if mapped_name:
+            out_name = mapped_name
+            break
+    else:
+        out_name = input_sfm.with_suffix(".html").name
+
     target_dir = output_dir or input_sfm.parent
     return target_dir / out_name
 
