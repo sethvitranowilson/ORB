@@ -111,9 +111,13 @@ a.fn {
            "n" "o" "p" "q" "r" "s" "t" "u" "v" "w" "x" "y" "z";
 }
 /* Update a.fn::after to use footnote-cycle instead of lower-alpha */
+/* a.fn::after {
+/*  content: counter(footnote, footnote-cycle);
+/* }
 a.fn::after {
-  content: counter(footnote, footnote-cycle);
+  content: counter(footnote);
 }
+
 /* 3. Bottom footnotes container */
 .notes-section {
   font-size: 0.85em !important;
