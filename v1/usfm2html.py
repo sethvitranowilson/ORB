@@ -194,6 +194,33 @@ SINGLE_BULLET_WORD_PATTERN = re.compile(
     rf"({_BULLET_ANY})({_BULLET_WORDS_ALT})\b"
 )
 
+CLOSING_QUOTES = ("”", '"', "’", "'")
+
+FOOTNOTE_COUNTER_SCRIPT = """<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const alphabet = "abcdefghijklmnopqrstuvwxyz";
+    let count = 0;
+
+    // Walk all elements in document order
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_ELEMENT);
+    let node = walker.currentNode;
+
+    while (node) {
+      if (node.id && node.id.startsWith("chapter")) {
+        count = 0; // Reset at each chapter marker
+      } else if (node.matches && node.matches("a.fn")) {
+        const letter = alphabet[count % alphabet.length];
+        node.textContent = letter;
+        count++;
+      }
+      node = walker.nextNode();
+    }
+  });
+</script>
+\t
+</body>
+</html>"""
+
 # Update filenames to match your repository's generated HTML files
 BIBLE_BOOKS: list[tuple[str, str]] = [
     ("Genesis", "Genesis.html"),
@@ -361,6 +388,35 @@ def linkify_bullet_notes(text: str) -> str:
         return f'<a href="BulletNotes.html#{anchor}">•</a>{word}'
 
     return _replace_outside_tags(without_double, SINGLE_BULLET_WORD_PATTERN, _repl_single)
+
+
+def move_footnotes_outside_closing_quotes(soup: BeautifulSoup) -> None:
+    # Move <a class="fn" ...></a> past any immediately following closing quote mark(s).
+    for fn_link in list(soup.find_all("a", class_="fn")):
+        nxt = fn_link.next_sibling
+        if not isinstance(nxt, NavigableString) or isinstance(nxt, Tag):
+            continue
+        raw_str = str(nxt)
+        quote_len = 0
+        while quote_len < len(raw_str) and raw_str[quote_len] in CLOSING_QUOTES:
+            quote_len += 1
+        if quote_len == 0:
+            continue
+
+        quotes_part = raw_str[:quote_len]
+        remainder_part = raw_str[quote_len:]
+        parent = fn_link.parent
+        if parent is None:
+            continue
+
+        fn_link.extract()
+        if remainder_part:
+            nxt.replace_with(remainder_part)
+            nxt.insert_before(quotes_part)
+            nxt.insert_before(fn_link)
+        else:
+            nxt.replace_with(quotes_part)
+            nxt.insert_after(fn_link)
 
 
 def normalize_inline_char_markers(text: str) -> str:
@@ -991,8 +1047,15 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
         body.append("\n")
         body.append(sec)
 
+    move_footnotes_outside_closing_quotes(soup)
     body.append("\n")
     rendered = soup.encode("utf-8").decode("utf-8")
+    rendered = re.sub(
+        r"</body>\s*</html>\s*$",
+        FOOTNOTE_COUNTER_SCRIPT,
+        rendered,
+        flags=re.IGNORECASE,
+    )
     return linkify_bullet_notes(rendered)
 
 
