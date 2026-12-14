@@ -110,10 +110,12 @@ a.fn {
   symbols: "a" "b" "c" "d" "e" "f" "g" "h" "i" "j" "k" "l" "m"
            "n" "o" "p" "q" "r" "s" "t" "u" "v" "w" "x" "y" "z";
 }
-/* Update a.fn::after to use footnote-cycle instead of lower-alpha */
-/* a.fn::after { /*
-/*  content: counter(footnote, footnote-cycle); /*
-/* } /*
+/* Update a.fn::after to use footnote-cycle instead of lower-alpha
+
+a.fn::after {
+  content: counter(footnote, footnote-cycle);
+}
+*/
 a.fn::after {
   content: counter(footnote);
 }
