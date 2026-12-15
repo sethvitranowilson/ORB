@@ -158,5 +158,16 @@ The Open Roots Bible versions 1.0 and 2.0 are produced under a CC0 license, mean
 		<a class="fn-back" href="#ref-YHWH">↩</a></li>
   </ol>
 </section>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const letters = "abcdefghijklmnopqrstuvwxyz";
+  const fnLinks = document.querySelectorAll("a.fn");
+  fnLinks.forEach((link, idx) => {
+    if (!link.textContent.trim()) {
+      link.textContent = letters[idx % letters.length];
+    }
+  });
+});
+</script>
 </body>
 </html>
