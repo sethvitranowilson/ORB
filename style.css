@@ -31,7 +31,14 @@ p, div, span, font {
   font-family: inherit !important;
   line-height: inherit !important;
 }
-
+p.mr {
+  text-align: center;
+  font-style: italic;
+}
+p.descriptivetitle {
+  text-align: center;
+ font-style: italic;
+}
 p.no-indent {
   text-indent: 0;
 }
