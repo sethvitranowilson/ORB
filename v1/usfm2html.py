@@ -1072,8 +1072,12 @@ def main() -> None:
     files: list[Path] = []
     for p in args.inputs:
         if p.is_dir():
-            for ext in ("*.usfm", "*.sfm", "*.txt"):
-                files.extend(sorted(p.glob(ext)))
+            files.extend(
+                sorted(
+                    f for f in p.iterdir()
+                    if f.is_file() and f.suffix.lower() in {".usfm", ".sfm", ".txt"}
+                )
+            )
         else:
             files.append(p)
 
