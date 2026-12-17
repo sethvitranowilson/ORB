@@ -651,6 +651,46 @@ def parse_usfm(usfm_text: str) -> dict:
         if current_chapter is None:
             continue
 
+        # Major section heading (\ms ...), optionally followed by \mr ... on the same line
+        if re.match(r"^\\ms\d*\b", line):
+            current_block = None
+            pending_stanza_break = False
+            ms_body = re.sub(r"^\\ms\d*\s*", "", line)
+            mr_split = re.split(r"\s*(?=\\mr\b)", ms_body, maxsplit=1)
+            ms_text = normalize_inline_char_markers(mr_split[0])
+            if ms_text:
+                current_chapter["items"].append({
+                    "type": "heading",
+                    "level": 3,
+                    "text": ms_text,
+                })
+            if len(mr_split) == 2 and mr_split[1]:
+                line = mr_split[1].strip()
+            else:
+                continue
+
+        # Major section reference range (\mr ...)
+        if re.match(r"^\\mr\b", line):
+            current_block = None
+            pending_stanza_break = False
+            mr_text = normalize_inline_char_markers(re.sub(r"^\\mr\s*", "", line))
+            if mr_text:
+                mr_blk = start_block(marker="mr", stanza_break=False)
+                mr_blk["parts"].append(("text", mr_text))
+                current_block = None
+            continue
+
+        # Descriptive title / Psalm superscription (\d ...)
+        if re.match(r"^\\d\b", line):
+            current_block = None
+            pending_stanza_break = False
+            d_text = normalize_inline_char_markers(re.sub(r"^\\d\s*", "", line))
+            if d_text:
+                d_blk = start_block(marker="descriptivetitle", stanza_break=False)
+                d_blk["parts"].append(("text", d_text))
+                current_block = None
+            continue
+
         # Section heading (\s, \s1, \s2, ...)
         s_match = re.match(r"^\\s(\d*)\s+(.*)$", line)
         if s_match:
@@ -952,7 +992,13 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
             kind = item["type"]
 
             if kind == "heading":
-                heading_tag = "h5" if item.get("level") == 2 else "h4"
+                lvl = item.get("level")
+                if lvl == 2:
+                    heading_tag = "h5"
+                elif lvl == 3:
+                    heading_tag = "h3"
+                else:
+                    heading_tag = "h4"
                 h_el = soup.new_tag(heading_tag)
                 if not seen_first_heading:
                     h_el["id"] = f"chapter{c_num}"
