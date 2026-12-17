@@ -578,6 +578,34 @@ def append_parsed_html_fragment(parent: Tag, html_fragment: str) -> None:
         parent.append(child.extract())
 
 
+
+def tokenize_inline_parts(line: str, chap_num: str, current_verse: str, parts: list) -> None:
+    tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", line)
+    for tok in tokens:
+        if not tok:
+            continue
+        v_match = re.match(r"^\\v\s+(\d+)$", tok)
+        if v_match:
+            v_num = v_match.group(1)
+            parts.append(("verse", (chap_num, v_num)))
+            continue
+        fn_match = re.match(r"^\\f\s+(.*?)\\f\*$", tok)
+        if fn_match:
+            fn_raw = fn_match.group(1)
+            fr_match = re.search(r"\\fr\s+([^\s\\]+)", fn_raw)
+            ref_label = fr_match.group(1).strip() if fr_match else (current_verse or f"{chap_num}:0")
+            ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
+            raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
+            raw_note = normalize_inline_char_markers(raw_note)
+            note_body = format_footnote_text(raw_note)
+            parts.append(("fn", (chap_num, current_verse or ref_label, ref_label, note_body)))
+            continue
+        txt = normalize_inline_char_markers(tok)
+        if txt:
+            txt = linkify_bullet_notes(txt)
+            parts.append(("text", txt))
+
+
 def parse_usfm(usfm_text: str) -> dict:
     # Single-pass parser that preserves USFM text verbatim while organizing
     # chapters, headings, section references, paragraph/line blocks with their
@@ -659,11 +687,9 @@ def parse_usfm(usfm_text: str) -> dict:
             mr_split = re.split(r"\s*(?=\\mr\b)", ms_body, maxsplit=1)
             ms_text = normalize_inline_char_markers(mr_split[0])
             if ms_text:
-                current_chapter["items"].append({
-                    "type": "heading",
-                    "level": 3,
-                    "text": ms_text,
-                })
+                ms_blk = start_block(marker="majorsection", stanza_break=False)
+                ms_blk["parts"].append(("text", ms_text))
+                current_block = None
             if len(mr_split) == 2 and mr_split[1]:
                 line = mr_split[1].strip()
             else:
@@ -680,14 +706,14 @@ def parse_usfm(usfm_text: str) -> dict:
                 current_block = None
             continue
 
-        # Descriptive title / Psalm superscription (\d ...)
+        # Descriptive title / Psalm superscription (\d ...), supporting inline \f...\f* and \nd...\nd*
         if re.match(r"^\\d\b", line):
             current_block = None
             pending_stanza_break = False
-            d_text = normalize_inline_char_markers(re.sub(r"^\\d\s*", "", line))
-            if d_text:
+            d_raw = re.sub(r"^\\d\s*", "", line)
+            if d_raw:
                 d_blk = start_block(marker="descriptivetitle", stanza_break=False)
-                d_blk["parts"].append(("text", d_text))
+                tokenize_inline_parts(d_raw, current_chapter["num"], current_verse, d_blk["parts"])
                 current_block = None
             continue
 
@@ -700,7 +726,7 @@ def parse_usfm(usfm_text: str) -> dict:
             current_chapter["items"].append({
                 "type": "heading",
                 "level": level,
-                "text": clean_text(s_match.group(2)),
+                "text": normalize_inline_char_markers(s_match.group(2)),
             })
             continue
 
@@ -992,24 +1018,20 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
             kind = item["type"]
 
             if kind == "heading":
-                lvl = item.get("level")
-                if lvl == 2:
-                    heading_tag = "h5"
-                elif lvl == 3:
-                    heading_tag = "h3"
+                if item.get("level") == 2:
+                    h_el = soup.new_tag("h5")
                 else:
-                    heading_tag = "h4"
-                h_el = soup.new_tag(heading_tag)
+                    h_el = soup.new_tag("h4", **{"class": "center"})
                 if not seen_first_heading:
                     h_el["id"] = f"chapter{c_num}"
                     seen_first_heading = True
-                h_el.string = item["text"]
+                append_parsed_html_fragment(h_el, item["text"])
                 body.append("\n")
                 body.append(h_el)
                 body.append("\n")
 
             elif kind == "section_ref":
-                div_ref = soup.new_tag("div", **{"class": "section-reference"})
+                div_ref = soup.new_tag("p", **{"class": "section-reference"})
                 sec_html = linkify_verse_refs_in_text(item["text"], section_mode=True)
                 sec_frag = BeautifulSoup(sec_html, "html.parser")
                 for s_node in list(sec_frag.contents):
