@@ -222,7 +222,7 @@ FOOTNOTE_COUNTER_SCRIPT = """<script>
     }
   });
 </script>
-\t
+	
 </body>
 </html>"""
 
@@ -1051,10 +1051,19 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     return html_out
 
 
+def get_output_filename(parsed: dict) -> str:
+    raw_name = parsed.get("picker_book_name") or parsed.get("book_name") or ""
+    normalized = re.sub(r"\s+", " ", raw_name.strip()).lower()
+    if normalized in {"song", "song of songs", "song of solomon", "sng"}:
+        return "Song_of_Solomon.html"
+    base_name = raw_name.strip().replace(" ", "_") or "Haggai"
+    return f"{base_name}.html"
+
+
 def process_file(input_path: Path, output_dir: Path | None = None) -> Path:
     usfm_text = input_path.read_text(encoding="utf-8")
     parsed = parse_usfm(usfm_text)
-    out_name = f"{parsed['picker_book_name'].replace(' ', '_')}.html"
+    out_name = get_output_filename(parsed)
     html_str = render_html(parsed, output_filename=out_name)
     target_dir = output_dir or input_path.parent
     target_dir.mkdir(parents=True, exist_ok=True)
