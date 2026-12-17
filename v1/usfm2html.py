@@ -147,49 +147,78 @@ NUMBERED_NAME_PATTERN = re.compile(
 # Map bulleted word forms (case-sensitive) to BulletNotes.html#<anchor>.
 # Ordered longest-first so longer forms match before shorter ones.
 BULLET_WORD_TO_ANCHOR: dict[str, str] = {
+    "communities": "community",
+    "Communities": "community",
     "community": "community",
+    "Community": "community",
+    "gatherings": "community",
+    "Gatherings": "community",
     "gathering": "community",
+    "Gathering": "community",
+    "assemblies": "community",
+    "Assemblies": "community",
     "assembly": "community",
+    "Assembly": "community",
     "Judeans": "Jews",
     "Judean": "Jews",
     "Jewish": "Jews",
     "Jews": "Jews",
     "Jew": "Jews",
     "depths": "deep",
+    "Depths": "deep",
     "deep": "deep",
+    "Deep": "deep",
     "Accuser": "Accuser",
     "accuser": "Accuser",
     "Satan": "Accuser",
     "satan": "Accuser",
     "cleanses": "cleanse",
+    "Cleanses": "cleanse",
     "cleansed": "cleanse",
+    "Cleansed": "cleanse",
     "cleansing": "cleanse",
+    "Cleansing": "cleanse",
     "cleanse": "cleanse",
+    "Cleanse": "cleanse",
     "homes": "home",
+    "Homes": "home",
     "home": "home",
+    "Home": "home",
     "Jacob": "Jacob",
     "Judea": "Judea",
     "kerubs": "kerub",
+    "Kerubs": "kerub",
     "kerub": "kerub",
+    "Kerub": "kerub",
     "Miriam": "Miriam",
     "monsters": "monster",
+    "Monsters": "monster",
     "monster": "monster",
+    "Monster": "monster",
     "Rock": "Rock",
+    "rock": "Rock",
     "Underworld": "Underworld",
+    "underworld": "Underworld",
+    "declassifies": "secret",
+    "Declassifies": "secret",
+    "declassifying": "secret",
+    "Declassifying": "secret",
     "declassified": "secret",
+    "Declassified": "secret",
     "secrets": "secret",
+    "Secrets": "secret",
     "secret": "secret",
+    "Secret": "secret",
 }
-
 _BULLET_WORDS_SORTED = sorted(BULLET_WORD_TO_ANCHOR.keys(), key=len, reverse=True)
 _BULLET_WORDS_ALT = "|".join(re.escape(w) for w in _BULLET_WORDS_SORTED)
 
 BULLET_CHARS = "•∙◦▪"
 _BULLET_ANY = f"[{BULLET_CHARS}]"
 
-# Double bullet before a target word -> strip both bullets, keep word.
+# Strip ALL double bullets unconditionally before any other bullet-note logic.
 DOUBLE_BULLET_PATTERN = re.compile(
-    rf"{_BULLET_ANY}{{2}}(?=\s*(?:{_BULLET_WORDS_ALT})\b)"
+    rf"{_BULLET_ANY}{{2}}[ \t]*"
 )
 
 # Single bullet immediately before a target word -> replace bullet with <a href="BulletNotes.html#<anchor>">•</a>
@@ -356,6 +385,11 @@ def to_superscript(num_str: str) -> str:
     return num_str.translate(SUPERSCRIPT_DIGITS)
 
 
+def strip_all_double_bullets(text: str) -> str:
+    # Remove any double bullet pairs regardless of casing or surrounding words.
+    return DOUBLE_BULLET_PATTERN.sub("", text)
+
+
 def clean_text(text: str) -> str:
     # Normalize internal spaces/tabs without altering wording or punctuation.
     return re.sub(r"[ \t]+", " ", text).strip()
@@ -379,13 +413,13 @@ def _replace_outside_tags(html_or_text: str, pattern: re.Pattern, repl_fn) -> st
 
 
 def linkify_bullet_notes(text: str) -> str:
-    # Normalize bullet variants to • for consistent output.
-    normalized_bullets = re.sub(_BULLET_ANY, "•", text)
-
-    # 1. Strip double bullet notes (••word -> word).
+    # 1. Strip ALL double bullets first, before normalizing or linking single bullets.
     without_double = _replace_outside_tags(
-        normalized_bullets, DOUBLE_BULLET_PATTERN, lambda _m: ""
+        strip_all_double_bullets(text), DOUBLE_BULLET_PATTERN, lambda _m: ""
     )
+
+    # Normalize remaining single bullet variants to • for consistent output.
+    normalized_bullets = re.sub(_BULLET_ANY, "•", without_double)
 
     # 2. Wrap only the single bullet (•) in <a href="BulletNotes.html#<anchor>">•</a>
     #    before any mapped word, keeping the word right after it untouched.
@@ -396,7 +430,7 @@ def linkify_bullet_notes(text: str) -> str:
             return m.group(0)
         return f'<a href="BulletNotes.html#{anchor}">•</a>{word}'
 
-    return _replace_outside_tags(without_double, SINGLE_BULLET_WORD_PATTERN, _repl_single)
+    return _replace_outside_tags(normalized_bullets, SINGLE_BULLET_WORD_PATTERN, _repl_single)
 
 
 def move_footnotes_outside_closing_quotes(soup: BeautifulSoup) -> None:
@@ -428,6 +462,7 @@ def move_footnotes_outside_closing_quotes(soup: BeautifulSoup) -> None:
 
 
 def normalize_inline_char_markers(text: str) -> str:
+    text = strip_all_double_bullets(text)
     # Convert inline USFM character markers (including nested \+... markers)
     # into HTML <span class="<tag>">...</span> elements.
     cleaned = re.sub(r"\\\+?x\s+.*?\\\+?x\*", "", text)
