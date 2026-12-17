@@ -176,6 +176,9 @@ BULLET_WORD_TO_ANCHOR: dict[str, str] = {
     "monster": "monster",
     "Rock": "Rock",
     "Underworld": "Underworld",
+    "declassified": "secret",
+    "secrets": "secret",
+    "secret": "secret",
 }
 
 _BULLET_WORDS_SORTED = sorted(BULLET_WORD_TO_ANCHOR.keys(), key=len, reverse=True)
@@ -186,7 +189,7 @@ _BULLET_ANY = f"[{BULLET_CHARS}]"
 
 # Double bullet before a target word -> strip both bullets, keep word.
 DOUBLE_BULLET_PATTERN = re.compile(
-    rf"{_BULLET_ANY}{{2}}(?=(?:{_BULLET_WORDS_ALT})\b)"
+    rf"{_BULLET_ANY}{{2}}(?=\s*(?:{_BULLET_WORDS_ALT})\b)"
 )
 
 # Single bullet immediately before a target word -> replace bullet with <a href="BulletNotes.html#<anchor>">•</a>
@@ -992,145 +995,91 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                         fn_id = f"fn-{fn_chap}-{fn_verse}{suffix}"
                         ref_id = f"ref-{fn_chap}-{fn_verse}{suffix}"
 
-                        a_fn = soup.new_tag(
-                            "a", **{"class": "fn", "id": ref_id, "href": f"#{fn_id}"}
-                        )
+                        a_fn = soup.new_tag("a", **{"class": "fn", "id": ref_id, "href": f"#{fn_id}"})
                         p_tag.append(a_fn)
-                        just_inserted_fn = True
-
                         footnotes_by_chapter.setdefault(fn_chap, []).append({
                             "fn_id": fn_id,
                             "ref_id": ref_id,
                             "ref_label": ref_label,
                             "note_body": note_body,
                         })
+                        just_inserted_fn = True
 
-                body.append(p_tag)
                 body.append("\n")
+                body.append(p_tag)
 
     if footnotes_by_chapter:
-        sec = soup.new_tag("section", **{"class": "notes-section"})
-        h2_notes = soup.new_tag("h2")
-        h2_notes.string = "Footnotes"
-        sec.append("\n  ")
-        sec.append(h2_notes)
+        notes_sec = soup.new_tag("section", **{"class": "notes-section"})
+        notes_h2 = soup.new_tag("h2")
+        notes_h2.string = "Notes"
+        notes_sec.append("\n  ")
+        notes_sec.append(notes_h2)
 
-        for c_num, notes in footnotes_by_chapter.items():
+        for c_num in chap_nums:
+            ch_notes = footnotes_by_chapter.get(c_num, [])
+            if not ch_notes:
+                continue
             p_lbl = soup.new_tag("p", **{"class": "fn-chapter-label"})
             p_lbl.string = f"Chapter {c_num}"
-            sec.append("\n\n  ")
-            sec.append(p_lbl)
+            notes_sec.append("\n  ")
+            notes_sec.append(p_lbl)
 
-            ol = soup.new_tag("ol", **{"class": "footnotes"})
-            for note in notes:
-                li = soup.new_tag("li", id=note["fn_id"])
-                b_ref = soup.new_tag("b")
-                b_ref.string = f" {note['ref_label']} "
-                li.append("\n    ")
-                li.append(b_ref)
+            ol_el = soup.new_tag("ol", **{"class": "footnotes"})
+            for fn_item in ch_notes:
+                li_el = soup.new_tag("li", id=fn_item["fn_id"])
+                frag = BeautifulSoup(fn_item["note_body"], "html.parser")
+                for child in list(frag.contents):
+                    li_el.append(child.extract())
+                a_back = soup.new_tag("a", **{"class": "fn-back", "href": f"#{fn_item['ref_id']}"})
+                a_back.string = "↩"
+                li_el.append(" ")
+                li_el.append(a_back)
+                ol_el.append("\n    ")
+                ol_el.append(li_el)
+            ol_el.append("\n  ")
+            notes_sec.append("\n  ")
+            notes_sec.append(ol_el)
 
-                note_frag = BeautifulSoup(note["note_body"], "html.parser")
-                for f_node in list(note_frag.contents):
-                    li.append(f_node.extract())
-
-                back_a = soup.new_tag(
-                    "a", **{"class": "fn-back", "href": f"#{note['ref_id']}"}
-                )
-                back_a.string = "↩"
-                li.append(" ")
-                li.append(back_a)
-                li.append("\n  ")
-
-                ol.append("\n    ")
-                ol.append(li)
-
-            ol.append("\n  ")
-            sec.append("\n  ")
-            sec.append(ol)
-
-        sec.append("\n")
-        body.append("\n")
-        body.append(sec)
+        notes_sec.append("\n")
+        body.append("\n\n")
+        body.append(notes_sec)
 
     move_footnotes_outside_closing_quotes(soup)
-    body.append("\n")
-    rendered = soup.encode("utf-8").decode("utf-8")
-    rendered = re.sub(
-        r"</body>\s*</html>\s*$",
-        FOOTNOTE_COUNTER_SCRIPT,
-        rendered,
-        flags=re.IGNORECASE,
-    )
-    return linkify_bullet_notes(rendered)
+
+    html_out = str(soup)
+    html_out = re.sub(r"</body>\s*</html>\s*$", FOOTNOTE_COUNTER_SCRIPT, html_out)
+    return html_out
 
 
-BOOK_TITLE_TO_FILE: dict[str, str] = {
-    title.lower(): fname for title, fname in BIBLE_BOOKS
-}
-
-
-def resolve_output_html_path(
-    input_sfm: Path,
-    parsed: dict,
-    output_dir: Path | None = None,
-) -> Path:
-    for candidate in (
-        parsed.get("picker_book_name"),
-        parsed.get("book_name"),
-    ):
-        key = re.sub(r"\s+", " ", (candidate or "").strip().lower())
-        if not key:
-            continue
-        mapped_name = BOOK_NAME_TO_FILE.get(key) or BOOK_NAME_TO_FILE.get(key.replace(" ", ""))
-        if mapped_name:
-            out_name = mapped_name
-            break
-    else:
-        out_name = input_sfm.with_suffix(".html").name
-
-    target_dir = output_dir or input_sfm.parent
-    return target_dir / out_name
-
-
-def convert_one(
-    input_sfm: Path,
-    explicit_out: Path | None = None,
-    output_dir: Path | None = None,
-) -> Path:
-    usfm_text = input_sfm.read_text(encoding="utf-8")
+def process_file(input_path: Path, output_dir: Path | None = None) -> Path:
+    usfm_text = input_path.read_text(encoding="utf-8")
     parsed = parse_usfm(usfm_text)
-    if explicit_out is not None:
-        out_path = explicit_out
-    else:
-        out_path = resolve_output_html_path(input_sfm, parsed, output_dir=output_dir)
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    html_out = render_html(parsed, output_filename=out_path.name)
-    out_path.write_text(html_out, encoding="utf-8")
-    print(f"Wrote {out_path}")
+    out_name = f"{parsed['picker_book_name'].replace(' ', '_')}.html"
+    html_str = render_html(parsed, output_filename=out_name)
+    target_dir = output_dir or input_path.parent
+    target_dir.mkdir(parents=True, exist_ok=True)
+    out_path = target_dir / out_name
+    out_path.write_text(html_str, encoding="utf-8")
     return out_path
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Convert USFM Bible files to ORB HTML.")
-    parser.add_argument("input_sfm", type=Path, help="Path to input .SFM file or folder")
-    parser.add_argument("output_pos", nargs="?", type=Path, help="Optional output .html file")
-    parser.add_argument("-o", "--output", dest="output_opt", type=Path, help="Path to output .html file")
-    parser.add_argument(
-        "-d", "--output-dir", type=Path, help="Optional directory for batch output .html files"
-    )
+    parser = argparse.ArgumentParser(description="Convert USFM Bible files to ORB v1.0 HTML.")
+    parser.add_argument("inputs", nargs="+", type=Path, help="Input USFM file(s) or directory")
+    parser.add_argument("-o", "--output-dir", type=Path, default=None, help="Output directory")
     args = parser.parse_args()
 
-    if args.input_sfm.is_dir():
-        sfm_files = sorted(
-            p for p in args.input_sfm.iterdir()
-            if p.is_file() and p.suffix.lower() == ".sfm"
-        )
-        for sfm_file in sfm_files:
-            convert_one(sfm_file, output_dir=args.output_dir)
-        return
+    files: list[Path] = []
+    for p in args.inputs:
+        if p.is_dir():
+            for ext in ("*.usfm", "*.sfm", "*.txt"):
+                files.extend(sorted(p.glob(ext)))
+        else:
+            files.append(p)
 
-    explicit_out = args.output_opt or args.output_pos
-    convert_one(args.input_sfm, explicit_out=explicit_out, output_dir=args.output_dir)
+    for f in files:
+        out_p = process_file(f, args.output_dir)
+        print(f"Wrote {out_p}")
 
 
 if __name__ == "__main__":
