@@ -37,7 +37,7 @@ p.mr {
 }
 p.descriptivetitle {
   text-align: center;
- font-style: italic;
+  font-style: italic;
 }
 p.section-reference {
   text-align: center;
@@ -47,6 +47,11 @@ p.section-reference {
   margin-top: 0;
   margin-bottom: 1.25rem;
   color: #a8a8a8 !important;
+}
+
+p.section-reference a,
+p.section-reference a:visited {
+  color: #1a73e8;
 }
 
 p.section2 {
@@ -83,8 +88,8 @@ p.q1 {
 }
 
 p.qr {
-    text-align: right;
-   font-style: italic;
+  text-align: right;
+  font-style: italic;
 }
 
 p.li1 {
@@ -265,7 +270,7 @@ span.sc {
   font-variant: small-caps;
 }
 
-span.add {
+.add {
   color: #a8a8a8 !important;
 }
 
