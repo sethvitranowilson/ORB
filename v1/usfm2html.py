@@ -400,7 +400,7 @@ def strip_numbered_names(text: str) -> str:
     def _repl_name(m: re.Match) -> str:
         return m.group(1) or m.group(2) or m.group(3) or m.group(0)
 
-    return NUMBERED_NAME_PATTERN.sub(_repl_name, text)
+    return _replace_outside_tags(text, NUMBERED_NAME_PATTERN, _repl_name)
 
 
 def _replace_outside_tags(html_or_text: str, pattern: re.Pattern, repl_fn) -> str:
@@ -728,7 +728,7 @@ def parse_usfm(usfm_text: str) -> dict:
             current_chapter["items"].append({
                 "type": "heading",
                 "level": level,
-                "text": normalize_inline_char_markers(s_match.group(2)),
+                "text": strip_numbered_names(normalize_inline_char_markers(s_match.group(2))),
             })
             continue
 
@@ -737,7 +737,7 @@ def parse_usfm(usfm_text: str) -> dict:
             current_block = None
             current_chapter["items"].append({
                 "type": "section_ref",
-                "text": clean_text(line[3:]),
+                "text": strip_numbered_names(clean_text(line[3:])),
             })
             continue
 
@@ -806,8 +806,8 @@ def parse_usfm(usfm_text: str) -> dict:
                     pending_stanza_break = False
                 current_block["parts"].append(("text", txt))
 
-    final_display = display_book_name or picker_book_name or "Haggai"
-    final_picker = picker_book_name or final_display
+    final_display = strip_numbered_names(display_book_name or picker_book_name or "Haggai")
+    final_picker = strip_numbered_names(picker_book_name or final_display)
     return {
         "book_name": final_display,
         "picker_book_name": final_picker,
@@ -1156,6 +1156,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
     html_out = str(soup)
     html_out = re.sub(r"</body>\s*</html>\s*$", FOOTNOTE_COUNTER_SCRIPT, html_out)
+    html_out = strip_numbered_names(html_out)
     return html_out
 
 
