@@ -395,6 +395,23 @@ def clean_text(text: str) -> str:
     return re.sub(r"[ \t]+", " ", text).strip()
 
 
+ORDINAL_BOOK_SUFFIX_PATTERN = re.compile(
+    r"\b([123])(?:st|nd|rd|[ˢⁿʳᵗᵈ]+)\b(?=\s+(?:Samuel|Kings|Chronicles|Corinthians|Thessalonians|Timothy|Peter|John)\b)",
+    re.IGNORECASE,
+)
+
+
+def format_ordinal_book_title(text: str) -> str:
+    # Convert 1st/2nd/3rd (or Unicode superscript ordinals) on numbered Bible book titles
+    # into HTML <sup>st</sup>/<sup>nd</sup>/<sup>rd</sup> without touching verse numbers.
+    def _repl(m: re.Match) -> str:
+        num = m.group(1)
+        suffix = {"1": "st", "2": "nd", "3": "rd"}[num]
+        return f"{num}<sup>{suffix}</sup>"
+
+    return _replace_outside_tags(text, ORDINAL_BOOK_SUFFIX_PATTERN, _repl)
+
+
 def strip_numbered_names(text: str) -> str:
     # Strip trailing disambiguation digits from Jacob2, Nazareth1/2, and Nazarene1.
     def _repl_name(m: re.Match) -> str:
@@ -917,7 +934,9 @@ def build_nav_pickers(
         opt = soup.new_tag("option", value=fname)
         if fname == output_filename or title.lower() == plain_picker.lower():
             opt["selected"] = "selected"
-        opt.string = title
+        opt_frag = BeautifulSoup(format_ordinal_book_title(title), "html.parser")
+        for child in list(opt_frag.contents):
+            opt.append(child.extract())
         book_select.append(opt)
 
     p_picker.append(book_select)
@@ -967,8 +986,20 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     meta_ct = soup.new_tag(
         "meta", **{"http-equiv": "content-type", "content": "text/html; charset=utf-8"}
     )
+    # Determine clean book selector title (e.g., "Matthew") for <title> and filename matching
+    plain_picker = re.sub(r"<[^>]+>", "", picker_book_name).strip()
+    selector_title = plain_picker
+    if output_filename:
+        for t, fn in BIBLE_BOOKS:
+            if fn == output_filename:
+                selector_title = t
+                break
+    if not selector_title:
+        selector_title = re.sub(r"<[^>]+>", "", book_name).strip() or "Haggai"
+
     title_tag = soup.new_tag("title")
-    title_tag.string = f"{book_name} — Open Roots Bible v1.0"
+    plain_selector_title = re.sub(r"<[^>]+>", "", format_ordinal_book_title(selector_title))
+    title_tag.string = f"{plain_selector_title} — Open Roots Bible v1.0"
     css_link = soup.new_tag("link", rel="stylesheet", href="../style.css")
     meta_vp = soup.new_tag(
         "meta",
@@ -1002,7 +1033,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     p_picker = build_nav_pickers(soup, picker_book_name, output_filename, chap_nums)
 
     h2_book = soup.new_tag("h2", **{"class": "center"})
-    append_parsed_html_fragment(h2_book, book_name)
+    append_parsed_html_fragment(h2_book, format_ordinal_book_title(book_name))
 
     for header_block in [h1, p_cc0, p_exp1, p_exp2, p_picker, h2_book]:
         body.append("\n")
@@ -1164,10 +1195,14 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
 def get_output_filename(parsed: dict) -> str:
     raw_name = parsed.get("picker_book_name") or parsed.get("book_name") or ""
-    normalized = re.sub(r"\s+", " ", raw_name.strip()).lower()
+    raw_name = re.sub(r"<[^>]+>", "", raw_name).strip()
+    normalized = re.sub(r"\s+", " ", raw_name.lower())
     if normalized in {"song", "song of songs", "song of solomon", "sng"}:
         return "Song_of_Solomon.html"
-    base_name = raw_name.strip().replace(" ", "_") or "Haggai"
+    for t, fn in BIBLE_BOOKS:
+        if t.lower() == normalized:
+            return fn
+    base_name = raw_name.replace(" ", "_") or "Haggai"
     return f"{base_name}.html"
 
 
