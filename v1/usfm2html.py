@@ -395,17 +395,8 @@ def clean_text(text: str) -> str:
     return re.sub(r"[ \t]+", " ", text).strip()
 
 
-def _replace_outside_tags(html_or_text: str, pattern: re.Pattern, repl_fn) -> str:
-    # Apply regex replacement only to text segments outside existing HTML tags.
-    tokens = re.split(r"(<[^>]+>)", html_or_text)
-    for i, tok in enumerate(tokens):
-        if tok and not tok.startswith("<"):
-            tokens[i] = pattern.sub(repl_fn, tok)
-    return "".join(tokens)
-
-
 ORDINAL_BOOK_SUFFIX_PATTERN = re.compile(
-    r"(?<!\d)([123])(?:st|nd|rd|[ˢⁿʳᵗᵈ]+)(?=\s+(?:Samuel|Kings|Chronicles|Corinthians|Thessalonians|Timothy|Peter|John)\b)",
+    r"(?<!\d)([123])(?:st|nd|rd|[ˢⁿʳᵗᵈ]+)(?=\s+(?:Letter\b|Samuel\b|Kings\b|Chronicles\b|Corinthians\b|Thessalonians\b|Timothy\b|Peter\b|John\b))",
     re.IGNORECASE,
 )
 
@@ -422,17 +413,21 @@ def format_ordinal_book_title(text: str) -> str:
     return _replace_outside_tags(text, ORDINAL_BOOK_SUFFIX_PATTERN, _repl)
 
 
-NUMBERED_NAME_PATTERN = re.compile(
-    r"\b(Jacob)2\b|\b(Nazareth)[12]\b|\b(Nazarene)1\b"
-)
-
-
 def strip_numbered_names(text: str) -> str:
     # Strip trailing disambiguation digits from Jacob2, Nazareth1/2, and Nazarene1.
     def _repl_name(m: re.Match) -> str:
         return m.group(1) or m.group(2) or m.group(3) or m.group(0)
 
     return _replace_outside_tags(text, NUMBERED_NAME_PATTERN, _repl_name)
+
+
+def _replace_outside_tags(html_or_text: str, pattern: re.Pattern, repl_fn) -> str:
+    # Apply regex replacement only to text segments outside existing HTML tags.
+    tokens = re.split(r"(<[^>]+>)", html_or_text)
+    for i, tok in enumerate(tokens):
+        if tok and not tok.startswith("<"):
+            tokens[i] = pattern.sub(repl_fn, tok)
+    return "".join(tokens)
 
 
 def linkify_bullet_notes(text: str) -> str:
@@ -486,6 +481,8 @@ def move_footnotes_outside_closing_quotes(soup: BeautifulSoup) -> None:
 
 def normalize_inline_char_markers(text: str) -> str:
     text = strip_all_double_bullets(text)
+    # Convert inline USFM character markers (including nested \+... markers)
+    # into HTML <span class="<tag>">...</span> elements.
     cleaned = re.sub(r"\\\+?x\s+.*?\\\+?x\*", "", text)
     cleaned = re.sub(r"\\\+?fig\s+.*?\\\+?fig\*", "", cleaned)
 
@@ -502,6 +499,7 @@ def normalize_inline_char_markers(text: str) -> str:
             inner = inner.split("|", 1)[1]
         return f'<span class="{tag}">{inner.strip()}</span>'
 
+    # Run iteratively so nested markers like \+nd ... \+nd* inside \add ... \add* unwrap cleanly.
     for _ in range(4):
         updated = re.sub(
             rf"\\\+?({CHAR_MARKER_ALT})\s+((?:(?!\\\+?(?:{CHAR_MARKER_ALT})\b|\\[a-z]+\d*\b).)*?)\\\+?\1\*",
@@ -512,6 +510,7 @@ def normalize_inline_char_markers(text: str) -> str:
             break
         cleaned = updated
 
+    # Catch any remaining paired char markers (including those spanning other tags).
     for _ in range(4):
         updated = re.sub(
             rf"\\\+?({CHAR_MARKER_ALT})\s+(.*?)\\\+?\1\*",
@@ -522,6 +521,7 @@ def normalize_inline_char_markers(text: str) -> str:
             break
         cleaned = updated
 
+    # Handle any stray/unclosed \nd or \+nd up to sentence/clause or end, then clean remaining marker tags.
     cleaned = re.sub(
         r"\\\+?nd\s+([^<\\\n]+?)(?=\\\+?nd\*|[.,:;?!]|$)",
         lambda m: f'<span class="nd">{m.group(1).strip()}</span>',
@@ -541,6 +541,7 @@ def resolve_book_file(raw_book: str) -> str | None:
 
 
 def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
+    # Convert verse/section references into ORB v1.0 HTML links that open in a new tab.
     if section_mode:
         if re.search(VERSE_REF_PATTERN, text):
             def repl_sec_verse(m: re.Match) -> str:
@@ -583,11 +584,13 @@ def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
 
 
 def format_footnote_text(note_text: str) -> str:
+    # Apply bullet-note handling and linkify verse references in footnote text.
     with_bullets = linkify_bullet_notes(note_text)
     return linkify_verse_refs_in_text(with_bullets, section_mode=False)
 
 
 def append_parsed_html_fragment(parent: Tag, html_fragment: str) -> None:
+    # Append a text/HTML fragment (such as <span class="add">...</span> or <a ...>•</a>) into parent.
     frag = BeautifulSoup(html_fragment, "html.parser")
     for child in list(frag.contents):
         parent.append(child.extract())
@@ -621,6 +624,9 @@ def tokenize_inline_parts(line: str, chap_num: str, current_verse: str, parts: l
 
 
 def parse_usfm(usfm_text: str) -> dict:
+    # Single-pass parser that preserves USFM text verbatim while organizing
+    # chapters, headings, section references, paragraph/line blocks with their
+    # USFM marker classes, verse markers, and footnotes in exact document order.
     picker_book_name = ""
     display_book_name = ""
     chapters: list[dict] = []
@@ -686,6 +692,7 @@ def parse_usfm(usfm_text: str) -> dict:
             current_marker = "p"
             continue
 
+        # Skip stray header/intro lines before the first chapter starts
         if current_chapter is None:
             continue
 
@@ -718,7 +725,7 @@ def parse_usfm(usfm_text: str) -> dict:
                 current_block = None
             continue
 
-        # Descriptive title / Psalm superscription (\d ...)
+        # Descriptive title / Psalm superscription (\d ...), supporting inline \f...\f* and \nd...\nd*
         if re.match(r"^\\d\b", line):
             current_block = None
             pending_stanza_break = False
@@ -757,7 +764,7 @@ def parse_usfm(usfm_text: str) -> dict:
             current_block = None
             continue
 
-        # Paragraph / line USFM markers
+        # Paragraph / line USFM markers (\pmo, \pm, \li1, \q1, \q2, \p, \m, etc.)
         para_match = re.match(rf"^\\({PARAGRAPH_MARKER_ALT})\b\s*(.*)$", line)
         if para_match:
             marker = para_match.group(1)
@@ -770,7 +777,7 @@ def parse_usfm(usfm_text: str) -> dict:
                 continue
             line = rest
 
-        # Tokenize inline \v and \f ... \f*
+        # Tokenize inline \v (consuming trailing spaces/tabs) and \f ... \f*
         tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", line)
         for tok in tokens:
             if not tok:
@@ -826,6 +833,7 @@ def parse_usfm(usfm_text: str) -> dict:
 
 
 def append_spaced_text(parent: Tag, text: str, after_fn: bool = False) -> None:
+    # Append text or inline HTML fragment cleanly, keeping verse markers flush with the first word.
     if not text:
         return
     prev_el = parent.contents[-1] if parent.contents else None
@@ -837,7 +845,23 @@ def append_spaced_text(parent: Tag, text: str, after_fn: bool = False) -> None:
 
     stripped_leading_tags = re.sub(r"^(?:<[^>]+>)+", "", text).lstrip()
     no_space_after_fn_prefixes = (
-        " ", ",", ".", ";", ":", "!", "?", "’", "”", '"', "'", ")", "]", "—", "–", "&mdash;", "&ndash;",
+        " ",
+        ",",
+        ".",
+        ";",
+        ":",
+        "!",
+        "?",
+        "’",
+        "”",
+        '"',
+        "'",
+        ")",
+        "]",
+        "—",
+        "–",
+        "&mdash;",
+        "&ndash;",
     )
 
     needs_space = False
@@ -849,7 +873,17 @@ def append_spaced_text(parent: Tag, text: str, after_fn: bool = False) -> None:
         prev = str(prev_el)
         first_char = stripped_leading_tags[:1]
         if not prev.endswith((" ", "\n")) and first_char and first_char not in (
-            ",", ".", ";", ":", "!", "?", "’", "”", ")", "]", "—",
+            ",",
+            ".",
+            ";",
+            ":",
+            "!",
+            "?",
+            "’",
+            "”",
+            ")",
+            "]",
+            "—",
         ):
             needs_space = True
     elif isinstance(prev_el, Tag):
@@ -872,6 +906,7 @@ def build_nav_pickers(
     output_filename: str,
     chap_nums: list[str],
 ) -> Tag:
+    # Build native <select> pickers for Book and Chapter.
     p_picker = soup.new_tag("p", **{"class": "center no-indent"})
 
     book_label = soup.new_tag("label", **{"for": "book-select"})
@@ -899,7 +934,6 @@ def build_nav_pickers(
         opt = soup.new_tag("option", value=fname)
         if fname == output_filename or title.lower() == plain_picker.lower():
             opt["selected"] = "selected"
-        # Plain text inside <option> (no <sup> tags)
         opt.string = re.sub(r"<[^>]+>", "", format_ordinal_book_title(title))
         book_select.append(opt)
 
@@ -950,6 +984,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     meta_ct = soup.new_tag(
         "meta", **{"http-equiv": "content-type", "content": "text/html; charset=utf-8"}
     )
+    # Determine clean book selector title (e.g., "Matthew") for <title> and filename matching
     plain_picker = re.sub(r"<[^>]+>", "", picker_book_name).strip()
     selector_title = plain_picker
     if output_filename:
