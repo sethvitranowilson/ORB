@@ -1022,7 +1022,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
             if kind == "heading":
                 lvl = item.get("level")
                 if lvl == 0:
-                    h_el = soup.new_tag("h2", **{"class": "center"})
+                    h_el = soup.new_tag("h3", **{"class": "center"})
                 elif lvl == 2:
                     h_el = soup.new_tag("h5")
                 else:
