@@ -42,6 +42,7 @@ p.descriptivetitle {
 p.section-reference {
   text-align: center;
   font-style: italic;
+  text-indent: 0;
   font-weight: normal;
   margin-top: 0;
   margin-bottom: 1.25rem;
