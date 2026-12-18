@@ -65,6 +65,11 @@ p.q1 {
   margin-bottom: 0.2em;
 }
 
+p.qr {
+    text-align: right;
+   font-style: italic;
+}
+
 p.li1 {
   margin-left: 3em;
   text-indent: -1.5em;
