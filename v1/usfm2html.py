@@ -656,12 +656,12 @@ def parse_usfm(usfm_text: str) -> dict:
         if not line:
             continue
 
-        # Book title & header metadata
+        # Book title & header metadata (preserving \add ... \add* as <span class="add">)
         if line.startswith("\\h "):
-            picker_book_name = clean_text(line[3:])
+            picker_book_name = strip_numbered_names(normalize_inline_char_markers(line[3:]))
             continue
         if re.match(r"^\\mt\d*\b", line):
-            title_txt = clean_text(re.sub(r"^\\mt\d*\s*", "", line))
+            title_txt = strip_numbered_names(normalize_inline_char_markers(re.sub(r"^\\mt\d*\s*", "", line)))
             if title_txt and not display_book_name:
                 display_book_name = title_txt
             continue
@@ -904,7 +904,7 @@ def build_nav_pickers(
 
     book_placeholder = soup.new_tag("option", value="", disabled="disabled")
     if not any(
-        fname == output_filename or title.lower() == picker_book_name.lower()
+        fname == output_filename or title.lower() == plain_picker.lower()
         for title, fname in BIBLE_BOOKS
     ):
         book_placeholder["selected"] = "selected"
@@ -913,7 +913,8 @@ def build_nav_pickers(
 
     for title, fname in BIBLE_BOOKS:
         opt = soup.new_tag("option", value=fname)
-        if fname == output_filename or title.lower() == picker_book_name.lower():
+        plain_picker = re.sub(r"<[^>]+>", "", picker_book_name).strip()
+        if fname == output_filename or title.lower() == plain_picker.lower():
             opt["selected"] = "selected"
         opt.string = title
         book_select.append(opt)
@@ -1000,7 +1001,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     p_picker = build_nav_pickers(soup, picker_book_name, output_filename, chap_nums)
 
     h2_book = soup.new_tag("h2", **{"class": "center"})
-    h2_book.string = book_name
+    append_parsed_html_fragment(h2_book, book_name)
 
     for header_block in [h1, p_cc0, p_exp1, p_exp2, p_picker, h2_book]:
         body.append("\n")
