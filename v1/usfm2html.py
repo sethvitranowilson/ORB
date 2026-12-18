@@ -902,6 +902,8 @@ def build_nav_pickers(
         onchange="if (this.value) window.location.href = this.value;",
     )
 
+    plain_picker = re.sub(r"<[^>]+>", "", picker_book_name).strip()
+
     book_placeholder = soup.new_tag("option", value="", disabled="disabled")
     if not any(
         fname == output_filename or title.lower() == plain_picker.lower()
@@ -913,7 +915,6 @@ def build_nav_pickers(
 
     for title, fname in BIBLE_BOOKS:
         opt = soup.new_tag("option", value=fname)
-        plain_picker = re.sub(r"<[^>]+>", "", picker_book_name).strip()
         if fname == output_filename or title.lower() == plain_picker.lower():
             opt["selected"] = "selected"
         opt.string = title
