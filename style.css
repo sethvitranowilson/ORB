@@ -39,6 +39,14 @@ p.descriptivetitle {
   text-align: center;
  font-style: italic;
 }
+p.section-reference {
+  text-align: center;
+  font-style: italic;
+  font-weight: normal;
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
 p.no-indent {
   text-indent: 0;
 }
@@ -217,13 +225,6 @@ h4 {
 
 h4:has(+ .section-reference) {
   margin-bottom: 0.25rem;
-}
-
-.section-reference {
-  font-style: italic;
-  font-weight: normal;
-  margin-top: 0;
-  margin-bottom: 1.25rem;
 }
 
 /* second person plural marker */
