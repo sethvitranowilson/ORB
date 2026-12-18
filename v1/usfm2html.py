@@ -687,9 +687,11 @@ def parse_usfm(usfm_text: str) -> dict:
             mr_split = re.split(r"\s*(?=\\mr\b)", ms_body, maxsplit=1)
             ms_text = normalize_inline_char_markers(mr_split[0])
             if ms_text:
-                ms_blk = start_block(marker="majorsection", stanza_break=False)
-                ms_blk["parts"].append(("text", ms_text))
-                current_block = None
+                current_chapter["items"].append({
+                    "type": "heading",
+                    "level": 0,
+                    "text": ms_text,
+                })
             if len(mr_split) == 2 and mr_split[1]:
                 line = mr_split[1].strip()
             else:
@@ -1018,7 +1020,10 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
             kind = item["type"]
 
             if kind == "heading":
-                if item.get("level") == 2:
+                lvl = item.get("level")
+                if lvl == 0:
+                    h_el = soup.new_tag("h2", **{"class": "center"})
+                elif lvl == 2:
                     h_el = soup.new_tag("h5")
                 else:
                     h_el = soup.new_tag("h4", **{"class": "center"})
