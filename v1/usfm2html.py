@@ -1024,7 +1024,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                 if lvl == 0:
                     h_el = soup.new_tag("h3", **{"class": "center"})
                 elif lvl == 2:
-                    h_el = soup.new_tag("h5")
+                    h_el = soup.new_tag("p", **{"class": "section2"})
                 else:
                     h_el = soup.new_tag("h4", **{"class": "center"})
                 if not seen_first_heading:
