@@ -679,6 +679,7 @@ def parse_usfm(usfm_text: str) -> dict:
     pending_stanza_break = False
     pending_poetry_break = False
     pending_b_before_m = False
+    pending_m_no_indent = False
     current_marker = "p"
     current_block: dict | None = None
 
@@ -737,8 +738,8 @@ def parse_usfm(usfm_text: str) -> dict:
         if line.startswith("\\id ") or re.match(r"^\\toc\d*\b", line):
             continue
 
-        # New chapter: intentionally keep pending_b_before_m and pending_poetry_break
-        # so sequence rules persist across chapter boundaries.
+        # New chapter: intentionally keep pending_b_before_m, pending_poetry_break,
+        # and pending_m_no_indent so sequence rules persist across chapter boundaries.
         if line.startswith("\\c "):
             c_num = clean_text(line[3:]).split()[0]
             ensure_chapter(c_num)
@@ -753,6 +754,7 @@ def parse_usfm(usfm_text: str) -> dict:
             pending_stanza_break = False
             pending_poetry_break = False
             pending_b_before_m = False
+            pending_m_no_indent = False
             ms_body = re.sub(r"^\\ms\d*\s*", "", line)
             mr_split = re.split(r"\s*(?=\\mr\b)", ms_body, maxsplit=1)
             ms_text = normalize_inline_char_markers(mr_split[0])
@@ -772,6 +774,7 @@ def parse_usfm(usfm_text: str) -> dict:
             pending_stanza_break = False
             pending_poetry_break = False
             pending_b_before_m = False
+            pending_m_no_indent = False
             mr_text = normalize_inline_char_markers(re.sub(r"^\\mr\s*", "", line))
             if mr_text:
                 mr_blk = start_block(marker="mr", stanza_break=False)
@@ -784,6 +787,7 @@ def parse_usfm(usfm_text: str) -> dict:
             pending_stanza_break = False
             pending_poetry_break = False
             pending_b_before_m = False
+            pending_m_no_indent = False
             d_raw = re.sub(r"^\\d\s*", "", line)
             if d_raw:
                 d_blk = start_block(marker="descriptivetitle", stanza_break=False)
@@ -797,6 +801,7 @@ def parse_usfm(usfm_text: str) -> dict:
             pending_stanza_break = False
             pending_poetry_break = False
             pending_b_before_m = False
+            pending_m_no_indent = False
             level = 2 if s_match.group(1) == "2" else 1
             current_chapter["items"].append({
                 "type": "heading",
@@ -809,6 +814,7 @@ def parse_usfm(usfm_text: str) -> dict:
             current_block = None
             pending_poetry_break = False
             pending_b_before_m = False
+            pending_m_no_indent = False
             current_chapter["items"].append({
                 "type": "section_ref",
                 "text": strip_numbered_names(clean_text(line[3:])),
@@ -827,6 +833,10 @@ def parse_usfm(usfm_text: str) -> dict:
             rest = para_match.group(2).strip()
             current_marker = marker
             extra_classes: list[str] = []
+
+            if pending_m_no_indent:
+                extra_classes.append("no-indent")
+                pending_m_no_indent = False
 
             if marker == "m" and pending_b_before_m:
                 extra_classes.extend(["no-indent", "section-break"])
@@ -855,6 +865,8 @@ def parse_usfm(usfm_text: str) -> dict:
             pending_stanza_break = False
             pending_poetry_break = False
             pending_b_before_m = False
+            if marker == "m":
+                pending_m_no_indent = True
             if not rest:
                 continue
             line = rest
