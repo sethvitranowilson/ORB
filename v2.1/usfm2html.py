@@ -850,7 +850,7 @@ def parse_usfm(usfm_text: str) -> dict:
                 had_explicit_break = False
 
     def handle_chapter_marker(c_num: str, has_preceding_text: bool) -> None:
-        nonlocal current_block, current_marker, had_explicit_break
+        nonlocal current_block, current_marker, had_explicit_break, last_line_ended_with_dash
         prev_block = _can_continue_prev_para(chapters)
         is_mid_sentence = (
             (has_preceding_text or not had_explicit_break)
