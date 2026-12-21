@@ -1214,7 +1214,6 @@ def _splice_mid_sentence_chapters(soup: BeautifulSoup, mid_sentence_chapters: li
             prev_p.contents
             and isinstance(prev_p.contents[-1], NavigableString)
             and not isinstance(prev_p.contents[-1], Tag)
-            and str(prev_p.contents[-1]).endswith((" ", "\n"))
         ):
             trimmed = str(prev_p.contents[-1]).rstrip(" \n")
             prev_p.contents[-1].replace_with(trimmed)
