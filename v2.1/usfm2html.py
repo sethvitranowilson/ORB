@@ -141,7 +141,7 @@ CHAR_MARKER_ALT = "|".join(CHAR_MARKERS)
 
 # Strip trailing disambiguation numbers from specific names while preserving the name.
 NUMBERED_NAME_PATTERN = re.compile(
-    r"\b(Jacob)2\b|\b(Judah)\d+\b|\b(Nazareth)[12]\b|\b(Nazarene)1\b"
+    r"\b(Jacob)2\b|\b(Judah)\d+\b|\b(Nazareth)[12]\b|\b(Nazarene)1\b|\b([Mm]essenger)2(s)?\b|\b([Tt]homas)2\b"
 )
 
 # Map bulleted word forms (case-sensitive) to BulletNotes.html#<anchor>.
@@ -475,11 +475,14 @@ def format_ordinal_book_title(text: str) -> str:
 
 def strip_numbered_names(text: str) -> str:
     def _repl_name(m: re.Match) -> str:
+        if m.group(5):
+            return m.group(5) + (m.group(6) or "")
         return (
             m.group(1)
             or m.group(2)
             or m.group(3)
             or m.group(4)
+            or m.group(7)
             or m.group(0)
         )
 
