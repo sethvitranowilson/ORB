@@ -144,6 +144,10 @@ NUMBERED_NAME_PATTERN = re.compile(
     r"\b(Jacob)2\b|\b(Joseph)2\b|\b(Judah)\d+\b|\b(Nazareth)[12]\b|\b(Nazarene)1\b|\b([Mm]essenger)[23](s)?\b|\b([Tt]homas)2\b"
 )
 
+# Verse marker token pattern: supports single verse (\v 1) and merged ranges (\v 7–8, \v 7\u2060–8)
+VERSE_TOKEN_RE = re.compile(r"\\v\s+(\d+)(?:[\u200b-\u206f\s]*[–—-][\u200b-\u206f\s]*(\d+))?")
+VERSE_SPLIT_PATTERN = r"(\\v\s+\d+(?:[\u200b-\u206f\s]*[–—-][\u200b-\u206f\s]*\d+)?)[ \t]*"
+
 # Map bulleted word/phrase forms (case-insensitive) to BulletNotes.html#<anchor>.
 # Ordered longest-first so longer forms match before shorter ones.
 BULLET_WORD_TO_ANCHOR: dict[str, str] = {
@@ -694,14 +698,15 @@ def append_parsed_html_fragment(parent: Tag, html_fragment: str) -> None:
 
 
 def tokenize_inline_parts(line: str, chap_num: str, current_verse: str, parts: list) -> None:
-    tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", line)
+    tokens = re.split(rf"{VERSE_SPLIT_PATTERN}|(\\f\s+.*?\\f\*)", line)
     for tok in tokens:
         if not tok:
             continue
-        v_match = re.match(r"^\\v\s+(\d+)$", tok)
+        v_match = VERSE_TOKEN_RE.fullmatch(tok)
         if v_match:
-            v_num = v_match.group(1)
-            parts.append(("verse", (chap_num, v_num)))
+            v_start = v_match.group(1)
+            v_end = v_match.group(2)
+            parts.append(("verse", (chap_num, v_start, v_end)))
             continue
         fn_match = re.match(r"^\\f\s+(.*?)\\f\*$", tok)
         if fn_match:
@@ -828,20 +833,22 @@ def parse_usfm(usfm_text: str) -> dict:
 
     def emit_inline_tokens(sub_line: str) -> None:
         nonlocal current_block, current_verse, pending_stanza_break, had_explicit_break
-        tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", sub_line)
+        tokens = re.split(rf"{VERSE_SPLIT_PATTERN}|(\\f\s+.*?\\f\*)", sub_line)
         for tok in tokens:
             if not tok:
                 continue
-            v_match = re.match(r"^\\v\s+(\d+)$", tok)
+            v_match = VERSE_TOKEN_RE.fullmatch(tok)
             if v_match:
-                current_verse = v_match.group(1)
+                v_start = v_match.group(1)
+                v_end = v_match.group(2)
+                current_verse = v_start
                 if current_block is None:
                     current_block = start_block(
                         marker=current_marker,
                         stanza_break=pending_stanza_break,
                     )
                     pending_stanza_break = False
-                current_block["parts"].append(("verse", (current_chapter["num"], current_verse)))
+                current_block["parts"].append(("verse", (current_chapter["num"], v_start, v_end)))
                 had_explicit_break = False
                 continue
             fn_match = re.match(r"^\\f\s+(.*?)\\f\*$", tok)
@@ -1466,7 +1473,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                         just_inserted_fn = False
 
                     elif seg_type == "verse":
-                        cv_c, cv_v = payload
+                        cv_c, cv_v, cv_end = payload
                         if cv_v == "1" and not inserted_chapter_bold:
                             b_chap = soup.new_tag("b")
                             b_chap.string = cv_c
@@ -1482,10 +1489,22 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                             and not str(p_tag.contents[-1]).endswith((" ", "\n"))
                         ):
                             p_tag.append(" ")
+
                         v_span = soup.new_tag(
                             "span", id=f"{cv_c}-{cv_v}", **{"class": "versemarker"}
                         )
-                        v_span.append(f"{to_superscript(cv_v)}\u2060")
+                        if cv_end:
+                            inner_span = soup.new_tag(
+                                "span", id=f"{cv_c}-{cv_end}", **{"class": "versemarker"}
+                            )
+                            sup_dash = soup.new_tag("sup")
+                            sup_dash.string = "&ndash;"
+                            inner_span.append(to_superscript(cv_v))
+                            inner_span.append(sup_dash)
+                            inner_span.append(f"{to_superscript(cv_end)}\u2060")
+                            v_span.append(inner_span)
+                        else:
+                            v_span.append(f"{to_superscript(cv_v)}\u2060")
                         p_tag.append(v_span)
                         just_inserted_fn = False
 
@@ -1569,6 +1588,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     html_out = str(soup)
     html_out = re.sub(r"</body>\s*</html>\s*$", FOOTNOTE_COUNTER_SCRIPT, html_out)
     html_out = html_out.replace("\u00a0", "&nbsp;")
+    html_out = html_out.replace("&amp;ndash;", "&ndash;")
     html_out = strip_numbered_names(html_out)
     return html_out
 
