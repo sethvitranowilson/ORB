@@ -719,11 +719,19 @@ def tokenize_inline_parts(line: str, chap_num: str, current_verse: str, parts: l
             parts.append(("text", txt))
 
 
-def _find_last_content_para(chapters: list[dict]) -> dict | None:
+def _can_continue_prev_para(chapters: list[dict]) -> dict | None:
     for prev_ch in reversed(chapters):
         for it in reversed(prev_ch["items"]):
-            if it["type"] == "para" and any(t in ("text", "fn") for t, _ in it["parts"]):
-                return it
+            kind = it["type"]
+            if kind in ("heading", "section_ref"):
+                return None
+            if kind == "para":
+                has_content = any(t in ("text", "fn", "verse") for t, _ in it["parts"])
+                if not has_content:
+                    return None
+                if any(t in ("text", "fn") for t, _ in it["parts"]):
+                    return it
+                return None
     return None
 
 
@@ -841,7 +849,7 @@ def parse_usfm(usfm_text: str) -> dict:
 
     def handle_chapter_marker(c_num: str, has_preceding_text: bool) -> None:
         nonlocal current_block, current_marker, had_explicit_break
-        prev_block = _find_last_content_para(chapters)
+        prev_block = _can_continue_prev_para(chapters)
         is_mid_sentence = (
             (has_preceding_text or not had_explicit_break)
             and prev_block is not None
@@ -854,7 +862,6 @@ def parse_usfm(usfm_text: str) -> dict:
         if is_mid_sentence:
             prev_block["parts"].append(("chapter_break", c_num))
             ensure_chapter(c_num, continuation=True)
-            # Reuse prev_block for subsequent verses/text so they stay in the same <p>.
             current_block = prev_block
             prev_block["merged_continuation"] = True
         else:
