@@ -79,12 +79,13 @@ p.inscription {
   margin-bottom: 1.5em;
 }
 
-/* Poetry: x = 1.5em (normal paragraph indent), q1 = 2x (3em), q2 = 3x (4.5em) */
+/* Poetry: hanging indent so wrapped lines step in by 1.5em (1em on mobile) */
 p.poetry,
 p.q,
 p.q1 {
-  margin-left: 3em;
-  text-indent: 0;
+  margin-left: 0;
+  padding-left: 4.5em;
+  text-indent: -1.5em;
   margin-bottom: 0.2em;
 }
 
@@ -108,31 +109,38 @@ p.li1 {
   p.poetry,
   p.q,
   p.q1 {
-    margin-left: 2em;
-    text-indent: 0;
+    margin-left: 0;
+    padding-left: 3em;
+    text-indent: -1em;
   }
 
   p.poetry.l2,
   p.q2 {
-    margin-left: 3em;
+    margin-left: 0;
+    padding-left: 4em;
+    text-indent: -1em;
   }
 
   p.poetry.l3,
   p.q3 {
-    margin-left: 4em;
+    margin-left: 0;
+    padding-left: 5em;
+    text-indent: -1em;
   }
 }
 
 p.poetry.l2,
 p.q2 {
-  margin-left: 4.5em;
-  text-indent: 0;
+  margin-left: 0;
+  padding-left: 6em;
+  text-indent: -1.5em;
 }
 
 p.poetry.l3,
 p.q3 {
-  margin-left: 6em;
-  text-indent: 0;
+  margin-left: 0;
+  padding-left: 7.5em;
+  text-indent: -1.5em;
 }
 
 p.poetry.stanza-break,
