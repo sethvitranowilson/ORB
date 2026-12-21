@@ -719,6 +719,14 @@ def tokenize_inline_parts(line: str, chap_num: str, current_verse: str, parts: l
             parts.append(("text", txt))
 
 
+def _find_last_content_para(chapters: list[dict]) -> dict | None:
+    for prev_ch in reversed(chapters):
+        for it in reversed(prev_ch["items"]):
+            if it["type"] == "para" and any(t in ("text", "fn") for t, _ in it["parts"]):
+                return it
+    return None
+
+
 def parse_usfm(usfm_text: str) -> dict:
     picker_book_name = ""
     display_book_name = ""
@@ -740,10 +748,10 @@ def parse_usfm(usfm_text: str) -> dict:
         for existing in chapters:
             if existing["num"] == c_num:
                 current_chapter = existing
-                current_verse = ""
                 if continuation:
                     existing["continuation_chapter"] = True
                 else:
+                    current_verse = ""
                     current_block = None
                 pending_stanza_break = False
                 return current_chapter
@@ -753,8 +761,8 @@ def parse_usfm(usfm_text: str) -> dict:
             "continuation_chapter": continuation,
         }
         chapters.append(current_chapter)
-        current_verse = ""
         if not continuation:
+            current_verse = ""
             current_block = None
         pending_stanza_break = False
         return current_chapter
@@ -776,6 +784,7 @@ def parse_usfm(usfm_text: str) -> dict:
             "stanza_break": stanza_break,
             "extra_classes": blk_extra,
             "parts": [],
+            "merged_continuation": False,
         }
         if current_chapter is not None:
             current_chapter["items"].append(blk)
@@ -830,6 +839,29 @@ def parse_usfm(usfm_text: str) -> dict:
                 current_block["parts"].append(("text", txt))
                 had_explicit_break = False
 
+    def handle_chapter_marker(c_num: str, has_preceding_text: bool) -> None:
+        nonlocal current_block, current_marker, had_explicit_break
+        prev_block = _find_last_content_para(chapters)
+        is_mid_sentence = (
+            (has_preceding_text or not had_explicit_break)
+            and prev_block is not None
+            and not pending_stanza_break
+            and not pending_poetry_break
+            and not pending_section_break
+            and not pending_b_before_m
+            and not pending_m_no_indent
+        )
+        if is_mid_sentence:
+            prev_block["parts"].append(("chapter_break", c_num))
+            ensure_chapter(c_num, continuation=True)
+            # Reuse prev_block for subsequent verses/text so they stay in the same <p>.
+            current_block = prev_block
+            prev_block["merged_continuation"] = True
+        else:
+            ensure_chapter(c_num, continuation=False)
+            current_marker = "p"
+            had_explicit_break = True
+
     for raw_line in usfm_text.splitlines():
         line = raw_line.strip()
         if not line:
@@ -849,7 +881,7 @@ def parse_usfm(usfm_text: str) -> dict:
         if line.startswith("\\id ") or re.match(r"^\\toc\d*\b", line):
             continue
 
-        # Handle \c both standalone and mid-sentence (e.g. "out of his mouth\f ...\f*— \c 12 \v 1 which is why,").
+        # Handle \c both standalone and mid-sentence.
         if "\\c " in line:
             c_parts = re.split(r"(\\c\s+\d+\b)", line)
             for part_idx, c_part in enumerate(c_parts):
@@ -861,23 +893,7 @@ def parse_usfm(usfm_text: str) -> dict:
                     has_preceding_text = bool(
                         part_idx > 0 and "".join(c_parts[:part_idx]).strip()
                     )
-                    is_mid_sentence = (
-                        (has_preceding_text or not had_explicit_break)
-                        and current_block is not None
-                        and any(t in ("text", "fn") for t, _ in current_block["parts"])
-                        and not pending_stanza_break
-                        and not pending_poetry_break
-                        and not pending_section_break
-                        and not pending_b_before_m
-                        and not pending_m_no_indent
-                    )
-                    if is_mid_sentence:
-                        current_block["parts"].append(("chapter_break", c_num))
-                        ensure_chapter(c_num, continuation=True)
-                    else:
-                        ensure_chapter(c_num, continuation=False)
-                        current_marker = "p"
-                        had_explicit_break = True
+                    handle_chapter_marker(c_num, has_preceding_text)
                 else:
                     if current_chapter is not None:
                         emit_inline_tokens(c_part.strip())
@@ -1224,6 +1240,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
     footnotes_by_chapter: dict[str, list[dict]] = {}
     verse_fn_counts: dict[tuple[str, str], int] = {}
+    rendered_block_ids: set[int] = set()
 
     for ch in chapters:
         c_num = ch["num"]
@@ -1275,12 +1292,15 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                 body.append("\n")
 
             elif kind == "para":
+                if id(item) in rendered_block_ids:
+                    continue
                 has_content = any(
                     seg_type in ("verse", "text", "fn", "chapter_break") for seg_type, _ in item["parts"]
                 )
                 if not has_content:
                     continue
 
+                rendered_block_ids.add(id(item))
                 marker = item["marker"]
                 extra_classes = list(item.get("extra_classes") or [])
                 classes: list[str] = []
