@@ -431,8 +431,8 @@ ORDINAL_UNICODE_PATTERN = re.compile(
 # v2.0 USFM token replacements (applied in order; \it you\it*#a and \it You\it*#g
 # run before USFM character marker conversion so they convert to <i>...</i> cleanly).
 V2_PRE_TAG_REPLACEMENTS: list[tuple[re.Pattern, str]] = [
-    (re.compile(r"\\it\s+you\\it\*#a", re.IGNORECASE), r'<i>you<span class="youpl">#</span></i> all'),
-    (re.compile(r"\\it\s+You\\it\*#g"), r'<i>You<span class="youpl">#</span></i> guys'),
+    (re.compile(r"\\it\s+you\\it\*#a", re.IGNORECASE), r"<i>you</i> all"),
+    (re.compile(r"\\it\s+You\\it\*#g"), r"<i>You</i> guys"),
 ]
 
 V2_LITERAL_REPLACEMENTS: list[tuple[str, str]] = [
@@ -457,15 +457,25 @@ V2_LITERAL_REPLACEMENTS: list[tuple[str, str]] = [
     ("Your#0", 'Your<span class="youpl">#</span>'),
     ("Your#z", 'Your<span class="youpl">#</span>'),
     ("yours#0", 'yours<span class="youpl">#</span>'),
-    ("You’ll#0", 'You<span class="youpl">#</span>’ll'),
-    ("you’ll#0", 'you<span class="youpl">#</span>’ll'),
-    ("You’ve#0", 'You<span class="youpl">#</span>’ve'),
-    ("you’ve#0", 'you<span class="youpl">#</span>’ve'),
-    ("you’re#0", 'you<span class="youpl">#</span>’re'),
-    ("You’re#0", 'You<span class="youpl">#</span>’re'),
+    ("You’ll#0", 'You’ll<span class="youpl">#</span>'),
+    ("you’ll#0", 'you’ll<span class="youpl">#</span>'),
+    ("You’ve#0", 'You’ve<span class="youpl">#</span>'),
+    ("you’ve#0", 'you’ve<span class="youpl">#</span>'),
+    ("you’re#0", 'you’re<span class="youpl">#</span>'),
+    ("You’re#0", 'You’re<span class="youpl">#</span>'),
+    ("You'll#0", 'You\'ll<span class="youpl">#</span>'),
+    ("you'll#0", 'you\'ll<span class="youpl">#</span>'),
+    ("You've#0", 'You\'ve<span class="youpl">#</span>'),
+    ("you've#0", 'you\'ve<span class="youpl">#</span>'),
+    ("you're#0", 'you\'re<span class="youpl">#</span>'),
+    ("You're#0", 'You\'re<span class="youpl">#</span>'),
     ("guys#", "guys"),
     ("everybody#0", "everybody"),
 ]
+
+_CONTRACTION_MARKER_RE = re.compile(
+    r"\b([Yy]ou[’'](?:ll|ve|re|d|m))#(?:0|z|v|w)\b"
+)
 
 
 def apply_v2_replacements(text: str) -> str:
@@ -475,6 +485,9 @@ def apply_v2_replacements(text: str) -> str:
     for old, new in V2_LITERAL_REPLACEMENTS:
         if old in updated:
             updated = updated.replace(old, new)
+    updated = _CONTRACTION_MARKER_RE.sub(
+        r'\1<span class="youpl">#</span>', updated
+    )
     return updated
 
 
@@ -721,22 +734,25 @@ def parse_usfm(usfm_text: str) -> dict:
     current_marker = "p"
     current_block: dict | None = None
 
-    def ensure_chapter(c_num: str) -> dict:
+    def ensure_chapter(c_num: str, continuation: bool = False) -> dict:
         nonlocal current_chapter, current_verse, current_block, pending_stanza_break
         for existing in chapters:
             if existing["num"] == c_num:
                 current_chapter = existing
                 current_verse = ""
-                current_block = None
+                if not continuation:
+                    current_block = None
                 pending_stanza_break = False
                 return current_chapter
         current_chapter = {
             "num": c_num,
             "items": [],
+            "continuation_chapter": continuation,
         }
         chapters.append(current_chapter)
         current_verse = ""
-        current_block = None
+        if not continuation:
+            current_block = None
         pending_stanza_break = False
         return current_chapter
 
@@ -781,12 +797,79 @@ def parse_usfm(usfm_text: str) -> dict:
         if line.startswith("\\id ") or re.match(r"^\\toc\d*\b", line):
             continue
 
-        # New chapter: intentionally keep pending_b_before_m, pending_poetry_break,
-        # pending_section_break, and pending_m_no_indent so sequence rules persist across chapter boundaries.
-        if line.startswith("\\c "):
-            c_num = clean_text(line[3:]).split()[0]
-            ensure_chapter(c_num)
-            current_marker = "p"
+        # Handle \c both standalone and mid-sentence (e.g. "out of his mouth\f ...\f*— \c 12 \v 1 which is why,").
+        if "\\c " in line:
+            c_parts = re.split(r"(\\c\s+\d+\b)", line)
+            for part_idx, c_part in enumerate(c_parts):
+                if not c_part or not c_part.strip():
+                    continue
+                c_match = re.match(r"^\\c\s+(\d+)$", c_part.strip())
+                if c_match:
+                    c_num = c_match.group(1)
+                    has_preceding_text = bool(
+                        part_idx > 0 and "".join(c_parts[:part_idx]).strip()
+                    )
+                    is_mid_sentence = (
+                        has_preceding_text
+                        and current_block is not None
+                        and any(t in ("text", "fn") for t, _ in current_block["parts"])
+                        and not pending_stanza_break
+                        and not pending_poetry_break
+                        and not pending_section_break
+                        and not pending_b_before_m
+                        and not pending_m_no_indent
+                    )
+                    if is_mid_sentence:
+                        current_block["parts"].append(("chapter_break", c_num))
+                        ensure_chapter(c_num, continuation=True)
+                    else:
+                        ensure_chapter(c_num, continuation=False)
+                        current_marker = "p"
+                else:
+                    sub_line = c_part.strip()
+                    if current_chapter is None:
+                        continue
+                    tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", sub_line)
+                    for tok in tokens:
+                        if not tok:
+                            continue
+                        v_match = re.match(r"^\\v\s+(\d+)$", tok)
+                        if v_match:
+                            current_verse = v_match.group(1)
+                            if current_block is None:
+                                current_block = start_block(
+                                    marker=current_marker,
+                                    stanza_break=pending_stanza_break,
+                                )
+                                pending_stanza_break = False
+                            current_block["parts"].append(("verse", (current_chapter["num"], current_verse)))
+                            continue
+                        fn_match = re.match(r"^\\f\s+(.*?)\\f\*$", tok)
+                        if fn_match:
+                            fn_raw = fn_match.group(1)
+                            fr_match = re.search(r"\\fr\s+([^\s\\]+)", fn_raw)
+                            ref_label = fr_match.group(1).strip() if fr_match else current_verse
+                            ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
+                            raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
+                            raw_note = normalize_inline_char_markers(raw_note)
+                            note_body = format_footnote_text(raw_note)
+                            if current_block is None:
+                                current_block = start_block(marker=current_marker, stanza_break=False)
+                            current_block["parts"].append((
+                                "fn",
+                                (current_chapter["num"], current_verse or ref_label, ref_label, note_body),
+                            ))
+                            continue
+                        txt = normalize_inline_char_markers(tok)
+                        if txt:
+                            txt = linkify_bullet_notes(txt)
+                            if current_block is None:
+                                current_block = start_block(
+                                    marker=current_marker,
+                                    stanza_break=pending_stanza_break,
+                                )
+                                pending_stanza_break = False
+                            current_block["parts"].append(("text", txt))
             continue
 
         if current_chapter is None:
@@ -1172,14 +1255,15 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
     for ch in chapters:
         c_num = ch["num"]
+        is_continuation = bool(ch.get("continuation_chapter"))
         chapter_anchor_id = f"chapter{c_num}"
-        chapter_anchor_placed = False
+        chapter_anchor_placed = is_continuation
         body.append("\n\n")
-        inserted_chapter_bold = False
+        inserted_chapter_bold = is_continuation
 
         has_para_in_chapter = any(
             item["type"] == "para"
-            and any(seg_type in ("verse", "text", "fn") for seg_type, _ in item["parts"])
+            and any(seg_type in ("verse", "text", "fn", "chapter_break") for seg_type, _ in item["parts"])
             for item in ch["items"]
         )
         first_para_idx = next(
@@ -1187,7 +1271,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                 idx
                 for idx, item in enumerate(ch["items"])
                 if item["type"] == "para"
-                and any(seg_type in ("verse", "text", "fn") for seg_type, _ in item["parts"])
+                and any(seg_type in ("verse", "text", "fn", "chapter_break") for seg_type, _ in item["parts"])
             ),
             None,
         )
@@ -1220,7 +1304,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
             elif kind == "para":
                 has_content = any(
-                    seg_type in ("verse", "text", "fn") for seg_type, _ in item["parts"]
+                    seg_type in ("verse", "text", "fn", "chapter_break") for seg_type, _ in item["parts"]
                 )
                 if not has_content:
                     continue
@@ -1245,7 +1329,23 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
                 just_inserted_fn = False
                 for seg_type, payload in item["parts"]:
-                    if seg_type == "verse":
+                    if seg_type == "chapter_break":
+                        cb_num = payload
+                        if (
+                            p_tag.contents
+                            and isinstance(p_tag.contents[-1], NavigableString)
+                            and not isinstance(p_tag.contents[-1], Tag)
+                            and not str(p_tag.contents[-1]).endswith((" ", "\n"))
+                        ):
+                            p_tag.append(" ")
+                        cb_span = soup.new_tag("span", id=f"chapter{cb_num}")
+                        cb_b = soup.new_tag("b")
+                        cb_b.string = cb_num
+                        cb_span.append(cb_b)
+                        p_tag.append(cb_span)
+                        just_inserted_fn = False
+
+                    elif seg_type == "verse":
                         cv_c, cv_v = payload
                         if cv_v == "1" and not inserted_chapter_bold:
                             b_chap = soup.new_tag("b")
