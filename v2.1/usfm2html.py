@@ -678,6 +678,8 @@ def parse_usfm(usfm_text: str) -> dict:
     current_verse: str = ""
     pending_stanza_break = False
     pending_poetry_break = False
+    pending_section_break = False
+    consecutive_empty_p = 0
     pending_b_before_m = False
     pending_m_no_indent = False
     current_marker = "p"
@@ -707,12 +709,17 @@ def parse_usfm(usfm_text: str) -> dict:
         stanza_break: bool = False,
         extra_classes: list[str] | None = None,
     ) -> dict:
-        nonlocal current_block
+        nonlocal current_block, pending_section_break
+        blk_extra = list(extra_classes or [])
+        if pending_section_break:
+            if "section-break" not in blk_extra:
+                blk_extra.append("section-break")
+            pending_section_break = False
         blk = {
             "type": "para",
             "marker": marker,
             "stanza_break": stanza_break,
-            "extra_classes": list(extra_classes or []),
+            "extra_classes": blk_extra,
             "parts": [],
         }
         if current_chapter is not None:
@@ -739,7 +746,7 @@ def parse_usfm(usfm_text: str) -> dict:
             continue
 
         # New chapter: intentionally keep pending_b_before_m, pending_poetry_break,
-        # and pending_m_no_indent so sequence rules persist across chapter boundaries.
+        # pending_section_break, and pending_m_no_indent so sequence rules persist across chapter boundaries.
         if line.startswith("\\c "):
             c_num = clean_text(line[3:]).split()[0]
             ensure_chapter(c_num)
@@ -753,6 +760,8 @@ def parse_usfm(usfm_text: str) -> dict:
             current_block = None
             pending_stanza_break = False
             pending_poetry_break = False
+            pending_section_break = False
+            consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
             ms_body = re.sub(r"^\\ms\d*\s*", "", line)
@@ -773,6 +782,8 @@ def parse_usfm(usfm_text: str) -> dict:
             current_block = None
             pending_stanza_break = False
             pending_poetry_break = False
+            pending_section_break = False
+            consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
             mr_text = normalize_inline_char_markers(re.sub(r"^\\mr\s*", "", line))
@@ -786,6 +797,8 @@ def parse_usfm(usfm_text: str) -> dict:
             current_block = None
             pending_stanza_break = False
             pending_poetry_break = False
+            pending_section_break = False
+            consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
             d_raw = re.sub(r"^\\d\s*", "", line)
@@ -800,6 +813,8 @@ def parse_usfm(usfm_text: str) -> dict:
             current_block = None
             pending_stanza_break = False
             pending_poetry_break = False
+            pending_section_break = False
+            consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
             level = 2 if s_match.group(1) == "2" else 1
@@ -813,6 +828,8 @@ def parse_usfm(usfm_text: str) -> dict:
         if line.startswith("\\r "):
             current_block = None
             pending_poetry_break = False
+            pending_section_break = False
+            consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
             current_chapter["items"].append({
@@ -824,6 +841,7 @@ def parse_usfm(usfm_text: str) -> dict:
         if line == "\\b":
             pending_stanza_break = True
             pending_b_before_m = True
+            consecutive_empty_p = 0
             current_block = None
             continue
 
@@ -842,10 +860,16 @@ def parse_usfm(usfm_text: str) -> dict:
                 extra_classes.extend(["no-indent", "section-break"])
 
             if marker == "p" and not rest:
+                consecutive_empty_p += 1
+                if consecutive_empty_p >= 2:
+                    pending_section_break = True
+                    consecutive_empty_p = 0
                 pending_poetry_break = True
                 pending_b_before_m = False
                 current_block = None
                 continue
+
+            consecutive_empty_p = 0
 
             is_poetry = marker == "q" or marker.startswith("q")
             if is_poetry:
@@ -871,6 +895,7 @@ def parse_usfm(usfm_text: str) -> dict:
                 continue
             line = rest
         else:
+            consecutive_empty_p = 0
             pending_b_before_m = False
 
         tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", line)
