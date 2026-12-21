@@ -1076,7 +1076,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     footnotes_by_chapter: dict[str, list[dict]] = {}
     verse_fn_counts: dict[tuple[str, str], int] = {}
 
-    for ch in chapters:
+    for ch_idx, ch in enumerate(chapters):
         c_num = ch["num"]
         chapter_anchor_id = f"chapter{c_num}"
         chapter_anchor_placed = False
@@ -1084,8 +1084,6 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
         inserted_chapter_bold = False
         seen_first_para_in_chapter = False
 
-        # Determine if this chapter has a paragraph block to receive id="chapterX".
-        # If not (e.g., only headings/section_refs before a non-para block), emit a fallback span.
         has_para_in_chapter = any(
             item["type"] == "para"
             and any(seg_type in ("verse", "text", "fn") for seg_type, _ in item["parts"])
@@ -1100,6 +1098,21 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
             ),
             None,
         )
+
+        # Keep no-indent on the chapter's first paragraph if it is chapter 1,
+        # follows a heading/section_ref, or already has section-break on itself.
+        has_section_break_on_first_para = False
+        if first_para_idx is not None:
+            first_para_item = ch["items"][first_para_idx]
+            has_section_break_on_first_para = "section-break" in (
+                first_para_item.get("extra_classes") or []
+            )
+
+        has_leading_break_before_first_para = ch_idx == 0 or has_section_break_on_first_para
+        if first_para_idx is not None:
+            leading_items = ch["items"][:first_para_idx]
+            if any(it["type"] in ("heading", "section_ref") for it in leading_items):
+                has_leading_break_before_first_para = True
 
         for idx, item in enumerate(ch["items"]):
             kind = item["type"]
@@ -1144,7 +1157,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                 if item["stanza_break"]:
                     classes.append("stanza-break")
                 if not seen_first_para_in_chapter:
-                    if "no-indent" not in classes:
+                    if has_leading_break_before_first_para and "no-indent" not in classes:
                         classes.append("no-indent")
                     seen_first_para_in_chapter = True
 
