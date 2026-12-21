@@ -674,6 +674,7 @@ def parse_usfm(usfm_text: str) -> dict:
     current_chapter: dict | None = None
     current_verse: str = ""
     pending_stanza_break = False
+    pending_poetry_break = False
     pending_b_before_m = False
     current_marker = "p"
     current_block: dict | None = None
@@ -733,7 +734,8 @@ def parse_usfm(usfm_text: str) -> dict:
         if line.startswith("\\id ") or re.match(r"^\\toc\d*\b", line):
             continue
 
-        # New chapter: intentionally keep pending_b_before_m so \b ... \c X \m still matches.
+        # New chapter: intentionally keep pending_b_before_m and pending_poetry_break
+        # so sequence rules persist across chapter boundaries.
         if line.startswith("\\c "):
             c_num = clean_text(line[3:]).split()[0]
             ensure_chapter(c_num)
@@ -746,6 +748,7 @@ def parse_usfm(usfm_text: str) -> dict:
         if re.match(r"^\\ms\d*\b", line):
             current_block = None
             pending_stanza_break = False
+            pending_poetry_break = False
             pending_b_before_m = False
             ms_body = re.sub(r"^\\ms\d*\s*", "", line)
             mr_split = re.split(r"\s*(?=\\mr\b)", ms_body, maxsplit=1)
@@ -764,6 +767,7 @@ def parse_usfm(usfm_text: str) -> dict:
         if re.match(r"^\\mr\b", line):
             current_block = None
             pending_stanza_break = False
+            pending_poetry_break = False
             pending_b_before_m = False
             mr_text = normalize_inline_char_markers(re.sub(r"^\\mr\s*", "", line))
             if mr_text:
@@ -775,6 +779,7 @@ def parse_usfm(usfm_text: str) -> dict:
         if re.match(r"^\\d\b", line):
             current_block = None
             pending_stanza_break = False
+            pending_poetry_break = False
             pending_b_before_m = False
             d_raw = re.sub(r"^\\d\s*", "", line)
             if d_raw:
@@ -787,6 +792,7 @@ def parse_usfm(usfm_text: str) -> dict:
         if s_match:
             current_block = None
             pending_stanza_break = False
+            pending_poetry_break = False
             pending_b_before_m = False
             level = 2 if s_match.group(1) == "2" else 1
             current_chapter["items"].append({
@@ -798,6 +804,7 @@ def parse_usfm(usfm_text: str) -> dict:
 
         if line.startswith("\\r "):
             current_block = None
+            pending_poetry_break = False
             pending_b_before_m = False
             current_chapter["items"].append({
                 "type": "section_ref",
@@ -821,17 +828,29 @@ def parse_usfm(usfm_text: str) -> dict:
             if marker == "m" and pending_b_before_m:
                 extra_classes.extend(["no-indent", "section-break"])
 
-            use_break = (
-                pending_stanza_break
-                if marker.startswith(("q", "li", "pm", "ph", "iq", "io"))
-                else False
-            )
+            if marker == "p" and not rest:
+                pending_poetry_break = True
+                pending_b_before_m = False
+                current_block = None
+                continue
+
+            is_poetry = marker == "q" or marker.startswith("q")
+            if is_poetry:
+                use_break = pending_stanza_break or pending_poetry_break
+            else:
+                use_break = (
+                    pending_stanza_break
+                    if marker.startswith(("li", "pm", "ph", "iq", "io"))
+                    else False
+                )
+
             current_block = start_block(
                 marker=marker,
                 stanza_break=use_break,
                 extra_classes=extra_classes,
             )
             pending_stanza_break = False
+            pending_poetry_break = False
             pending_b_before_m = False
             if not rest:
                 continue
