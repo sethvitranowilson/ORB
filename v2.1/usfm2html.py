@@ -1167,9 +1167,9 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                 marker = item["marker"]
                 extra_classes = list(item.get("extra_classes") or [])
                 classes: list[str] = []
-                if "no-indent" in extra_classes:
+                if "no-indent" in extra_classes or marker == "m":
                     classes.append("no-indent")
-                if marker != "p" and not (marker == "m" and "no-indent" in extra_classes):
+                if marker != "p" and marker != "m":
                     classes.append(marker)
                 for cls in extra_classes:
                     if cls not in classes:
