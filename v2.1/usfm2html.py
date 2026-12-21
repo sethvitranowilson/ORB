@@ -1215,6 +1215,8 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                             "fn_id": fn_id,
                             "ref_id": ref_id,
                             "ref_label": ref_label,
+                            "fn_chap": fn_chap,
+                            "fn_verse": fn_verse,
                             "note_body": note_body,
                         })
                         just_inserted_fn = True
@@ -1247,6 +1249,10 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
             ol_el = soup.new_tag("ol", **{"class": "footnotes"})
             for fn_item in ch_notes:
                 li_el = soup.new_tag("li", id=fn_item["fn_id"])
+                b_ref = soup.new_tag("b")
+                b_ref.string = f"{fn_item['fn_chap']}:{fn_item['fn_verse']}"
+                li_el.append(b_ref)
+                li_el.append(" ")
                 frag = BeautifulSoup(fn_item["note_body"], "html.parser")
                 for child in list(frag.contents):
                     li_el.append(child.extract())
