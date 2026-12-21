@@ -829,7 +829,7 @@ def parse_usfm(usfm_text: str) -> dict:
             if marker == "p" and prev_marker_across_chapters == "p":
                 extra_classes.append("section-break")
             if marker == "m" and pending_b_before_m:
-                extra_classes.append("no-indent")
+                extra_classes.extend(["no-indent", "section-break"])
 
             use_break = (
                 pending_stanza_break
@@ -1142,10 +1142,13 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                     continue
 
                 marker = item["marker"]
+                extra_classes = list(item.get("extra_classes") or [])
                 classes: list[str] = []
+                if "no-indent" in extra_classes:
+                    classes.append("no-indent")
                 if marker != "p":
                     classes.append(marker)
-                for cls in item.get("extra_classes") or []:
+                for cls in extra_classes:
                     if cls not in classes:
                         classes.append(cls)
                 if item["stanza_break"]:
