@@ -674,19 +674,19 @@ def parse_usfm(usfm_text: str) -> dict:
     current_chapter: dict | None = None
     current_verse: str = ""
     pending_stanza_break = False
-    pending_section_break_m = False
+    pending_b_before_m = False
+    prev_marker_across_chapters: str | None = None
     current_marker = "p"
     current_block: dict | None = None
 
     def ensure_chapter(c_num: str) -> dict:
-        nonlocal current_chapter, current_verse, current_block, pending_stanza_break, pending_section_break_m
+        nonlocal current_chapter, current_verse, current_block, pending_stanza_break
         for existing in chapters:
             if existing["num"] == c_num:
                 current_chapter = existing
                 current_verse = ""
                 current_block = None
                 pending_stanza_break = False
-                pending_section_break_m = False
                 return current_chapter
         current_chapter = {
             "num": c_num,
@@ -696,7 +696,6 @@ def parse_usfm(usfm_text: str) -> dict:
         current_verse = ""
         current_block = None
         pending_stanza_break = False
-        pending_section_break_m = False
         return current_chapter
 
     def start_block(
@@ -735,6 +734,8 @@ def parse_usfm(usfm_text: str) -> dict:
         if line.startswith("\\id ") or re.match(r"^\\toc\d*\b", line):
             continue
 
+        # New chapter: intentionally keep prev_marker_across_chapters and pending_b_before_m
+        # so sequence rules like \p ... \c X \p and \b ... \c X \m behave seamlessly.
         if line.startswith("\\c "):
             c_num = clean_text(line[3:]).split()[0]
             ensure_chapter(c_num)
@@ -747,7 +748,8 @@ def parse_usfm(usfm_text: str) -> dict:
         if re.match(r"^\\ms\d*\b", line):
             current_block = None
             pending_stanza_break = False
-            pending_section_break_m = False
+            pending_b_before_m = False
+            prev_marker_across_chapters = None
             ms_body = re.sub(r"^\\ms\d*\s*", "", line)
             mr_split = re.split(r"\s*(?=\\mr\b)", ms_body, maxsplit=1)
             ms_text = normalize_inline_char_markers(mr_split[0])
@@ -765,7 +767,8 @@ def parse_usfm(usfm_text: str) -> dict:
         if re.match(r"^\\mr\b", line):
             current_block = None
             pending_stanza_break = False
-            pending_section_break_m = False
+            pending_b_before_m = False
+            prev_marker_across_chapters = None
             mr_text = normalize_inline_char_markers(re.sub(r"^\\mr\s*", "", line))
             if mr_text:
                 mr_blk = start_block(marker="mr", stanza_break=False)
@@ -776,7 +779,8 @@ def parse_usfm(usfm_text: str) -> dict:
         if re.match(r"^\\d\b", line):
             current_block = None
             pending_stanza_break = False
-            pending_section_break_m = False
+            pending_b_before_m = False
+            prev_marker_across_chapters = None
             d_raw = re.sub(r"^\\d\s*", "", line)
             if d_raw:
                 d_blk = start_block(marker="descriptivetitle", stanza_break=False)
@@ -788,7 +792,8 @@ def parse_usfm(usfm_text: str) -> dict:
         if s_match:
             current_block = None
             pending_stanza_break = False
-            pending_section_break_m = False
+            pending_b_before_m = False
+            prev_marker_across_chapters = None
             level = 2 if s_match.group(1) == "2" else 1
             current_chapter["items"].append({
                 "type": "heading",
@@ -799,7 +804,8 @@ def parse_usfm(usfm_text: str) -> dict:
 
         if line.startswith("\\r "):
             current_block = None
-            pending_section_break_m = False
+            pending_b_before_m = False
+            prev_marker_across_chapters = None
             current_chapter["items"].append({
                 "type": "section_ref",
                 "text": strip_numbered_names(clean_text(line[3:])),
@@ -808,7 +814,8 @@ def parse_usfm(usfm_text: str) -> dict:
 
         if line == "\\b":
             pending_stanza_break = True
-            pending_section_break_m = True
+            pending_b_before_m = True
+            prev_marker_across_chapters = "b"
             current_block = None
             continue
 
@@ -818,27 +825,30 @@ def parse_usfm(usfm_text: str) -> dict:
             rest = para_match.group(2).strip()
             current_marker = marker
             extra_classes: list[str] = []
-            if marker == "m" and pending_section_break_m:
-                extra_classes = ["section-break", "no-indent"]
-                use_break = False
-            else:
-                use_break = (
-                    pending_stanza_break
-                    if marker.startswith(("q", "li", "pm", "ph", "iq", "io"))
-                    else False
-                )
+
+            if marker == "p" and prev_marker_across_chapters == "p":
+                extra_classes.append("section-break")
+            if marker == "m" and pending_b_before_m:
+                extra_classes.append("no-indent")
+
+            use_break = (
+                pending_stanza_break
+                if marker.startswith(("q", "li", "pm", "ph", "iq", "io"))
+                else False
+            )
             current_block = start_block(
                 marker=marker,
                 stanza_break=use_break,
                 extra_classes=extra_classes,
             )
             pending_stanza_break = False
-            pending_section_break_m = False
+            pending_b_before_m = False
+            prev_marker_across_chapters = marker
             if not rest:
                 continue
             line = rest
         else:
-            pending_section_break_m = False
+            pending_b_before_m = False
 
         tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", line)
         for tok in tokens:
@@ -1054,14 +1064,14 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     a_exp1 = soup.new_tag(
         "a", href="../Introduction.html", target="_blank", rel="noopener noreferrer"
     )
-    a_exp1.string = "About This Translation"
+    a_exp1.string = "Explanation of Translation Approach and Departures from Tradition"
     p_exp1.append(a_exp1)
 
     p_exp2 = soup.new_tag("p", **{"class": "center"})
     a_exp2 = soup.new_tag(
         "a", href="../Introduction.html#symbols", target="_blank", rel="noopener noreferrer"
     )
-    a_exp2.string = "Symbols and Usage"
+    a_exp2.string = "Explanation of Symbols and Usage"
     p_exp2.append(a_exp2)
 
     p_picker = build_nav_pickers(soup, picker_book_name, output_filename, chap_nums)
@@ -1076,13 +1086,12 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     footnotes_by_chapter: dict[str, list[dict]] = {}
     verse_fn_counts: dict[tuple[str, str], int] = {}
 
-    for ch_idx, ch in enumerate(chapters):
+    for ch in chapters:
         c_num = ch["num"]
         chapter_anchor_id = f"chapter{c_num}"
         chapter_anchor_placed = False
         body.append("\n\n")
         inserted_chapter_bold = False
-        seen_first_para_in_chapter = False
 
         has_para_in_chapter = any(
             item["type"] == "para"
@@ -1098,21 +1107,6 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
             ),
             None,
         )
-
-        # Keep no-indent on the chapter's first paragraph if it is chapter 1,
-        # follows a heading/section_ref, or already has section-break on itself.
-        has_section_break_on_first_para = False
-        if first_para_idx is not None:
-            first_para_item = ch["items"][first_para_idx]
-            has_section_break_on_first_para = "section-break" in (
-                first_para_item.get("extra_classes") or []
-            )
-
-        has_leading_break_before_first_para = ch_idx == 0 or has_section_break_on_first_para
-        if first_para_idx is not None:
-            leading_items = ch["items"][:first_para_idx]
-            if any(it["type"] in ("heading", "section_ref") for it in leading_items):
-                has_leading_break_before_first_para = True
 
         for idx, item in enumerate(ch["items"]):
             kind = item["type"]
@@ -1156,10 +1150,6 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                         classes.append(cls)
                 if item["stanza_break"]:
                     classes.append("stanza-break")
-                if not seen_first_para_in_chapter:
-                    if has_leading_break_before_first_para and "no-indent" not in classes:
-                        classes.append("no-indent")
-                    seen_first_para_in_chapter = True
 
                 p_tag = soup.new_tag("p", **({"class": " ".join(classes)} if classes else {}))
                 if idx == first_para_idx and not chapter_anchor_placed:
