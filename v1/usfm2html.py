@@ -141,7 +141,7 @@ CHAR_MARKER_ALT = "|".join(CHAR_MARKERS)
 
 # Strip trailing disambiguation numbers from specific names while preserving the name.
 NUMBERED_NAME_PATTERN = re.compile(
-    r"\b(Jacob)2\b|\b(Nazareth)[12]\b|\b(Nazarene)1\b"
+    r"\b(Jacob)2\b|\b(Judah)\d+\b|\b(Nazareth)[12]\b|\b(Nazarene)1\b"
 )
 
 # Map bulleted word forms (case-sensitive) to BulletNotes.html#<anchor>.
@@ -428,9 +428,15 @@ def format_ordinal_book_title(text: str) -> str:
 
 
 def strip_numbered_names(text: str) -> str:
-    # Strip trailing disambiguation digits from Jacob2, Nazareth1/2, and Nazarene1.
+    # Strip trailing disambiguation digits from Jacob2, Judah*, Nazareth1/2, and Nazarene1.
     def _repl_name(m: re.Match) -> str:
-        return m.group(1) or m.group(2) or m.group(3) or m.group(0)
+        return (
+            m.group(1)
+            or m.group(2)
+            or m.group(3)
+            or m.group(4)
+            or m.group(0)
+        )
 
     return _replace_outside_tags(text, NUMBERED_NAME_PATTERN, _repl_name)
 
