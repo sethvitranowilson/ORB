@@ -1278,14 +1278,14 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     a_exp1 = soup.new_tag(
         "a", href="../Introduction.html", target="_blank", rel="noopener noreferrer"
     )
-    a_exp1.string = "Explanation of Translation Approach and Departures from Tradition"
+    a_exp1.string = "About This Translation"
     p_exp1.append(a_exp1)
 
     p_exp2 = soup.new_tag("p", **{"class": "center"})
     a_exp2 = soup.new_tag(
         "a", href="../Introduction.html#symbols", target="_blank", rel="noopener noreferrer"
     )
-    a_exp2.string = "Explanation of Symbols and Usage"
+    a_exp2.string = "Symbols and Usage"
     p_exp2.append(a_exp2)
 
     p_picker = build_nav_pickers(soup, picker_book_name, output_filename, chap_nums)
