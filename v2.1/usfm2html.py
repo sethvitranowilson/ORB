@@ -144,74 +144,108 @@ NUMBERED_NAME_PATTERN = re.compile(
     r"\b(Jacob)2\b|\b(Judah)\d+\b|\b(Nazareth)[12]\b|\b(Nazarene)1\b|\b([Mm]essenger)2(s)?\b|\b([Tt]homas)2\b"
 )
 
-# Map bulleted word forms (case-sensitive) to BulletNotes.html#<anchor>.
+# Map bulleted word/phrase forms (case-insensitive) to BulletNotes.html#<anchor>.
 # Ordered longest-first so longer forms match before shorter ones.
 BULLET_WORD_TO_ANCHOR: dict[str, str] = {
+    # Existing v2.0 entries
     "communities": "community",
-    "Communities": "community",
     "community": "community",
-    "Community": "community",
     "gatherings": "community",
-    "Gatherings": "community",
     "gathering": "community",
-    "Gathering": "community",
     "assemblies": "community",
-    "Assemblies": "community",
     "assembly": "community",
-    "Assembly": "community",
-    "Judeans": "Jews",
-    "Judean": "Jews",
-    "Jewish": "Jews",
-    "Jews": "Jews",
-    "Jew": "Jews",
+    "judeans": "Jews",
+    "judean": "Jews",
+    "jewish": "Jews",
+    "jews": "Jews",
+    "jew": "Jews",
     "depths": "deep",
-    "Depths": "deep",
     "deep": "deep",
-    "Deep": "deep",
-    "Accuser": "Accuser",
     "accuser": "Accuser",
-    "Satan": "Accuser",
     "satan": "Accuser",
     "cleanses": "cleanse",
-    "Cleanses": "cleanse",
     "cleansed": "cleanse",
-    "Cleansed": "cleanse",
     "cleansing": "cleanse",
-    "Cleansing": "cleanse",
     "cleanse": "cleanse",
-    "Cleanse": "cleanse",
     "homes": "home",
-    "Homes": "home",
     "home": "home",
-    "Home": "home",
-    "Jacob": "Jacob",
-    "Judea": "Judea",
+    "jacob": "Jacob",
+    "judea": "Judea",
     "kerubs": "kerub",
-    "Kerubs": "kerub",
     "kerub": "kerub",
-    "Kerub": "kerub",
-    "Miriam": "Miriam",
+    "miriam": "Miriam",
     "monsters": "monster",
-    "Monsters": "monster",
     "monster": "monster",
-    "Monster": "monster",
-    "Rock": "Rock",
     "rock": "Rock",
-    "Underworld": "Underworld",
     "underworld": "Underworld",
     "declassifies": "secret",
-    "Declassifies": "secret",
     "declassifying": "secret",
-    "Declassifying": "secret",
     "declassified": "secret",
-    "Declassified": "secret",
     "secrets": "secret",
-    "Secrets": "secret",
     "secret": "secret",
-    "Secret": "secret",
+    # Requested additions
+    "descendants": "descendant",
+    "descendant": "descendant",
+    "servants": "slave",
+    "servant": "slave",
+    "slaves": "slave",
+    "slave": "slave",
+    "souls": "soul",
+    "soul": "soul",
+    "name": "name",
+    "feared": "fear",
+    "fears": "fear",
+    "fearing": "fear",
+    "afraid": "fear",
+    "fear": "fear",
+    "remembers": "remember",
+    "remembered": "remember",
+    "remembering": "remember",
+    "remember": "remember",
+    "offspring": "offspring",
+    "horn": "horn",
+    "law": "law",
+    "nations": "peoples",
+    "nation": "peoples",
+    "peoples": "peoples",
+    "people": "peoples",
+    "foreigners": "peoples",
+    "foreigner": "peoples",
+    "spirits": "spirit",
+    "spirit": "spirit",
+    "truly": "truly",
+    "skin-defiled": "defiled",
+    "defiling": "defiled",
+    "defiled": "defiled",
+    "sons and daughters of adam": "son of a human",
+    "son of the human": "son of a human",
+    "son of a human": "son of a human",
+    "sons of adam": "son of a human",
+    "son of adam": "son of a human",
+    "wail": "wail",
+    "brothers and sisters": "brother",
+    "brothers": "brother",
+    "brother": "brother",
+    "stumbling": "tripped up",
+    "stumbles": "tripped up",
+    "stumble": "tripped up",
+    "tripped": "tripped up",
+    "trips": "tripped up",
+    "trip": "tripped up",
+    "i’m the one": "I’m the One",
+    "i'm the one": "I’m the One",
+    "reveres": "revere",
+    "revered": "revere",
+    "revering": "revere",
+    "reverence": "revere",
+    "homage": "revere",
+    "revere": "revere",
 }
-_BULLET_WORDS_SORTED = sorted(BULLET_WORD_TO_ANCHOR.keys(), key=len, reverse=True)
-_BULLET_WORDS_ALT = "|".join(re.escape(w) for w in _BULLET_WORDS_SORTED)
+_BULLET_TERMS_SORTED = sorted(BULLET_WORD_TO_ANCHOR.keys(), key=len, reverse=True)
+_BULLET_TERMS_ALT = "|".join(
+    re.escape(term).replace(r"’", r"[’']").replace(r"\ ", r"\s+")
+    for term in _BULLET_TERMS_SORTED
+)
 
 BULLET_CHARS = "•∙◦▪"
 _BULLET_ANY = f"[{BULLET_CHARS}]"
@@ -221,9 +255,10 @@ DOUBLE_BULLET_PATTERN = re.compile(
     rf"{_BULLET_ANY}{{2}}[ \t]*"
 )
 
-# Single bullet immediately before a target word -> replace bullet with <a href="BulletNotes.html#<anchor>">•</a>
+# Single bullet immediately before a target word/phrase -> replace bullet with <a href="BulletNotes.html#<anchor>">•</a>
 SINGLE_BULLET_WORD_PATTERN = re.compile(
-    rf"({_BULLET_ANY})({_BULLET_WORDS_ALT})\b"
+    rf"({_BULLET_ANY})({_BULLET_TERMS_ALT})\b",
+    re.IGNORECASE,
 )
 
 # Closing quotes, closing parentheses, and sentence-ending punctuation that
@@ -496,11 +531,12 @@ def linkify_bullet_notes(text: str) -> str:
     normalized_bullets = re.sub(_BULLET_ANY, "•", without_double)
 
     def _repl_single(m: re.Match) -> str:
-        word = m.group(2)
-        anchor = BULLET_WORD_TO_ANCHOR.get(word)
+        matched_text = m.group(2)
+        lookup_key = re.sub(r"\s+", " ", matched_text.strip().lower()).replace("'", "’")
+        anchor = BULLET_WORD_TO_ANCHOR.get(lookup_key)
         if not anchor:
             return m.group(0)
-        return f'<a href="BulletNotes.html#{anchor}">•</a>{word}'
+        return f'<a href="BulletNotes.html#{anchor}">•</a>{matched_text}'
 
     return _replace_outside_tags(normalized_bullets, SINGLE_BULLET_WORD_PATTERN, _repl_single)
 
