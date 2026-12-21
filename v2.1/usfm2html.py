@@ -874,7 +874,7 @@ def parse_usfm(usfm_text: str) -> dict:
                 had_explicit_break = False
 
     def handle_chapter_marker(c_num: str, has_preceding_text: bool) -> None:
-        nonlocal current_block, current_marker, pending_b_before_m, pending_chapter_break_classes, pending_chapter_section_break, had_explicit_break, last_line_ended_with_dash
+        nonlocal current_block, current_marker, pending_b_before_m, pending_m_no_indent, pending_chapter_break_classes, pending_chapter_section_break, had_explicit_break, last_line_ended_with_dash
         prev_block = _can_continue_prev_para(chapters)
         is_mid_sentence = (
             (has_preceding_text or not had_explicit_break)
@@ -895,10 +895,34 @@ def parse_usfm(usfm_text: str) -> dict:
             current_block = target_block
             last_line_ended_with_dash = False
         else:
+            carried_classes: list[str] = []
+            if current_chapter is not None and current_chapter["items"]:
+                last_item = current_chapter["items"][-1]
+                if last_item.get("type") == "para" and not any(
+                    t in ("verse", "text", "fn", "chapter_break")
+                    for t, _ in last_item.get("parts", [])
+                ):
+                    for cls in last_item.get("extra_classes") or []:
+                        if cls not in carried_classes:
+                            carried_classes.append(cls)
+                    if last_item.get("marker") == "m" and "no-indent" not in carried_classes:
+                        carried_classes.append("no-indent")
+                    current_chapter["items"].pop()
+
             if pending_b_before_m:
-                pending_chapter_section_break = True
-                pending_chapter_break_classes = ["section-break", "no-indent"]
+                for cls in ("section-break", "no-indent"):
+                    if cls not in carried_classes:
+                        carried_classes.append(cls)
                 pending_b_before_m = False
+            if pending_m_no_indent and "no-indent" not in carried_classes:
+                carried_classes.append("no-indent")
+                pending_m_no_indent = False
+
+            if carried_classes:
+                pending_chapter_break_classes = carried_classes
+                if "section-break" in carried_classes:
+                    pending_chapter_section_break = True
+
             ensure_chapter(c_num, continuation=False)
             current_marker = "p"
             had_explicit_break = True
@@ -1057,6 +1081,14 @@ def parse_usfm(usfm_text: str) -> dict:
             current_marker = marker
             extra_classes: list[str] = []
             had_explicit_break = True
+
+            if marker == "m" and not rest:
+                if pending_b_before_m:
+                    pending_chapter_section_break = True
+                    pending_b_before_m = False
+                pending_m_no_indent = True
+                current_block = None
+                continue
 
             if pending_m_no_indent:
                 extra_classes.append("no-indent")
