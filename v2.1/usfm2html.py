@@ -736,7 +736,18 @@ def _can_continue_prev_para(chapters: list[dict]) -> dict | None:
     return None
 
 
+def _normalize_inline_breaks_and_chapters(usfm_text: str) -> str:
+    # Split inline \b, \m, and \c <num> onto their own lines so both inline and
+    # multi-line USFM layouts follow the exact same paragraph/chapter rules.
+    text = re.sub(r"[ \t]+(\\b)(?=\s|$)", r"\n\1", usfm_text)
+    text = re.sub(r"[ \t]+(\\m)(?=\s|$)", r"\n\1", text)
+    text = re.sub(r"[ \t]+(\\c\s+\d+\b)", r"\n\1", text)
+    return text
+
+
 def parse_usfm(usfm_text: str) -> dict:
+    usfm_text = _normalize_inline_breaks_and_chapters(usfm_text)
+
     picker_book_name = ""
     display_book_name = ""
     chapters: list[dict] = []
@@ -1026,7 +1037,8 @@ def parse_usfm(usfm_text: str) -> dict:
                 pending_m_no_indent = False
 
             if marker == "m" and pending_b_before_m:
-                extra_classes.extend(["no-indent", "section-break"])
+                extra_classes.extend(["section-break", "no-indent"])
+                pending_b_before_m = False
 
             if marker == "p" and not rest:
                 consecutive_empty_p += 1
@@ -1034,7 +1046,6 @@ def parse_usfm(usfm_text: str) -> dict:
                     pending_section_break = True
                     consecutive_empty_p = 0
                 pending_poetry_break = True
-                pending_b_before_m = False
                 current_block = None
                 continue
 
@@ -1057,7 +1068,6 @@ def parse_usfm(usfm_text: str) -> dict:
             )
             pending_stanza_break = False
             pending_poetry_break = False
-            pending_b_before_m = False
             if marker == "m":
                 pending_m_no_indent = True
             if not rest:
