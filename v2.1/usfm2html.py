@@ -731,6 +731,7 @@ def parse_usfm(usfm_text: str) -> dict:
     consecutive_empty_p = 0
     pending_b_before_m = False
     pending_m_no_indent = False
+    had_explicit_break = True
     current_marker = "p"
     current_block: dict | None = None
 
@@ -740,7 +741,9 @@ def parse_usfm(usfm_text: str) -> dict:
             if existing["num"] == c_num:
                 current_chapter = existing
                 current_verse = ""
-                if not continuation:
+                if continuation:
+                    existing["continuation_chapter"] = True
+                else:
                     current_block = None
                 pending_stanza_break = False
                 return current_chapter
@@ -761,7 +764,7 @@ def parse_usfm(usfm_text: str) -> dict:
         stanza_break: bool = False,
         extra_classes: list[str] | None = None,
     ) -> dict:
-        nonlocal current_block, pending_section_break
+        nonlocal current_block, pending_section_break, had_explicit_break
         blk_extra = list(extra_classes or [])
         if pending_section_break:
             if "section-break" not in blk_extra:
@@ -777,11 +780,60 @@ def parse_usfm(usfm_text: str) -> dict:
         if current_chapter is not None:
             current_chapter["items"].append(blk)
         current_block = blk
+        had_explicit_break = False
         return blk
+
+    def emit_inline_tokens(sub_line: str) -> None:
+        nonlocal current_block, current_verse, pending_stanza_break, had_explicit_break
+        tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", sub_line)
+        for tok in tokens:
+            if not tok:
+                continue
+            v_match = re.match(r"^\\v\s+(\d+)$", tok)
+            if v_match:
+                current_verse = v_match.group(1)
+                if current_block is None:
+                    current_block = start_block(
+                        marker=current_marker,
+                        stanza_break=pending_stanza_break,
+                    )
+                    pending_stanza_break = False
+                current_block["parts"].append(("verse", (current_chapter["num"], current_verse)))
+                had_explicit_break = False
+                continue
+            fn_match = re.match(r"^\\f\s+(.*?)\\f\*$", tok)
+            if fn_match:
+                fn_raw = fn_match.group(1)
+                fr_match = re.search(r"\\fr\s+([^\s\\]+)", fn_raw)
+                ref_label = fr_match.group(1).strip() if fr_match else current_verse
+                ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
+                raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
+                raw_note = normalize_inline_char_markers(raw_note)
+                note_body = format_footnote_text(raw_note)
+                if current_block is None:
+                    current_block = start_block(marker=current_marker, stanza_break=False)
+                current_block["parts"].append((
+                    "fn",
+                    (current_chapter["num"], current_verse or ref_label, ref_label, note_body),
+                ))
+                had_explicit_break = False
+                continue
+            txt = normalize_inline_char_markers(tok)
+            if txt:
+                txt = linkify_bullet_notes(txt)
+                if current_block is None:
+                    current_block = start_block(
+                        marker=current_marker,
+                        stanza_break=pending_stanza_break,
+                    )
+                    pending_stanza_break = False
+                current_block["parts"].append(("text", txt))
+                had_explicit_break = False
 
     for raw_line in usfm_text.splitlines():
         line = raw_line.strip()
         if not line:
+            had_explicit_break = True
             continue
 
         if line.startswith("\\h "):
@@ -810,7 +862,7 @@ def parse_usfm(usfm_text: str) -> dict:
                         part_idx > 0 and "".join(c_parts[:part_idx]).strip()
                     )
                     is_mid_sentence = (
-                        has_preceding_text
+                        (has_preceding_text or not had_explicit_break)
                         and current_block is not None
                         and any(t in ("text", "fn") for t, _ in current_block["parts"])
                         and not pending_stanza_break
@@ -825,51 +877,10 @@ def parse_usfm(usfm_text: str) -> dict:
                     else:
                         ensure_chapter(c_num, continuation=False)
                         current_marker = "p"
+                        had_explicit_break = True
                 else:
-                    sub_line = c_part.strip()
-                    if current_chapter is None:
-                        continue
-                    tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", sub_line)
-                    for tok in tokens:
-                        if not tok:
-                            continue
-                        v_match = re.match(r"^\\v\s+(\d+)$", tok)
-                        if v_match:
-                            current_verse = v_match.group(1)
-                            if current_block is None:
-                                current_block = start_block(
-                                    marker=current_marker,
-                                    stanza_break=pending_stanza_break,
-                                )
-                                pending_stanza_break = False
-                            current_block["parts"].append(("verse", (current_chapter["num"], current_verse)))
-                            continue
-                        fn_match = re.match(r"^\\f\s+(.*?)\\f\*$", tok)
-                        if fn_match:
-                            fn_raw = fn_match.group(1)
-                            fr_match = re.search(r"\\fr\s+([^\s\\]+)", fn_raw)
-                            ref_label = fr_match.group(1).strip() if fr_match else current_verse
-                            ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
-                            raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
-                            raw_note = normalize_inline_char_markers(raw_note)
-                            note_body = format_footnote_text(raw_note)
-                            if current_block is None:
-                                current_block = start_block(marker=current_marker, stanza_break=False)
-                            current_block["parts"].append((
-                                "fn",
-                                (current_chapter["num"], current_verse or ref_label, ref_label, note_body),
-                            ))
-                            continue
-                        txt = normalize_inline_char_markers(tok)
-                        if txt:
-                            txt = linkify_bullet_notes(txt)
-                            if current_block is None:
-                                current_block = start_block(
-                                    marker=current_marker,
-                                    stanza_break=pending_stanza_break,
-                                )
-                                pending_stanza_break = False
-                            current_block["parts"].append(("text", txt))
+                    if current_chapter is not None:
+                        emit_inline_tokens(c_part.strip())
             continue
 
         if current_chapter is None:
@@ -883,6 +894,7 @@ def parse_usfm(usfm_text: str) -> dict:
             consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
+            had_explicit_break = True
             ms_body = re.sub(r"^\\ms\d*\s*", "", line)
             mr_split = re.split(r"\s*(?=\\mr\b)", ms_body, maxsplit=1)
             ms_text = normalize_inline_char_markers(mr_split[0])
@@ -905,6 +917,7 @@ def parse_usfm(usfm_text: str) -> dict:
             consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
+            had_explicit_break = True
             mr_text = normalize_inline_char_markers(re.sub(r"^\\mr\s*", "", line))
             if mr_text:
                 mr_blk = start_block(marker="mr", stanza_break=False)
@@ -920,6 +933,7 @@ def parse_usfm(usfm_text: str) -> dict:
             consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
+            had_explicit_break = True
             d_raw = re.sub(r"^\\d\s*", "", line)
             if d_raw:
                 d_blk = start_block(marker="descriptivetitle", stanza_break=False)
@@ -936,6 +950,7 @@ def parse_usfm(usfm_text: str) -> dict:
             consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
+            had_explicit_break = True
             level = 2 if s_match.group(1) == "2" else 1
             current_chapter["items"].append({
                 "type": "heading",
@@ -951,6 +966,7 @@ def parse_usfm(usfm_text: str) -> dict:
             consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
+            had_explicit_break = True
             current_chapter["items"].append({
                 "type": "section_ref",
                 "text": strip_numbered_names(clean_text(line[3:])),
@@ -961,6 +977,7 @@ def parse_usfm(usfm_text: str) -> dict:
             pending_stanza_break = True
             pending_b_before_m = True
             consecutive_empty_p = 0
+            had_explicit_break = True
             current_block = None
             continue
 
@@ -970,6 +987,7 @@ def parse_usfm(usfm_text: str) -> dict:
             rest = para_match.group(2).strip()
             current_marker = marker
             extra_classes: list[str] = []
+            had_explicit_break = True
 
             if pending_m_no_indent:
                 extra_classes.append("no-indent")
@@ -1017,53 +1035,7 @@ def parse_usfm(usfm_text: str) -> dict:
             consecutive_empty_p = 0
             pending_b_before_m = False
 
-        tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", line)
-        for tok in tokens:
-            if not tok:
-                continue
-
-            v_match = re.match(r"^\\v\s+(\d+)$", tok)
-            if v_match:
-                current_verse = v_match.group(1)
-                if current_block is None:
-                    current_block = start_block(
-                        marker=current_marker,
-                        stanza_break=pending_stanza_break,
-                    )
-                    pending_stanza_break = False
-                current_block["parts"].append(("verse", (current_chapter["num"], current_verse)))
-                continue
-
-            fn_match = re.match(r"^\\f\s+(.*?)\\f\*$", tok)
-            if fn_match:
-                fn_raw = fn_match.group(1)
-                fr_match = re.search(r"\\fr\s+([^\s\\]+)", fn_raw)
-                ref_label = fr_match.group(1).strip() if fr_match else current_verse
-                ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
-                raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
-                raw_note = normalize_inline_char_markers(raw_note)
-                note_body = format_footnote_text(raw_note)
-                if current_block is None:
-                    current_block = start_block(
-                        marker=current_marker,
-                        stanza_break=False,
-                    )
-                current_block["parts"].append((
-                    "fn",
-                    (current_chapter["num"], current_verse or ref_label, ref_label, note_body),
-                ))
-                continue
-
-            txt = normalize_inline_char_markers(tok)
-            if txt:
-                txt = linkify_bullet_notes(txt)
-                if current_block is None:
-                    current_block = start_block(
-                        marker=current_marker,
-                        stanza_break=pending_stanza_break,
-                    )
-                    pending_stanza_break = False
-                current_block["parts"].append(("text", txt))
+        emit_inline_tokens(line)
 
     final_display = strip_numbered_names(display_book_name or picker_book_name or "Haggai")
     final_picker = strip_numbered_names(picker_book_name or final_display)
