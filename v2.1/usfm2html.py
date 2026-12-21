@@ -750,6 +750,8 @@ def parse_usfm(usfm_text: str) -> dict:
     had_explicit_break = True
     current_marker = "p"
     current_block: dict | None = None
+    mid_sentence_chapters: set[str] = set()
+    last_line_ended_with_dash = False
 
     def ensure_chapter(c_num: str, continuation: bool = False) -> dict:
         nonlocal current_chapter, current_verse, current_block, pending_stanza_break
@@ -859,20 +861,26 @@ def parse_usfm(usfm_text: str) -> dict:
             and not pending_b_before_m
             and not pending_m_no_indent
         )
-        if is_mid_sentence:
-            prev_block["parts"].append(("chapter_break", c_num))
+        if is_mid_sentence or (last_line_ended_with_dash and prev_block is not None):
+            target_block = prev_block if prev_block is not None else current_block
+            if target_block is not None:
+                target_block["parts"].append(("chapter_break", c_num))
+                target_block["merged_continuation"] = True
+            mid_sentence_chapters.add(c_num)
             ensure_chapter(c_num, continuation=True)
-            current_block = prev_block
-            prev_block["merged_continuation"] = True
+            current_block = target_block
+            last_line_ended_with_dash = False
         else:
             ensure_chapter(c_num, continuation=False)
             current_marker = "p"
             had_explicit_break = True
+            last_line_ended_with_dash = False
 
     for raw_line in usfm_text.splitlines():
         line = raw_line.strip()
         if not line:
             had_explicit_break = True
+            last_line_ended_with_dash = False
             continue
 
         if line.startswith("\\h "):
@@ -1059,6 +1067,7 @@ def parse_usfm(usfm_text: str) -> dict:
             pending_b_before_m = False
 
         emit_inline_tokens(line)
+        last_line_ended_with_dash = line.rstrip().endswith(("—", "–"))
 
     final_display = strip_numbered_names(display_book_name or picker_book_name or "Haggai")
     final_picker = strip_numbered_names(picker_book_name or final_display)
@@ -1066,6 +1075,7 @@ def parse_usfm(usfm_text: str) -> dict:
         "book_name": final_display,
         "picker_book_name": final_picker,
         "chapters": chapters,
+        "mid_sentence_chapters": sorted(mid_sentence_chapters),
     }
 
 
@@ -1170,6 +1180,46 @@ def build_nav_pickers(
 
     p_picker.append(chap_select)
     return p_picker
+
+
+def _splice_mid_sentence_chapters(soup: BeautifulSoup, mid_sentence_chapters: list[str]) -> None:
+    if not mid_sentence_chapters:
+        return
+    body = soup.body
+    if body is None:
+        return
+    for c_num in mid_sentence_chapters:
+        chap_p = body.find("p", id=f"chapter{c_num}")
+        if chap_p is None:
+            continue
+        prev_p = chap_p.find_previous_sibling("p")
+        if prev_p is None:
+            continue
+        b_tag = chap_p.find("b")
+        if b_tag is not None:
+            b_tag.decompose()
+        if (
+            chap_p.contents
+            and isinstance(chap_p.contents[0], NavigableString)
+            and not isinstance(chap_p.contents[0], Tag)
+            and str(chap_p.contents[0]).strip() == ""
+        ):
+            chap_p.contents[0].extract()
+        cb_span = soup.new_tag("span", id=f"chapter{c_num}")
+        cb_b = soup.new_tag("b")
+        cb_b.string = c_num
+        cb_span.append(cb_b)
+        if (
+            prev_p.contents
+            and isinstance(prev_p.contents[-1], NavigableString)
+            and not isinstance(prev_p.contents[-1], Tag)
+            and not str(prev_p.contents[-1]).endswith((" ", "\n"))
+        ):
+            prev_p.append(" ")
+        prev_p.append(cb_span)
+        for child in list(chap_p.contents):
+            prev_p.append(child.extract())
+        chap_p.decompose()
 
 
 def render_html(parsed: dict, output_filename: str = "") -> str:
@@ -1442,6 +1492,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
         body.append("\n\n")
         body.append(notes_sec)
 
+    _splice_mid_sentence_chapters(soup, parsed.get("mid_sentence_chapters") or [])
     move_footnotes_outside_closing_quotes(soup)
 
     html_out = str(soup)
