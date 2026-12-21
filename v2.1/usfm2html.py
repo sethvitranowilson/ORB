@@ -393,23 +393,69 @@ ORDINAL_UNICODE_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
+# v2.0 USFM token replacements (applied in order; \it you\it*#a and \it You\it*#g
+# run before USFM character marker conversion so they convert to <i>...</i> cleanly).
+V2_PRE_TAG_REPLACEMENTS: list[tuple[re.Pattern, str]] = [
+    (re.compile(r"\\it\s+you\\it\*#a", re.IGNORECASE), r'<i>you<span class="youpl">#</span></i> all'),
+    (re.compile(r"\\it\s+You\\it\*#g"), r'<i>You<span class="youpl">#</span></i> guys'),
+]
+
+V2_LITERAL_REPLACEMENTS: list[tuple[str, str]] = [
+    ("you#g", "you guys"),
+    ("You#g", "You guys"),
+    ("you#a", "you all"),
+    ("You#a", "You all"),
+    ("you#f", "you folks"),
+    ("You#f", "You folks"),
+    ("youyourselves", "you yourselves"),
+    ("Youyourselves", "You yourselves"),
+    ("you#z", 'you<span class="youpl">#</span>'),
+    ("you#v", 'you<span class="youpl">#</span>'),
+    ("you#w", 'you<span class="youpl">#</span>'),
+    ("you#0", 'you<span class="youpl">#</span>'),
+    ("You#z", 'You<span class="youpl">#</span>'),
+    ("You#v", 'You<span class="youpl">#</span>'),
+    ("You#w", 'You<span class="youpl">#</span>'),
+    ("You#0", 'You<span class="youpl">#</span>'),
+    ("your#0", 'your<span class="youpl">#</span>'),
+    ("your#z", 'your<span class="youpl">#</span>'),
+    ("Your#0", 'Your<span class="youpl">#</span>'),
+    ("Your#z", 'Your<span class="youpl">#</span>'),
+    ("yours#0", 'yours<span class="youpl">#</span>'),
+    ("You’ll#0", 'You<span class="youpl">#</span>’ll'),
+    ("you’ll#0", 'you<span class="youpl">#</span>’ll'),
+    ("You’ve#0", 'You<span class="youpl">#</span>’ve'),
+    ("you’ve#0", 'you<span class="youpl">#</span>’ve'),
+    ("you’re#0", 'you<span class="youpl">#</span>’re'),
+    ("You’re#0", 'You<span class="youpl">#</span>’re'),
+    ("guys#", "guys"),
+    ("everybody#0", "everybody"),
+]
+
+
+def apply_v2_replacements(text: str) -> str:
+    updated = text
+    for pattern, repl in V2_PRE_TAG_REPLACEMENTS:
+        updated = pattern.sub(repl, updated)
+    for old, new in V2_LITERAL_REPLACEMENTS:
+        if old in updated:
+            updated = updated.replace(old, new)
+    return updated
+
 
 def to_superscript(num_str: str) -> str:
     return num_str.translate(SUPERSCRIPT_DIGITS)
 
 
 def strip_all_double_bullets(text: str) -> str:
-    # Remove any double bullet pairs regardless of casing or surrounding words.
     return DOUBLE_BULLET_PATTERN.sub("", text)
 
 
 def clean_text(text: str) -> str:
-    # Normalize internal spaces/tabs without altering wording or punctuation.
     return re.sub(r"[ \t]+", " ", text).strip()
 
 
 def _replace_outside_tags(html_or_text: str, pattern: re.Pattern, repl_fn) -> str:
-    # Apply regex replacement only to text segments outside existing HTML tags.
     tokens = re.split(r"(<[^>]+>)", html_or_text)
     for i, tok in enumerate(tokens):
         if tok and not tok.startswith("<"):
@@ -428,7 +474,6 @@ def format_ordinal_book_title(text: str) -> str:
 
 
 def strip_numbered_names(text: str) -> str:
-    # Strip trailing disambiguation digits from Jacob2, Judah*, Nazareth1/2, and Nazarene1.
     def _repl_name(m: re.Match) -> str:
         return (
             m.group(1)
@@ -442,16 +487,11 @@ def strip_numbered_names(text: str) -> str:
 
 
 def linkify_bullet_notes(text: str) -> str:
-    # 1. Strip ALL double bullets first, before normalizing or linking single bullets.
     without_double = _replace_outside_tags(
         strip_all_double_bullets(text), DOUBLE_BULLET_PATTERN, lambda _m: ""
     )
-
-    # Normalize remaining single bullet variants to • for consistent output.
     normalized_bullets = re.sub(_BULLET_ANY, "•", without_double)
 
-    # 2. Wrap only the single bullet (•) in <a href="BulletNotes.html#<anchor>">•</a>
-    #    before any mapped word, keeping the word right after it untouched.
     def _repl_single(m: re.Match) -> str:
         word = m.group(2)
         anchor = BULLET_WORD_TO_ANCHOR.get(word)
@@ -463,8 +503,6 @@ def linkify_bullet_notes(text: str) -> str:
 
 
 def move_footnotes_outside_closing_quotes(soup: BeautifulSoup) -> None:
-    # Move <a class="fn" ...></a> past any immediately following closing quotes,
-    # closing parentheses, and sentence-ending punctuation (e.g., ”).
     for fn_link in list(soup.find_all("a", class_="fn")):
         nxt = fn_link.next_sibling
         if not isinstance(nxt, NavigableString) or isinstance(nxt, Tag):
@@ -492,6 +530,8 @@ def move_footnotes_outside_closing_quotes(soup: BeautifulSoup) -> None:
 
 def normalize_inline_char_markers(text: str) -> str:
     text = strip_all_double_bullets(text)
+    text = apply_v2_replacements(text)
+
     cleaned = re.sub(r"\\\+?x\s+.*?\\\+?x\*", "", text)
     cleaned = re.sub(r"\\\+?fig\s+.*?\\\+?fig\*", "", cleaned)
 
@@ -536,6 +576,7 @@ def normalize_inline_char_markers(text: str) -> str:
     cleaned = re.sub(rf"\\\+?(?:{CHAR_MARKER_ALT})\*", "", cleaned)
     cleaned = re.sub(rf"\\\+?(?:{CHAR_MARKER_ALT})\b\s*", "", cleaned)
 
+    cleaned = apply_v2_replacements(cleaned)
     cleaned = strip_numbered_names(cleaned)
     cleaned = linkify_bullet_notes(cleaned)
     return clean_text(cleaned)
@@ -633,17 +674,19 @@ def parse_usfm(usfm_text: str) -> dict:
     current_chapter: dict | None = None
     current_verse: str = ""
     pending_stanza_break = False
+    pending_section_break_m = False
     current_marker = "p"
     current_block: dict | None = None
 
     def ensure_chapter(c_num: str) -> dict:
-        nonlocal current_chapter, current_verse, current_block, pending_stanza_break
+        nonlocal current_chapter, current_verse, current_block, pending_stanza_break, pending_section_break_m
         for existing in chapters:
             if existing["num"] == c_num:
                 current_chapter = existing
                 current_verse = ""
                 current_block = None
                 pending_stanza_break = False
+                pending_section_break_m = False
                 return current_chapter
         current_chapter = {
             "num": c_num,
@@ -653,14 +696,20 @@ def parse_usfm(usfm_text: str) -> dict:
         current_verse = ""
         current_block = None
         pending_stanza_break = False
+        pending_section_break_m = False
         return current_chapter
 
-    def start_block(marker: str, stanza_break: bool = False) -> dict:
+    def start_block(
+        marker: str,
+        stanza_break: bool = False,
+        extra_classes: list[str] | None = None,
+    ) -> dict:
         nonlocal current_block
         blk = {
             "type": "para",
             "marker": marker,
             "stanza_break": stanza_break,
+            "extra_classes": list(extra_classes or []),
             "parts": [],
         }
         if current_chapter is not None:
@@ -673,19 +722,19 @@ def parse_usfm(usfm_text: str) -> dict:
         if not line:
             continue
 
-        # Book title & header metadata (preserving \add ... \add* as <span class="add">)
         if line.startswith("\\h "):
             picker_book_name = strip_numbered_names(normalize_inline_char_markers(line[3:]))
             continue
         if re.match(r"^\\mt\d*\b", line):
-            title_txt = strip_numbered_names(normalize_inline_char_markers(re.sub(r"^\\mt\d*\s*", "", line)))
+            title_txt = strip_numbered_names(
+                normalize_inline_char_markers(re.sub(r"^\\mt\d*\s*", "", line))
+            )
             if title_txt and not display_book_name:
                 display_book_name = title_txt
             continue
         if line.startswith("\\id ") or re.match(r"^\\toc\d*\b", line):
             continue
 
-        # New chapter
         if line.startswith("\\c "):
             c_num = clean_text(line[3:]).split()[0]
             ensure_chapter(c_num)
@@ -695,10 +744,10 @@ def parse_usfm(usfm_text: str) -> dict:
         if current_chapter is None:
             continue
 
-        # Major section heading (\ms ...), optionally followed by \mr ... on the same line
         if re.match(r"^\\ms\d*\b", line):
             current_block = None
             pending_stanza_break = False
+            pending_section_break_m = False
             ms_body = re.sub(r"^\\ms\d*\s*", "", line)
             mr_split = re.split(r"\s*(?=\\mr\b)", ms_body, maxsplit=1)
             ms_text = normalize_inline_char_markers(mr_split[0])
@@ -713,10 +762,10 @@ def parse_usfm(usfm_text: str) -> dict:
             else:
                 continue
 
-        # Major section reference range (\mr ...)
         if re.match(r"^\\mr\b", line):
             current_block = None
             pending_stanza_break = False
+            pending_section_break_m = False
             mr_text = normalize_inline_char_markers(re.sub(r"^\\mr\s*", "", line))
             if mr_text:
                 mr_blk = start_block(marker="mr", stanza_break=False)
@@ -724,10 +773,10 @@ def parse_usfm(usfm_text: str) -> dict:
                 current_block = None
             continue
 
-        # Descriptive title / Psalm superscription (\d ...)
         if re.match(r"^\\d\b", line):
             current_block = None
             pending_stanza_break = False
+            pending_section_break_m = False
             d_raw = re.sub(r"^\\d\s*", "", line)
             if d_raw:
                 d_blk = start_block(marker="descriptivetitle", stanza_break=False)
@@ -735,11 +784,11 @@ def parse_usfm(usfm_text: str) -> dict:
                 current_block = None
             continue
 
-        # Section heading (\s, \s1, \s2, ...)
         s_match = re.match(r"^\\s(\d*)\s+(.*)$", line)
         if s_match:
             current_block = None
             pending_stanza_break = False
+            pending_section_break_m = False
             level = 2 if s_match.group(1) == "2" else 1
             current_chapter["items"].append({
                 "type": "heading",
@@ -748,35 +797,49 @@ def parse_usfm(usfm_text: str) -> dict:
             })
             continue
 
-        # Section reference (\r ...)
         if line.startswith("\\r "):
             current_block = None
+            pending_section_break_m = False
             current_chapter["items"].append({
                 "type": "section_ref",
                 "text": strip_numbered_names(clean_text(line[3:])),
             })
             continue
 
-        # Blank line / stanza break (\b)
         if line == "\\b":
             pending_stanza_break = True
+            pending_section_break_m = True
             current_block = None
             continue
 
-        # Paragraph / line USFM markers
         para_match = re.match(rf"^\\({PARAGRAPH_MARKER_ALT})\b\s*(.*)$", line)
         if para_match:
             marker = para_match.group(1)
             rest = para_match.group(2).strip()
             current_marker = marker
-            use_break = pending_stanza_break if marker.startswith(("q", "li", "pm", "ph", "iq", "io")) else False
-            current_block = start_block(marker=marker, stanza_break=use_break)
+            extra_classes: list[str] = []
+            if marker == "m" and pending_section_break_m:
+                extra_classes = ["section-break", "no-indent"]
+                use_break = False
+            else:
+                use_break = (
+                    pending_stanza_break
+                    if marker.startswith(("q", "li", "pm", "ph", "iq", "io"))
+                    else False
+                )
+            current_block = start_block(
+                marker=marker,
+                stanza_break=use_break,
+                extra_classes=extra_classes,
+            )
             pending_stanza_break = False
+            pending_section_break_m = False
             if not rest:
                 continue
             line = rest
+        else:
+            pending_section_break_m = False
 
-        # Tokenize inline \v and \f ... \f*
         tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", line)
         for tok in tokens:
             if not tok:
@@ -808,7 +871,10 @@ def parse_usfm(usfm_text: str) -> dict:
                         marker=current_marker,
                         stanza_break=False,
                     )
-                current_block["parts"].append(("fn", (current_chapter["num"], current_verse or ref_label, ref_label, note_body)))
+                current_block["parts"].append((
+                    "fn",
+                    (current_chapter["num"], current_verse or ref_label, ref_label, note_body),
+                ))
                 continue
 
             txt = normalize_inline_char_markers(tok)
@@ -866,7 +932,7 @@ def append_spaced_text(parent: Tag, text: str, after_fn: bool = False) -> None:
     if needs_space:
         parent.append(" ")
 
-    if "<span" in text or "<a " in text:
+    if "<span" in text or "<a " in text or "<i" in text:
         append_parsed_html_fragment(parent, text)
     else:
         parent.append(text)
@@ -967,7 +1033,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
     title_tag = soup.new_tag("title")
     plain_selector_title = re.sub(r"<[^>]+>", "", format_ordinal_book_title(selector_title))
-    title_tag.string = f"{plain_selector_title} — Open Roots Bible v1.0"
+    title_tag.string = f"{plain_selector_title} — Open Roots Bible v2.0"
     css_link = soup.new_tag("link", rel="stylesheet", href="../style.css")
     meta_vp = soup.new_tag(
         "meta",
@@ -979,7 +1045,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     head.append("\n")
 
     h1 = soup.new_tag("h1")
-    h1.string = "Open Roots Bible 1.0"
+    h1.string = "Open Roots Bible 2.0"
 
     p_cc0 = soup.new_tag("p", **{"class": "center"})
     p_cc0.string = "CC0 - Public domain"
@@ -1012,12 +1078,30 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
     for ch in chapters:
         c_num = ch["num"]
+        chapter_anchor_id = f"chapter{c_num}"
+        chapter_anchor_placed = False
         body.append("\n\n")
-        seen_first_heading = False
         inserted_chapter_bold = False
         seen_first_para_in_chapter = False
 
-        for item in ch["items"]:
+        # Determine if this chapter has a paragraph block to receive id="chapterX".
+        # If not (e.g., only headings/section_refs before a non-para block), emit a fallback span.
+        has_para_in_chapter = any(
+            item["type"] == "para"
+            and any(seg_type in ("verse", "text", "fn") for seg_type, _ in item["parts"])
+            for item in ch["items"]
+        )
+        first_para_idx = next(
+            (
+                idx
+                for idx, item in enumerate(ch["items"])
+                if item["type"] == "para"
+                and any(seg_type in ("verse", "text", "fn") for seg_type, _ in item["parts"])
+            ),
+            None,
+        )
+
+        for idx, item in enumerate(ch["items"]):
             kind = item["type"]
 
             if kind == "heading":
@@ -1028,9 +1112,6 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                     h_el = soup.new_tag("p", **{"class": "section2"})
                 else:
                     h_el = soup.new_tag("h4", **{"class": "center add"})
-                if not seen_first_heading:
-                    h_el["id"] = f"chapter{c_num}"
-                    seen_first_heading = True
                 append_parsed_html_fragment(h_el, item["text"])
                 body.append("\n")
                 body.append(h_el)
@@ -1057,13 +1138,20 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                 classes: list[str] = []
                 if marker != "p":
                     classes.append(marker)
+                for cls in item.get("extra_classes") or []:
+                    if cls not in classes:
+                        classes.append(cls)
                 if item["stanza_break"]:
                     classes.append("stanza-break")
                 if not seen_first_para_in_chapter:
-                    classes.append("no-indent")
+                    if "no-indent" not in classes:
+                        classes.append("no-indent")
                     seen_first_para_in_chapter = True
 
                 p_tag = soup.new_tag("p", **({"class": " ".join(classes)} if classes else {}))
+                if idx == first_para_idx and not chapter_anchor_placed:
+                    p_tag["id"] = chapter_anchor_id
+                    chapter_anchor_placed = True
 
                 just_inserted_fn = False
                 for seg_type, payload in item["parts"]:
@@ -1116,6 +1204,12 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
                 body.append("\n")
                 body.append(p_tag)
+
+        if not has_para_in_chapter and not chapter_anchor_placed:
+            anchor_span = soup.new_tag("span", id=chapter_anchor_id)
+            body.append("\n")
+            body.append(anchor_span)
+            body.append("\n")
 
     if footnotes_by_chapter:
         notes_sec = soup.new_tag("section", **{"class": "notes-section"})
@@ -1187,7 +1281,7 @@ def process_file(input_path: Path, output_dir: Path | None = None) -> Path:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Convert USFM Bible files to ORB v1.0 HTML.")
+    parser = argparse.ArgumentParser(description="Convert USFM Bible files to ORB v2.0 HTML.")
     parser.add_argument("inputs", nargs="+", type=Path, help="Input USFM file(s) or directory")
     parser.add_argument("-o", "--output-dir", type=Path, default=None, help="Output directory")
     args = parser.parse_args()
