@@ -759,6 +759,7 @@ def parse_usfm(usfm_text: str) -> dict:
     consecutive_empty_p = 0
     pending_b_before_m = False
     pending_m_no_indent = False
+    pending_chapter_break_classes: list[str] = []
     had_explicit_break = True
     current_marker = "p"
     current_block: dict | None = None
@@ -794,8 +795,13 @@ def parse_usfm(usfm_text: str) -> dict:
         stanza_break: bool = False,
         extra_classes: list[str] | None = None,
     ) -> dict:
-        nonlocal current_block, pending_section_break, had_explicit_break
+        nonlocal current_block, pending_section_break, pending_chapter_break_classes, had_explicit_break
         blk_extra = list(extra_classes or [])
+        if pending_chapter_break_classes:
+            for cls in pending_chapter_break_classes:
+                if cls not in blk_extra:
+                    blk_extra.append(cls)
+            pending_chapter_break_classes = []
         if pending_section_break:
             if "section-break" not in blk_extra:
                 blk_extra.append("section-break")
@@ -862,7 +868,7 @@ def parse_usfm(usfm_text: str) -> dict:
                 had_explicit_break = False
 
     def handle_chapter_marker(c_num: str, has_preceding_text: bool) -> None:
-        nonlocal current_block, current_marker, had_explicit_break, last_line_ended_with_dash
+        nonlocal current_block, current_marker, pending_b_before_m, pending_chapter_break_classes, had_explicit_break, last_line_ended_with_dash
         prev_block = _can_continue_prev_para(chapters)
         is_mid_sentence = (
             (has_preceding_text or not had_explicit_break)
@@ -883,6 +889,9 @@ def parse_usfm(usfm_text: str) -> dict:
             current_block = target_block
             last_line_ended_with_dash = False
         else:
+            if pending_b_before_m:
+                pending_chapter_break_classes = ["section-break", "no-indent"]
+                pending_b_before_m = False
             ensure_chapter(c_num, continuation=False)
             current_marker = "p"
             had_explicit_break = True
@@ -937,6 +946,7 @@ def parse_usfm(usfm_text: str) -> dict:
             consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
+            pending_chapter_break_classes = []
             had_explicit_break = True
             ms_body = re.sub(r"^\\ms\d*\s*", "", line)
             mr_split = re.split(r"\s*(?=\\mr\b)", ms_body, maxsplit=1)
@@ -960,6 +970,7 @@ def parse_usfm(usfm_text: str) -> dict:
             consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
+            pending_chapter_break_classes = []
             had_explicit_break = True
             mr_text = normalize_inline_char_markers(re.sub(r"^\\mr\s*", "", line))
             if mr_text:
@@ -976,6 +987,7 @@ def parse_usfm(usfm_text: str) -> dict:
             consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
+            pending_chapter_break_classes = []
             had_explicit_break = True
             d_raw = re.sub(r"^\\d\s*", "", line)
             if d_raw:
@@ -993,6 +1005,7 @@ def parse_usfm(usfm_text: str) -> dict:
             consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
+            pending_chapter_break_classes = []
             had_explicit_break = True
             level = 2 if s_match.group(1) == "2" else 1
             current_chapter["items"].append({
@@ -1009,6 +1022,7 @@ def parse_usfm(usfm_text: str) -> dict:
             consecutive_empty_p = 0
             pending_b_before_m = False
             pending_m_no_indent = False
+            pending_chapter_break_classes = []
             had_explicit_break = True
             current_chapter["items"].append({
                 "type": "section_ref",
