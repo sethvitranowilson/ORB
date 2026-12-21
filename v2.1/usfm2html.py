@@ -1209,13 +1209,15 @@ def _splice_mid_sentence_chapters(soup: BeautifulSoup, mid_sentence_chapters: li
         cb_b = soup.new_tag("b")
         cb_b.string = c_num
         cb_span.append(cb_b)
+        cb_span.append(NavigableString("\u00a0"))
         if (
             prev_p.contents
             and isinstance(prev_p.contents[-1], NavigableString)
             and not isinstance(prev_p.contents[-1], Tag)
-            and not str(prev_p.contents[-1]).endswith((" ", "\n"))
+            and str(prev_p.contents[-1]).endswith((" ", "\n"))
         ):
-            prev_p.append(" ")
+            trimmed = str(prev_p.contents[-1]).rstrip(" \n")
+            prev_p.contents[-1].replace_with(trimmed)
         prev_p.append(cb_span)
         for child in list(chap_p.contents):
             prev_p.append(child.extract())
@@ -1497,6 +1499,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
     html_out = str(soup)
     html_out = re.sub(r"</body>\s*</html>\s*$", FOOTNOTE_COUNTER_SCRIPT, html_out)
+    html_out = html_out.replace("\u00a0", "&nbsp;")
     html_out = strip_numbered_names(html_out)
     return html_out
 
