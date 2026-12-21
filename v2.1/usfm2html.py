@@ -1385,13 +1385,14 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                             p_tag.contents
                             and isinstance(p_tag.contents[-1], NavigableString)
                             and not isinstance(p_tag.contents[-1], Tag)
-                            and not str(p_tag.contents[-1]).endswith((" ", "\n"))
                         ):
-                            p_tag.append(" ")
+                            trimmed = str(p_tag.contents[-1]).rstrip(" \n")
+                            p_tag.contents[-1].replace_with(trimmed)
                         cb_span = soup.new_tag("span", id=f"chapter{cb_num}")
                         cb_b = soup.new_tag("b")
                         cb_b.string = cb_num
                         cb_span.append(cb_b)
+                        cb_span.append(NavigableString("\u00a0"))
                         p_tag.append(cb_span)
                         just_inserted_fn = False
 
