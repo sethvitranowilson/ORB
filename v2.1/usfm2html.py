@@ -1181,7 +1181,6 @@ def parse_portions_spec(spec: str | dict | None) -> dict[str, list[tuple[int, in
                 mapping.setdefault(fname, []).extend(ranges)
         return mapping
 
-    # String form: supports "Mt1.1-8.18,Mt8.22-10.36,Mk1.1-8.29"
     current_fname: str | None = None
     for raw in str(spec).split(","):
         item = raw.strip()
@@ -1217,7 +1216,6 @@ def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tupl
     filtered_chapters: list[dict] = []
     for ch in parsed["chapters"]:
         c_num = int(ch["num"])
-        # Quick check whether any verse in this chapter overlaps the requested ranges
         chapter_has_any = False
         for item in ch["items"]:
             if item["type"] != "para":
@@ -1265,8 +1263,12 @@ def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tupl
                     new_items.append(item)
                 continue
 
-            # Split para parts around verse boundaries so omitted verses can be dropped
-            current_out_para = None
+            # Only break the output paragraph on genuine USFM breaks/markers,
+            # while still letting active_include carry continuation text across paragraphs.
+            item_extra = list(item.get("extra_classes") or [])
+            if item.get("stanza_break") or item_extra or item["marker"] != "p":
+                current_out_para = None
+
             for seg_type, payload in item["parts"]:
                 if seg_type == "verse":
                     _, vs, ve = payload
@@ -1279,21 +1281,33 @@ def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tupl
                             flush_gap_if_needed(force_chapter_header=is_missing_start)
                         included_verses.extend(range(vs_i, ve_i + 1))
                         active_include = True
-                        current_out_para = {
-                            "type": "para",
-                            "marker": item["marker"],
-                            "stanza_break": item["stanza_break"],
-                            "extra_classes": list(item.get("extra_classes") or []),
-                            "parts": [(seg_type, payload)],
-                            "merged_continuation": item.get("merged_continuation", False),
-                        }
-                        new_items.append(current_out_para)
+                        if current_out_para is None:
+                            current_out_para = {
+                                "type": "para",
+                                "marker": item["marker"],
+                                "stanza_break": item["stanza_break"],
+                                "extra_classes": list(item_extra),
+                                "parts": [],
+                                "merged_continuation": item.get("merged_continuation", False),
+                            }
+                            new_items.append(current_out_para)
+                        current_out_para["parts"].append((seg_type, payload))
                     else:
                         active_include = False
                         current_out_para = None
                         had_omitted_before = True
                 else:
-                    if active_include and current_out_para is not None:
+                    if active_include:
+                        if current_out_para is None:
+                            current_out_para = {
+                                "type": "para",
+                                "marker": item["marker"],
+                                "stanza_break": item["stanza_break"],
+                                "extra_classes": list(item_extra),
+                                "parts": [],
+                                "merged_continuation": item.get("merged_continuation", False),
+                            }
+                            new_items.append(current_out_para)
                         current_out_para["parts"].append((seg_type, payload))
 
         if had_omitted_before:
