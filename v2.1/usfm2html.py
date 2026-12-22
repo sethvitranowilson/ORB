@@ -858,6 +858,114 @@ def format_footnote_text(
     )
 
 
+def load_fn2fnrefs(path: Path | None) -> dict[str, list[dict]]:
+    if not path or not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return data if isinstance(data, dict) else {}
+
+
+def _resolve_fn2fn_href(
+    rule: dict,
+    current_book_file: str,
+    portions_map: dict[str, list[tuple[int, int, int, int]]] | None,
+) -> str | None:
+    target_book = (
+        resolve_book_file(rule.get("target_book", ""))
+        or rule.get("target_book")
+        or current_book_file
+    )
+    chap = int(rule["target_chap"])
+    verse = int(rule["target_verse"])
+    anchor = rule["anchor"].lstrip("#")
+    same_book = bool(rule.get("same_book", target_book == current_book_file))
+
+    in_portions = is_verse_in_portions(target_book, chap, verse, portions_map)
+    if portions_map and not in_portions:
+        return None
+
+    if same_book:
+        return f"#{anchor}"
+    return f"{target_book}#{anchor}"
+
+
+def apply_fn2fn_overrides(
+    html_str: str,
+    output_filename: str,
+    fn2fn_rules: dict[str, list[dict]],
+    portions_map: dict[str, list[tuple[int, int, int, int]]] | None = None,
+) -> str:
+    rules = fn2fn_rules.get(output_filename)
+    if not rules:
+        return html_str
+
+    soup = BeautifulSoup(html_str, "html.parser")
+    changed = False
+
+    for rule in rules:
+        fn_id = rule.get("fn_id")
+        needle = rule.get("text")
+        if not fn_id or not needle:
+            continue
+
+        href = _resolve_fn2fn_href(rule, output_filename, portions_map)
+        if not href:
+            continue
+
+        li = soup.find("li", id=fn_id)
+        if li is None:
+            continue
+
+        replaced_existing = False
+        for a_tag in li.find_all("a"):
+            if a_tag.get_text() == needle:
+                a_tag["href"] = href
+                a_tag.attrs.pop("target", None)
+                a_tag.attrs.pop("rel", None)
+                replaced_existing = True
+                changed = True
+
+        if replaced_existing:
+            continue
+
+        for text_node in list(li.find_all(string=True)):
+            if not isinstance(text_node, NavigableString) or isinstance(text_node, Tag):
+                continue
+            parent = text_node.parent
+            if parent is None or parent.name == "a":
+                continue
+            if "fn-back" in (parent.get("class") or []):
+                continue
+
+            raw = str(text_node)
+            if needle not in raw:
+                continue
+
+            parts = raw.split(needle)
+            frag_nodes = []
+            for idx, part in enumerate(parts):
+                if part:
+                    frag_nodes.append(NavigableString(part))
+                if idx < len(parts) - 1:
+                    a_tag = soup.new_tag("a", href=href)
+                    a_tag.string = needle
+                    frag_nodes.append(a_tag)
+
+            for node in frag_nodes[:-1]:
+                text_node.insert_before(node)
+            text_node.replace_with(frag_nodes[-1])
+            changed = True
+
+    if not changed:
+        return html_str
+
+    out = str(soup)
+    out = re.sub(r"</body>\s*</html>\s*$", FOOTNOTE_COUNTER_SCRIPT, out)
+    out = out.replace("\u00a0", "&nbsp;")
+    out = out.replace("&amp;ndash;", "&ndash;")
+    return out
+
+
 def append_parsed_html_fragment(parent: Tag, html_fragment: str) -> None:
     frag = BeautifulSoup(html_fragment, "html.parser")
     for child in list(frag.contents):
@@ -2029,6 +2137,7 @@ def process_file(
     input_path: Path,
     output_dir: Path | None = None,
     portions_map: dict[str, list[tuple[int, int, int, int]]] | None = None,
+    fn2fn_rules: dict[str, list[dict]] | None = None,
 ) -> Path:
     usfm_text = input_path.read_text(encoding="utf-8")
     parsed = parse_usfm(usfm_text, portions_map=portions_map)
@@ -2043,6 +2152,13 @@ def process_file(
         output_filename=out_name,
         allowed_book_files=allowed_book_files,
     )
+    if fn2fn_rules:
+        html_str = apply_fn2fn_overrides(
+            html_str,
+            output_filename=out_name,
+            fn2fn_rules=fn2fn_rules,
+            portions_map=portions_map,
+        )
     target_dir = output_dir or input_path.parent
     target_dir.mkdir(parents=True, exist_ok=True)
     out_path = target_dir / out_name
@@ -2066,6 +2182,12 @@ def main() -> None:
         default=None,
         help="Inline comma-separated portions override, e.g. 'Mt1.1-8.18,Mk1.1-8.29'",
     )
+    parser.add_argument(
+        "--fn2fn-file",
+        type=Path,
+        default=None,
+        help="Path to fn2fnrefs.json for manual footnote-to-footnote link overrides",
+    )
     args = parser.parse_args()
 
     portions_map: dict[str, list[tuple[int, int, int, int]]] = {}
@@ -2074,6 +2196,17 @@ def main() -> None:
         portions_map.update(parse_portions_spec(data))
     if args.portions:
         portions_map.update(parse_portions_spec(args.portions))
+
+    fn2fn_path = args.fn2fn_file
+    if fn2fn_path is None:
+        candidate = Path("fn2fnrefs.json")
+        if candidate.exists():
+            fn2fn_path = candidate
+        else:
+            script_candidate = Path(__file__).resolve().parent / "fn2fnrefs.json"
+            if script_candidate.exists():
+                fn2fn_path = script_candidate
+    fn2fn_rules = load_fn2fnrefs(fn2fn_path)
 
     files: list[Path] = []
     for p in args.inputs:
@@ -2088,7 +2221,12 @@ def main() -> None:
             files.append(p)
 
     for f in files:
-        out_p = process_file(f, args.output_dir, portions_map=portions_map)
+        out_p = process_file(
+            f,
+            args.output_dir,
+            portions_map=portions_map,
+            fn2fn_rules=fn2fn_rules,
+        )
         print(f"Wrote {out_p}")
 
 
