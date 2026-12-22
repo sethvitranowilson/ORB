@@ -763,11 +763,11 @@ def linkify_verse_refs_in_text(
         return SECTION_CHAPTER_ONLY_PATTERN.sub(repl_sec_chap, text)
 
     chained_ref_re = re.compile(
-        r"((?:,|;|\band\b|\bor\b)\s*)(\d+):(\d+)(?:\s*[–—-]\s*\d+)?",
+        r"(?P<sep>(?:,|;|\band\b|\bor\b)\s*)(?P<c_chap>\d+):(?P<c_verse>\d+)(?:\s*[–—-]\s*\d+)?",
         re.IGNORECASE,
     )
     combined_fn_re = re.compile(
-        rf"({VERSE_REF_PATTERN.pattern})|({chained_ref_re.pattern})",
+        rf"(?P<full_ref>\b(?P<book>{_BOOK_REGEX_ALT})\s+(?P<chap>\d+):(?P<verse>\d+)(?:\s*[–—-]\s*\d+)?)|{chained_ref_re.pattern}",
         re.IGNORECASE,
     )
 
@@ -783,18 +783,19 @@ def linkify_verse_refs_in_text(
 
     def repl_fn_combined(m: re.Match) -> str:
         nonlocal last_book_file
-        if m.group(1):
-            book_file = resolve_book_file(m.group(2))
+        full_ref = m.group("full_ref")
+        if full_ref:
+            book_file = resolve_book_file(m.group("book"))
             if not book_file:
                 last_book_file = None
-                return m.group(1)
+                return full_ref
             last_book_file = book_file
-            return _build_verse_link(book_file, m.group(3), m.group(4), m.group(1))
+            return _build_verse_link(book_file, m.group("chap"), m.group("verse"), full_ref)
 
-        sep = m.group(5)
-        chap = m.group(6)
-        verse = m.group(7)
-        if not last_book_file:
+        sep = m.group("sep") or ""
+        chap = m.group("c_chap")
+        verse = m.group("c_verse")
+        if not last_book_file or not chap or not verse:
             return m.group(0)
         ref_text = m.group(0)[len(sep):]
         return sep + _build_verse_link(last_book_file, chap, verse, ref_text)
