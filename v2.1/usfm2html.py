@@ -1214,6 +1214,7 @@ def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tupl
         return parsed
 
     filtered_chapters: list[dict] = []
+    prev_included_chap: int | None = None
     for ch in parsed["chapters"]:
         c_num = int(ch["num"])
         chapter_has_any = False
@@ -1230,6 +1231,16 @@ def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tupl
                 break
         if not chapter_has_any:
             continue
+
+        if prev_included_chap is not None and c_num > prev_included_chap + 1 and filtered_chapters:
+            filtered_chapters[-1]["items"].append({
+                "type": "para",
+                "marker": "p",
+                "stanza_break": False,
+                "extra_classes": ["no-indent"],
+                "parts": [("text", "...")],
+                "merged_continuation": False,
+            })
 
         new_items: list[dict] = []
         pending_headers: list[dict] = []
@@ -1328,6 +1339,7 @@ def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tupl
                 "items": new_items,
                 "continuation_chapter": ch.get("continuation_chapter", False),
             })
+            prev_included_chap = c_num
 
     return {
         **parsed,
