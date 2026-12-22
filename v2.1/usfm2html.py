@@ -1222,8 +1222,8 @@ def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tupl
                 continue
             for seg_type, payload in item["parts"]:
                 if seg_type == "verse":
-                    _, vs, ve = payload
-                    if _verse_in_ranges(c_num, int(vs), int(ve or vs), ranges):
+                    cv_c, vs, ve = payload
+                    if _verse_in_ranges(int(cv_c), int(vs), int(ve or vs), ranges):
                         chapter_has_any = True
                         break
             if chapter_has_any:
@@ -1232,6 +1232,7 @@ def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tupl
             continue
 
         new_items: list[dict] = []
+        pending_headers: list[dict] = []
         included_verses: list[int] = []
         had_omitted_before = False
         active_include = False
@@ -1258,27 +1259,33 @@ def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tupl
             current_out_para = None
 
         for item in ch["items"]:
-            if item["type"] != "para":
-                if active_include:
-                    new_items.append(item)
+            if item["type"] in ("heading", "section_ref"):
+                pending_headers.append(item)
                 continue
 
-            # Only break the output paragraph on genuine USFM breaks/markers,
-            # while still letting active_include carry continuation text across paragraphs.
             item_extra = list(item.get("extra_classes") or [])
             if item.get("stanza_break") or item_extra or item["marker"] != "p":
                 current_out_para = None
 
             for seg_type, payload in item["parts"]:
+                if seg_type == "chapter_break":
+                    if active_include and current_out_para is not None:
+                        current_out_para["parts"].append((seg_type, payload))
+                    continue
+
                 if seg_type == "verse":
-                    _, vs, ve = payload
+                    cv_c, vs, ve = payload
+                    v_chap = int(cv_c)
                     vs_i = int(vs)
                     ve_i = int(ve or vs)
-                    in_range = _verse_in_ranges(c_num, vs_i, ve_i, ranges)
+                    in_range = _verse_in_ranges(v_chap, vs_i, ve_i, ranges)
                     if in_range:
                         if had_omitted_before:
                             is_missing_start = (not included_verses) and (vs_i > 1)
                             flush_gap_if_needed(force_chapter_header=is_missing_start)
+                        if pending_headers:
+                            new_items.extend(pending_headers)
+                            pending_headers.clear()
                         included_verses.extend(range(vs_i, ve_i + 1))
                         active_include = True
                         if current_out_para is None:
@@ -1293,6 +1300,7 @@ def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tupl
                             new_items.append(current_out_para)
                         current_out_para["parts"].append((seg_type, payload))
                     else:
+                        pending_headers.clear()
                         active_include = False
                         current_out_para = None
                         had_omitted_before = True
@@ -1311,6 +1319,7 @@ def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tupl
                         current_out_para["parts"].append((seg_type, payload))
 
         if had_omitted_before:
+            pending_headers.clear()
             flush_gap_if_needed(force_chapter_header=False)
 
         if new_items:
