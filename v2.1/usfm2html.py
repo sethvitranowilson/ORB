@@ -646,7 +646,36 @@ def resolve_book_file(raw_book: str) -> str | None:
     return BOOK_NAME_TO_FILE.get(key)
 
 
-def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
+def _verse_in_ranges(chap: int, verse_start: int, verse_end: int, ranges: list[tuple[int, int, int, int]]) -> bool:
+    v_key = (chap, verse_start)
+    v_end_key = (chap, verse_end)
+    for sc, sv, ec, ev in ranges:
+        start_key = (sc, sv)
+        end_key = (ec, ev)
+        if not (v_end_key < start_key or v_key > end_key):
+            return True
+    return False
+
+
+def is_verse_in_portions(
+    book_file: str,
+    chap: int,
+    verse: int,
+    portions_map: dict[str, list[tuple[int, int, int, int]]] | None,
+) -> bool:
+    if not portions_map:
+        return True
+    ranges = portions_map.get(book_file)
+    if not ranges:
+        return False
+    return _verse_in_ranges(chap, verse, verse, ranges)
+
+
+def linkify_verse_refs_in_text(
+    text: str,
+    section_mode: bool = False,
+    portions_map: dict[str, list[tuple[int, int, int, int]]] | None = None,
+) -> str:
     if section_mode:
         if re.search(VERSE_REF_PATTERN, text):
             def repl_sec_verse(m: re.Match) -> str:
@@ -680,17 +709,22 @@ def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
             return m.group(0)
         chap = m.group(2)
         verse = m.group(3)
+        if is_verse_in_portions(book_file, int(chap), int(verse), portions_map):
+            return f'<a href="{book_file}#{chap}-{verse}">{m.group(0)}</a>'
         return (
-            f'<a href="{book_file}#{chap}-{verse}" '
+            f'<a href="../v1/{book_file}#{chap}-{verse}" '
             f'target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
         )
 
     return VERSE_REF_PATTERN.sub(repl_fn_verse, text)
 
 
-def format_footnote_text(note_text: str) -> str:
+def format_footnote_text(
+    note_text: str,
+    portions_map: dict[str, list[tuple[int, int, int, int]]] | None = None,
+) -> str:
     with_bullets = linkify_bullet_notes(note_text)
-    return linkify_verse_refs_in_text(with_bullets, section_mode=False)
+    return linkify_verse_refs_in_text(with_bullets, section_mode=False, portions_map=portions_map)
 
 
 def append_parsed_html_fragment(parent: Tag, html_fragment: str) -> None:
@@ -699,7 +733,13 @@ def append_parsed_html_fragment(parent: Tag, html_fragment: str) -> None:
         parent.append(child.extract())
 
 
-def tokenize_inline_parts(line: str, chap_num: str, current_verse: str, parts: list) -> None:
+def tokenize_inline_parts(
+    line: str,
+    chap_num: str,
+    current_verse: str,
+    parts: list,
+    portions_map: dict[str, list[tuple[int, int, int, int]]] | None = None,
+) -> None:
     tokens = re.split(rf"{VERSE_SPLIT_PATTERN}|(\\f\s+.*?\\f\*)", line)
     for tok in tokens:
         if not tok:
@@ -718,7 +758,7 @@ def tokenize_inline_parts(line: str, chap_num: str, current_verse: str, parts: l
             ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
             raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
             raw_note = normalize_inline_char_markers(raw_note)
-            note_body = format_footnote_text(raw_note)
+            note_body = format_footnote_text(raw_note, portions_map=portions_map)
             parts.append(("fn", (chap_num, current_verse or ref_label, ref_label, note_body)))
             continue
         txt = normalize_inline_char_markers(tok)
@@ -750,7 +790,10 @@ def _normalize_inline_breaks_and_chapters(usfm_text: str) -> str:
     return text
 
 
-def parse_usfm(usfm_text: str) -> dict:
+def parse_usfm(
+    usfm_text: str,
+    portions_map: dict[str, list[tuple[int, int, int, int]]] | None = None,
+) -> dict:
     usfm_text = _normalize_inline_breaks_and_chapters(usfm_text)
 
     picker_book_name = ""
@@ -859,7 +902,7 @@ def parse_usfm(usfm_text: str) -> dict:
                 ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
                 raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
                 raw_note = normalize_inline_char_markers(raw_note)
-                note_body = format_footnote_text(raw_note)
+                note_body = format_footnote_text(raw_note, portions_map=portions_map)
                 if current_block is None:
                     current_block = start_block(marker=current_marker, stanza_break=False)
                 current_block["parts"].append((
@@ -1026,7 +1069,13 @@ def parse_usfm(usfm_text: str) -> dict:
             d_raw = re.sub(r"^\\d\s*", "", line)
             if d_raw:
                 d_blk = start_block(marker="descriptivetitle", stanza_break=False)
-                tokenize_inline_parts(d_raw, current_chapter["num"], current_verse, d_blk["parts"])
+                tokenize_inline_parts(
+                    d_raw,
+                    current_chapter["num"],
+                    current_verse,
+                    d_blk["parts"],
+                    portions_map=portions_map,
+                )
                 current_block = None
             continue
 
@@ -1195,17 +1244,6 @@ def parse_portions_spec(spec: str | dict | None) -> dict[str, list[tuple[int, in
         elif current_fname:
             mapping.setdefault(current_fname, []).extend(_parse_range_list(item))
     return mapping
-
-
-def _verse_in_ranges(chap: int, verse_start: int, verse_end: int, ranges: list[tuple[int, int, int, int]]) -> bool:
-    v_key = (chap, verse_start)
-    v_end_key = (chap, verse_end)
-    for sc, sv, ec, ev in ranges:
-        start_key = (sc, sv)
-        end_key = (ec, ev)
-        if not (v_end_key < start_key or v_key > end_key):
-            return True
-    return False
 
 
 def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tuple[int, int, int, int]]) -> dict:
@@ -1842,7 +1880,7 @@ def process_file(
     portions_map: dict[str, list[tuple[int, int, int, int]]] | None = None,
 ) -> Path:
     usfm_text = input_path.read_text(encoding="utf-8")
-    parsed = parse_usfm(usfm_text)
+    parsed = parse_usfm(usfm_text, portions_map=portions_map)
     out_name = get_output_filename(parsed)
     allowed_book_files: set[str] | None = None
     if portions_map:
