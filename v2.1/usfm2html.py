@@ -1393,6 +1393,7 @@ def build_nav_pickers(
     picker_book_name: str,
     output_filename: str,
     chap_nums: list[str],
+    allowed_book_files: set[str] | None = None,
 ) -> Tag:
     p_picker = soup.new_tag("p", **{"class": "center no-indent"})
 
@@ -1408,16 +1409,24 @@ def build_nav_pickers(
 
     plain_picker = re.sub(r"<[^>]+>", "", picker_book_name).strip()
 
+    books_to_show = BIBLE_BOOKS
+    if allowed_book_files:
+        books_to_show = [
+            (title, fname)
+            for title, fname in BIBLE_BOOKS
+            if fname in allowed_book_files or fname == output_filename
+        ]
+
     book_placeholder = soup.new_tag("option", value="", disabled="disabled")
     if not any(
         fname == output_filename or title.lower() == plain_picker.lower()
-        for title, fname in BIBLE_BOOKS
+        for title, fname in books_to_show
     ):
         book_placeholder["selected"] = "selected"
     book_placeholder.string = "Select a book..."
     book_select.append(book_placeholder)
 
-    for title, fname in BIBLE_BOOKS:
+    for title, fname in books_to_show:
         opt = soup.new_tag("option", value=fname)
         if fname == output_filename or title.lower() == plain_picker.lower():
             opt["selected"] = "selected"
@@ -1491,7 +1500,11 @@ def _splice_mid_sentence_chapters(soup: BeautifulSoup, mid_sentence_chapters: li
         chap_p.decompose()
 
 
-def render_html(parsed: dict, output_filename: str = "") -> str:
+def render_html(
+    parsed: dict,
+    output_filename: str = "",
+    allowed_book_files: set[str] | None = None,
+) -> str:
     book_name = parsed["book_name"]
     picker_book_name = parsed.get("picker_book_name", book_name)
     chapters = parsed["chapters"]
@@ -1555,7 +1568,13 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     a_exp2.string = "Symbols and Usage"
     p_exp2.append(a_exp2)
 
-    p_picker = build_nav_pickers(soup, picker_book_name, output_filename, chap_nums)
+    p_picker = build_nav_pickers(
+        soup,
+        picker_book_name,
+        output_filename,
+        chap_nums,
+        allowed_book_files=allowed_book_files,
+    )
 
     h2_book = soup.new_tag("h2", **{"class": "center"})
     append_parsed_html_fragment(h2_book, format_ordinal_book_title(book_name))
@@ -1817,9 +1836,16 @@ def process_file(
     usfm_text = input_path.read_text(encoding="utf-8")
     parsed = parse_usfm(usfm_text)
     out_name = get_output_filename(parsed)
-    if portions_map and out_name in portions_map:
-        parsed = filter_parsed_portions(parsed, out_name, portions_map[out_name])
-    html_str = render_html(parsed, output_filename=out_name)
+    allowed_book_files: set[str] | None = None
+    if portions_map:
+        allowed_book_files = set(portions_map.keys())
+        if out_name in portions_map:
+            parsed = filter_parsed_portions(parsed, out_name, portions_map[out_name])
+    html_str = render_html(
+        parsed,
+        output_filename=out_name,
+        allowed_book_files=allowed_book_files,
+    )
     target_dir = output_dir or input_path.parent
     target_dir.mkdir(parents=True, exist_ok=True)
     out_path = target_dir / out_name
