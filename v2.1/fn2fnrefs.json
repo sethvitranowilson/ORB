@@ -1,0 +1,242 @@
+{
+  "Matthew.html": [
+    {
+      "fn_id": "fn-2-9",
+      "text": "verse 2",
+      "target_book": "Matthew.html",
+      "target_chap": 2,
+      "target_verse": 2,
+      "anchor": "fn-2-2b",
+      "same_book": true
+    },
+    {
+      "fn_id": "fn-8-28",
+      "text": "Mark 5:1",
+      "target_book": "Mark.html",
+      "target_chap": 5,
+      "target_verse": 1,
+      "anchor": "fn-5-1",
+      "same_book": false
+    },
+    {
+      "fn_id": "fn-11-3",
+      "text": "Revelation 1:4",
+      "target_book": "Revelation.html",
+      "target_chap": 1,
+      "target_verse": 4,
+      "anchor": "fn-1-4b",
+      "same_book": false
+    },
+    {
+      "fn_id": "fn-12-24",
+      "text": "10:25",
+      "target_book": "Matthew.html",
+      "target_chap": 10,
+      "target_verse": 25,
+      "anchor": "fn-10-25",
+      "same_book": true
+    },
+    {
+      "fn_id": "fn-21-3",
+      "text": "Luke 19:31",
+      "target_book": "Luke.html",
+      "target_chap": 19,
+      "target_verse": 31,
+      "anchor": "fn-19-31",
+      "same_book": false
+    },
+    {
+      "fn_id": "fn-21-9c",
+      "text": "Matthew 11:3",
+      "target_book": "Matthew.html",
+      "target_chap": 11,
+      "target_verse": 3,
+      "anchor": "fn-11-3",
+      "same_book": true
+    },
+    {
+      "fn_id": "fn-23-39b",
+      "text": "Matthew 11:3",
+      "target_book": "Matthew.html",
+      "target_chap": 11,
+      "target_verse": 3,
+      "anchor": "fn-11-3",
+      "same_book": true
+    },
+    {
+      "fn_id": "fn-24-38",
+      "text": "Genesis 6:14",
+      "target_book": "Genesis.html",
+      "target_chap": 6,
+      "target_verse": 14,
+      "anchor": "fn-6-14",
+      "same_book": false
+    }
+  ],
+  "Mark.html": [
+    {
+      "fn_id": "fn-3-14b",
+      "text": "6:30",
+      "target_book": "Mark.html",
+      "target_chap": 6,
+      "target_verse": 30,
+      "anchor": "fn-6-30",
+      "same_book": true
+    },
+    {
+      "fn_id": "fn-3-22",
+      "text": "Matthew 10:25",
+      "target_book": "Matthew.html",
+      "target_chap": 10,
+      "target_verse": 25,
+      "anchor": "fn-10-25",
+      "same_book": false
+    },
+    {
+      "fn_id": "fn-6-14",
+      "text": "verse 23",
+      "target_book": "Mark.html",
+      "target_chap": 6,
+      "target_verse": 23,
+      "anchor": "fn-6-23b",
+      "same_book": true
+    },
+    {
+      "fn_id": "fn-8-15b",
+      "text": "3:6",
+      "target_book": "Mark.html",
+      "target_chap": 3,
+      "target_verse": 6,
+      "anchor": "fn-3-6",
+      "same_book": true
+    },
+    {
+      "fn_id": "fn-11-3",
+      "text": "Luke 19:31",
+      "target_book": "Luke.html",
+      "target_chap": 19,
+      "target_verse": 31,
+      "anchor": "fn-19-31",
+      "same_book": false
+    },
+    {
+      "fn_id": "fn-11-9c",
+      "text": "Matthew 11:3",
+      "target_book": "Matthew.html",
+      "target_chap": 11,
+      "target_verse": 3,
+      "anchor": "fn-11-3",
+      "same_book": false
+    }
+  ],
+  "Luke.html": [
+    {
+      "fn_id": "fn-1-68b",
+      "text": "Luke 19:44",
+      "target_book": "Luke.html",
+      "target_chap": 19,
+      "target_verse": 44,
+      "anchor": "fn-19-44",
+      "same_book": true
+    },
+    {
+      "fn_id": "fn-3-36",
+      "text": "Genesis 11:12",
+      "target_book": "Genesis.html",
+      "target_chap": 11,
+      "target_verse": 12,
+      "anchor": "fn-11-12",
+      "same_book": false
+    },
+    {
+      "fn_id": "fn-6-13",
+      "text": "9:10",
+      "target_book": "Luke.html",
+      "target_chap": 9,
+      "target_verse": 10,
+      "anchor": "fn-9-10",
+      "same_book": true
+    },
+    {
+      "fn_id": "fn-7-7",
+      "text": "Matthew 8:8",
+      "target_book": "Matthew.html",
+      "target_chap": 8,
+      "target_verse": 8,
+      "anchor": "fn-8-8b",
+      "same_book": false
+    },
+    {
+      "fn_id": "fn-7-19b",
+      "text": "Revelation 1:4",
+      "target_book": "Revelation.html",
+      "target_chap": 1,
+      "target_verse": 4,
+      "anchor": "fn-1-4b",
+      "same_book": false
+    },
+    {
+      "fn_id": "fn-7-24",
+      "text": "Matthew 11:9",
+      "target_book": "Matthew.html",
+      "target_chap": 11,
+      "target_verse": 9,
+      "anchor": "fn-11-9",
+      "same_book": false
+    },
+    {
+      "fn_id": "fn-8-37",
+      "text": "verse 26",
+      "target_book": "Luke.html",
+      "target_chap": 8,
+      "target_verse": 26,
+      "anchor": "fn-8-26",
+      "same_book": true
+    },
+    {
+      "fn_id": "fn-10-17",
+      "text": "verse 1",
+      "target_book": "Luke.html",
+      "target_chap": 10,
+      "target_verse": 1,
+      "anchor": "fn-10-1b",
+      "same_book": true
+    },
+    {
+      "fn_id": "fn-11-15",
+      "text": "Matthew 10:25",
+      "target_book": "Matthew.html",
+      "target_chap": 10,
+      "target_verse": 25,
+      "anchor": "fn-10-25",
+      "same_book": false
+    },
+    {
+      "fn_id": "fn-13-35b",
+      "text": "Luke 7:19",
+      "target_book": "Luke.html",
+      "target_chap": 7,
+      "target_verse": 19,
+      "anchor": "fn-7-19b",
+      "same_book": true
+    },
+    {
+      "fn_id": "fn-17-27",
+      "text": "Genesis 6:14",
+      "target_book": "Genesis.html",
+      "target_chap": 6,
+      "target_verse": 14,
+      "anchor": "fn-6-14",
+      "same_book": false
+    },
+    {
+      "fn_id": "fn-19-38b",
+      "text": "Luke 7:19",
+      "target_book": "Luke.html",
+      "target_chap": 7,
+      "target_verse": 19,
+      "anchor": "fn-7-19b",
+      "same_book": true
+    }
+  ]
+}
