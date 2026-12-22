@@ -594,18 +594,44 @@ def normalize_inline_char_markers(text: str) -> str:
     cleaned = re.sub(r"\\\+?x\s+.*?\\\+?x\*", "", text)
     cleaned = re.sub(r"\\\+?fig\s+.*?\\\+?fig\*", "", cleaned)
 
-    cleaned = re.sub(
-        r"\\\+?fqa\s+(.+?)(?=\\\+?(?:fqa\*|f\*|[a-z]+\d*\b)|$)",
-        lambda m: f'<span class="fqa">{m.group(1).strip()}</span>',
-        cleaned,
-    )
-
     def repl_char(m: re.Match) -> str:
         tag = m.group(1)
         inner = m.group(2)
         if "|" in inner:
             inner = inner.split("|", 1)[1]
         return f'<span class="{tag}">{inner.strip()}</span>'
+
+    def _repl_fqa_pair(m: re.Match) -> str:
+        inner = m.group(1)
+        for _ in range(4):
+            updated_inner = re.sub(
+                rf"\\\+?({CHAR_MARKER_ALT})\s+((?:(?!\\\+?(?:{CHAR_MARKER_ALT})\b|\\[a-z]+\d*\b).)*?)\\\+?\1\*",
+                repl_char,
+                inner,
+            )
+            if updated_inner == inner:
+                break
+            inner = updated_inner
+        for _ in range(4):
+            updated_inner = re.sub(
+                rf"\\\+?({CHAR_MARKER_ALT})\s+(.*?)\\\+?\1\*",
+                repl_char,
+                inner,
+            )
+            if updated_inner == inner:
+                break
+            inner = updated_inner
+        inner = re.sub(rf"\\\+?(?:{CHAR_MARKER_ALT})\*", "", inner)
+        inner = re.sub(rf"\\\+?(?:{CHAR_MARKER_ALT})\b\s*", "", inner)
+        return f'<span class="fqa">{inner.strip()}</span>'
+
+    cleaned = re.sub(r"\\\+?fqa\s+(.*?)\\\+?fqa\*", _repl_fqa_pair, cleaned)
+
+    cleaned = re.sub(
+        r"\\\+?fqa\s+(.+?)(?=\\\+?(?:fqa\*|f\*|[a-z]+\d*\b)|$)",
+        lambda m: f'<span class="fqa">{m.group(1).strip()}</span>',
+        cleaned,
+    )
 
     for _ in range(4):
         updated = re.sub(
