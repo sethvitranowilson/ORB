@@ -826,8 +826,8 @@ def tokenize_inline_parts(
         fn_match = re.match(r"^\\f\s+(.*?)\\f\*$", tok)
         if fn_match:
             fn_raw = fn_match.group(1)
-            fr_match = re.search(r"\\fr\s+([^\s\\]+)", fn_raw)
-            ref_label = fr_match.group(1).strip() if fr_match else (current_verse or f"{chap_num}:0")
+            fr_match = re.search(r"\\fr\s+(.+?)(?=\\|$)", fn_raw)
+            ref_label = clean_text(fr_match.group(1)) if fr_match else (current_verse or f"{chap_num}:0")
             ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
             raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
             raw_note = normalize_inline_char_markers(raw_note)
@@ -970,8 +970,8 @@ def parse_usfm(
             fn_match = re.match(r"^\\f\s+(.*?)\\f\*$", tok)
             if fn_match:
                 fn_raw = fn_match.group(1)
-                fr_match = re.search(r"\\fr\s+([^\s\\]+)", fn_raw)
-                ref_label = fr_match.group(1).strip() if fr_match else current_verse
+                fr_match = re.search(r"\\fr\s+(.+?)(?=\\|$)", fn_raw)
+                ref_label = clean_text(fr_match.group(1)) if fr_match else current_verse
                 ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
                 raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
                 raw_note = normalize_inline_char_markers(raw_note)
@@ -1903,7 +1903,13 @@ def render_html(
             for fn_item in ch_notes:
                 li_el = soup.new_tag("li", id=fn_item["fn_id"])
                 b_ref = soup.new_tag("b")
-                b_ref.string = f"{fn_item['fn_chap']}:{fn_item['fn_verse']}"
+                raw_label = (fn_item["ref_label"] or "").strip()
+                if ":" in raw_label:
+                    b_ref.string = raw_label
+                elif raw_label:
+                    b_ref.string = f"{fn_item['fn_chap']}:{raw_label}"
+                else:
+                    b_ref.string = f"{fn_item['fn_chap']}:{fn_item['fn_verse']}"
                 li_el.append(b_ref)
                 li_el.append(" ")
                 frag = BeautifulSoup(fn_item["note_body"], "html.parser")
