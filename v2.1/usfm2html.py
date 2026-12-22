@@ -762,18 +762,53 @@ def linkify_verse_refs_in_text(
 
         return SECTION_CHAPTER_ONLY_PATTERN.sub(repl_sec_chap, text)
 
-    def repl_fn_verse(m: re.Match) -> str:
-        book_file = resolve_book_file(m.group(1))
-        if not book_file:
-            return m.group(0)
-        chap = m.group(2)
-        verse = m.group(3)
+    chained_ref_re = re.compile(
+        r"((?:,|;|\band\b|\bor\b)\s*)(\d+):(\d+)(?:\s*[–—-]\s*\d+)?",
+        re.IGNORECASE,
+    )
+    combined_fn_re = re.compile(
+        rf"({VERSE_REF_PATTERN.pattern})|({chained_ref_re.pattern})",
+        re.IGNORECASE,
+    )
+
+    last_book_file: str | None = None
+
+    def _build_verse_link(book_file: str, chap: str, verse: str, label: str) -> str:
         if is_verse_in_portions(book_file, int(chap), int(verse), portions_map):
-            return f'<a href="{book_file}#{chap}-{verse}">{m.group(0)}</a>'
+            return f'<a href="{book_file}#{chap}-{verse}">{label}</a>'
         return (
             f'<a href="../v1/{book_file}#{chap}-{verse}" '
-            f'target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
+            f'target="_blank" rel="noopener noreferrer">{label}</a>'
         )
+
+    def repl_fn_combined(m: re.Match) -> str:
+        nonlocal last_book_file
+        if m.group(1):
+            book_file = resolve_book_file(m.group(2))
+            if not book_file:
+                last_book_file = None
+                return m.group(1)
+            last_book_file = book_file
+            return _build_verse_link(book_file, m.group(3), m.group(4), m.group(1))
+
+        sep = m.group(5)
+        chap = m.group(6)
+        verse = m.group(7)
+        if not last_book_file:
+            return m.group(0)
+        ref_text = m.group(0)[len(sep):]
+        return sep + _build_verse_link(last_book_file, chap, verse, ref_text)
+
+    parts = re.split(r"(<a\b[^>]*>.*?</a>|<[^>]+>)", text, flags=re.IGNORECASE | re.DOTALL)
+    for i, part in enumerate(parts):
+        if not part or part.startswith("<"):
+            if part.startswith("<a "):
+                href_m = re.search(r'href="(?:\.\./v1/)?([^"#]+)#', part)
+                if href_m:
+                    last_book_file = href_m.group(1)
+            continue
+        parts[i] = combined_fn_re.sub(repl_fn_combined, part)
+    linked = "".join(parts)
 
     def repl_fn_chapter(m: re.Match) -> str:
         book_file = resolve_book_file(m.group(1))
@@ -788,7 +823,6 @@ def linkify_verse_refs_in_text(
             f'target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
         )
 
-    linked = VERSE_REF_PATTERN.sub(repl_fn_verse, text)
     return _replace_outside_anchors(linked, FOOTNOTE_CHAPTER_REF_PATTERN, repl_fn_chapter)
 
 
