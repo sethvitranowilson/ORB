@@ -763,15 +763,16 @@ def linkify_verse_refs_in_text(
 
         return SECTION_CHAPTER_ONLY_PATTERN.sub(repl_sec_chap, text)
 
+    nbsp_verse_tail = r"(?:,\s*(?:\u00a0|&nbsp;)\d+(?:\s*[–—-]\s*\d+)?)*"
     chained_ref_re = re.compile(
-        r"(?P<sep>(?:,|;|\band\b|\bor\b)\s*)(?P<c_chap>\d+):(?P<c_verse>\d+)(?:\s*[–—-]\s*\d+)?",
+        rf"(?P<sep>(?:,|;|\band\b|\bor\b)\s*)(?P<c_chap>\d+):(?P<c_verse>\d+)(?:\s*[–—-]\s*\d+)?{nbsp_verse_tail}",
         re.IGNORECASE,
     )
     standalone_cv_re = re.compile(
-        r"(?<!\d)(?P<s_chap>\d+):(?P<s_verse>\d+)(?:\s*[–—-]\s*\d+)?(?!\d)"
+        rf"(?<!\d)(?P<s_chap>\d+):(?P<s_verse>\d+)(?:\s*[–—-]\s*\d+)?{nbsp_verse_tail}(?!\d)"
     )
     combined_fn_re = re.compile(
-        rf"(?P<full_ref>\b(?P<book>{_BOOK_REGEX_ALT})\s+(?P<chap>\d+):(?P<verse>\d+)(?:\s*[–—-]\s*\d+)?)"
+        rf"(?P<full_ref>\b(?P<book>{_BOOK_REGEX_ALT})\s+(?P<chap>\d+):(?P<verse>\d+)(?:\s*[–—-]\s*\d+)?{nbsp_verse_tail})"
         rf"|{chained_ref_re.pattern}",
         re.IGNORECASE,
     )
