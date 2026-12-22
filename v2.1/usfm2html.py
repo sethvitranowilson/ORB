@@ -1247,10 +1247,9 @@ def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tupl
         included_verses: list[int] = []
         had_omitted_before = False
         active_include = False
-        current_out_para: dict | None = None
 
         def flush_gap_if_needed(force_chapter_header: bool = False) -> None:
-            nonlocal had_omitted_before, current_out_para
+            nonlocal had_omitted_before
             if not had_omitted_before:
                 return
             if force_chapter_header:
@@ -1267,7 +1266,6 @@ def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tupl
                 "merged_continuation": False,
             })
             had_omitted_before = False
-            current_out_para = None
 
         for item in ch["items"]:
             if item["type"] in ("heading", "section_ref"):
@@ -1275,8 +1273,7 @@ def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tupl
                 continue
 
             item_extra = list(item.get("extra_classes") or [])
-            if item.get("stanza_break") or item_extra or item["marker"] != "p":
-                current_out_para = None
+            current_out_para: dict | None = None
 
             for seg_type, payload in item["parts"]:
                 if seg_type == "chapter_break":
