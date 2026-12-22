@@ -734,6 +734,7 @@ def linkify_verse_refs_in_text(
     text: str,
     section_mode: bool = False,
     portions_map: dict[str, list[tuple[int, int, int, int]]] | None = None,
+    default_book_file: str | None = None,
 ) -> str:
     if section_mode:
         if re.search(VERSE_REF_PATTERN, text):
@@ -766,8 +767,12 @@ def linkify_verse_refs_in_text(
         r"(?P<sep>(?:,|;|\band\b|\bor\b)\s*)(?P<c_chap>\d+):(?P<c_verse>\d+)(?:\s*[–—-]\s*\d+)?",
         re.IGNORECASE,
     )
+    standalone_cv_re = re.compile(
+        r"(?<!\d)(?P<s_chap>\d+):(?P<s_verse>\d+)(?:\s*[–—-]\s*\d+)?(?!\d)"
+    )
     combined_fn_re = re.compile(
-        rf"(?P<full_ref>\b(?P<book>{_BOOK_REGEX_ALT})\s+(?P<chap>\d+):(?P<verse>\d+)(?:\s*[–—-]\s*\d+)?)|{chained_ref_re.pattern}",
+        rf"(?P<full_ref>\b(?P<book>{_BOOK_REGEX_ALT})\s+(?P<chap>\d+):(?P<verse>\d+)(?:\s*[–—-]\s*\d+)?)"
+        rf"|{chained_ref_re.pattern}",
         re.IGNORECASE,
     )
 
@@ -795,10 +800,11 @@ def linkify_verse_refs_in_text(
         sep = m.group("sep") or ""
         chap = m.group("c_chap")
         verse = m.group("c_verse")
-        if not last_book_file or not chap or not verse:
+        target_book = last_book_file or default_book_file
+        if not target_book or not chap or not verse:
             return m.group(0)
         ref_text = m.group(0)[len(sep):]
-        return sep + _build_verse_link(last_book_file, chap, verse, ref_text)
+        return sep + _build_verse_link(target_book, chap, verse, ref_text)
 
     parts = re.split(r"(<a\b[^>]*>.*?</a>|<[^>]+>)", text, flags=re.IGNORECASE | re.DOTALL)
     for i, part in enumerate(parts):
@@ -808,7 +814,17 @@ def linkify_verse_refs_in_text(
                 if href_m:
                     last_book_file = href_m.group(1)
             continue
-        parts[i] = combined_fn_re.sub(repl_fn_combined, part)
+        segment = combined_fn_re.sub(repl_fn_combined, part)
+        if default_book_file:
+            def repl_standalone_cv(m: re.Match) -> str:
+                return _build_verse_link(
+                    default_book_file,
+                    m.group("s_chap"),
+                    m.group("s_verse"),
+                    m.group(0),
+                )
+            segment = _replace_outside_anchors(segment, standalone_cv_re, repl_standalone_cv)
+        parts[i] = segment
     linked = "".join(parts)
 
     def repl_fn_chapter(m: re.Match) -> str:
@@ -830,9 +846,15 @@ def linkify_verse_refs_in_text(
 def format_footnote_text(
     note_text: str,
     portions_map: dict[str, list[tuple[int, int, int, int]]] | None = None,
+    default_book_file: str | None = None,
 ) -> str:
     with_bullets = linkify_bullet_notes(note_text)
-    return linkify_verse_refs_in_text(with_bullets, section_mode=False, portions_map=portions_map)
+    return linkify_verse_refs_in_text(
+        with_bullets,
+        section_mode=False,
+        portions_map=portions_map,
+        default_book_file=default_book_file,
+    )
 
 
 def append_parsed_html_fragment(parent: Tag, html_fragment: str) -> None:
@@ -847,6 +869,7 @@ def tokenize_inline_parts(
     current_verse: str,
     parts: list,
     portions_map: dict[str, list[tuple[int, int, int, int]]] | None = None,
+    default_book_file: str | None = None,
 ) -> None:
     tokens = re.split(rf"{VERSE_SPLIT_PATTERN}|(\\f\s+.*?\\f\*)", line)
     for tok in tokens:
@@ -866,7 +889,11 @@ def tokenize_inline_parts(
             ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
             raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
             raw_note = normalize_inline_char_markers(raw_note)
-            note_body = format_footnote_text(raw_note, portions_map=portions_map)
+            note_body = format_footnote_text(
+                raw_note,
+                portions_map=portions_map,
+                default_book_file=default_book_file,
+            )
             parts.append(("fn", (chap_num, current_verse or ref_label, ref_label, note_body)))
             continue
         txt = normalize_inline_char_markers(tok)
@@ -922,6 +949,10 @@ def parse_usfm(
     current_block: dict | None = None
     mid_sentence_chapters: set[str] = set()
     last_line_ended_with_dash = False
+
+    def current_book_file() -> str | None:
+        name = re.sub(r"<[^>]+>", "", picker_book_name or display_book_name).strip()
+        return resolve_book_file(name) if name else None
 
     def ensure_chapter(c_num: str, continuation: bool = False) -> dict:
         nonlocal current_chapter, current_verse, current_block, pending_stanza_break
@@ -1010,7 +1041,11 @@ def parse_usfm(
                 ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
                 raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
                 raw_note = normalize_inline_char_markers(raw_note)
-                note_body = format_footnote_text(raw_note, portions_map=portions_map)
+                note_body = format_footnote_text(
+                    raw_note,
+                    portions_map=portions_map,
+                    default_book_file=current_book_file(),
+                )
                 if current_block is None:
                     current_block = start_block(marker=current_marker, stanza_break=False)
                 current_block["parts"].append((
@@ -1183,6 +1218,7 @@ def parse_usfm(
                     current_verse,
                     d_blk["parts"],
                     portions_map=portions_map,
+                    default_book_file=current_book_file(),
                 )
                 current_block = None
             continue
