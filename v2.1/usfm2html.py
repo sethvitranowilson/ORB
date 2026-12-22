@@ -1693,19 +1693,30 @@ def render_html(
 
                     elif seg_type == "verse":
                         cv_c, cv_v, cv_end = payload
+                        prev_text = (
+                            str(p_tag.contents[-1])
+                            if p_tag.contents
+                            and isinstance(p_tag.contents[-1], NavigableString)
+                            and not isinstance(p_tag.contents[-1], Tag)
+                            else ""
+                        )
+                        ends_with_dash = (
+                            prev_text.rstrip().endswith(("—", "–", "&mdash;", "&ndash;"))
+                            or p_tag.get_text().rstrip().endswith(("—", "–"))
+                        )
+
                         if cv_v == "1" and not inserted_chapter_bold:
                             b_chap = soup.new_tag("b")
                             b_chap.string = cv_c
                             p_tag.append(b_chap)
                             p_tag.append(" ")
                             inserted_chapter_bold = True
-                        elif just_inserted_fn:
+                        elif just_inserted_fn and not ends_with_dash:
                             p_tag.append(" ")
                         elif (
-                            p_tag.contents
-                            and isinstance(p_tag.contents[-1], NavigableString)
-                            and not isinstance(p_tag.contents[-1], Tag)
-                            and not str(p_tag.contents[-1]).endswith((" ", "\n"))
+                            prev_text
+                            and not prev_text.endswith((" ", "\n"))
+                            and not ends_with_dash
                         ):
                             p_tag.append(" ")
 
