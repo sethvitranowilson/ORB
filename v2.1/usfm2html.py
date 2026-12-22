@@ -1,4 +1,5 @@
 import argparse
+import json
 import re
 from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString, Tag
@@ -238,7 +239,7 @@ BULLET_WORD_TO_ANCHOR: dict[str, str] = {
     "stumbling": "tripped up",
     "stumbles": "tripped up",
     "stumble": "tripped up",
-	"tripping": "tripped up",
+    "tripping": "tripped up",
     "tripped": "tripped up",
     "trips": "tripped up",
     "trip": "tripped up",
@@ -261,9 +262,7 @@ BULLET_CHARS = "•∙◦▪"
 _BULLET_ANY = f"[{BULLET_CHARS}]"
 
 # Strip ALL double bullets unconditionally before any other bullet-note logic.
-DOUBLE_BULLET_PATTERN = re.compile(
-    rf"{_BULLET_ANY}{{2}}[ \t]*"
-)
+DOUBLE_BULLET_PATTERN = re.compile(rf"{_BULLET_ANY}{{2}}[ \t]*")
 
 # Single bullet immediately before a target word/phrase -> replace bullet with <a href="BulletNotes.html#<anchor>">•</a>
 SINGLE_BULLET_WORD_PATTERN = re.compile(
@@ -383,6 +382,13 @@ BOOK_ALIASES: dict[str, str] = {
     "song": "Song_of_Solomon.html",
     "sng": "Song_of_Solomon.html",
     "psalm": "Psalms.html",
+    "mt": "Matthew.html",
+    "matt": "Matthew.html",
+    "mk": "Mark.html",
+    "mrk": "Mark.html",
+    "lk": "Luke.html",
+    "luk": "Luke.html",
+    "jn": "John.html",
     "1 sam": "1_Samuel.html",
     "2 sam": "2_Samuel.html",
     "1 kgs": "1_Kings.html",
@@ -413,13 +419,11 @@ VERSE_REF_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
-# Matches e.g. "(2 Peter 3:1–7)" or "(2 Peter 3:1-7)" or "(Romans 16:25–27)"
 SECTION_VERSE_RANGE_PATTERN = re.compile(
     rf"\b({_BOOK_REGEX_ALT})\s+(\d+):(\d+)(?:\s*[–—-]\s*\d+)?",
     re.IGNORECASE,
 )
 
-# Matches e.g. "(2 Peter 3)" or "(2 Peter 3:1–7)" when no verse is given
 SECTION_CHAPTER_ONLY_PATTERN = re.compile(
     rf"\b({_BOOK_REGEX_ALT})\s+(\d+)\b",
     re.IGNORECASE,
@@ -438,8 +442,6 @@ ORDINAL_UNICODE_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
-# v2.0 USFM token replacements (applied in order; \it you\it*#a and \it You\it*#g
-# run before USFM character marker conversion so they convert to <i>...</i> cleanly).
 V2_PRE_TAG_REPLACEMENTS: list[tuple[re.Pattern, str]] = [
     (re.compile(r"\\it\s+you\\it\*#a", re.IGNORECASE), r"<i>you</i> all"),
     (re.compile(r"\\it\s+You\\it\*#g"), r"<i>You</i> guys"),
@@ -483,9 +485,7 @@ V2_LITERAL_REPLACEMENTS: list[tuple[str, str]] = [
     ("everybody#0", "everybody"),
 ]
 
-_CONTRACTION_MARKER_RE = re.compile(
-    r"\b([Yy]ou[’'](?:ll|ve|re|d|m))#(?:0|z|v|w)\b"
-)
+_CONTRACTION_MARKER_RE = re.compile(r"\b([Yy]ou[’'](?:ll|ve|re|d|m))#(?:0|z|v|w)\b")
 
 
 def apply_v2_replacements(text: str) -> str:
@@ -495,9 +495,7 @@ def apply_v2_replacements(text: str) -> str:
     for old, new in V2_LITERAL_REPLACEMENTS:
         if old in updated:
             updated = updated.replace(old, new)
-    updated = _CONTRACTION_MARKER_RE.sub(
-        r'\1<span class="youpl">#</span>', updated
-    )
+    updated = _CONTRACTION_MARKER_RE.sub(r'\1<span class="youpl">#</span>', updated)
     return updated
 
 
@@ -524,9 +522,7 @@ def _replace_outside_tags(html_or_text: str, pattern: re.Pattern, repl_fn) -> st
 def format_ordinal_book_title(text: str) -> str:
     def _repl(m: re.Match) -> str:
         token = m.group(0)
-        return ORDINAL_UNICODE_MAP.get(
-            token.lower(), ORDINAL_UNICODE_MAP.get(token, token)
-        )
+        return ORDINAL_UNICODE_MAP.get(token.lower(), ORDINAL_UNICODE_MAP.get(token, token))
 
     return _replace_outside_tags(text, ORDINAL_UNICODE_PATTERN, _repl)
 
@@ -748,8 +744,6 @@ def _can_continue_prev_para(chapters: list[dict]) -> dict | None:
 
 
 def _normalize_inline_breaks_and_chapters(usfm_text: str) -> str:
-    # Split inline \b, \m, and \c <num> onto their own lines so both inline and
-    # multi-line USFM layouts follow the exact same paragraph/chapter rules.
     text = re.sub(r"[ \t]+(\\b)(?=\s|$)", r"\n\1", usfm_text)
     text = re.sub(r"[ \t]+(\\m)(?=\s|$)", r"\n\1", text)
     text = re.sub(r"[ \t]+(\\c\s+\d+\b)", r"\n\1", text)
@@ -961,7 +955,6 @@ def parse_usfm(usfm_text: str) -> dict:
         if line.startswith("\\id ") or re.match(r"^\\toc\d*\b", line):
             continue
 
-        # Handle \c both standalone and mid-sentence.
         if "\\c " in line:
             c_parts = re.split(r"(\\c\s+\d+\b)", line)
             for part_idx, c_part in enumerate(c_parts):
@@ -970,9 +963,7 @@ def parse_usfm(usfm_text: str) -> dict:
                 c_match = re.match(r"^\\c\s+(\d+)$", c_part.strip())
                 if c_match:
                     c_num = c_match.group(1)
-                    has_preceding_text = bool(
-                        part_idx > 0 and "".join(c_parts[:part_idx]).strip()
-                    )
+                    has_preceding_text = bool(part_idx > 0 and "".join(c_parts[:part_idx]).strip())
                     handle_chapter_marker(c_num, has_preceding_text)
                 else:
                     if current_chapter is not None:
@@ -997,11 +988,7 @@ def parse_usfm(usfm_text: str) -> dict:
             mr_split = re.split(r"\s*(?=\\mr\b)", ms_body, maxsplit=1)
             ms_text = normalize_inline_char_markers(mr_split[0])
             if ms_text:
-                current_chapter["items"].append({
-                    "type": "heading",
-                    "level": 0,
-                    "text": ms_text,
-                })
+                current_chapter["items"].append({"type": "heading", "level": 0, "text": ms_text})
             if len(mr_split) == 2 and mr_split[1]:
                 line = mr_split[1].strip()
             else:
@@ -1158,6 +1145,170 @@ def parse_usfm(usfm_text: str) -> dict:
         "picker_book_name": final_picker,
         "chapters": chapters,
         "mid_sentence_chapters": sorted(mid_sentence_chapters),
+    }
+
+
+def _parse_range_list(spec: str) -> list[tuple[int, int, int, int]]:
+    """Parse '1.1-8.18, 8.22-10.36, 13.9, 13.11-13' into (sc, sv, ec, ev) tuples."""
+    ranges: list[tuple[int, int, int, int]] = []
+    for raw in spec.split(","):
+        token = raw.strip()
+        if not token:
+            continue
+        m = re.fullmatch(r"(\d+)\.(\d+)(?:\s*[-–—]\s*(?:(\d+)\.)?(\d+))?", token)
+        if not m:
+            continue
+        sc = int(m.group(1))
+        sv = int(m.group(2))
+        ec = int(m.group(3) or sc)
+        ev = int(m.group(4) or sv)
+        ranges.append((sc, sv, ec, ev))
+    return ranges
+
+
+def parse_portions_spec(spec: str | dict | None) -> dict[str, list[tuple[int, int, int, int]]]:
+    """Return mapping of target HTML filename -> list of (sc, sv, ec, ev) ranges."""
+    if not spec:
+        return {}
+    mapping: dict[str, list[tuple[int, int, int, int]]] = {}
+    if isinstance(spec, dict):
+        for book_key, value in spec.items():
+            fname = resolve_book_file(str(book_key))
+            if not fname:
+                continue
+            ranges = _parse_range_list(str(value))
+            if ranges:
+                mapping.setdefault(fname, []).extend(ranges)
+        return mapping
+
+    # String form: supports "Mt1.1-8.18,Mt8.22-10.36,Mk1.1-8.29"
+    current_fname: str | None = None
+    for raw in str(spec).split(","):
+        item = raw.strip()
+        if not item:
+            continue
+        m = re.match(r"^([1-3]?\s*[A-Za-z]+)\s*(\d+\.\d+(?:\s*[-–—]\s*(?:\d+\.)?\d+)?)$", item)
+        if m:
+            fname = resolve_book_file(m.group(1))
+            if fname:
+                current_fname = fname
+                mapping.setdefault(fname, []).extend(_parse_range_list(m.group(2)))
+        elif current_fname:
+            mapping.setdefault(current_fname, []).extend(_parse_range_list(item))
+    return mapping
+
+
+def _verse_in_ranges(chap: int, verse_start: int, verse_end: int, ranges: list[tuple[int, int, int, int]]) -> bool:
+    v_key = (chap, verse_start)
+    v_end_key = (chap, verse_end)
+    for sc, sv, ec, ev in ranges:
+        start_key = (sc, sv)
+        end_key = (ec, ev)
+        if not (v_end_key < start_key or v_key > end_key):
+            return True
+    return False
+
+
+def filter_parsed_portions(parsed: dict, output_filename: str, ranges: list[tuple[int, int, int, int]]) -> dict:
+    """Filter chapters/paragraphs to requested verse ranges and insert gap placeholders."""
+    if not ranges:
+        return parsed
+
+    filtered_chapters: list[dict] = []
+    for ch in parsed["chapters"]:
+        c_num = int(ch["num"])
+        # Quick check whether any verse in this chapter overlaps the requested ranges
+        chapter_has_any = False
+        for item in ch["items"]:
+            if item["type"] != "para":
+                continue
+            for seg_type, payload in item["parts"]:
+                if seg_type == "verse":
+                    _, vs, ve = payload
+                    if _verse_in_ranges(c_num, int(vs), int(ve or vs), ranges):
+                        chapter_has_any = True
+                        break
+            if chapter_has_any:
+                break
+        if not chapter_has_any:
+            continue
+
+        new_items: list[dict] = []
+        included_verses: list[int] = []
+        had_omitted_before = False
+        active_include = False
+        current_out_para: dict | None = None
+
+        def flush_gap_if_needed(force_chapter_header: bool = False) -> None:
+            nonlocal had_omitted_before, current_out_para
+            if not had_omitted_before:
+                return
+            if force_chapter_header:
+                new_items.append({
+                    "type": "chapter_header_placeholder",
+                    "chapter_num": str(c_num),
+                })
+            new_items.append({
+                "type": "para",
+                "marker": "p",
+                "stanza_break": False,
+                "extra_classes": ["no-indent"],
+                "parts": [("text", "...")],
+                "merged_continuation": False,
+            })
+            had_omitted_before = False
+            current_out_para = None
+
+        for item in ch["items"]:
+            if item["type"] != "para":
+                if active_include:
+                    new_items.append(item)
+                continue
+
+            # Split para parts around verse boundaries so omitted verses can be dropped
+            current_out_para = None
+            for seg_type, payload in item["parts"]:
+                if seg_type == "verse":
+                    _, vs, ve = payload
+                    vs_i = int(vs)
+                    ve_i = int(ve or vs)
+                    in_range = _verse_in_ranges(c_num, vs_i, ve_i, ranges)
+                    if in_range:
+                        if had_omitted_before:
+                            is_missing_start = (not included_verses) and (vs_i > 1)
+                            flush_gap_if_needed(force_chapter_header=is_missing_start)
+                        included_verses.extend(range(vs_i, ve_i + 1))
+                        active_include = True
+                        current_out_para = {
+                            "type": "para",
+                            "marker": item["marker"],
+                            "stanza_break": item["stanza_break"],
+                            "extra_classes": list(item.get("extra_classes") or []),
+                            "parts": [(seg_type, payload)],
+                            "merged_continuation": item.get("merged_continuation", False),
+                        }
+                        new_items.append(current_out_para)
+                    else:
+                        active_include = False
+                        current_out_para = None
+                        had_omitted_before = True
+                else:
+                    if active_include and current_out_para is not None:
+                        current_out_para["parts"].append((seg_type, payload))
+
+        if had_omitted_before:
+            flush_gap_if_needed(force_chapter_header=False)
+
+        if new_items:
+            filtered_chapters.append({
+                "num": ch["num"],
+                "items": new_items,
+                "continuation_chapter": ch.get("continuation_chapter", False),
+            })
+
+    return {
+        **parsed,
+        "chapters": filtered_chapters,
     }
 
 
@@ -1408,6 +1559,17 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
         for idx, item in enumerate(ch["items"]):
             kind = item["type"]
 
+            if kind == "chapter_header_placeholder":
+                ch_hdr = soup.new_tag("p", **{"class": "section-break no-indent", "id": f"chapter{item['chapter_num']}"})
+                b_el = soup.new_tag("b")
+                b_el.string = item["chapter_num"]
+                ch_hdr.append(b_el)
+                body.append("\n")
+                body.append(ch_hdr)
+                chapter_anchor_placed = True
+                inserted_chapter_bold = True
+                continue
+
             if kind == "heading":
                 lvl = item.get("level")
                 if lvl == 0:
@@ -1612,10 +1774,16 @@ def get_output_filename(parsed: dict) -> str:
     return f"{base_name}.html"
 
 
-def process_file(input_path: Path, output_dir: Path | None = None) -> Path:
+def process_file(
+    input_path: Path,
+    output_dir: Path | None = None,
+    portions_map: dict[str, list[tuple[int, int, int, int]]] | None = None,
+) -> Path:
     usfm_text = input_path.read_text(encoding="utf-8")
     parsed = parse_usfm(usfm_text)
     out_name = get_output_filename(parsed)
+    if portions_map and out_name in portions_map:
+        parsed = filter_parsed_portions(parsed, out_name, portions_map[out_name])
     html_str = render_html(parsed, output_filename=out_name)
     target_dir = output_dir or input_path.parent
     target_dir.mkdir(parents=True, exist_ok=True)
@@ -1628,7 +1796,26 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Convert USFM Bible files to ORB v2.0 HTML.")
     parser.add_argument("inputs", nargs="+", type=Path, help="Input USFM file(s) or directory")
     parser.add_argument("-o", "--output-dir", type=Path, default=None, help="Output directory")
+    parser.add_argument(
+        "--portions-file",
+        type=Path,
+        default=None,
+        help="Path to JSON file mapping book names/aliases to verse ranges",
+    )
+    parser.add_argument(
+        "--portions",
+        type=str,
+        default=None,
+        help="Inline comma-separated portions override, e.g. 'Mt1.1-8.18,Mk1.1-8.29'",
+    )
     args = parser.parse_args()
+
+    portions_map: dict[str, list[tuple[int, int, int, int]]] = {}
+    if args.portions_file:
+        data = json.loads(args.portions_file.read_text(encoding="utf-8"))
+        portions_map.update(parse_portions_spec(data))
+    if args.portions:
+        portions_map.update(parse_portions_spec(args.portions))
 
     files: list[Path] = []
     for p in args.inputs:
@@ -1643,7 +1830,7 @@ def main() -> None:
             files.append(p)
 
     for f in files:
-        out_p = process_file(f, args.output_dir)
+        out_p = process_file(f, args.output_dir, portions_map=portions_map)
         print(f"Wrote {out_p}")
 
 
