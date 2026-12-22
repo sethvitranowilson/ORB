@@ -419,6 +419,12 @@ VERSE_REF_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
+# Matches chapter-only references in footnotes, e.g. "Genesis 3" or "1 Kings 17–18"
+FOOTNOTE_CHAPTER_REF_PATTERN = re.compile(
+    rf"\b({_BOOK_REGEX_ALT})\s+(\d+)(?:\s*[–—-]\s*(\d+))?(?!\s*:)\b",
+    re.IGNORECASE,
+)
+
 SECTION_VERSE_RANGE_PATTERN = re.compile(
     rf"\b({_BOOK_REGEX_ALT})\s+(\d+):(\d+)(?:\s*[–—-]\s*\d+)?",
     re.IGNORECASE,
@@ -513,6 +519,14 @@ def clean_text(text: str) -> str:
 
 def _replace_outside_tags(html_or_text: str, pattern: re.Pattern, repl_fn) -> str:
     tokens = re.split(r"(<[^>]+>)", html_or_text)
+    for i, tok in enumerate(tokens):
+        if tok and not tok.startswith("<"):
+            tokens[i] = pattern.sub(repl_fn, tok)
+    return "".join(tokens)
+
+
+def _replace_outside_anchors(html_text: str, pattern: re.Pattern, repl_fn) -> str:
+    tokens = re.split(r"(<a\b[^>]*>.*?</a>|<[^>]+>)", html_text, flags=re.IGNORECASE | re.DOTALL)
     for i, tok in enumerate(tokens):
         if tok and not tok.startswith("<"):
             tokens[i] = pattern.sub(repl_fn, tok)
@@ -697,6 +711,25 @@ def is_verse_in_portions(
     return _verse_in_ranges(chap, verse, verse, ranges)
 
 
+def is_chapter_in_portions(
+    book_file: str,
+    chap_start: int,
+    chap_end: int,
+    portions_map: dict[str, list[tuple[int, int, int, int]]] | None,
+) -> bool:
+    if not portions_map:
+        return True
+    ranges = portions_map.get(book_file)
+    if not ranges:
+        return False
+    c_start = min(chap_start, chap_end)
+    c_end = max(chap_start, chap_end)
+    for sc, _sv, ec, _ev in ranges:
+        if not (c_end < sc or c_start > ec):
+            return True
+    return False
+
+
 def linkify_verse_refs_in_text(
     text: str,
     section_mode: bool = False,
@@ -742,7 +775,21 @@ def linkify_verse_refs_in_text(
             f'target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
         )
 
-    return VERSE_REF_PATTERN.sub(repl_fn_verse, text)
+    def repl_fn_chapter(m: re.Match) -> str:
+        book_file = resolve_book_file(m.group(1))
+        if not book_file:
+            return m.group(0)
+        chap_start = int(m.group(2))
+        chap_end = int(m.group(3) or m.group(2))
+        if is_chapter_in_portions(book_file, chap_start, chap_end, portions_map):
+            return f'<a href="{book_file}#chapter{chap_start}">{m.group(0)}</a>'
+        return (
+            f'<a href="../v1/{book_file}#chapter{chap_start}" '
+            f'target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
+        )
+
+    linked = VERSE_REF_PATTERN.sub(repl_fn_verse, text)
+    return _replace_outside_anchors(linked, FOOTNOTE_CHAPTER_REF_PATTERN, repl_fn_chapter)
 
 
 def format_footnote_text(
