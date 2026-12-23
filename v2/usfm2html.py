@@ -149,114 +149,10 @@ NUMBERED_NAME_PATTERN = re.compile(
 VERSE_TOKEN_RE = re.compile(r"\\v\s+(\d+)(?:[\u200b-\u206f\s]*[–—-][\u200b-\u206f\s]*(\d+))?")
 VERSE_SPLIT_PATTERN = r"(\\v\s+\d+(?:[\u200b-\u206f\s]*[–—-][\u200b-\u206f\s]*\d+)?)[ \t]*"
 
-# Map bulleted word/phrase forms (case-insensitive) to BulletNotes.html#<anchor>.
-# Ordered longest-first so longer forms match before shorter ones.
-BULLET_WORD_TO_ANCHOR: dict[str, str] = {
-    # Existing v2.0 entries
-    "communities": "community",
-    "community": "community",
-    "gatherings": "community",
-    "gathering": "community",
-    "assemblies": "community",
-    "assembly": "community",
-    "judeans": "Jews",
-    "judean": "Jews",
-    "jewish": "Jews",
-    "jews": "Jews",
-    "jew": "Jews",
-    "depths": "deep",
-    "deep": "deep",
-    "accuser": "Accuser",
-    "satan": "Accuser",
-    "cleanses": "cleanse",
-    "cleansed": "cleanse",
-    "cleansing": "cleanse",
-    "cleanse": "cleanse",
-    "homes": "home",
-    "home": "home",
-    "jacob": "Jacob",
-    "judea": "Judea",
-    "kerubs": "kerub",
-    "kerub": "kerub",
-    "miriam": "Miriam",
-    "monsters": "monster",
-    "monster": "monster",
-    "rock": "Rock",
-    "underworld": "Underworld",
-    "declassifies": "secret",
-    "declassifying": "secret",
-    "declassified": "secret",
-    "secrets": "secret",
-    "secret": "secret",
-    # Requested additions
-    "acknowledges": "acknowledge",
-    "acknowledged": "acknowledge",
-    "acknowledging": "acknowledge",
-    "acknowledge": "acknowledge",
-    "sons": "sons",
-    "descendants": "descendant",
-    "descendant": "descendant",
-    "servants": "slave",
-    "servant": "slave",
-    "slaves": "slave",
-    "slave": "slave",
-    "souls": "soul",
-    "soul": "soul",
-    "name": "name",
-    "feared": "fear",
-    "fears": "fear",
-    "fearing": "fear",
-    "afraid": "fear",
-    "fear": "fear",
-    "remembers": "remember",
-    "remembered": "remember",
-    "remembering": "remember",
-    "remember": "remember",
-    "offspring": "offspring",
-    "horn": "horn",
-    "law": "law",
-    "nations": "peoples",
-    "nation": "peoples",
-    "peoples": "peoples",
-    "people": "peoples",
-    "foreigners": "peoples",
-    "foreigner": "peoples",
-    "spirits": "spirit",
-    "spirit": "spirit",
-    "truly": "truly",
-    "skin-defiled": "defiled",
-    "defiling": "defiled",
-    "defiled": "defiled",
-    "sons and daughters of adam": "son of a human",
-    "son of the human": "son of a human",
-    "son of a human": "son of a human",
-    "sons of adam": "son of a human",
-    "son of adam": "son of a human",
-    "wail": "wail",
-    "brothers and sisters": "brother",
-    "brothers": "brother",
-    "brother": "brother",
-    "stumbling": "tripped up",
-    "stumbles": "tripped up",
-    "stumble": "tripped up",
-    "tripping": "tripped up",
-    "tripped": "tripped up",
-    "trips": "tripped up",
-    "trip": "tripped up",
-    "i’m the one": "I’m the One",
-    "i'm the one": "I’m the One",
-    "reveres": "revere",
-    "revered": "revere",
-    "revering": "revere",
-    "reverence": "revere",
-    "homage": "revere",
-    "revere": "revere",
-}
-_BULLET_TERMS_SORTED = sorted(BULLET_WORD_TO_ANCHOR.keys(), key=len, reverse=True)
-_BULLET_TERMS_ALT = "|".join(
-    re.escape(term).replace(r"’", r"[’']").replace(r"\ ", r"\s+")
-    for term in _BULLET_TERMS_SORTED
-)
+# Loaded from bulletnotes.json at startup (or via --bullet-notes-file).
+BULLET_WORD_TO_ANCHOR: dict[str, str] = {}
+_BULLET_TERMS_SORTED: list[str] = []
+_BULLET_TERMS_ALT = ""
 
 BULLET_CHARS = "•∙◦▪"
 _BULLET_ANY = f"[{BULLET_CHARS}]"
@@ -265,10 +161,37 @@ _BULLET_ANY = f"[{BULLET_CHARS}]"
 DOUBLE_BULLET_PATTERN = re.compile(rf"{_BULLET_ANY}{{2}}[ \t]*")
 
 # Single bullet immediately before a target word/phrase -> replace bullet with <a href="BulletNotes.html#<anchor>">•</a>
-SINGLE_BULLET_WORD_PATTERN = re.compile(
-    rf"({_BULLET_ANY})({_BULLET_TERMS_ALT})\b",
-    re.IGNORECASE,
-)
+SINGLE_BULLET_WORD_PATTERN: re.Pattern | None = None
+
+
+def set_bullet_word_map(mapping: dict[str, str]) -> None:
+    global BULLET_WORD_TO_ANCHOR, _BULLET_TERMS_SORTED, _BULLET_TERMS_ALT, SINGLE_BULLET_WORD_PATTERN
+    BULLET_WORD_TO_ANCHOR = {
+        re.sub(r"\s+", " ", str(k).strip().lower()).replace("'", "’"): str(v).strip()
+        for k, v in mapping.items()
+        if str(k).strip() and str(v).strip()
+    }
+    _BULLET_TERMS_SORTED = sorted(BULLET_WORD_TO_ANCHOR.keys(), key=len, reverse=True)
+    if _BULLET_TERMS_SORTED:
+        _BULLET_TERMS_ALT = "|".join(
+            re.escape(term).replace(r"’", r"[’']").replace(r"\ ", r"\s+")
+            for term in _BULLET_TERMS_SORTED
+        )
+        SINGLE_BULLET_WORD_PATTERN = re.compile(
+            rf"({_BULLET_ANY})({_BULLET_TERMS_ALT})\b",
+            re.IGNORECASE,
+        )
+    else:
+        _BULLET_TERMS_ALT = ""
+        SINGLE_BULLET_WORD_PATTERN = None
+
+
+def load_bullet_notes(path: Path | None) -> dict[str, str]:
+    if not path or not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return data if isinstance(data, dict) else {}
+
 
 # Closing quotes, closing parentheses, and sentence-ending punctuation that
 # footnote markers should appear after when at the end of a quote/sentence.
@@ -563,6 +486,9 @@ def linkify_bullet_notes(text: str) -> str:
         strip_all_double_bullets(text), DOUBLE_BULLET_PATTERN, lambda _m: ""
     )
     normalized_bullets = re.sub(_BULLET_ANY, "•", without_double)
+
+    if SINGLE_BULLET_WORD_PATTERN is None or not BULLET_WORD_TO_ANCHOR:
+        return normalized_bullets
 
     def _repl_single(m: re.Match) -> str:
         matched_text = m.group(2)
@@ -2222,7 +2148,16 @@ def main() -> None:
         default=None,
         help="Path to fn2fnrefs.json for manual footnote-to-footnote link overrides",
     )
+    parser.add_argument(
+        "--bullet-notes-file",
+        type=Path,
+        default=None,
+        help="Path to bulletnotes.json mapping bulleted words/phrases to BulletNotes.html anchors",
+    )
     args = parser.parse_args()
+
+    bullet_path = _find_default_json(args.bullet_notes_file, "bulletnotes.json")
+    set_bullet_word_map(load_bullet_notes(bullet_path))
 
     portions_map: dict[str, list[tuple[int, int, int, int]]] = {}
     if not args.no_portions:
