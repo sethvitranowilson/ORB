@@ -1,4 +1,5 @@
 import argparse
+import json
 import re
 from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString, Tag
@@ -144,74 +145,10 @@ NUMBERED_NAME_PATTERN = re.compile(
     r"\b(Jacob)2\b|\b(Judah)\d+\b|\b(Nazareth)[12]\b|\b(Nazarene)1\b"
 )
 
-# Map bulleted word forms (case-sensitive) to BulletNotes.html#<anchor>.
-# Ordered longest-first so longer forms match before shorter ones.
-BULLET_WORD_TO_ANCHOR: dict[str, str] = {
-    "communities": "community",
-    "Communities": "community",
-    "community": "community",
-    "Community": "community",
-    "gatherings": "community",
-    "Gatherings": "community",
-    "gathering": "community",
-    "Gathering": "community",
-    "assemblies": "community",
-    "Assemblies": "community",
-    "assembly": "community",
-    "Assembly": "community",
-    "Judeans": "Jews",
-    "Judean": "Jews",
-    "Jewish": "Jews",
-    "Jews": "Jews",
-    "Jew": "Jews",
-    "depths": "deep",
-    "Depths": "deep",
-    "deep": "deep",
-    "Deep": "deep",
-    "Accuser": "Accuser",
-    "accuser": "Accuser",
-    "Satan": "Accuser",
-    "satan": "Accuser",
-    "cleanses": "cleanse",
-    "Cleanses": "cleanse",
-    "cleansed": "cleanse",
-    "Cleansed": "cleanse",
-    "cleansing": "cleanse",
-    "Cleansing": "cleanse",
-    "cleanse": "cleanse",
-    "Cleanse": "cleanse",
-    "homes": "home",
-    "Homes": "home",
-    "home": "home",
-    "Home": "home",
-    "Jacob": "Jacob",
-    "Judea": "Judea",
-    "kerubs": "kerub",
-    "Kerubs": "kerub",
-    "kerub": "kerub",
-    "Kerub": "kerub",
-    "Miriam": "Miriam",
-    "monsters": "monster",
-    "Monsters": "monster",
-    "monster": "monster",
-    "Monster": "monster",
-    "Rock": "Rock",
-    "rock": "Rock",
-    "Underworld": "Underworld",
-    "underworld": "Underworld",
-    "declassifies": "secret",
-    "Declassifies": "secret",
-    "declassifying": "secret",
-    "Declassifying": "secret",
-    "declassified": "secret",
-    "Declassified": "secret",
-    "secrets": "secret",
-    "Secrets": "secret",
-    "secret": "secret",
-    "Secret": "secret",
-}
-_BULLET_WORDS_SORTED = sorted(BULLET_WORD_TO_ANCHOR.keys(), key=len, reverse=True)
-_BULLET_WORDS_ALT = "|".join(re.escape(w) for w in _BULLET_WORDS_SORTED)
+# Loaded from bulletnotes.json at startup (or via --bullet-notes-file).
+BULLET_WORD_TO_ANCHOR: dict[str, str] = {}
+_BULLET_TERMS_SORTED: list[str] = []
+_BULLET_TERMS_ALT = ""
 
 BULLET_CHARS = "•∙◦▪"
 _BULLET_ANY = f"[{BULLET_CHARS}]"
@@ -221,10 +158,50 @@ DOUBLE_BULLET_PATTERN = re.compile(
     rf"{_BULLET_ANY}{{2}}[ \t]*"
 )
 
-# Single bullet immediately before a target word -> replace bullet with <a href="BulletNotes.html#<anchor>">•</a>
-SINGLE_BULLET_WORD_PATTERN = re.compile(
-    rf"({_BULLET_ANY})({_BULLET_WORDS_ALT})\b"
-)
+# Single bullet immediately before a target word/phrase -> replace bullet with <a href="BulletNotes.html#<anchor>">•</a>
+SINGLE_BULLET_WORD_PATTERN: re.Pattern | None = None
+
+
+def set_bullet_word_map(mapping: dict[str, str]) -> None:
+    global BULLET_WORD_TO_ANCHOR, _BULLET_TERMS_SORTED, _BULLET_TERMS_ALT, SINGLE_BULLET_WORD_PATTERN
+    BULLET_WORD_TO_ANCHOR = {
+        re.sub(r"\s+", " ", str(k).strip().lower()).replace("'", "’"): str(v).strip()
+        for k, v in mapping.items()
+        if str(k).strip() and str(v).strip()
+    }
+    _BULLET_TERMS_SORTED = sorted(BULLET_WORD_TO_ANCHOR.keys(), key=len, reverse=True)
+    if _BULLET_TERMS_SORTED:
+        _BULLET_TERMS_ALT = "|".join(
+            re.escape(term).replace(r"’", r"[’']").replace(r"\ ", r"\s+")
+            for term in _BULLET_TERMS_SORTED
+        )
+        SINGLE_BULLET_WORD_PATTERN = re.compile(
+            rf"({_BULLET_ANY})({_BULLET_TERMS_ALT})\b",
+            re.IGNORECASE,
+        )
+    else:
+        _BULLET_TERMS_ALT = ""
+        SINGLE_BULLET_WORD_PATTERN = None
+
+
+def load_bullet_notes(path: Path | None) -> dict[str, str]:
+    if not path or not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return data if isinstance(data, dict) else {}
+
+
+def _find_default_json(explicit_path: Path | None, filename: str) -> Path | None:
+    if explicit_path is not None:
+        return explicit_path
+    cwd_candidate = Path(filename)
+    if cwd_candidate.exists():
+        return cwd_candidate
+    script_candidate = Path(__file__).resolve().parent / filename
+    if script_candidate.exists():
+        return script_candidate
+    return None
+
 
 # Closing quotes, closing parentheses, and sentence-ending punctuation that
 # footnote markers should appear after when at the end of a quote/sentence.
@@ -450,14 +427,18 @@ def linkify_bullet_notes(text: str) -> str:
     # Normalize remaining single bullet variants to • for consistent output.
     normalized_bullets = re.sub(_BULLET_ANY, "•", without_double)
 
+    if SINGLE_BULLET_WORD_PATTERN is None or not BULLET_WORD_TO_ANCHOR:
+        return normalized_bullets
+
     # 2. Wrap only the single bullet (•) in <a href="BulletNotes.html#<anchor>">•</a>
-    #    before any mapped word, keeping the word right after it untouched.
+    #    before any mapped word/phrase, keeping the text right after it untouched.
     def _repl_single(m: re.Match) -> str:
-        word = m.group(2)
-        anchor = BULLET_WORD_TO_ANCHOR.get(word)
+        matched_text = m.group(2)
+        lookup_key = re.sub(r"\s+", " ", matched_text.strip().lower()).replace("'", "’")
+        anchor = BULLET_WORD_TO_ANCHOR.get(lookup_key)
         if not anchor:
             return m.group(0)
-        return f'<a href="BulletNotes.html#{anchor}">•</a>{word}'
+        return f'<a href="BulletNotes.html#{anchor}">•</a>{matched_text}'
 
     return _replace_outside_tags(normalized_bullets, SINGLE_BULLET_WORD_PATTERN, _repl_single)
 
@@ -988,14 +969,14 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     a_exp1 = soup.new_tag(
         "a", href="../Introduction.html", target="_blank", rel="noopener noreferrer"
     )
-    a_exp1.string = "Explanation of Translation Approach and Departures from Tradition"
+    a_exp1.string = "About This Translation"
     p_exp1.append(a_exp1)
 
     p_exp2 = soup.new_tag("p", **{"class": "center"})
     a_exp2 = soup.new_tag(
         "a", href="../Introduction.html#symbols", target="_blank", rel="noopener noreferrer"
     )
-    a_exp2.string = "Explanation of Symbols and Usage"
+    a_exp2.string = "Symbols and Usage"
     p_exp2.append(a_exp2)
 
     p_picker = build_nav_pickers(soup, picker_book_name, output_filename, chap_nums)
@@ -1196,7 +1177,16 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Convert USFM Bible files to ORB v1.0 HTML.")
     parser.add_argument("inputs", nargs="+", type=Path, help="Input USFM file(s) or directory")
     parser.add_argument("-o", "--output-dir", type=Path, default=None, help="Output directory")
+    parser.add_argument(
+        "--bullet-notes-file",
+        type=Path,
+        default=None,
+        help="Path to bulletnotes.json mapping bulleted words/phrases to BulletNotes.html anchors",
+    )
     args = parser.parse_args()
+
+    bullet_path = _find_default_json(args.bullet_notes_file, "bulletnotes.json")
+    set_bullet_word_map(load_bullet_notes(bullet_path))
 
     files: list[Path] = []
     for p in args.inputs:
