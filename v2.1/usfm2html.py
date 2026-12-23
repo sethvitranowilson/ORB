@@ -2178,15 +2178,37 @@ def process_file(
     return out_path
 
 
+def _find_default_json(explicit_path: Path | None, filename: str) -> Path | None:
+    if explicit_path is not None:
+        return explicit_path
+    cwd_candidate = Path(filename)
+    if cwd_candidate.exists():
+        return cwd_candidate
+    script_candidate = Path(__file__).resolve().parent / filename
+    if script_candidate.exists():
+        return script_candidate
+    return None
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Convert USFM Bible files to ORB v2.0 HTML.")
-    parser.add_argument("inputs", nargs="+", type=Path, help="Input USFM file(s) or directory")
+    parser.add_argument(
+        "inputs",
+        nargs="*",
+        type=Path,
+        help="Input USFM/SFM file(s) or directory (defaults to *.sfm in current directory)",
+    )
     parser.add_argument("-o", "--output-dir", type=Path, default=None, help="Output directory")
     parser.add_argument(
         "--portions-file",
         type=Path,
         default=None,
-        help="Path to JSON file mapping book names/aliases to verse ranges",
+        help="Path to JSON file mapping book names/aliases to verse ranges (defaults to portions.json)",
+    )
+    parser.add_argument(
+        "--no-portions",
+        action="store_true",
+        help="Disable automatic portions.json filtering",
     )
     parser.add_argument(
         "--portions",
@@ -2203,30 +2225,25 @@ def main() -> None:
     args = parser.parse_args()
 
     portions_map: dict[str, list[tuple[int, int, int, int]]] = {}
-    if args.portions_file:
-        data = json.loads(args.portions_file.read_text(encoding="utf-8"))
-        portions_map.update(parse_portions_spec(data))
+    if not args.no_portions:
+        portions_path = _find_default_json(args.portions_file, "portions.json")
+        if portions_path and portions_path.exists():
+            data = json.loads(portions_path.read_text(encoding="utf-8"))
+            portions_map.update(parse_portions_spec(data))
     if args.portions:
         portions_map.update(parse_portions_spec(args.portions))
 
-    fn2fn_path = args.fn2fn_file
-    if fn2fn_path is None:
-        candidate = Path("fn2fnrefs.json")
-        if candidate.exists():
-            fn2fn_path = candidate
-        else:
-            script_candidate = Path(__file__).resolve().parent / "fn2fnrefs.json"
-            if script_candidate.exists():
-                fn2fn_path = script_candidate
+    fn2fn_path = _find_default_json(args.fn2fn_file, "fn2fnrefs.json")
     fn2fn_rules = load_fn2fnrefs(fn2fn_path)
 
+    input_targets = args.inputs or [Path(".")]
     files: list[Path] = []
-    for p in args.inputs:
+    for p in input_targets:
         if p.is_dir():
             files.extend(
                 sorted(
                     f for f in p.iterdir()
-                    if f.is_file() and f.suffix.lower() in {".usfm", ".sfm", ".txt"}
+                    if f.is_file() and f.suffix.lower() in {".sfm", ".usfm", ".txt"}
                 )
             )
         else:
