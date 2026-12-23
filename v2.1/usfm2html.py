@@ -880,13 +880,26 @@ def _resolve_fn2fn_href(
     anchor = rule["anchor"].lstrip("#")
     same_book = bool(rule.get("same_book", target_book == current_book_file))
 
-    in_portions = is_verse_in_portions(target_book, chap, verse, portions_map)
-    if portions_map and not in_portions:
-        return None
+    if rule.get("skip_if_outside_portions") and portions_map:
+        if not is_verse_in_portions(target_book, chap, verse, portions_map):
+            return None
 
-    if same_book:
-        return f"#{anchor}"
-    return f"{target_book}#{anchor}"
+    base_href = f"#{anchor}" if same_book else f"{target_book}#{anchor}"
+
+    if portions_map and not is_verse_in_portions(target_book, chap, verse, portions_map):
+        return f"../v1/{target_book}#{anchor}"
+
+    return base_href
+
+
+def _apply_link_attrs(a_tag: Tag, href: str) -> None:
+    a_tag["href"] = href
+    if href.startswith("../v1/"):
+        a_tag["target"] = "_blank"
+        a_tag["rel"] = "noopener noreferrer"
+    else:
+        a_tag.attrs.pop("target", None)
+        a_tag.attrs.pop("rel", None)
 
 
 def apply_fn2fn_overrides(
@@ -919,9 +932,7 @@ def apply_fn2fn_overrides(
         replaced_existing = False
         for a_tag in li.find_all("a"):
             if a_tag.get_text() == needle:
-                a_tag["href"] = href
-                a_tag.attrs.pop("target", None)
-                a_tag.attrs.pop("rel", None)
+                _apply_link_attrs(a_tag, href)
                 replaced_existing = True
                 changed = True
 
@@ -947,7 +958,8 @@ def apply_fn2fn_overrides(
                 if part:
                     frag_nodes.append(NavigableString(part))
                 if idx < len(parts) - 1:
-                    a_tag = soup.new_tag("a", href=href)
+                    a_tag = soup.new_tag("a")
+                    _apply_link_attrs(a_tag, href)
                     a_tag.string = needle
                     frag_nodes.append(a_tag)
 
