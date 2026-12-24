@@ -7,17 +7,24 @@
   <link rel="stylesheet" href="../styles.css" />
 </head>
 <body>
-  <header class="topbar">
-    <h1 id="bookTitle">Matthew</h1>
-    <div class="controls">
-      <label>
-        Names:
-        <select id="nameStyleSelect"></select>
-      </label>
-      <button id="togglePanelBtn" type="button">Term Options</button>
-      <button id="resetBtn" type="button">Reset</button>
-    </div>
-  </header>
+<header class="topbar">
+  <h1 id="bookTitle">Reader</h1>
+  <div class="controls">
+    <label>
+      Book:
+      <select id="bookSelect">
+        <option value="MAT">Matthew</option>
+        <option value="MRK">Mark</option>
+      </select>
+    </label>
+    <label>
+      Names:
+      <select id="nameStyleSelect"></select>
+    </label>
+    <button id="togglePanelBtn" type="button">Term Options</button>
+    <button id="resetBtn" type="button">Reset</button>
+  </div>
+</header>
 
   <aside id="optionsPanel" class="panel hidden" aria-label="Term Options">
     <h2>Term Options</h2>
