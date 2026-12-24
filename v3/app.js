@@ -188,7 +188,8 @@ async function loadBook(bookCode) {
     bookData = null;
     const meta = BOOKS.find((b) => b.code === code);
     const label = meta?.title || code;
-    document.getElementById("bookTitle").textContent = label;
+    const titleEl = document.getElementById("bookTitle");
+    if (titleEl) titleEl.textContent = label;
     document.title = `${label} — Reader`;
     populateChapterSelect(code, null);
     showError(`data/books/${code}.json isn't available yet (status ${res.status}).`);
@@ -197,7 +198,8 @@ async function loadBook(bookCode) {
 
   bookData = await res.json();
   const title = bookData.title || BOOKS.find((b) => b.code === code)?.title || code;
-  document.getElementById("bookTitle").textContent = title;
+  const titleEl = document.getElementById("bookTitle");
+  if (titleEl) titleEl.textContent = title;
   document.title = `${title} — Reader`;
 
   populateChapterSelect(code, bookData);
@@ -218,7 +220,9 @@ function scrollToHashTarget() {
 
 function showError(message) {
   const reader = document.getElementById("reader");
-  reader.innerHTML = `<p class="error">${message}</p>`;
+  if (reader) {
+    reader.innerHTML = `<p class="error">${message}</p>`;
+  }
 }
 
 function defaultPrefs() {
@@ -278,52 +282,56 @@ function wireControls() {
   }
 
   const nameSelect = document.getElementById("nameStyleSelect");
-  nameSelect.innerHTML = "";
-  for (const style of namesData.styles || []) {
-    const opt = document.createElement("option");
-    opt.value = style.key;
-    opt.textContent = style.label;
-    nameSelect.appendChild(opt);
-  }
-  nameSelect.value = prefs.nameStyle;
-  nameSelect.addEventListener("change", (e) => {
-    prefs.nameStyle = e.target.value;
-    savePrefs();
-    renderBook();
-    scrollToHashTarget();
-  });
-
-  const slotControls = document.getElementById("slotControls");
-  slotControls.innerHTML = "";
-  for (const [slotKey, slotDef] of Object.entries(lexicon.slots || {})) {
-    const row = document.createElement("div");
-    row.className = "slot-row";
-
-    const label = document.createElement("label");
-    label.textContent = slotDef.label || slotKey;
-
-    const select = document.createElement("select");
-    select.dataset.slot = slotKey;
-
-    for (const [optKey, optVal] of Object.entries(slotDef.options || {})) {
+  if (nameSelect) {
+    nameSelect.innerHTML = "";
+    for (const style of namesData.styles || []) {
       const opt = document.createElement("option");
-      opt.value = optKey;
-      opt.textContent = typeof optVal === "string"
-        ? optVal
-        : (optVal.base || optVal.with_one || optKey);
-      select.appendChild(opt);
+      opt.value = style.key;
+      opt.textContent = style.label;
+      nameSelect.appendChild(opt);
     }
-
-    select.value = prefs.overrides[slotKey] || Object.keys(slotDef.options)[0];
-    select.addEventListener("change", (e) => {
-      prefs.overrides[slotKey] = e.target.value;
+    nameSelect.value = prefs.nameStyle;
+    nameSelect.addEventListener("change", (e) => {
+      prefs.nameStyle = e.target.value;
       savePrefs();
       renderBook();
       scrollToHashTarget();
     });
+  }
 
-    row.append(label, select);
-    slotControls.appendChild(row);
+  const slotControls = document.getElementById("slotControls");
+  if (slotControls) {
+    slotControls.innerHTML = "";
+    for (const [slotKey, slotDef] of Object.entries(lexicon.slots || {})) {
+      const row = document.createElement("div");
+      row.className = "slot-row";
+
+      const label = document.createElement("label");
+      label.textContent = slotDef.label || slotKey;
+
+      const select = document.createElement("select");
+      select.dataset.slot = slotKey;
+
+      for (const [optKey, optVal] of Object.entries(slotDef.options || {})) {
+        const opt = document.createElement("option");
+        opt.value = optKey;
+        opt.textContent = typeof optVal === "string"
+          ? optVal
+          : (optVal.base || optVal.with_one || optKey);
+        select.appendChild(opt);
+      }
+
+      select.value = prefs.overrides[slotKey] || Object.keys(slotDef.options)[0];
+      select.addEventListener("change", (e) => {
+        prefs.overrides[slotKey] = e.target.value;
+        savePrefs();
+        renderBook();
+        scrollToHashTarget();
+      });
+
+      row.append(label, select);
+      slotControls.appendChild(row);
+    }
   }
 
   const modal = document.getElementById("settingsModal");
@@ -349,16 +357,19 @@ function wireControls() {
     if (e.target === modal) closeModal();
   });
 
-  document.getElementById("resetBtn")?.addEventListener("click", () => {
-    localStorage.removeItem(STORAGE_KEY);
-    prefs = defaultPrefs();
-    nameSelect.value = prefs.nameStyle;
-    document.querySelectorAll("#slotControls select").forEach((select) => {
-      select.value = prefs.overrides[select.dataset.slot];
+  const resetBtn = document.getElementById("resetBtn");
+  if (resetBtn) {
+    resetBtn.addEventListener("click", () => {
+      localStorage.removeItem(STORAGE_KEY);
+      prefs = defaultPrefs();
+      if (nameSelect) nameSelect.value = prefs.nameStyle;
+      document.querySelectorAll("#slotControls select").forEach((select) => {
+        select.value = prefs.overrides[select.dataset.slot];
+      });
+      renderBook();
+      scrollToHashTarget();
     });
-    renderBook();
-    scrollToHashTarget();
-  });
+  }
 }
 
 function resolveName(key) {
@@ -445,6 +456,7 @@ function renderParts(parts, container) {
 
 function renderBook() {
   const reader = document.getElementById("reader");
+  if (!reader) return;
   reader.innerHTML = "";
 
   for (const block of bookData?.blocks || []) {
