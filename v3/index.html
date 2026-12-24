@@ -1,30 +1,34 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US" dir="ltr">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Matthew — v3 Reader</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open Roots Bible — v3 Reader</title>
   <link rel="stylesheet" href="../style.css" />
 </head>
-<body>
-<header class="topbar">
-  <h1 id="bookTitle">Reader</h1>
-  <div class="controls">
-    <label>
-      Book:
-      <select id="bookSelect">
-        <option value="MAT">Matthew</option>
-        <option value="MRK">Mark</option>
-      </select>
-    </label>
-    <label>
-      Names:
+<body link="#000080" text="#000000" vlink="#800000">
+  <header class="topbar">
+    <h1 id="bookTitle">Open Roots Bible</h1>
+    <p class="center">CC0 - Public domain</p>
+    <p class="center">
+      <a href="../Introduction.html" rel="noopener noreferrer" target="_blank">About This Translation</a>
+      ·
+      <a href="../Introduction.html#symbols" rel="noopener noreferrer" target="_blank">Symbols and Usage</a>
+    </p>
+    <div class="controls center no-indent">
+      <label for="book-select">Book: </label>
+      <select id="book-select"></select>
+
+      <label for="chapter-select">Chapter: </label>
+      <select id="chapter-select"></select>
+
+      <label for="nameStyleSelect">Names: </label>
       <select id="nameStyleSelect"></select>
-    </label>
-    <button id="togglePanelBtn" type="button">Term Options</button>
-    <button id="resetBtn" type="button">Reset</button>
-  </div>
-</header>
+
+      <button id="togglePanelBtn" type="button">Term Options</button>
+      <button id="resetBtn" type="button">Reset</button>
+    </div>
+  </header>
 
   <aside id="optionsPanel" class="panel hidden" aria-label="Term Options">
     <h2>Term Options</h2>
