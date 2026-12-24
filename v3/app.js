@@ -326,11 +326,30 @@ function wireControls() {
     slotControls.appendChild(row);
   }
 
-  document.getElementById("togglePanelBtn").addEventListener("click", () => {
-    document.getElementById("optionsPanel").classList.toggle("hidden");
+  const modal = document.getElementById("settingsModal");
+  const openBtn = document.getElementById("openSettingsBtn");
+  const closeBtn = document.getElementById("closeSettingsBtn");
+  const doneBtn = document.getElementById("doneSettingsBtn");
+
+  const closeModal = () => {
+    if (modal?.open) modal.close();
+    scrollToHashTarget();
+  };
+
+  openBtn?.addEventListener("click", () => {
+    if (modal && typeof modal.showModal === "function") {
+      modal.showModal();
+    }
   });
 
-  document.getElementById("resetBtn").addEventListener("click", () => {
+  closeBtn?.addEventListener("click", closeModal);
+  doneBtn?.addEventListener("click", closeModal);
+
+  modal?.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
+  });
+
+  document.getElementById("resetBtn")?.addEventListener("click", () => {
     localStorage.removeItem(STORAGE_KEY);
     prefs = defaultPrefs();
     nameSelect.value = prefs.nameStyle;
