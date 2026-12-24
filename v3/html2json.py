@@ -25,12 +25,31 @@ def clean_parts(parts: list) -> list:
     return cleaned
 
 
-def parse_html_to_book_json(html_text: str, book_code: str, title: str) -> dict:
+def is_header_chrome(el: Tag) -> bool:
+    if el.name == "p" and (el.find(id="book-select") is not None or el.find(id="chapter-select") is not None):
+        return True
+    classes = set(el.get("class", []))
+    if el.name == "p" and "center" in classes:
+        text = el.get_text(" ", strip=True)
+        if text in {
+            "CC0 - Public domain",
+            "About This Translation",
+            "Symbols and Usage",
+            "About This Translation Symbols and Usage",
+        }:
+            return True
+    return False
+
+
+def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = None) -> dict:
     soup = BeautifulSoup(html_text, "html.parser")
+    body = soup.body or soup
 
     current_c = 1
     current_v = None
     blocks = []
+    past_chrome = False
+    skipped_top_h1 = False
 
     def make_walker():
         parts = []
@@ -80,21 +99,32 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str) -> dict:
 
         return walk, parts
 
-    for el in soup.find_all(BLOCK_TAGS, recursive=True):
-        # Skip nested blocks inside containers we already handle
+    for el in body.find_all(BLOCK_TAGS, recursive=True):
         if el.find_parent(BLOCK_TAGS) is not None:
             continue
+
+        if not past_chrome:
+            if el.name == "h1" and not skipped_top_h1:
+                skipped_top_h1 = True
+                continue
+            if is_header_chrome(el):
+                if el.find(id="chapter-select") is not None or el.find(id="book-select") is not None:
+                    past_chrome = True
+                continue
+            # If a book has no selector bar, start once real content appears.
+            past_chrome = True
 
         if el.name in HEADING_TAGS:
             el_id = el.get("id", "")
             m = CHAPTER_ID_RE.match(el_id)
             if m:
                 current_c = int(m.group(1))
+            text = el.get_text(" ", strip=True).replace("\u2060", "")
             block = {
                 "type": "heading",
                 "tag": el.name,
                 "c": current_c,
-                "text": el.get_text(" ", strip=True),
+                "text": text,
             }
             if el_id:
                 block["id"] = el_id
@@ -132,7 +162,7 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str) -> dict:
             blocks.append({
                 "type": "ref",
                 "c": current_c,
-                "html": "".join(str(x) for x in el.contents),
+                "html": "".join(str(x) for x in el.contents).replace("\u2060", ""),
             })
             continue
 
@@ -150,19 +180,28 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str) -> dict:
                 block["classes"] = classes
             blocks.append(block)
 
+    resolved_title = title
+    if not resolved_title:
+        first_heading = next((b["text"] for b in blocks if b.get("type") == "heading" and b.get("text")), None)
+        resolved_title = first_heading or book_code
+
     return {
         "book": book_code,
-        "title": title,
+        "title": resolved_title,
         "blocks": blocks,
     }
 
 
 def main():
-    if len(sys.argv) < 5:
-        print("Usage: python html2json.py <in.html> <out.json> <BOOK> <Title>")
+    if len(sys.argv) < 4:
+        print("Usage: python html2json.py <in.html> <out.json> <BOOK> [Title]")
         sys.exit(1)
 
-    in_path, out_path, book_code, title = sys.argv[1:5]
+    in_path = sys.argv[1]
+    out_path = sys.argv[2]
+    book_code = sys.argv[3].upper()
+    title = sys.argv[4] if len(sys.argv) >= 5 else None
+
     html_text = Path(in_path).read_text(encoding="utf-8")
     data = parse_html_to_book_json(html_text, book_code, title)
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
