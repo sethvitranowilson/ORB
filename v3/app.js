@@ -1,5 +1,74 @@
 const STORAGE_KEY = "bibleV3Prefs";
 
+const BOOKS = [
+  { code: "GEN", title: "Genesis", chapters: 50 },
+  { code: "EXO", title: "Exodus", chapters: 40 },
+  { code: "LEV", title: "Leviticus", chapters: 27 },
+  { code: "NUM", title: "Numbers", chapters: 36 },
+  { code: "DEU", title: "Deuteronomy", chapters: 34 },
+  { code: "JOS", title: "Joshua", chapters: 24 },
+  { code: "JDG", title: "Judges", chapters: 21 },
+  { code: "RUT", title: "Ruth", chapters: 4 },
+  { code: "1SA", title: "1 Samuel", chapters: 31 },
+  { code: "2SA", title: "2 Samuel", chapters: 24 },
+  { code: "1KI", title: "1 Kings", chapters: 22 },
+  { code: "2KI", title: "2 Kings", chapters: 25 },
+  { code: "1CH", title: "1 Chronicles", chapters: 29 },
+  { code: "2CH", title: "2 Chronicles", chapters: 36 },
+  { code: "EZR", title: "Ezra", chapters: 10 },
+  { code: "NEH", title: "Nehemiah", chapters: 13 },
+  { code: "EST", title: "Esther", chapters: 10 },
+  { code: "JOB", title: "Job", chapters: 42 },
+  { code: "PSA", title: "Psalms", chapters: 150 },
+  { code: "PRO", title: "Proverbs", chapters: 31 },
+  { code: "ECC", title: "Ecclesiastes", chapters: 12 },
+  { code: "SNG", title: "Song of Solomon", chapters: 8 },
+  { code: "ISA", title: "Isaiah", chapters: 66 },
+  { code: "JER", title: "Jeremiah", chapters: 52 },
+  { code: "LAM", title: "Lamentations", chapters: 5 },
+  { code: "EZK", title: "Ezekiel", chapters: 48 },
+  { code: "DAN", title: "Daniel", chapters: 12 },
+  { code: "HOS", title: "Hosea", chapters: 14 },
+  { code: "JOL", title: "Joel", chapters: 3 },
+  { code: "AMO", title: "Amos", chapters: 9 },
+  { code: "OBA", title: "Obadiah", chapters: 1 },
+  { code: "JON", title: "Jonah", chapters: 4 },
+  { code: "MIC", title: "Micah", chapters: 7 },
+  { code: "NAM", title: "Nahum", chapters: 3 },
+  { code: "HAB", title: "Habakkuk", chapters: 3 },
+  { code: "ZEP", title: "Zephaniah", chapters: 3 },
+  { code: "HAG", title: "Haggai", chapters: 2 },
+  { code: "ZEC", title: "Zechariah", chapters: 14 },
+  { code: "MAL", title: "Malachi", chapters: 4 },
+  { code: "MAT", title: "Matthew", chapters: 28 },
+  { code: "MRK", title: "Mark", chapters: 16 },
+  { code: "LUK", title: "Luke", chapters: 24 },
+  { code: "JHN", title: "John", chapters: 21 },
+  { code: "ACT", title: "Acts", chapters: 28 },
+  { code: "ROM", title: "Romans", chapters: 16 },
+  { code: "1CO", title: "1 Corinthians", chapters: 16 },
+  { code: "2CO", title: "2 Corinthians", chapters: 13 },
+  { code: "GAL", title: "Galatians", chapters: 6 },
+  { code: "EPH", title: "Ephesians", chapters: 6 },
+  { code: "PHP", title: "Philippians", chapters: 4 },
+  { code: "COL", title: "Colossians", chapters: 4 },
+  { code: "1TH", title: "1 Thessalonians", chapters: 5 },
+  { code: "2TH", title: "2 Thessalonians", chapters: 3 },
+  { code: "1TI", title: "1 Timothy", chapters: 6 },
+  { code: "2TI", title: "2 Timothy", chapters: 4 },
+  { code: "TIT", title: "Titus", chapters: 3 },
+  { code: "PHM", title: "Philemon", chapters: 1 },
+  { code: "HEB", title: "Hebrews", chapters: 13 },
+  { code: "JAS", title: "James", chapters: 5 },
+  { code: "1PE", title: "1 Peter", chapters: 5 },
+  { code: "2PE", title: "2 Peter", chapters: 3 },
+  { code: "1JN", title: "1 John", chapters: 5 },
+  { code: "2JN", title: "2 John", chapters: 1 },
+  { code: "3JN", title: "3 John", chapters: 1 },
+  { code: "JUD", title: "Jude", chapters: 1 },
+  { code: "REV", title: "Revelation", chapters: 22 }
+];
+
 let lexicon = null;
 let namesData = null;
 let bookData = null;
@@ -28,6 +97,7 @@ async function init() {
     prefs = loadPrefs();
     if (!uiWired) {
       wireControls();
+      window.addEventListener("hashchange", scrollToHashTarget);
       uiWired = true;
     }
 
@@ -37,27 +107,113 @@ async function init() {
   }
 }
 
+function populateBookSelect(activeCode) {
+  const select = document.getElementById("book-select");
+  if (!select) return;
+  select.innerHTML = "";
+
+  const placeholder = document.createElement("option");
+  placeholder.value = "";
+  placeholder.textContent = "Select a book...";
+  placeholder.disabled = true;
+  select.appendChild(placeholder);
+
+  for (const b of BOOKS) {
+    const opt = document.createElement("option");
+    opt.value = b.code;
+    opt.textContent = b.title;
+    if (b.code === activeCode) opt.selected = true;
+    select.appendChild(opt);
+  }
+}
+
+function getChapterNumbers(data, fallbackCount) {
+  const found = new Set();
+
+  const scanParts = (parts) => {
+    for (const p of parts || []) {
+      if (p && typeof p === "object") {
+        if (typeof p.c_marker === "number") found.add(p.c_marker);
+        if (typeof p.c === "number") found.add(p.c);
+      }
+    }
+  };
+
+  for (const block of data?.blocks || []) {
+    if (typeof block.c === "number") found.add(block.c);
+    scanParts(block.parts);
+    for (const item of block.items || []) scanParts(item);
+  }
+
+  if (found.size > 0) {
+    return [...found].sort((a, b) => a - b);
+  }
+  return Array.from({ length: fallbackCount || 1 }, (_, i) => i + 1);
+}
+
+function populateChapterSelect(bookCode, data) {
+  const select = document.getElementById("chapter-select");
+  if (!select) return;
+  select.innerHTML = "";
+
+  const placeholder = document.createElement("option");
+  placeholder.value = "";
+  placeholder.textContent = "Select a chapter...";
+  placeholder.disabled = true;
+  placeholder.selected = true;
+  select.appendChild(placeholder);
+
+  const meta = BOOKS.find((b) => b.code === bookCode);
+  const chapters = getChapterNumbers(data, meta?.chapters || 1);
+
+  for (const ch of chapters) {
+    const opt = document.createElement("option");
+    opt.value = `chapter${ch}`;
+    opt.textContent = String(ch);
+    select.appendChild(opt);
+  }
+
+  const hash = window.location.hash.replace(/^#/, "");
+  if (hash && [...select.options].some((o) => o.value === hash)) {
+    select.value = hash;
+  }
+}
+
 async function loadBook(bookCode) {
   const code = (bookCode || "MAT").toUpperCase();
-  const bookSelect = document.getElementById("bookSelect");
-  if (bookSelect && [...bookSelect.options].some((o) => o.value === code)) {
-    bookSelect.value = code;
-  }
+  populateBookSelect(code);
 
   const res = await fetch(`data/books/${code}.json`);
   if (!res.ok) {
     bookData = null;
-    document.getElementById("bookTitle").textContent = code;
-    document.title = `${code} — Reader`;
+    const meta = BOOKS.find((b) => b.code === code);
+    const label = meta?.title || code;
+    document.getElementById("bookTitle").textContent = label;
+    document.title = `${label} — Reader`;
+    populateChapterSelect(code, null);
     showError(`data/books/${code}.json isn't available yet (status ${res.status}).`);
     return;
   }
 
   bookData = await res.json();
-  const title = bookData.title || code;
+  const title = bookData.title || BOOKS.find((b) => b.code === code)?.title || code;
   document.getElementById("bookTitle").textContent = title;
   document.title = `${title} — Reader`;
+
+  populateChapterSelect(code, bookData);
   renderBook();
+  scrollToHashTarget();
+}
+
+function scrollToHashTarget() {
+  const rawHash = window.location.hash.replace(/^#/, "");
+  if (!rawHash) return;
+
+  const id = decodeURIComponent(rawHash);
+  const target = document.getElementById(id) || document.getElementById(`c${id}`);
+  if (target) {
+    target.scrollIntoView({ behavior: "auto", block: "start" });
+  }
 }
 
 function showError(message) {
@@ -96,18 +252,28 @@ function savePrefs() {
 }
 
 function wireControls() {
-  const bookSelect = document.getElementById("bookSelect");
+  const bookSelect = document.getElementById("book-select");
   if (bookSelect) {
     bookSelect.addEventListener("change", async (e) => {
       const nextCode = e.target.value;
+      if (!nextCode) return;
       const url = new URL(window.location.href);
       url.searchParams.set("book", nextCode);
+      url.hash = "";
       history.replaceState({}, "", url);
       try {
         await loadBook(nextCode);
       } catch (err) {
         showError(err.message || "Failed to load book.");
       }
+    });
+  }
+
+  const chapterSelect = document.getElementById("chapter-select");
+  if (chapterSelect) {
+    chapterSelect.addEventListener("change", (e) => {
+      if (!e.target.value) return;
+      window.location.hash = e.target.value;
     });
   }
 
@@ -124,6 +290,7 @@ function wireControls() {
     prefs.nameStyle = e.target.value;
     savePrefs();
     renderBook();
+    scrollToHashTarget();
   });
 
   const slotControls = document.getElementById("slotControls");
@@ -152,6 +319,7 @@ function wireControls() {
       prefs.overrides[slotKey] = e.target.value;
       savePrefs();
       renderBook();
+      scrollToHashTarget();
     });
 
     row.append(label, select);
@@ -170,6 +338,7 @@ function wireControls() {
       select.value = prefs.overrides[select.dataset.slot];
     });
     renderBook();
+    scrollToHashTarget();
   });
 }
 
