@@ -1,1 +1,21 @@
-
+{
+  "version": 1,
+  "defaultStyle": "transliterated",
+  "styles": [
+    { "key": "transliterated", "label": "Closely transliterated" },
+    { "key": "traditional", "label": "Traditional English Bible names" },
+    { "key": "ot_aligned", "label": "Traditional English Bible names (OT/NT aligned)" }
+  ],
+  "names": {
+    "jesus": {
+      "transliterated": "Yahushua",
+      "traditional": "Jesus",
+      "ot_aligned": "Joshua"
+    },
+    "miriam": {
+      "transliterated": "Maryam",
+      "traditional": "Mary",
+      "ot_aligned": "Miriam"
+    }
+  }
+}
