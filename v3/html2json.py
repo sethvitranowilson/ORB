@@ -6,6 +6,23 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 
 VERSE_ID_RE = re.compile(r"^(\d+)-(\d+)$")
 CHAPTER_ID_RE = re.compile(r"^chapter(\d+)$")
+HEADING_TAGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
+BLOCK_TAGS = ["h1", "h2", "h3", "h4", "h5", "h6", "p", "ul", "ol", "blockquote"]
+
+
+def clean_parts(parts: list) -> list:
+    cleaned = []
+    for p in parts:
+        if isinstance(p, str):
+            if not p.strip() and not cleaned:
+                continue
+            if cleaned and isinstance(cleaned[-1], str):
+                cleaned[-1] += p
+            else:
+                cleaned.append(p)
+        else:
+            cleaned.append(p)
+    return cleaned
 
 
 def parse_html_to_book_json(html_text: str, book_code: str, title: str) -> dict:
@@ -13,54 +30,15 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str) -> dict:
 
     current_c = 1
     current_v = None
-    sections = []
-    verses = []
-    pending_heading = None
+    blocks = []
 
-    for el in soup.find_all(["h4", "p"], recursive=True):
-        # Skip <p> tags that are inside another <p> (defensive)
-        if el.name == "p" and el.find_parent("p") is not None:
-            continue
-
-        # Section headings
-        if el.name == "h4":
-            m = CHAPTER_ID_RE.match(el.get("id", ""))
-            if m:
-                current_c = int(m.group(1))
-            pending_heading = {
-                "c": current_c,
-                "heading": el.get_text(" ", strip=True),
-                "ref_html": None,
-            }
-            continue
-
-        classes = el.get("class", [])
-
-        # Section reference line right under <h4>
-        if "section-reference" in classes:
-            if pending_heading is not None:
-                pending_heading["ref_html"] = "".join(str(x) for x in el.contents)
-                sections.append(pending_heading)
-                pending_heading = None
-            continue
-
-        # Verse / poetic paragraphs
+    def make_walker():
         parts = []
-        verse_at_start = current_v
-        stanza_break = "stanza-break" in classes
-
-        style = "m"
-        if "q2" in classes:
-            style = "q2"
-        elif "q1" in classes:
-            style = "q1"
 
         def walk(node):
             nonlocal current_c, current_v
             if isinstance(node, NavigableString):
-                text = str(node)
-                # Strip invisible U+2060 word joiners often placed after verse markers
-                text = text.replace("\u2060", "")
+                text = str(node).replace("\u2060", "")
                 if text:
                     parts.append(text)
                 return
@@ -71,6 +49,7 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str) -> dict:
             # Chapter bold marker like <b>1</b>
             if node.name == "b" and node.get_text(strip=True).isdigit():
                 current_c = int(node.get_text(strip=True))
+                parts.append({"c_marker": current_c})
                 return
 
             # Verse marker <span class="versemarker" id="1-1">¹⁠</span>
@@ -79,6 +58,7 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str) -> dict:
                 if m:
                     current_c = int(m.group(1))
                     current_v = int(m.group(2))
+                    parts.append({"c": current_c, "v": current_v})
                 return
 
             # Bullet note link
@@ -98,44 +78,88 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str) -> dict:
             for child in node.children:
                 walk(child)
 
+        return walk, parts
+
+    for el in soup.find_all(BLOCK_TAGS, recursive=True):
+        # Skip nested blocks inside containers we already handle
+        if el.find_parent(BLOCK_TAGS) is not None:
+            continue
+
+        if el.name in HEADING_TAGS:
+            el_id = el.get("id", "")
+            m = CHAPTER_ID_RE.match(el_id)
+            if m:
+                current_c = int(m.group(1))
+            block = {
+                "type": "heading",
+                "tag": el.name,
+                "c": current_c,
+                "text": el.get_text(" ", strip=True),
+            }
+            if el_id:
+                block["id"] = el_id
+            classes = el.get("class", [])
+            if classes:
+                block["classes"] = classes
+            blocks.append(block)
+            continue
+
+        if el.name in ("ul", "ol"):
+            items = []
+            for li in el.find_all("li", recursive=False):
+                walk, parts = make_walker()
+                for child in li.children:
+                    walk(child)
+                cleaned = clean_parts(parts)
+                if cleaned:
+                    items.append(cleaned)
+            if items:
+                block = {
+                    "type": "list",
+                    "ordered": el.name == "ol",
+                    "c": current_c,
+                    "items": items,
+                }
+                classes = el.get("class", [])
+                if classes:
+                    block["classes"] = classes
+                blocks.append(block)
+            continue
+
+        # <p> or <blockquote>
+        classes = el.get("class", [])
+        if "section-reference" in classes:
+            blocks.append({
+                "type": "ref",
+                "c": current_c,
+                "html": "".join(str(x) for x in el.contents),
+            })
+            continue
+
+        walk, parts = make_walker()
         for child in el.children:
             walk(child)
-
-        # Trim leading/trailing whitespace-only noise while keeping internal spacing
-        cleaned = []
-        for p in parts:
-            if isinstance(p, str):
-                if not p.strip() and not cleaned:
-                    continue
-                if cleaned and isinstance(cleaned[-1], str):
-                    cleaned[-1] += p
-                else:
-                    cleaned.append(p)
-            else:
-                cleaned.append(p)
-
+        cleaned = clean_parts(parts)
         if cleaned:
-            entry = {
+            block = {
+                "type": "blockquote" if el.name == "blockquote" else "p",
                 "c": current_c,
-                "v": current_v if current_v is not None else verse_at_start,
-                "style": style,
                 "parts": cleaned,
             }
-            if stanza_break:
-                entry["stanza_break"] = True
-            verses.append(entry)
+            if classes:
+                block["classes"] = classes
+            blocks.append(block)
 
     return {
         "book": book_code,
         "title": title,
-        "sections": sections,
-        "verses": verses,
+        "blocks": blocks,
     }
 
 
 def main():
     if len(sys.argv) < 5:
-        print("Usage: python html_to_book_json.py <in.html> <out.json> <BOOK> <Title>")
+        print("Usage: python html2json.py <in.html> <out.json> <BOOK> <Title>")
         sys.exit(1)
 
     in_path, out_path, book_code, title = sys.argv[1:5]
@@ -143,7 +167,7 @@ def main():
     data = parse_html_to_book_json(html_text, book_code, title)
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     Path(out_path).write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Wrote {len(data['verses'])} entries to {out_path}")
+    print(f"Wrote {len(data['blocks'])} blocks to {out_path}")
 
 
 if __name__ == "__main__":
