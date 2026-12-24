@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Open Roots Bible 3.0</title>
   <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="v3.css" />
 </head>
 <body link="#000080" text="#000000" vlink="#800000">
   <header class="topbar">
-    <h1 id="bookTitle">Open Roots Bible 3.0</h1>
+    <h1 id="bookTitle">Open Roots Bible</h1>
     <p class="center">CC0 - Public domain</p>
     <p class="center">
       <a href="../Introduction.html" rel="noopener noreferrer" target="_blank">About This Translation</a>
@@ -22,18 +23,30 @@
       <label for="chapter-select">Chapter: </label>
       <select id="chapter-select"></select>
 
-      <label for="nameStyleSelect">Names: </label>
-      <select id="nameStyleSelect"></select>
-
-      <button id="togglePanelBtn" type="button">Term Options</button>
-      <button id="resetBtn" type="button">Reset</button>
+      <button id="openSettingsBtn" type="button">Settings</button>
     </div>
   </header>
 
-  <aside id="optionsPanel" class="panel hidden" aria-label="Term Options">
-    <h2>Term Options</h2>
-    <div id="slotControls"></div>
-  </aside>
+  <dialog id="settingsModal" class="settings-modal" aria-labelledby="settingsTitle">
+    <div class="settings-header">
+      <h2 id="settingsTitle">Reading Settings</h2>
+      <button id="closeSettingsBtn" type="button" aria-label="Close settings">✕</button>
+    </div>
+
+    <div class="settings-body">
+      <label class="settings-row">
+        <span>Names:</span>
+        <select id="nameStyleSelect"></select>
+      </label>
+
+      <div id="slotControls"></div>
+    </div>
+
+    <div class="settings-footer">
+      <button id="resetBtn" type="button">Reset</button>
+      <button id="doneSettingsBtn" type="button">Done</button>
+    </div>
+  </dialog>
 
   <main id="reader" class="reader"></main>
 
