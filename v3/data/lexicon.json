@@ -1,1 +1,37 @@
-
+{
+  "version": 1,
+  "slots": {
+    "mashiach": {
+      "label": "mashiach",
+      "options": {
+        "anointed": {
+          "base": "the Anointed",
+          "with_one": "the Anointed One"
+        },
+        "messiah": {
+          "base": "the Messiah",
+          "with_one": "the Messiah"
+        },
+        "chosen_one": {
+          "base": "the Chosen",
+          "with_one": "the Chosen One"
+        },
+        "chosen_king": {
+          "base": "the Chosen King",
+          "with_one": "the Chosen King"
+        },
+        "consecrated_king": {
+          "base": "the Consecrated King",
+          "with_one": "the Consecrated King"
+        }
+      }
+    },
+    "baptizo": {
+      "label": "baptizo",
+      "options": {
+        "cleanse": "cleanse",
+        "purify": "purify"
+      }
+    }
+  }
+}
