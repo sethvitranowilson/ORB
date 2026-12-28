@@ -4,6 +4,8 @@ import sys
 from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString, Tag
 
+from tag_books import tag_book_file
+
 VERSE_ID_RE = re.compile(r"^(\d+)-(\d+)$")
 CHAPTER_ID_RE = re.compile(r"^chapter(\d+)$")
 HEADING_TAGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
@@ -111,7 +113,6 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
                 if el.find(id="chapter-select") is not None or el.find(id="book-select") is not None:
                     past_chrome = True
                 continue
-            # If a book has no selector bar, start once real content appears.
             past_chrome = True
 
         if el.name in HEADING_TAGS:
@@ -193,20 +194,28 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
 
 
 def main():
-    if len(sys.argv) < 4:
-        print("Usage: python html2json.py <in.html> <out.json> <BOOK> [Title]")
+    args = [a for a in sys.argv[1:] if a != "--no-tag"]
+    no_tag = "--no-tag" in sys.argv[1:]
+
+    if len(args) < 3:
+        print("Usage: python html2json.py <in.html> <out.json> <BOOK> [Title] [--no-tag]")
         sys.exit(1)
 
-    in_path = sys.argv[1]
-    out_path = sys.argv[2]
-    book_code = sys.argv[3].upper()
-    title = sys.argv[4] if len(sys.argv) >= 5 else None
+    in_path = Path(args[0])
+    out_path = Path(args[1])
+    book_code = args[2].upper()
+    title = args[3] if len(args) >= 4 else None
 
-    html_text = Path(in_path).read_text(encoding="utf-8")
+    html_text = in_path.read_text(encoding="utf-8")
     data = parse_html_to_book_json(html_text, book_code, title)
-    Path(out_path).parent.mkdir(parents=True, exist_ok=True)
-    Path(out_path).write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Wrote {len(data['blocks'])} blocks to {out_path}")
+
+    if not no_tag:
+        data_dir = out_path.parent.parent if out_path.parent.name == "books" else Path("v3/data")
+        tag_book_file(out_path, data_dir / "names.json", data_dir / "lexicon.json")
+        print(f"Tagged {out_path}")
 
 
 if __name__ == "__main__":
