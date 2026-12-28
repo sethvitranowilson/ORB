@@ -474,6 +474,22 @@ function renderBook() {
 
   const fnState = { count: 0 };
   let currentChapter = null;
+  const footnotesByChapter = new Map();
+
+  const collectFootnotes = (parts) => {
+    for (const part of parts || []) {
+      if (!part || typeof part !== "object") continue;
+      if (part.fn) {
+        const ch = part.c ?? currentChapter ?? 1;
+        if (!footnotesByChapter.has(ch)) footnotesByChapter.set(ch, []);
+        const list = footnotesByChapter.get(ch);
+        if (!list.includes(part.fn)) list.push(part.fn);
+      }
+      if (Array.isArray(part.items)) {
+        for (const item of part.items) collectFootnotes(item);
+      }
+    }
+  };
 
   for (const block of bookData?.blocks || []) {
     if (typeof block.c === "number" && block.c !== currentChapter) {
@@ -500,6 +516,7 @@ function renderBook() {
       const listEl = document.createElement(block.ordered ? "ol" : "ul");
       if (block.classes) listEl.className = block.classes.join(" ");
       for (const itemParts of block.items || []) {
+        collectFootnotes(itemParts);
         const li = document.createElement("li");
         renderParts(itemParts, li, fnState);
         listEl.appendChild(li);
@@ -507,10 +524,53 @@ function renderBook() {
       reader.appendChild(listEl);
       continue;
     }
+
+    collectFootnotes(block.parts);
     const el = document.createElement(block.type === "blockquote" ? "blockquote" : "p");
     if (block.classes) el.className = block.classes.join(" ");
     renderParts(block.parts, el, fnState);
     reader.appendChild(el);
+  }
+
+  if (footnotesByChapter.size > 0) {
+    const notesSec = document.createElement("section");
+    notesSec.className = "notes-section";
+
+    const h2 = document.createElement("h2");
+    h2.textContent = "Notes";
+    notesSec.appendChild(h2);
+
+    const chapters = [...footnotesByChapter.keys()].sort((a, b) => a - b);
+    for (const ch of chapters) {
+      const label = document.createElement("p");
+      label.className = "fn-chapter-label";
+      label.textContent = `Chapter ${ch}`;
+      notesSec.appendChild(label);
+
+      const ol = document.createElement("ol");
+      ol.className = "footnotes";
+
+      for (const fnId of footnotesByChapter.get(ch)) {
+        const li = document.createElement("li");
+        li.id = `fn-${fnId}`;
+
+        const refBold = document.createElement("b");
+        refBold.textContent = fnId.replace("-", ":");
+        li.append(refBold, " (Note text not yet exported in JSON) ");
+
+        const backLink = document.createElement("a");
+        backLink.className = "fn-back";
+        backLink.href = `#ref-${fnId}`;
+        backLink.textContent = "↩";
+        li.appendChild(backLink);
+
+        ol.appendChild(li);
+      }
+
+      notesSec.appendChild(ol);
+    }
+
+    reader.appendChild(notesSec);
   }
 }
 
