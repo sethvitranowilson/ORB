@@ -10,6 +10,7 @@ VERSE_ID_RE = re.compile(r"^(\d+)-(\d+)$")
 CHAPTER_ID_RE = re.compile(r"^chapter(\d+)$")
 HEADING_TAGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
 BLOCK_TAGS = ["h1", "h2", "h3", "h4", "h5", "h6", "p", "ul", "ol", "blockquote"]
+ALLOWED_NOTE_TAGS = {"a", "b", "strong", "i", "em", "span", "u", "sub", "sup", "br"}
 
 
 def clean_parts(parts: list) -> list:
@@ -41,6 +42,58 @@ def is_header_chrome(el: Tag) -> bool:
         }:
             return True
     return False
+
+
+def sanitize_note_html(li: Tag) -> str:
+    clone = BeautifulSoup(str(li), "html.parser").find("li")
+    if not clone:
+        return ""
+
+    for back in clone.select("a.fn-back"):
+        back.decompose()
+
+    first_child = next(
+        (c for c in clone.contents if not (isinstance(c, NavigableString) and not c.strip())),
+        None,
+    )
+    if (
+        isinstance(first_child, Tag)
+        and first_child.name == "b"
+        and re.fullmatch(r"\d+:\d+[a-z]?", first_child.get_text(strip=True))
+    ):
+        first_child.decompose()
+
+    for tag in clone.find_all(True):
+        if tag.name not in ALLOWED_NOTE_TAGS:
+            tag.unwrap()
+            continue
+        for attr in list(tag.attrs):
+            val = tag.attrs[attr]
+            val_str = " ".join(val).strip().lower() if isinstance(val, list) else str(val).strip().lower()
+            if attr.lower().startswith("on") or (attr.lower() == "href" and val_str.startswith("javascript:")):
+                del tag.attrs[attr]
+
+    html_out = "".join(str(c) for c in clone.contents).replace("\u2060", "").strip()
+    html_out = re.sub(r"\s*↩\s*$", "", html_out).strip()
+    return html_out
+
+
+def extract_footnotes(soup: BeautifulSoup) -> dict[str, str]:
+    footnotes: dict[str, str] = {}
+    notes_sec = soup.find("section", class_="notes-section")
+    if not notes_sec:
+        return footnotes
+
+    for li in notes_sec.select("ol.footnotes > li[id]"):
+        raw_id = (li.get("id") or "").strip()
+        fn_id = raw_id.removeprefix("fn-")
+        if not fn_id:
+            continue
+        body_html = sanitize_note_html(li)
+        if body_html:
+            footnotes[fn_id] = body_html
+
+    return footnotes
 
 
 def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = None) -> dict:
@@ -103,6 +156,10 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
 
     for el in body.find_all(BLOCK_TAGS, recursive=True):
         if el.find_parent(BLOCK_TAGS) is not None:
+            continue
+
+        # Skip <li> elements inside the bottom Notes section so they aren't rendered as body lists.
+        if el.name in ("ul", "ol") and el.find_parent("section", class_="notes-section") is not None:
             continue
 
         if not past_chrome:
@@ -186,10 +243,13 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
         first_heading = next((b["text"] for b in blocks if b.get("type") == "heading" and b.get("text")), None)
         resolved_title = first_heading or book_code
 
+    footnotes = extract_footnotes(soup)
+
     return {
         "book": book_code,
         "title": resolved_title,
         "blocks": blocks,
+        "footnotes": footnotes,
     }
 
 
@@ -210,7 +270,7 @@ def main():
     data = parse_html_to_book_json(html_text, book_code, title)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Wrote {len(data['blocks'])} blocks to {out_path}")
+    print(f"Wrote {len(data['blocks'])} blocks and {len(data['footnotes'])} footnotes to {out_path}")
 
     if not no_tag:
         data_dir = out_path.parent.parent if out_path.parent.name == "books" else Path("v3/data")

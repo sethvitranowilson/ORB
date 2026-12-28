@@ -404,6 +404,43 @@ function resolveSlot(part) {
   return chosenKey;
 }
 
+function getFootnoteEntry(fnId) {
+  const raw = bookData?.footnotes?.[fnId] ?? bookData?.notes?.[fnId];
+  if (!raw) return null;
+  if (typeof raw === "string") return { html: raw };
+  if (typeof raw === "object") return { html: raw.html || raw.text || "" };
+  return null;
+}
+
+function appendFootnoteBody(li, fnId) {
+  const entry = getFootnoteEntry(fnId);
+  if (!entry || !entry.html) {
+    li.append(" (Note text not yet exported in JSON) ");
+    return;
+  }
+
+  // Parse inline markup safely via DOMParser and strip <script>/event handlers
+  const doc = new DOMParser().parseFromString(`<span>${entry.html}</span>`, "text/html");
+  const wrapper = doc.body.firstElementChild;
+  if (wrapper) {
+    wrapper.querySelectorAll("script, style, iframe, object, embed").forEach((el) => el.remove());
+    wrapper.querySelectorAll("*").forEach((el) => {
+      for (const attr of [...el.attributes]) {
+        if (attr.name.toLowerCase().startsWith("on")) {
+          el.removeAttribute(attr.name);
+        }
+      }
+    });
+    li.append(" ");
+    for (const node of [...wrapper.childNodes]) {
+      li.appendChild(document.importNode(node, true));
+    }
+    li.append(" ");
+  } else {
+    li.append(` ${entry.html} `);
+  }
+}
+
 function renderParts(parts, container, fnState) {
   for (const part of parts || []) {
     if (typeof part === "string") {
@@ -556,7 +593,9 @@ function renderBook() {
 
         const refBold = document.createElement("b");
         refBold.textContent = fnId.replace("-", ":");
-        li.append(refBold, " (Note text not yet exported in JSON) ");
+        li.appendChild(refBold);
+
+        appendFootnoteBody(li, fnId);
 
         const backLink = document.createElement("a");
         backLink.className = "fn-back";
