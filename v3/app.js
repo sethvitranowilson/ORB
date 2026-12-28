@@ -75,6 +75,16 @@ let bookData = null;
 let prefs = null;
 let uiWired = false;
 
+const SUPERSCRIPT_MAP = {
+  "0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴",
+  "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹",
+};
+const FN_ALPHABET = "abcdefghijklmnopqrstuvwxyz";
+
+function toSuperscript(value) {
+  return String(value).replace(/\d/g, (d) => SUPERSCRIPT_MAP[d] || d) + "\u2060";
+}
+
 function getBookCode() {
   const params = new URLSearchParams(window.location.search);
   return (params.get("book") || "MAT").toUpperCase();
@@ -394,13 +404,14 @@ function resolveSlot(part) {
   return chosenKey;
 }
 
-function renderParts(parts, container) {
+function renderParts(parts, container, fnState) {
   for (const part of parts || []) {
     if (typeof part === "string") {
       container.appendChild(document.createTextNode(part));
       continue;
     }
     if (part.c_marker !== undefined) {
+      fnState.count = 0;
       const b = document.createElement("b");
       b.id = `c${part.c_marker}`;
       b.textContent = String(part.c_marker);
@@ -411,7 +422,7 @@ function renderParts(parts, container) {
       const span = document.createElement("span");
       span.className = "versemarker";
       span.id = `${part.c}-${part.v}`;
-      span.textContent = `${part.v} `;
+      span.textContent = toSuperscript(part.v);
       container.appendChild(span);
       continue;
     }
@@ -423,11 +434,13 @@ function renderParts(parts, container) {
       continue;
     }
     if (part.fn) {
+      const letter = FN_ALPHABET[fnState.count % FN_ALPHABET.length];
+      fnState.count += 1;
       const a = document.createElement("a");
       a.className = "fn";
       a.href = `#fn-${part.fn}`;
       a.id = `ref-${part.fn}`;
-      a.textContent = "*";
+      a.textContent = letter;
       container.appendChild(a);
       continue;
     }
@@ -459,7 +472,15 @@ function renderBook() {
   if (!reader) return;
   reader.innerHTML = "";
 
+  const fnState = { count: 0 };
+  let currentChapter = null;
+
   for (const block of bookData?.blocks || []) {
+    if (typeof block.c === "number" && block.c !== currentChapter) {
+      currentChapter = block.c;
+      fnState.count = 0;
+    }
+
     if (block.type === "heading") {
       const h = document.createElement(block.tag || "h4");
       if (block.id) h.id = block.id;
@@ -480,7 +501,7 @@ function renderBook() {
       if (block.classes) listEl.className = block.classes.join(" ");
       for (const itemParts of block.items || []) {
         const li = document.createElement("li");
-        renderParts(itemParts, li);
+        renderParts(itemParts, li, fnState);
         listEl.appendChild(li);
       }
       reader.appendChild(listEl);
@@ -488,7 +509,7 @@ function renderBook() {
     }
     const el = document.createElement(block.type === "blockquote" ? "blockquote" : "p");
     if (block.classes) el.className = block.classes.join(" ");
-    renderParts(block.parts, el);
+    renderParts(block.parts, el, fnState);
     reader.appendChild(el);
   }
 }
