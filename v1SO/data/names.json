@@ -2,20 +2,203 @@
   "version": 1,
   "defaultStyle": "transliterated",
   "styles": [
-    { "key": "transliterated", "label": "Closely transliterated" },
+    { "key": "transliterated", "label": "More closely transliterated" },
+    { "key": "hyper", "label": "Hyper-transliterated" },
     { "key": "traditional", "label": "Traditional English Bible names" },
     { "key": "ot_aligned", "label": "Traditional English Bible names (OT/NT aligned)" }
   ],
   "names": {
     "jesus": {
       "transliterated": "Yahushua",
+      "hyper": "Yahushuʿ"
       "traditional": "Jesus",
       "ot_aligned": "Joshua"
     },
     "miriam": {
       "transliterated": "Maryam",
+       "hyper": "Maryam",
       "traditional": "Mary",
       "ot_aligned": "Miriam"
+         },
+     "david": {
+      "transliterated": "David",
+        "hyper": "Dawid",
+      "traditional": "David",
+      "ot_aligned": "David"
+     },
+     "abraham": {
+      "transliterated": "Abraham",
+       "hyper": "Abraham",
+      "traditional": "Abraham",
+      "ot_aligned": "Abraham"
+         },
+     "isaac": {
+      "transliterated": "Yitzhhaq",
+       "hyper": "Yitzḥaq",
+      "traditional": "Isaac",
+      "ot_aligned": "Isaac"
+              },
+     "jacob": {
+      "transliterated": "Yaaqob",
+       "hyper": "Yaʿqob,
+      "traditional": "Jacob",
+      "ot_aligned": "Jacob"
+              },
+     "judah": {
+      "transliterated": "Yehudah",
+       "hyper": "Yehudah",
+      "traditional": "Judah",
+      "ot_aligned": "Judah"
+              },
+     "perez": {
+      "transliterated": "Paretz",
+       "hyper": "Paretz",
+      "traditional": "Perez",
+      "ot_aligned": "Perez"
+              },
+     "zerah": {
+      "transliterated": "Zarahh",
+        "hyper": "Zaraḥ",
+      "traditional": "Zerah",
+      "ot_aligned": "Zerah"
+              },
+     "tamar": {
+      "transliterated": "Thamar",
+       "hyper": "Tamar",
+      "traditional": "Tamar",
+      "ot_aligned": "Tamar"
+              },
+     "hezron": {
+      "transliterated": "Hetzron",
+       "hyper": "Ḥetzron",
+      "traditional": "Hezron",
+      "ot_aligned": "Hezron"
+              },
+     "ram": {
+      "transliterated": "Ram",
+       "hyper": "Ram",
+      "traditional": "Ram",
+      "ot_aligned": "Ram"
+              },
+     "amminadab": {
+      "transliterated": "Amminadab",
+       "hyper": "ʿAmminadab",
+      "traditional": "Amminadab",
+      "ot_aligned": "Amminadab"
+              },
+     "nahshon": {
+      "transliterated": "Nahhshon",
+       "hyper": "Naḥshon",
+      "traditional": "Nahshon",
+      "ot_aligned": "Nahshon"
+                    },
+     "salma": {
+      "transliterated": "Salma",
+       "hyper": "Ɬalma",
+      "traditional": "Salma",
+      "ot_aligned": "Salma"
+                    },
+     "boaz": {
+      "transliterated": "Boez",
+         "hyper": "Boʿez",
+      "traditional": "Boaz",
+      "ot_aligned": "Boaz"
+                    },
+     "obed": {
+      "transliterated": "Obed",
+       "hyper": "ʿObed",
+      "traditional": "Obed",
+      "ot_aligned": "Obed"
+                    },
+     "ruth": {
+      "transliterated": "Ruth",
+       "hyper": "Rut",
+      "traditional": "Ruth",
+      "ot_aligned": "Ruth"
+                    },
+     "jesse": {
+      "transliterated": "Yeshai",
+       "hyper": "Yeshai",
+      "traditional": "Jesse",
+      "ot_aligned": "Jesse"
+                    },
+     "solomon": {
+      "transliterated": "Shalomo",
+       "hyper": "Shalomo",
+      "traditional": "Solomon",
+      "ot_aligned": "Solomon"
+                    },
+    "uriah": {
+      "transliterated": "Uriyah",
+        "hyper": "Uriyah",
+      "traditional": "Uriah",
+      "ot_aligned": "Uriah"
+                    },
+     "rehoboam": {
+      "transliterated": "Rehhoboam",
+       "hyper": "Reḥobʿam",
+      "traditional": "Rehoboam",
+      "ot_aligned": "Rehoboam"
+                    },
+    "abijah": {
+      "transliterated": "Abiyahu",
+       "hyper": "Abiyahu",
+      "traditional": "Abijah",
+      "ot_aligned": "Abijah"
+                    },
+      "asa": {
+      "transliterated": "Asa",
+         "hyper": "Asa",
+      "traditional": "Asa",
+      "ot_aligned": "Asa"
+                    },
+    "jehoshaphat": {
+      "transliterated": "Yahushaphat",
+          "hyper": "Yahushapaṭ",
+      "traditional": "Jehoshaphat",
+      "ot_aligned": "Jehoshaphat"
+                    },
+     "": {
+      "transliterated": "",
+         "hyper": "ḤḥʿꞭɬʾṬṭîḲḳ",
+      "traditional": "",
+      "ot_aligned": ""
+                    },
+        "": {
+      "transliterated": "",
+         "hyper": "ḤḥʿꞭɬʾṬṭîḲḳ",
+      "traditional": "",
+      "ot_aligned": ""
+                    },
+        "": {
+      "transliterated": "",
+         "hyper": "ḤḥʿꞭɬʾṬṭîḲḳ",
+      "traditional": "",
+      "ot_aligned": ""
+                    },
+        "": {
+      "transliterated": "",
+         "hyper": "ḤḥʿꞭɬʾṬṭîḲḳ",
+      "traditional": "",
+      "ot_aligned": ""
+                    },
+        "": {
+      "transliterated": "",
+         "hyper": "ḤḥʿꞭɬʾṬṭîḲḳ",
+      "traditional": "",
+      "ot_aligned": ""
+                    },
+        "": {
+      "transliterated": "",
+         "hyper": "ḤḥʿꞭɬʾṬṭîḲḳ",
+      "traditional": "",
+      "ot_aligned": ""
+                    },
+     "nahshon": {
+      "transliterated": "Yitzhhaq",
+        "hyper": "ḤḥʿꞭɬʾṬṭîḲḳ",
+      "traditional": "Nahshon",
+      "ot_aligned": "Nahshon"
     }
   }
 }
