@@ -39,7 +39,16 @@
           "c": 1,
           "v": 1
         },
-        "This is the record of the genealogy of Jesus the Anointed, the son of David, the son of Abraham:"
+        "This is the record of the genealogy of ",
+        {
+          "name": "jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", the son of David, the son of Abraham:"
       ],
       "classes": [
         "m",
@@ -540,7 +549,11 @@
           "c": 1,
           "v": 16
         },
-        "and Jacob the father of Joseph, the husband of Miriam,",
+        "and Jacob the father of Joseph, the husband of ",
+        {
+          "name": "miriam"
+        },
+        ",",
         {
           "fn": "1-16"
         }
@@ -553,7 +566,16 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "of whom was born Jesus, who is called “the Anointed.”"
+        "of whom was born ",
+        {
+          "name": "jesus"
+        },
+        ", who is called “",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ".”"
       ],
       "classes": [
         "q2"
@@ -567,7 +589,12 @@
           "c": 1,
           "v": 17
         },
-        "In all, then, there were fourteen generations from Abraham to David, fourteen from David to the exile to Babylon, and fourteen from the exile to the Anointed One."
+        "In all, then, there were fourteen generations from Abraham to David, fourteen from David to the exile to Babylon, and fourteen from the exile to ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -596,11 +623,23 @@
           "c": 1,
           "v": 18
         },
-        "This is how the birth of Jesus the Anointed came about: His mother ",
+        "This is how the birth of ",
+        {
+          "name": "jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " came about: His mother ",
         {
           "note": "Miriam"
         },
-        "Miriam was pledged in marriage to Joseph, but before they came together, she was found to be with child through the Holy Spirit. ",
+        {
+          "name": "miriam"
+        },
+        " was pledged in marriage to Joseph, but before they came together, she was found to be with child through the Holy Spirit. ",
         {
           "c": 1,
           "v": 19
@@ -619,12 +658,20 @@
           "c": 1,
           "v": 20
         },
-        "But after he had pondered these things, a messenger of the Lord appeared to him in a dream and said, “Joseph, son of David, do not be afraid to embrace Miriam as your wife, for the One conceived in her is from the Holy Spirit. ",
+        "But after he had pondered these things, a messenger of the Lord appeared to him in a dream and said, “Joseph, son of David, do not be afraid to embrace ",
+        {
+          "name": "miriam"
+        },
+        " as your wife, for the One conceived in her is from the Holy Spirit. ",
         {
           "c": 1,
           "v": 21
         },
-        "She will give birth to a Son, and you are to give him the name Jesus,",
+        "She will give birth to a Son, and you are to give him the name ",
+        {
+          "name": "jesus"
+        },
+        ",",
         {
           "fn": "1-21"
         },
@@ -707,7 +754,11 @@
           "c": 1,
           "v": 24
         },
-        "When Joseph woke up, he did as the messenger of the Lord had commanded him and embraced Miriam as his wife. ",
+        "When Joseph woke up, he did as the messenger of the Lord had commanded him and embraced ",
+        {
+          "name": "miriam"
+        },
+        " as his wife. ",
         {
           "c": 1,
           "v": 25
@@ -716,7 +767,11 @@
         {
           "fn": "1-25"
         },
-        " until she gave birth to a son. And he gave him the name Jesus."
+        " until she gave birth to a son. And he gave him the name ",
+        {
+          "name": "jesus"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -750,7 +805,11 @@
           "c": 2,
           "v": 1
         },
-        "After Jesus was born in Bethlehem in Judea, during the time of King Herod, Magi from the east arrived in Jerusalem, ",
+        "After ",
+        {
+          "name": "jesus"
+        },
+        " was born in Bethlehem in Judea, during the time of King Herod, Magi from the east arrived in Jerusalem, ",
         {
           "c": 2,
           "v": 2
@@ -783,7 +842,12 @@
           "c": 2,
           "v": 4
         },
-        "And when he had assembled all the chief priests and scribes of the people, he asked them where the Anointed One was to be born."
+        "And when he had assembled all the chief priests and scribes of the people, he asked them where ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " was to be born."
       ],
       "classes": [
         "m"
@@ -892,7 +956,10 @@
         {
           "note": "Miriam"
         },
-        "Miriam, and they fell down and worshiped him. Then they opened their treasures and presented him with gifts of gold and frankincense and myrrh."
+        {
+          "name": "miriam"
+        },
+        ", and they fell down and worshiped him. Then they opened their treasures and presented him with gifts of gold and frankincense and myrrh."
       ],
       "classes": [
         "m"
@@ -1261,11 +1328,25 @@
           "c": 3,
           "v": 11
         },
-        "I’m cleansing you with water",
+        {
+          "fmt": "it",
+          "text": "I’m"
+        },
+        " cleansing you with water",
         {
           "fn": "3-11"
         },
-        " for repentance, but after me will come One more powerful than I, whose sandals I am not worthy to carry. He will cleanse you with the Holy Spirit and with fire.",
+        " for repentance, but after me will come One more powerful than I, whose sandals I am not worthy to carry. ",
+        {
+          "fmt": "it",
+          "text": "He"
+        },
+        " will ",
+        {
+          "slot": "baptizo",
+          "form": "base"
+        },
+        " you with the Holy Spirit and with fire.",
         {
           "fn": "3-11b"
         },
@@ -1303,7 +1384,11 @@
           "c": 3,
           "v": 13
         },
-        "At that time Jesus came from Galilee to the Jordan to be cleansed by John. ",
+        "At that time ",
+        {
+          "name": "jesus"
+        },
+        " came from Galilee to the Jordan to be cleansed by John. ",
         {
           "c": 3,
           "v": 14
@@ -1322,7 +1407,11 @@
           "c": 3,
           "v": 15
         },
-        "“Let it be so now,” Jesus replied. “It is fitting for us to fulfill all righteousness in this way.” Then John permitted him."
+        "“Let it be so now,” ",
+        {
+          "name": "jesus"
+        },
+        " replied. “It is fitting for us to fulfill all righteousness in this way.” Then John permitted him."
       ],
       "classes": [
         "m"
@@ -1336,7 +1425,11 @@
           "c": 3,
           "v": 16
         },
-        "As soon as Jesus was cleansed, he went up out of the water. Suddenly the heavens were opened,",
+        "As soon as ",
+        {
+          "name": "jesus"
+        },
+        " was cleansed, he went up out of the water. Suddenly the heavens were opened,",
         {
           "fn": "3-16"
         },
@@ -1383,7 +1476,11 @@
           "c": 4,
           "v": 1
         },
-        "Then Jesus was led by the Spirit into the wilderness to be tempted by the Accuser.",
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " was led by the Spirit into the wilderness to be tempted by the Accuser.",
         {
           "fn": "4-1"
         },
@@ -1421,7 +1518,11 @@
           "c": 4,
           "v": 4
         },
-        "But Jesus answered, “It is written:"
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " answered, “It is written:"
       ],
       "classes": [
         "m"
@@ -1526,7 +1627,10 @@
           "c": 4,
           "v": 7
         },
-        "Jesus replied, “It is also written: ‘Do not put the Lord your God to the test.’”",
+        {
+          "name": "jesus"
+        },
+        " replied, “It is also written: ‘Do not put the Lord your God to the test.’”",
         {
           "fn": "4-7"
         }
@@ -1566,7 +1670,11 @@
         {
           "note": "Accuser"
         },
-        "Satan!” Jesus told him. “For it is written: ‘Worship the Lord your God and serve him only.’”",
+        "Satan!” ",
+        {
+          "name": "jesus"
+        },
+        " told him. “For it is written: ‘Worship the Lord your God and serve him only.’”",
         {
           "fn": "4-10"
         }
@@ -1583,7 +1691,12 @@
           "c": 4,
           "v": 11
         },
-        "Then the Accuser left him, and heavenly messengers came and ministered to him."
+        "Then the Accuser left him, and ",
+        {
+          "fmt": "add",
+          "text": "heavenly"
+        },
+        " messengers came and ministered to him."
       ],
       "classes": [
         "m"
@@ -1612,7 +1725,11 @@
           "c": 4,
           "v": 12
         },
-        "When Jesus heard that John had been imprisoned, he withdrew to Galilee. ",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " heard that John had been imprisoned, he withdrew to Galilee. ",
         {
           "c": 4,
           "v": 13
@@ -1728,7 +1845,11 @@
           "c": 4,
           "v": 17
         },
-        "From that time on Jesus began to proclaim: “Repent, for the kingdom of heaven is near.”"
+        "From that time on ",
+        {
+          "name": "jesus"
+        },
+        " began to proclaim: “Repent, for the kingdom of heaven is near.”"
       ],
       "classes": [
         "m"
@@ -1757,7 +1878,11 @@
           "c": 4,
           "v": 18
         },
-        "As Jesus was walking beside the Sea of Galilee, he saw two brothers, Simon (called “Rock”),",
+        "As ",
+        {
+          "name": "jesus"
+        },
+        " was walking beside the Sea of Galilee, he saw two brothers, Simon (called “Rock”),",
         {
           "fn": "4-18"
         },
@@ -1766,7 +1891,11 @@
           "c": 4,
           "v": 19
         },
-        "“Come, follow me,” Jesus said, “and I will make you fishers of men.” ",
+        "“Come, follow me,” ",
+        {
+          "name": "jesus"
+        },
+        " said, “and I will make you fishers of men.” ",
         {
           "c": 4,
           "v": 20
@@ -1789,7 +1918,11 @@
         {
           "fn": "4-21"
         },
-        " son of Zebedee and his brother John. They were in a boat with their father Zebedee, mending their nets. Jesus called them, ",
+        " son of Zebedee and his brother John. They were in a boat with their father Zebedee, mending their nets. ",
+        {
+          "name": "jesus"
+        },
+        " called them, ",
         {
           "c": 4,
           "v": 22
@@ -1823,7 +1956,10 @@
           "c": 4,
           "v": 23
         },
-        "Jesus went throughout Galilee, teaching in their synagogues, proclaiming the good news of the kingdom, and healing every disease and sickness among the people. ",
+        {
+          "name": "jesus"
+        },
+        " went throughout Galilee, teaching in their synagogues, proclaiming the good news of the kingdom, and healing every disease and sickness among the people. ",
         {
           "c": 4,
           "v": 24
@@ -1875,7 +2011,11 @@
           "c": 5,
           "v": 1
         },
-        "When Jesus saw the crowds, he went up on the mountain and sat down. His disciples came to him, ",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " saw the crowds, he went up on the mountain and sat down. His disciples came to him, ",
         {
           "c": 5,
           "v": 2
@@ -3423,7 +3563,11 @@
           "c": 7,
           "v": 28
         },
-        "When Jesus had finished saying these things, the crowds were astonished at his teaching, ",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " had finished saying these things, the crowds were astonished at his teaching, ",
         {
           "c": 7,
           "v": 29
@@ -3462,7 +3606,11 @@
           "c": 8,
           "v": 1
         },
-        "When Jesus came down from the mountain, large crowds followed him. ",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " came down from the mountain, large crowds followed him. ",
         {
           "c": 8,
           "v": 2
@@ -3486,7 +3634,10 @@
           "c": 8,
           "v": 3
         },
-        "Jesus reached out his hand and touched the man. “I am willing,” he said. “Be purified!” And immediately he was purified from his leprosy."
+        {
+          "name": "jesus"
+        },
+        " reached out his hand and touched the man. “I am willing,” he said. “Be purified!” And immediately he was purified from his leprosy."
       ],
       "classes": [
         "m"
@@ -3500,7 +3651,11 @@
           "c": 8,
           "v": 4
         },
-        "Then Jesus instructed him, “See that you don’t tell anyone. But go, show yourself to the priest and offer the gift prescribed by Moses, as a testimony to them.”",
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " instructed him, “See that you don’t tell anyone. But go, show yourself to the priest and offer the gift prescribed by Moses, as a testimony to them.”",
         {
           "fn": "8-4"
         }
@@ -3532,7 +3687,11 @@
           "c": 8,
           "v": 5
         },
-        "When Jesus had entered Capernaum, a centurion came and pleaded with him, ",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " had entered Capernaum, a centurion came and pleaded with him, ",
         {
           "c": 8,
           "v": 6
@@ -3555,7 +3714,11 @@
           "c": 8,
           "v": 7
         },
-        "“I will go and heal him,” Jesus replied."
+        "“I will go and heal him,” ",
+        {
+          "name": "jesus"
+        },
+        " replied."
       ],
       "classes": [
         "m"
@@ -3588,7 +3751,11 @@
           "c": 8,
           "v": 10
         },
-        "When Jesus heard this, he marveled and said to those following him, “Truly I tell you, I have not found anyone in Israel with such great faith. ",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " heard this, he marveled and said to those following him, “Truly I tell you, I have not found anyone in Israel with such great faith. ",
         {
           "c": 8,
           "v": 11
@@ -3612,7 +3779,11 @@
           "c": 8,
           "v": 13
         },
-        "Then Jesus said to the centurion, “Go! As you have believed, so will it be done for you.” And his servant was healed at that very hour."
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " said to the centurion, “Go! As you have believed, so will it be done for you.” And his servant was healed at that very hour."
       ],
       "classes": [
         "m"
@@ -3641,11 +3812,20 @@
           "c": 8,
           "v": 14
         },
-        "When Jesus arrived at ",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " arrived at ",
         {
           "note": "Rock"
         },
-        "Rock’s house, he saw Rock’s mother-in-law sick in bed with a fever. ",
+        "Rock’s house, he saw ",
+        {
+          "fmt": "add",
+          "text": "Rock"
+        },
+        "’s mother-in-law sick in bed with a fever. ",
         {
           "c": 8,
           "v": 15
@@ -3664,7 +3844,11 @@
           "c": 8,
           "v": 16
         },
-        "When evening came, many who were demon-possessed were brought to Jesus, and he drove out the spirits with a word and healed all the sick. ",
+        "When evening came, many who were demon-possessed were brought to ",
+        {
+          "name": "jesus"
+        },
+        ", and he drove out the spirits with a word and healed all the sick. ",
         {
           "c": 8,
           "v": 17
@@ -3722,7 +3906,11 @@
           "c": 8,
           "v": 18
         },
-        "When Jesus saw a large crowd around him, he gave orders to cross to the other side of the sea.",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " saw a large crowd around him, he gave orders to cross to the other side of the sea.",
         {
           "fn": "8-18"
         },
@@ -3745,7 +3933,10 @@
           "c": 8,
           "v": 20
         },
-        "Jesus replied, “Foxes have dens and birds of the air have nests, but the Son of Man has no place to lay his head.”"
+        {
+          "name": "jesus"
+        },
+        " replied, “Foxes have dens and birds of the air have nests, but the Son of Man has no place to lay his head.”"
       ],
       "classes": [
         "m"
@@ -3773,7 +3964,11 @@
           "c": 8,
           "v": 22
         },
-        "But Jesus told him, “Follow me, and let the dead bury their own dead.”"
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " told him, “Follow me, and let the dead bury their own dead.”"
       ],
       "classes": [
         "m"
@@ -3807,7 +4002,11 @@
           "c": 8,
           "v": 24
         },
-        "Suddenly a violent storm came up on the sea, so that the boat was engulfed by the waves. But Jesus was sleeping. ",
+        "Suddenly a violent storm came up on the sea, so that the boat was engulfed by the waves. But ",
+        {
+          "name": "jesus"
+        },
+        " was sleeping. ",
         {
           "c": 8,
           "v": 25
@@ -3826,7 +4025,11 @@
           "c": 8,
           "v": 26
         },
-        "“You of little faith,” Jesus replied, “why are you so afraid?” Then he got up and rebuked the winds and the sea, and it was perfectly calm."
+        "“You of little faith,” ",
+        {
+          "name": "jesus"
+        },
+        " replied, “why are you so afraid?” Then he got up and rebuked the winds and the sea, and it was perfectly calm."
       ],
       "classes": [
         "m"
@@ -3869,7 +4072,11 @@
           "c": 8,
           "v": 28
         },
-        "When Jesus arrived on the other side in the region of the Gadarenes,",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " arrived on the other side in the region of the Gadarenes,",
         {
           "fn": "8-28"
         },
@@ -3906,7 +4113,11 @@
           "c": 8,
           "v": 31
         },
-        "So the demons begged Jesus, “If you drive us out, send us into the herd of pigs.”"
+        "So the demons begged ",
+        {
+          "name": "jesus"
+        },
+        ", “If you drive us out, send us into the herd of pigs.”"
       ],
       "classes": [
         "m"
@@ -3939,7 +4150,11 @@
           "c": 8,
           "v": 34
         },
-        "Then the whole town went out to meet Jesus. And when they saw him, they begged him to leave their region."
+        "Then the whole town went out to meet ",
+        {
+          "name": "jesus"
+        },
+        ". And when they saw him, they begged him to leave their region."
       ],
       "classes": [
         "m"
@@ -3973,12 +4188,24 @@
           "c": 9,
           "v": 1
         },
-        "Jesus got into a boat, crossed over, and came to his own town. ",
+        {
+          "name": "jesus"
+        },
+        " got into a boat, crossed over, and came to his own town. ",
         {
           "c": 9,
           "v": 2
         },
-        "Just then some men brought to him a paralytic lying on a mat. When Jesus saw their faith, he said to the paralytic, “Take courage, son; your sins are forgiven.”"
+        "Just then ",
+        {
+          "fmt": "add",
+          "text": "some men"
+        },
+        " brought to him a paralytic lying on a mat. When ",
+        {
+          "name": "jesus"
+        },
+        " saw their faith, he said to the paralytic, “Take courage, son; your sins are forgiven.”"
       ],
       "classes": [
         "m",
@@ -4007,7 +4234,11 @@
           "c": 9,
           "v": 4
         },
-        "But Jesus knew",
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " knew",
         {
           "fn": "9-4"
         },
@@ -4069,7 +4300,11 @@
           "c": 9,
           "v": 9
         },
-        "As Jesus went on from there, he saw a man named Matthew sitting at the tax booth. “Follow me,” he told him, and Matthew got up and followed him."
+        "As ",
+        {
+          "name": "jesus"
+        },
+        " went on from there, he saw a man named Matthew sitting at the tax booth. “Follow me,” he told him, and Matthew got up and followed him."
       ],
       "classes": [
         "m"
@@ -4083,7 +4318,11 @@
           "c": 9,
           "v": 10
         },
-        "Later, as Jesus was dining at Matthew’s house, many tax collectors and sinners came and ate with him and his disciples. ",
+        "Later, as ",
+        {
+          "name": "jesus"
+        },
+        " was dining at Matthew’s house, many tax collectors and sinners came and ate with him and his disciples. ",
         {
           "c": 9,
           "v": 11
@@ -4102,7 +4341,11 @@
           "c": 9,
           "v": 12
         },
-        "On hearing this, Jesus said, “It is not the healthy who need a doctor, but the sick. ",
+        "On hearing this, ",
+        {
+          "name": "jesus"
+        },
+        " said, “It is not the healthy who need a doctor, but the sick. ",
         {
           "c": 9,
           "v": 13
@@ -4143,7 +4386,11 @@
           "c": 9,
           "v": 14
         },
-        "Then John’s disciples came to Jesus and asked, “Why is it that we and the Pharisees fast so often,",
+        "Then John’s disciples came to ",
+        {
+          "name": "jesus"
+        },
+        " and asked, “Why is it that we and the Pharisees fast so often,",
         {
           "fn": "9-14"
         },
@@ -4161,7 +4408,10 @@
           "c": 9,
           "v": 15
         },
-        "Jesus replied, “How can the guests of the bridegroom mourn while he is with them? But the time will come when the bridegroom will be taken from them; then they will fast."
+        {
+          "name": "jesus"
+        },
+        " replied, “How can the guests of the bridegroom mourn while he is with them? But the time will come when the bridegroom will be taken from them; then they will fast."
       ],
       "classes": [
         "m"
@@ -4233,7 +4483,11 @@
           "c": 9,
           "v": 18
         },
-        "While Jesus was saying these things, a synagogue leader came and knelt before him. “My daughter has just died,” he said. “But come and place your hand on her, and she will live.”"
+        "While ",
+        {
+          "name": "jesus"
+        },
+        " was saying these things, a synagogue leader came and knelt before him. “My daughter has just died,” he said. “But come and place your hand on her, and she will live.”"
       ],
       "classes": [
         "m"
@@ -4247,7 +4501,11 @@
           "c": 9,
           "v": 19
         },
-        "So Jesus got up and went with him, along with his disciples. ",
+        "So ",
+        {
+          "name": "jesus"
+        },
+        " got up and went with him, along with his disciples. ",
         {
           "c": 9,
           "v": 20
@@ -4271,7 +4529,10 @@
           "c": 9,
           "v": 22
         },
-        "Jesus turned and saw her. “Take courage, daughter,” he said, “your faith has healed you.” And the woman was healed from that very hour."
+        {
+          "name": "jesus"
+        },
+        " turned and saw her. “Take courage, daughter,” he said, “your faith has healed you.” And the woman was healed from that very hour."
       ],
       "classes": [
         "m"
@@ -4285,7 +4546,11 @@
           "c": 9,
           "v": 23
         },
-        "When Jesus entered the house of the synagogue leader, he saw the flute players and the noisy crowd. ",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " entered the house of the synagogue leader, he saw the flute players and the noisy crowd. ",
         {
           "c": 9,
           "v": 24
@@ -4304,7 +4569,11 @@
           "c": 9,
           "v": 25
         },
-        "After the crowd had been put outside, Jesus went in and took the girl by the hand, and she got up. ",
+        "After the crowd had been put outside, ",
+        {
+          "name": "jesus"
+        },
+        " went in and took the girl by the hand, and she got up. ",
         {
           "c": 9,
           "v": 26
@@ -4338,7 +4607,11 @@
           "c": 9,
           "v": 27
         },
-        "As Jesus went on from there, two blind men followed him, crying out, “Have mercy on us, Son of David!”"
+        "As ",
+        {
+          "name": "jesus"
+        },
+        " went on from there, two blind men followed him, crying out, “Have mercy on us, Son of David!”"
       ],
       "classes": [
         "m"
@@ -4352,7 +4625,11 @@
           "c": 9,
           "v": 28
         },
-        "After Jesus had entered the house, the blind men came to him. “Do you believe that I am able to do this?” he asked."
+        "After ",
+        {
+          "name": "jesus"
+        },
+        " had entered the house, the blind men came to him. “Do you believe that I am able to do this?” he asked."
       ],
       "classes": [
         "m"
@@ -4381,7 +4658,11 @@
           "c": 9,
           "v": 30
         },
-        "And their eyes were opened. Jesus warned them sternly, “See that no one finds out about this!” ",
+        "And their eyes were opened. ",
+        {
+          "name": "jesus"
+        },
+        " warned them sternly, “See that no one finds out about this!” ",
         {
           "c": 9,
           "v": 31
@@ -4400,7 +4681,11 @@
           "c": 9,
           "v": 32
         },
-        "As they were leaving, a demon-possessed man who was mute was brought to Jesus. ",
+        "As they were leaving, a demon-possessed man who was mute was brought to ",
+        {
+          "name": "jesus"
+        },
+        ". ",
         {
           "c": 9,
           "v": 33
@@ -4448,7 +4733,10 @@
           "c": 9,
           "v": 35
         },
-        "Jesus went through all the towns and villages, teaching in their synagogues, proclaiming the good news of the kingdom, and healing every disease and sickness. ",
+        {
+          "name": "jesus"
+        },
+        " went through all the towns and villages, teaching in their synagogues, proclaiming the good news of the kingdom, and healing every disease and sickness. ",
         {
           "c": 9,
           "v": 36
@@ -4506,7 +4794,11 @@
           "c": 10,
           "v": 1
         },
-        "And calling his twelve disciples to him, Jesus gave them authority over impure spirits, so that they could drive them out and heal every disease and sickness."
+        "And calling his twelve disciples to him, ",
+        {
+          "name": "jesus"
+        },
+        " gave them authority over impure spirits, so that they could drive them out and heal every disease and sickness."
       ],
       "classes": [
         "m",
@@ -4547,7 +4839,11 @@
         {
           "fn": "10-4"
         },
-        " and Judah Iscariot, who betrayed Jesus.",
+        " and Judah Iscariot, who betrayed ",
+        {
+          "name": "jesus"
+        },
+        ".",
         {
           "fn": "10-4b"
         }
@@ -4579,7 +4875,11 @@
           "c": 10,
           "v": 5
         },
-        "These twelve Jesus sent out with the following instructions: “Do not go onto the road of the Gentiles or enter any town of the Samaritans. ",
+        "These twelve ",
+        {
+          "name": "jesus"
+        },
+        " sent out with the following instructions: “Do not go onto the road of the Gentiles or enter any town of the Samaritans. ",
         {
           "c": 10,
           "v": 6
@@ -4594,7 +4894,12 @@
           "c": 10,
           "v": 8
         },
-        "Heal the sick, raise the dead, purify the lepers,",
+        "Heal the sick, raise the dead, ",
+        {
+          "slot": "baptizo",
+          "form": "base"
+        },
+        " the lepers,",
         {
           "fn": "10-8"
         },
@@ -5063,7 +5368,11 @@
           "c": 11,
           "v": 1
         },
-        "After Jesus had finished instructing his twelve disciples, he went on from there to teach and preach in their cities.",
+        "After ",
+        {
+          "name": "jesus"
+        },
+        " had finished instructing his twelve disciples, he went on from there to teach and preach in their cities.",
         {
           "fn": "11-1"
         }
@@ -5081,7 +5390,12 @@
           "c": 11,
           "v": 2
         },
-        "Meanwhile John heard in prison about the works of the Anointed One, and he sent his disciples",
+        "Meanwhile John heard in prison about the works of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", and he sent his disciples",
         {
           "fn": "11-2"
         },
@@ -5104,7 +5418,10 @@
           "c": 11,
           "v": 4
         },
-        "Jesus replied, “Go back and report to John what you hear and see: ",
+        {
+          "name": "jesus"
+        },
+        " replied, “Go back and report to John what you hear and see: ",
         {
           "c": 11,
           "v": 5
@@ -5150,7 +5467,11 @@
           "c": 11,
           "v": 7
         },
-        "As John’s disciples were leaving, Jesus began to speak to the crowds about John: “What did you go out into the wilderness to see? A reed swaying in the wind? ",
+        "As John’s disciples were leaving, ",
+        {
+          "name": "jesus"
+        },
+        " began to speak to the crowds about John: “What did you go out into the wilderness to see? A reed swaying in the wind? ",
         {
           "c": 11,
           "v": 8
@@ -5354,7 +5675,11 @@
           "c": 11,
           "v": 20
         },
-        "Then Jesus began to denounce the cities in which most of his miracles had been performed, because they did not repent. ",
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " began to denounce the cities in which most of his miracles had been performed, because they did not repent. ",
         {
           "c": 11,
           "v": 21
@@ -5378,7 +5703,12 @@
           "c": 11,
           "v": 23
         },
-        "And you, Capernaum, will you be lifted up to heaven? No, you will be brought down to the ",
+        "And you, Capernaum, will you be lifted up to heaven? No, you will be brought down to ",
+        {
+          "fmt": "add",
+          "text": "the"
+        },
+        " ",
         {
           "note": "Underworld"
         },
@@ -5416,7 +5746,11 @@
           "c": 11,
           "v": 25
         },
-        "At that time Jesus declared, “I praise you, Father, Lord of heaven and earth, because you have hidden these things from the wise and learned, and revealed them to little children. ",
+        "At that time ",
+        {
+          "name": "jesus"
+        },
+        " declared, “I praise you, Father, Lord of heaven and earth, because you have hidden these things from the wise and learned, and revealed them to little children. ",
         {
           "c": 11,
           "v": 26
@@ -5493,7 +5827,11 @@
           "c": 12,
           "v": 1
         },
-        "At that time Jesus went through the grainfields on the Sabbath. His disciples were hungry and began to pick the heads of grain and eat them. ",
+        "At that time ",
+        {
+          "name": "jesus"
+        },
+        " went through the grainfields on the Sabbath. His disciples were hungry and began to pick the heads of grain and eat them. ",
         {
           "c": 12,
           "v": 2
@@ -5513,7 +5851,10 @@
           "c": 12,
           "v": 3
         },
-        "Jesus replied, “Have you not read what David did when he and his companions were hungry? ",
+        {
+          "name": "jesus"
+        },
+        " replied, “Have you not read what David did when he and his companions were hungry? ",
         {
           "c": 12,
           "v": 4
@@ -5593,12 +5934,20 @@
           "c": 12,
           "v": 9
         },
-        "Moving on from there, Jesus entered their synagogue, ",
+        "Moving on from there, ",
+        {
+          "name": "jesus"
+        },
+        " entered their synagogue, ",
         {
           "c": 12,
           "v": 10
         },
-        "and a man with a withered hand was there. In order to accuse Jesus, they asked him, “Is it lawful to heal on the Sabbath?”"
+        "and a man with a withered hand was there. In order to accuse ",
+        {
+          "name": "jesus"
+        },
+        ", they asked him, “Is it lawful to heal on the Sabbath?”"
       ],
       "classes": [
         "m"
@@ -5631,12 +5980,20 @@
           "c": 12,
           "v": 13
         },
-        "Then Jesus said to the man, “Stretch out your hand.” So he stretched it out, and it was restored to full use, just like the other. ",
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " said to the man, “Stretch out your hand.” So he stretched it out, and it was restored to full use, just like the other. ",
         {
           "c": 12,
           "v": 14
         },
-        "But the Pharisees went out and plotted how they might kill Jesus."
+        "But the Pharisees went out and plotted how they might kill ",
+        {
+          "name": "jesus"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -5665,7 +6022,11 @@
           "c": 12,
           "v": 15
         },
-        "Aware of this, Jesus withdrew from that place. Large crowds followed him, and he healed them all, ",
+        "Aware of this, ",
+        {
+          "name": "jesus"
+        },
+        " withdrew from that place. Large crowds followed him, and he healed them all, ",
         {
           "c": 12,
           "v": 16
@@ -5844,7 +6205,11 @@
           "c": 12,
           "v": 22
         },
-        "Then a demon-possessed man who was blind and mute was brought to Jesus, and he healed the man so that he could speak and see. ",
+        "Then a demon-possessed man who was blind and mute was brought to ",
+        {
+          "name": "jesus"
+        },
+        ", and he healed the man so that he could speak and see. ",
         {
           "c": 12,
           "v": 23
@@ -5881,7 +6246,11 @@
           "c": 12,
           "v": 25
         },
-        "Knowing their thoughts, Jesus said to them, “Every kingdom divided against itself will be laid waste, and every city or household divided against itself will not stand. ",
+        "Knowing their thoughts, ",
+        {
+          "name": "jesus"
+        },
+        " said to them, “Every kingdom divided against itself will be laid waste, and every city or household divided against itself will not stand. ",
         {
           "c": 12,
           "v": 26
@@ -6054,7 +6423,10 @@
           "c": 12,
           "v": 39
         },
-        "Jesus replied, “A wicked and adulterous generation demands a sign, but none will be given it except the sign of the prophet Jonah. ",
+        {
+          "name": "jesus"
+        },
+        " replied, “A wicked and adulterous generation demands a sign, but none will be given it except the sign of the prophet Jonah. ",
         {
           "c": 12,
           "v": 40
@@ -6146,7 +6518,11 @@
           "c": 12,
           "v": 46
         },
-        "While Jesus was still speaking to the crowds, his mother and brothers stood outside, wanting to speak to him. ",
+        "While ",
+        {
+          "name": "jesus"
+        },
+        " was still speaking to the crowds, his mother and brothers stood outside, wanting to speak to him. ",
         {
           "c": 12,
           "v": 47
@@ -6168,7 +6544,11 @@
           "c": 12,
           "v": 48
         },
-        "But Jesus replied, “Who is my mother, and who are my brothers?” ",
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " replied, “Who is my mother, and who are my brothers?” ",
         {
           "c": 12,
           "v": 49
@@ -6212,7 +6592,11 @@
           "c": 13,
           "v": 1
         },
-        "That same day Jesus went out of the house and sat by the sea. ",
+        "That same day ",
+        {
+          "name": "jesus"
+        },
+        " went out of the house and sat by the sea. ",
         {
           "c": 13,
           "v": 2
@@ -6335,7 +6719,11 @@
           "c": 13,
           "v": 10
         },
-        "Then the disciples came to Jesus and asked, “Why do you speak to the people in ",
+        "Then the disciples came to ",
+        {
+          "name": "jesus"
+        },
+        " and asked, “Why do you speak to the people in ",
         {
           "note": "parable"
         },
@@ -6353,11 +6741,21 @@
           "c": 13,
           "v": 11
         },
-        "He replied, “Because you’ve been given the knowledge of",
+        "He replied, “Because ",
+        {
+          "fmt": "it",
+          "text": "you’ve"
+        },
+        " been given the knowledge of",
         {
           "fn": "13-11"
         },
-        " the declassified secrets",
+        " the ",
+        {
+          "fmt": "add",
+          "text": "declassified"
+        },
+        " secrets",
         {
           "fn": "13-11b"
         },
@@ -6640,7 +7038,10 @@
           "c": 13,
           "v": 24
         },
-        "Jesus put before them another parable: “The kingdom of heaven is like a man who sowed good seed in his field. ",
+        {
+          "name": "jesus"
+        },
+        " put before them another parable: “The kingdom of heaven is like a man who sowed good seed in his field. ",
         {
           "c": 13,
           "v": 25
@@ -6799,7 +7200,10 @@
           "c": 13,
           "v": 34
         },
-        "Jesus spoke all these things to the crowds in parables. He did not tell them anything without using a parable. ",
+        {
+          "name": "jesus"
+        },
+        " spoke all these things to the crowds in parables. He did not tell them anything without using a parable. ",
         {
           "c": 13,
           "v": 35
@@ -6857,7 +7261,11 @@
           "c": 13,
           "v": 36
         },
-        "Then Jesus dismissed the crowds and went into the house. His disciples came to him and said, “Explain to us the parable of the weeds in the field.”"
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " dismissed the crowds and went into the house. His disciples came to him and said, “Explain to us the parable of the weeds in the field.”"
       ],
       "classes": [
         "m"
@@ -6885,7 +7293,12 @@
         {
           "note": "Accuser"
         },
-        "Accuser. The harvest is the end of the age, and the harvesters are the Lord’s messengers."
+        "Accuser. The harvest is the end of the age, and the harvesters are ",
+        {
+          "fmt": "add",
+          "text": "the Lord’s"
+        },
+        " messengers."
       ],
       "classes": [
         "m"
@@ -7085,7 +7498,11 @@
           "c": 13,
           "v": 53
         },
-        "When Jesus had finished these parables, he withdrew from that place. ",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " had finished these parables, he withdrew from that place. ",
         {
           "c": 13,
           "v": 54
@@ -7099,7 +7516,10 @@
         {
           "note": "Miriam"
         },
-        "Miriam, and aren’t his brothers ",
+        {
+          "name": "miriam"
+        },
+        ", and aren’t his brothers ",
         {
           "note": "Jacob"
         },
@@ -7127,7 +7547,11 @@
       "type": "p",
       "c": 13,
       "parts": [
-        "But Jesus said to them, “Only in his hometown and in his own household is a prophet without honor.” ",
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " said to them, “Only in his hometown and in his own household is a prophet without honor.” ",
         {
           "c": 13,
           "v": 58
@@ -7166,7 +7590,11 @@
           "c": 14,
           "v": 1
         },
-        "At that time Herod the tetrarch heard the reports about Jesus ",
+        "At that time Herod the tetrarch heard the reports about ",
+        {
+          "name": "jesus"
+        },
+        " ",
         {
           "c": 14,
           "v": 2
@@ -7280,7 +7708,11 @@
           "c": 14,
           "v": 12
         },
-        "Then John’s disciples came and took his body and buried it. And they went and informed Jesus."
+        "Then John’s disciples came and took his body and buried it. And they went and informed ",
+        {
+          "name": "jesus"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -7309,7 +7741,11 @@
           "c": 14,
           "v": 13
         },
-        "When Jesus heard about John, he withdrew by boat privately to a solitary place. But the crowds found out about it and followed him on foot from the towns. ",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " heard about John, he withdrew by boat privately to a solitary place. But the crowds found out about it and followed him on foot from the towns. ",
         {
           "c": 14,
           "v": 14
@@ -7342,7 +7778,11 @@
           "c": 14,
           "v": 16
         },
-        "“They do not need to go away,” Jesus replied. “You give them something to eat.”"
+        "“They do not need to go away,” ",
+        {
+          "name": "jesus"
+        },
+        " replied. “You give them something to eat.”"
       ],
       "classes": [
         "m"
@@ -7370,7 +7810,11 @@
           "c": 14,
           "v": 18
         },
-        "“Bring them here to me,” Jesus said. ",
+        "“Bring them here to me,” ",
+        {
+          "name": "jesus"
+        },
+        " said. ",
         {
           "c": 14,
           "v": 19
@@ -7423,7 +7867,11 @@
           "c": 14,
           "v": 22
         },
-        "Immediately Jesus made the disciples get into the boat and go on ahead of him to the other side, while he dismissed the crowds. ",
+        "Immediately ",
+        {
+          "name": "jesus"
+        },
+        " made the disciples get into the boat and go on ahead of him to the other side, while he dismissed the crowds. ",
         {
           "c": 14,
           "v": 23
@@ -7455,7 +7903,11 @@
         {
           "fn": "14-25"
         },
-        " Jesus went out to them, walking on the sea. ",
+        " ",
+        {
+          "name": "jesus"
+        },
+        " went out to them, walking on the sea. ",
         {
           "c": 14,
           "v": 26
@@ -7474,7 +7926,11 @@
           "c": 14,
           "v": 27
         },
-        "But Jesus spoke up at once: “Take courage! It is I. Do not be afraid.”"
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " spoke up at once: “Take courage! It is I. Do not be afraid.”"
       ],
       "classes": [
         "m"
@@ -7506,7 +7962,11 @@
           "c": 14,
           "v": 29
         },
-        "“Come,” said Jesus."
+        "“Come,” said ",
+        {
+          "name": "jesus"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -7516,7 +7976,11 @@
       "type": "p",
       "c": 14,
       "parts": [
-        "Then Rock got down out of the boat, walked on the water, and came toward Jesus. ",
+        "Then Rock got down out of the boat, walked on the water, and came toward ",
+        {
+          "name": "jesus"
+        },
+        ". ",
         {
           "c": 14,
           "v": 30
@@ -7539,7 +8003,11 @@
           "c": 14,
           "v": 31
         },
-        "Immediately Jesus reached out his hand and took hold of him. “You of little faith,” he said, “why did you doubt?”"
+        "Immediately ",
+        {
+          "name": "jesus"
+        },
+        " reached out his hand and took hold of him. “You of little faith,” he said, “why did you doubt?”"
       ],
       "classes": [
         "m"
@@ -7592,7 +8060,11 @@
           "c": 14,
           "v": 35
         },
-        "And when the men of that place recognized Jesus, they sent word to all the surrounding region. People brought all the sick to him ",
+        "And when the men of that place recognized ",
+        {
+          "name": "jesus"
+        },
+        ", they sent word to all the surrounding region. People brought all the sick to him ",
         {
           "c": 14,
           "v": 36
@@ -7631,7 +8103,11 @@
           "c": 15,
           "v": 1
         },
-        "Then some Pharisees and scribes came to Jesus from Jerusalem and asked, ",
+        "Then some Pharisees and scribes came to ",
+        {
+          "name": "jesus"
+        },
+        " from Jerusalem and asked, ",
         {
           "c": 15,
           "v": 2
@@ -7651,7 +8127,10 @@
           "c": 15,
           "v": 3
         },
-        "Jesus replied, “And why do you break the command of God for the sake of your tradition? ",
+        {
+          "name": "jesus"
+        },
+        " replied, “And why do you break the command of God for the sake of your tradition? ",
         {
           "c": 15,
           "v": 4
@@ -7764,7 +8243,10 @@
           "c": 15,
           "v": 10
         },
-        "Jesus called the crowd to him and said, “Listen and understand. ",
+        {
+          "name": "jesus"
+        },
+        " called the crowd to him and said, “Listen and understand. ",
         {
           "c": 15,
           "v": 11
@@ -7797,7 +8279,11 @@
           "c": 15,
           "v": 13
         },
-        "But Jesus replied, “Every plant that my heavenly Father has not planted will be pulled up by its roots. ",
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " replied, “Every plant that my heavenly Father has not planted will be pulled up by its roots. ",
         {
           "c": 15,
           "v": 14
@@ -7841,7 +8327,11 @@
           "c": 15,
           "v": 16
         },
-        "“Do you still not understand?” Jesus asked. ",
+        "“Do you still not understand?” ",
+        {
+          "name": "jesus"
+        },
+        " asked. ",
         {
           "c": 15,
           "v": 17
@@ -7890,7 +8380,11 @@
           "c": 15,
           "v": 21
         },
-        "Leaving that place, Jesus withdrew to the district of Tyre and Sidon. ",
+        "Leaving that place, ",
+        {
+          "name": "jesus"
+        },
+        " withdrew to the district of Tyre and Sidon. ",
         {
           "c": 15,
           "v": 22
@@ -7909,7 +8403,11 @@
           "c": 15,
           "v": 23
         },
-        "But Jesus did not answer a word. So his disciples came and urged him, “Send her away, for she keeps crying out after us.”"
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " did not answer a word. So his disciples came and urged him, “Send her away, for she keeps crying out after us.”"
       ],
       "classes": [
         "m"
@@ -7951,7 +8449,11 @@
           "c": 15,
           "v": 26
         },
-        "But Jesus replied, “It is not right to take the children’s bread and toss it to the dogs.”"
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " replied, “It is not right to take the children’s bread and toss it to the dogs.”"
       ],
       "classes": [
         "m"
@@ -7983,7 +8485,11 @@
           "c": 15,
           "v": 28
         },
-        "“O woman,” Jesus answered, “your faith is great! Let it be done for you as you desire.” And her daughter was healed from that very hour."
+        "“O woman,” ",
+        {
+          "name": "jesus"
+        },
+        " answered, “your faith is great! Let it be done for you as you desire.” And her daughter was healed from that very hour."
       ],
       "classes": [
         "m"
@@ -8012,7 +8518,11 @@
           "c": 15,
           "v": 29
         },
-        "Moving on from there, Jesus went along the Sea of Galilee. Then he went up on a mountain and sat down. ",
+        "Moving on from there, ",
+        {
+          "name": "jesus"
+        },
+        " went along the Sea of Galilee. Then he went up on a mountain and sat down. ",
         {
           "c": 15,
           "v": 30
@@ -8036,7 +8546,11 @@
           "c": 15,
           "v": 32
         },
-        "Then Jesus called his disciples to him and said, “I have compassion for this crowd, because they have already been with me three days and have nothing to eat. I do not want to send them away hungry, or they may faint along the way.”"
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " called his disciples to him and said, “I have compassion for this crowd, because they have already been with me three days and have nothing to eat. I do not want to send them away hungry, or they may faint along the way.”"
       ],
       "classes": [
         "m"
@@ -8064,7 +8578,11 @@
           "c": 15,
           "v": 34
         },
-        "“How many loaves do you have?” Jesus asked."
+        "“How many loaves do you have?” ",
+        {
+          "name": "jesus"
+        },
+        " asked."
       ],
       "classes": [
         "m"
@@ -8126,7 +8644,11 @@
           "c": 15,
           "v": 39
         },
-        "After Jesus had dismissed the crowds, he got into the boat and went to the region of Magadan."
+        "After ",
+        {
+          "name": "jesus"
+        },
+        " had dismissed the crowds, he got into the boat and went to the region of Magadan."
       ],
       "classes": [
         "m"
@@ -8160,7 +8682,11 @@
           "c": 16,
           "v": 1
         },
-        "Then the Pharisees and Sadducees came and tested Jesus by asking him to show them a sign from heaven."
+        "Then the Pharisees and Sadducees came and tested ",
+        {
+          "name": "jesus"
+        },
+        " by asking him to show them a sign from heaven."
       ],
       "classes": [
         "m",
@@ -8223,7 +8749,11 @@
           "c": 16,
           "v": 6
         },
-        "“Watch out!” Jesus told them. “Beware of the leaven of the Pharisees and Sadducees.”"
+        "“Watch out!” ",
+        {
+          "name": "jesus"
+        },
+        " told them. “Beware of the leaven of the Pharisees and Sadducees.”"
       ],
       "classes": [
         "m"
@@ -8251,7 +8781,11 @@
           "c": 16,
           "v": 8
         },
-        "Aware of their conversation, Jesus said, “You of little faith, why are you debating among yourselves about having no bread? ",
+        "Aware of their conversation, ",
+        {
+          "name": "jesus"
+        },
+        " said, “You of little faith, why are you debating among yourselves about having no bread? ",
         {
           "c": 16,
           "v": 9
@@ -8309,7 +8843,11 @@
           "c": 16,
           "v": 13
         },
-        "When Jesus came to the region of Caesarea Philippi, he questioned his disciples: “Who do people say the Son of Man is?”"
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " came to the region of Caesarea Philippi, he questioned his disciples: “Who do people say the Son of Man is?”"
       ],
       "classes": [
         "m"
@@ -8341,7 +8879,11 @@
           "c": 16,
           "v": 15
         },
-        "“But what about you?” Jesus asked. “Who do you say I am?”"
+        "“But what about you?” ",
+        {
+          "name": "jesus"
+        },
+        " asked. “Who do you say I am?”"
       ],
       "classes": [
         "m"
@@ -8359,7 +8901,12 @@
         {
           "note": "Rock"
         },
-        "Rock answered, “You are the Anointed One, the Son of the living God!”"
+        "Rock answered, “You are ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", the Son of the living God!”"
       ],
       "classes": [
         "m"
@@ -8373,7 +8920,10 @@
           "c": 16,
           "v": 17
         },
-        "Jesus replied, “Blessed are you, Simon son of Jonah!",
+        {
+          "name": "jesus"
+        },
+        " replied, “Blessed are you, Simon son of Jonah!",
         {
           "fn": "16-17"
         },
@@ -8386,7 +8936,12 @@
         {
           "note": "community"
         },
-        "community, and the gates of the ",
+        "community, and the gates of ",
+        {
+          "fmt": "add",
+          "text": "the"
+        },
+        " ",
         {
           "note": "Underworld"
         },
@@ -8409,7 +8964,12 @@
           "c": 16,
           "v": 20
         },
-        "Then he admonished the disciples not to tell anyone that he was the Anointed One."
+        "Then he admonished the disciples not to tell anyone that he was ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -8438,7 +8998,10 @@
           "c": 16,
           "v": 21
         },
-        "From that time on Jesus",
+        "From that time on ",
+        {
+          "name": "jesus"
+        },
         {
           "fn": "16-21"
         },
@@ -8470,7 +9033,11 @@
           "c": 16,
           "v": 23
         },
-        "But Jesus turned and said to Rock, “Get behind me, satan!",
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " turned and said to Rock, “Get behind me, satan!",
         {
           "fn": "16-23"
         },
@@ -8503,7 +9070,11 @@
           "c": 16,
           "v": 24
         },
-        "Then Jesus told his disciples, “If anyone wants to come after me, he must deny himself and take up his cross and follow me. ",
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " told his disciples, “If anyone wants to come after me, he must deny himself and take up his cross and follow me. ",
         {
           "c": 16,
           "v": 25
@@ -8566,7 +9137,11 @@
           "c": 17,
           "v": 1
         },
-        "After six days Jesus took with him ",
+        "After six days ",
+        {
+          "name": "jesus"
+        },
+        " took with him ",
         {
           "note": "Rock"
         },
@@ -8594,12 +9169,20 @@
           "c": 17,
           "v": 3
         },
-        "Suddenly Moses and Elijah appeared before them, talking with Jesus. ",
+        "Suddenly Moses and Elijah appeared before them, talking with ",
+        {
+          "name": "jesus"
+        },
+        ". ",
         {
           "c": 17,
           "v": 4
         },
-        "Rock said to Jesus, “Lord, it is good for us to be here. If you wish, I will put up three shelters",
+        "Rock said to ",
+        {
+          "name": "jesus"
+        },
+        ", “Lord, it is good for us to be here. If you wish, I will put up three shelters",
         {
           "fn": "17-4"
         },
@@ -8640,12 +9223,20 @@
           "c": 17,
           "v": 7
         },
-        "Then Jesus came over and touched them. “Get up,” he said. “Do not be afraid.” ",
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " came over and touched them. “Get up,” he said. “Do not be afraid.” ",
         {
           "c": 17,
           "v": 8
         },
-        "And when they looked up, they saw no one except Jesus."
+        "And when they looked up, they saw no one except ",
+        {
+          "name": "jesus"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -8659,7 +9250,11 @@
           "c": 17,
           "v": 9
         },
-        "As they were coming down the mountain, Jesus commanded them, “Do not tell anyone about this vision until the Son of Man has been raised from the dead.”"
+        "As they were coming down the mountain, ",
+        {
+          "name": "jesus"
+        },
+        " commanded them, “Do not tell anyone about this vision until the Son of Man has been raised from the dead.”"
       ],
       "classes": [
         "m"
@@ -8687,7 +9282,10 @@
           "c": 17,
           "v": 11
         },
-        "Jesus replied, “Elijah does indeed come, and he will restore all things. ",
+        {
+          "name": "jesus"
+        },
+        " replied, “Elijah does indeed come, and he will restore all things. ",
         {
           "c": 17,
           "v": 12
@@ -8738,7 +9336,11 @@
           "c": 17,
           "v": 14
         },
-        "When they came to the crowd, a man came up to Jesus and knelt before him. ",
+        "When they came to the crowd, a man came up to ",
+        {
+          "name": "jesus"
+        },
+        " and knelt before him. ",
         {
           "c": 17,
           "v": 15
@@ -8762,12 +9364,20 @@
           "c": 17,
           "v": 17
         },
-        "“O unbelieving and perverse generation!” Jesus replied. “How long must I remain with you? How long must I put up with you? Bring the boy here to me.” ",
+        "“O unbelieving and perverse generation!” ",
+        {
+          "name": "jesus"
+        },
+        " replied. “How long must I remain with you? How long must I put up with you? Bring the boy here to me.” ",
         {
           "c": 17,
           "v": 18
         },
-        "Then Jesus rebuked the demon, and it came out of the boy, and he was healed from that moment."
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " rebuked the demon, and it came out of the boy, and he was healed from that moment."
       ],
       "classes": [
         "m"
@@ -8796,7 +9406,11 @@
           "c": 17,
           "v": 19
         },
-        "Afterward the disciples came to Jesus privately and asked, “Why couldn’t we drive it out?”"
+        "Afterward the disciples came to ",
+        {
+          "name": "jesus"
+        },
+        " privately and asked, “Why couldn’t we drive it out?”"
       ],
       "classes": [
         "m"
@@ -8842,7 +9456,11 @@
           "c": 17,
           "v": 22
         },
-        "When they gathered together in Galilee, Jesus told them, “The Son of Man is about to be delivered into the hands of men. ",
+        "When they gathered together in Galilee, ",
+        {
+          "name": "jesus"
+        },
+        " told them, “The Son of Man is about to be delivered into the hands of men. ",
         {
           "c": 17,
           "v": 23
@@ -8899,7 +9517,11 @@
       "type": "p",
       "c": 17,
       "parts": [
-        "When he entered the house, Jesus preempted him. “What do you think, Simon?” he asked. “From whom do the kings of the earth collect customs and taxes: from their own sons, or from others?”"
+        "When he entered the house, ",
+        {
+          "name": "jesus"
+        },
+        " preempted him. “What do you think, Simon?” he asked. “From whom do the kings of the earth collect customs and taxes: from their own sons, or from others?”"
       ],
       "classes": [
         "m"
@@ -8923,7 +9545,11 @@
       "type": "p",
       "c": 17,
       "parts": [
-        "“Then the sons are exempt,” Jesus said to him. ",
+        "“Then the sons are exempt,” ",
+        {
+          "name": "jesus"
+        },
+        " said to him. ",
         {
           "c": 17,
           "v": 27
@@ -8966,7 +9592,11 @@
           "c": 18,
           "v": 1
         },
-        "At that time the disciples came to Jesus and asked, “Who then is the greatest in the kingdom of heaven?”"
+        "At that time the disciples came to ",
+        {
+          "name": "jesus"
+        },
+        " and asked, “Who then is the greatest in the kingdom of heaven?”"
       ],
       "classes": [
         "m",
@@ -8981,7 +9611,10 @@
           "c": 18,
           "v": 2
         },
-        "Jesus invited a little child to stand among them. ",
+        {
+          "name": "jesus"
+        },
+        " invited a little child to stand among them. ",
         {
           "c": 18,
           "v": 3
@@ -9253,7 +9886,11 @@
         {
           "note": "Rock"
         },
-        "Rock came to Jesus and asked, “Lord, how many times shall I forgive my brother who sins against me? Up to seven times?”"
+        "Rock came to ",
+        {
+          "name": "jesus"
+        },
+        " and asked, “Lord, how many times shall I forgive my brother who sins against me? Up to seven times?”"
       ],
       "classes": [
         "m"
@@ -9267,7 +9904,10 @@
           "c": 18,
           "v": 22
         },
-        "Jesus answered, “I tell you, not just seven times, but seventy-seven times!",
+        {
+          "name": "jesus"
+        },
+        " answered, “I tell you, not just seven times, but seventy-seven times!",
         {
           "fn": "18-22"
         }
@@ -9458,7 +10098,11 @@
           "c": 19,
           "v": 1
         },
-        "When Jesus had finished saying these things, he left Galilee and went into the region of Judea beyond the Jordan. ",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " had finished saying these things, he left Galilee and went into the region of Judea beyond the Jordan. ",
         {
           "c": 19,
           "v": 2
@@ -9492,7 +10136,10 @@
           "c": 19,
           "v": 4
         },
-        "Jesus answered, “Have you not read that from the beginning the Creator ‘made them male and female,’",
+        {
+          "name": "jesus"
+        },
+        " answered, “Have you not read that from the beginning the Creator ‘made them male and female,’",
         {
           "fn": "19-4"
         },
@@ -9541,7 +10188,10 @@
           "c": 19,
           "v": 8
         },
-        "Jesus replied, “Moses permitted you to divorce your wives because of your hardness of heart. But it was not this way from the beginning. ",
+        {
+          "name": "jesus"
+        },
+        " replied, “Moses permitted you to divorce your wives because of your hardness of heart. But it was not this way from the beginning. ",
         {
           "c": 19,
           "v": 9
@@ -9611,12 +10261,20 @@
           "c": 19,
           "v": 13
         },
-        "Then little children were brought to Jesus for him to place his hands on them and pray for them. And the disciples rebuked those who brought them. ",
+        "Then little children were brought to ",
+        {
+          "name": "jesus"
+        },
+        " for him to place his hands on them and pray for them. And the disciples rebuked those who brought them. ",
         {
           "c": 19,
           "v": 14
         },
-        "But Jesus said, “Let the little children come to me, and do not hinder them! For the kingdom of heaven belongs to such as these.” ",
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " said, “Let the little children come to me, and do not hinder them! For the kingdom of heaven belongs to such as these.” ",
         {
           "c": 19,
           "v": 15
@@ -9650,7 +10308,11 @@
           "c": 19,
           "v": 16
         },
-        "Just then a man came up to Jesus and inquired, “Teacher, what good thing must I do to obtain eternal life?”"
+        "Just then a man came up to ",
+        {
+          "name": "jesus"
+        },
+        " and inquired, “Teacher, what good thing must I do to obtain eternal life?”"
       ],
       "classes": [
         "m"
@@ -9668,7 +10330,11 @@
         {
           "fn": "19-17"
         },
-        " Jesus replied. “There is only One who is good. If you want to enter life, keep the commandments.”"
+        " ",
+        {
+          "name": "jesus"
+        },
+        " replied. “There is only One who is good. If you want to enter life, keep the commandments.”"
       ],
       "classes": [
         "m"
@@ -9692,7 +10358,10 @@
       "type": "p",
       "c": 19,
       "parts": [
-        "Jesus answered, “‘Do not murder, do not commit adultery, do not steal, do not bear false witness, ",
+        {
+          "name": "jesus"
+        },
+        " answered, “‘Do not murder, do not commit adultery, do not steal, do not bear false witness, ",
         {
           "c": 19,
           "v": 19
@@ -9728,7 +10397,10 @@
           "c": 19,
           "v": 21
         },
-        "Jesus told him, “If you want to be perfect, go, sell your possessions and give to the poor, and you will have treasure in heaven. Then come, follow me.”"
+        {
+          "name": "jesus"
+        },
+        " told him, “If you want to be perfect, go, sell your possessions and give to the poor, and you will have treasure in heaven. Then come, follow me.”"
       ],
       "classes": [
         "m"
@@ -9756,7 +10428,11 @@
           "c": 19,
           "v": 23
         },
-        "Then Jesus said to his disciples, “Truly I tell you, it is hard for a rich man to enter the kingdom of heaven. ",
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " said to his disciples, “Truly I tell you, it is hard for a rich man to enter the kingdom of heaven. ",
         {
           "c": 19,
           "v": 24
@@ -9789,7 +10465,10 @@
           "c": 19,
           "v": 26
         },
-        "Jesus looked at them and said, “With man this is impossible, but with God all things are possible.”"
+        {
+          "name": "jesus"
+        },
+        " looked at them and said, “With man this is impossible, but with God all things are possible.”"
       ],
       "classes": [
         "m"
@@ -9821,7 +10500,10 @@
           "c": 19,
           "v": 28
         },
-        "Jesus said to them, “Truly I tell you, in the renewal of all things,",
+        {
+          "name": "jesus"
+        },
+        " said to them, “Truly I tell you, in the renewal of all things,",
         {
           "fn": "19-28"
         },
@@ -10087,7 +10769,11 @@
           "c": 20,
           "v": 17
         },
-        "As Jesus was going up to Jerusalem, he took the twelve disciples aside and said, ",
+        "As ",
+        {
+          "name": "jesus"
+        },
+        " was going up to Jerusalem, he took the twelve disciples aside and said, ",
         {
           "c": 20,
           "v": 18
@@ -10126,7 +10812,11 @@
           "c": 20,
           "v": 20
         },
-        "Then the mother of Zebedee’s sons came to Jesus with her sons and knelt down to make a request of him."
+        "Then the mother of Zebedee’s sons came to ",
+        {
+          "name": "jesus"
+        },
+        " with her sons and knelt down to make a request of him."
       ],
       "classes": [
         "m"
@@ -10164,7 +10854,11 @@
           "c": 20,
           "v": 22
         },
-        "“You do not know what you are asking,” Jesus replied. “Can you drink the cup I am going to drink?”",
+        "“You do not know what you are asking,” ",
+        {
+          "name": "jesus"
+        },
+        " replied. “Can you drink the cup I am going to drink?”",
         {
           "fn": "20-22"
         }
@@ -10195,7 +10889,11 @@
         {
           "fn": "20-23"
         },
-        " Jesus said. “But to sit at my right or left is not mine to grant. These seats belong to those for whom my Father has prepared them.”"
+        " ",
+        {
+          "name": "jesus"
+        },
+        " said. “But to sit at my right or left is not mine to grant. These seats belong to those for whom my Father has prepared them.”"
       ],
       "classes": [
         "m"
@@ -10214,7 +10912,11 @@
           "c": 20,
           "v": 25
         },
-        "But Jesus called them aside and said, “You know that the rulers of the Gentiles lord it over them, and their superiors exercise authority over them. ",
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " called them aside and said, “You know that the rulers of the Gentiles lord it over them, and their superiors exercise authority over them. ",
         {
           "c": 20,
           "v": 26
@@ -10263,7 +10965,11 @@
           "c": 20,
           "v": 30
         },
-        "And there were two blind men sitting beside the road. When they heard that Jesus was passing by, they cried out, “Lord, Son of David, have mercy on us!”"
+        "And there were two blind men sitting beside the road. When they heard that ",
+        {
+          "name": "jesus"
+        },
+        " was passing by, they cried out, “Lord, Son of David, have mercy on us!”"
       ],
       "classes": [
         "m"
@@ -10291,7 +10997,10 @@
           "c": 20,
           "v": 32
         },
-        "Jesus stopped and called them. “What do you want me to do for you?” he asked."
+        {
+          "name": "jesus"
+        },
+        " stopped and called them. “What do you want me to do for you?” he asked."
       ],
       "classes": [
         "m"
@@ -10319,7 +11028,11 @@
           "c": 20,
           "v": 34
         },
-        "Moved with compassion, Jesus touched their eyes, and at once they received their sight and followed him."
+        "Moved with compassion, ",
+        {
+          "name": "jesus"
+        },
+        " touched their eyes, and at once they received their sight and followed him."
       ],
       "classes": [
         "m"
@@ -10353,7 +11066,11 @@
           "c": 21,
           "v": 1
         },
-        "As they approached Jerusalem and came to Bethphage on the Mount of Olives, Jesus sent out two disciples, ",
+        "As they approached Jerusalem and came to Bethphage on the Mount of Olives, ",
+        {
+          "name": "jesus"
+        },
+        " sent out two disciples, ",
         {
           "c": 21,
           "v": 2
@@ -10440,12 +11157,20 @@
           "c": 21,
           "v": 6
         },
-        "So the disciples went and did as Jesus had directed them. ",
+        "So the disciples went and did as ",
+        {
+          "name": "jesus"
+        },
+        " had directed them. ",
         {
           "c": 21,
           "v": 7
         },
-        "They brought the donkey and the colt and laid their cloaks on them, and Jesus sat on them."
+        "They brought the donkey and the colt and laid their cloaks on them, and ",
+        {
+          "name": "jesus"
+        },
+        " sat on them."
       ],
       "classes": [
         "m"
@@ -10529,7 +11254,11 @@
           "c": 21,
           "v": 10
         },
-        "When Jesus had entered Jerusalem, the whole city was stirred and asked, “Who is this?”"
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " had entered Jerusalem, the whole city was stirred and asked, “Who is this?”"
       ],
       "classes": [
         "m"
@@ -10543,7 +11272,11 @@
           "c": 21,
           "v": 11
         },
-        "The crowds replied, “This is Jesus, the prophet from Nazareth in Galilee.”"
+        "The crowds replied, “This is ",
+        {
+          "name": "jesus"
+        },
+        ", the prophet from Nazareth in Galilee.”"
       ],
       "classes": [
         "m"
@@ -10572,7 +11305,11 @@
           "c": 21,
           "v": 12
         },
-        "Then Jesus entered the temple courts",
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " entered the temple courts",
         {
           "fn": "21-12"
         },
@@ -10631,7 +11368,11 @@
       "type": "p",
       "c": 21,
       "parts": [
-        "“Yes,” Jesus answered. “Have you never read:"
+        "“Yes,” ",
+        {
+          "name": "jesus"
+        },
+        " answered. “Have you never read:"
       ],
       "classes": [
         "m"
@@ -10698,7 +11439,11 @@
           "c": 21,
           "v": 18
         },
-        "In the morning, as Jesus was returning to the city, he was hungry. ",
+        "In the morning, as ",
+        {
+          "name": "jesus"
+        },
+        " was returning to the city, he was hungry. ",
         {
           "c": 21,
           "v": 19
@@ -10731,7 +11476,11 @@
           "c": 21,
           "v": 21
         },
-        "“Truly I tell you,” Jesus replied, “if you have faith and do not doubt, not only will you do what was done to the fig tree, but even if you say to this mountain, ‘Be lifted up and thrown into the sea,’ it will happen. ",
+        "“Truly I tell you,” ",
+        {
+          "name": "jesus"
+        },
+        " replied, “if you have faith and do not doubt, not only will you do what was done to the fig tree, but even if you say to this mountain, ‘Be lifted up and thrown into the sea,’ it will happen. ",
         {
           "c": 21,
           "v": 22
@@ -10765,7 +11514,11 @@
           "c": 21,
           "v": 23
         },
-        "When Jesus returned to the temple courts and began to teach, the chief priests and elders of the people came up to him. “By what authority are you doing these things?” they asked. “And who gave you this authority?”"
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " returned to the temple courts and began to teach, the chief priests and elders of the people came up to him. “By what authority are you doing these things?” they asked. “And who gave you this authority?”"
       ],
       "classes": [
         "m"
@@ -10779,7 +11532,11 @@
           "c": 21,
           "v": 24
         },
-        "“I will also ask you one question,” Jesus replied, “and if you answer me, I will tell you by what authority I am doing these things. ",
+        "“I will also ask you one question,” ",
+        {
+          "name": "jesus"
+        },
+        " replied, “and if you answer me, I will tell you by what authority I am doing these things. ",
         {
           "c": 21,
           "v": 25
@@ -10818,7 +11575,11 @@
       "type": "p",
       "c": 21,
       "parts": [
-        "And Jesus replied, “Neither will I tell you by what authority I am doing these things."
+        "And ",
+        {
+          "name": "jesus"
+        },
+        " replied, “Neither will I tell you by what authority I am doing these things."
       ],
       "classes": [
         "m"
@@ -10921,7 +11682,10 @@
       "type": "p",
       "c": 21,
       "parts": [
-        "Jesus said to them, “Truly I tell you, the tax collectors and prostitutes are entering the kingdom of God before you. ",
+        {
+          "name": "jesus"
+        },
+        " said to them, “Truly I tell you, the tax collectors and prostitutes are entering the kingdom of God before you. ",
         {
           "c": 21,
           "v": 32
@@ -11067,7 +11831,10 @@
           "c": 21,
           "v": 42
         },
-        "Jesus said to them, “Have you never read in the Scriptures:"
+        {
+          "name": "jesus"
+        },
+        " said to them, “Have you never read in the Scriptures:"
       ],
       "classes": [
         "m"
@@ -11147,7 +11914,11 @@
           "c": 21,
           "v": 45
         },
-        "When the chief priests and Pharisees heard his parables, they knew that Jesus was speaking about them. ",
+        "When the chief priests and Pharisees heard his parables, they knew that ",
+        {
+          "name": "jesus"
+        },
+        " was speaking about them. ",
         {
           "c": 21,
           "v": 46
@@ -11186,7 +11957,11 @@
           "c": 22,
           "v": 1
         },
-        "Once again, Jesus spoke to them in ",
+        "Once again, ",
+        {
+          "name": "jesus"
+        },
+        " spoke to them in ",
         {
           "note": "parable"
         },
@@ -11358,7 +12133,11 @@
           "c": 22,
           "v": 15
         },
-        "Then the Pharisees went out and conspired to trap Jesus in his words. ",
+        "Then the Pharisees went out and conspired to trap ",
+        {
+          "name": "jesus"
+        },
+        " in his words. ",
         {
           "c": 22,
           "v": 16
@@ -11382,7 +12161,11 @@
           "c": 22,
           "v": 18
         },
-        "But Jesus knew their evil intent and said, “You hypocrites, why are you testing me? ",
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " knew their evil intent and said, “You hypocrites, why are you testing me? ",
         {
           "c": 22,
           "v": 19
@@ -11438,7 +12221,11 @@
       "type": "p",
       "c": 22,
       "parts": [
-        "So Jesus told them, “Give to Caesar what is Caesar’s, and to God what is God’s.”"
+        "So ",
+        {
+          "name": "jesus"
+        },
+        " told them, “Give to Caesar what is Caesar’s, and to God what is God’s.”"
       ],
       "classes": [
         "m"
@@ -11481,7 +12268,11 @@
           "c": 22,
           "v": 23
         },
-        "That same day the Sadducees, who say there is no resurrection, came to Jesus and questioned him. ",
+        "That same day the Sadducees, who say there is no resurrection, came to ",
+        {
+          "name": "jesus"
+        },
+        " and questioned him. ",
         {
           "c": 22,
           "v": 24
@@ -11524,7 +12315,10 @@
           "c": 22,
           "v": 29
         },
-        "Jesus answered, “You are mistaken because you do not know the Scriptures or the power of God. ",
+        {
+          "name": "jesus"
+        },
+        " answered, “You are mistaken because you do not know the Scriptures or the power of God. ",
         {
           "c": 22,
           "v": 30
@@ -11590,7 +12384,11 @@
           "c": 22,
           "v": 34
         },
-        "And when the Pharisees heard that Jesus had silenced the Sadducees, they themselves gathered together. ",
+        "And when the Pharisees heard that ",
+        {
+          "name": "jesus"
+        },
+        " had silenced the Sadducees, they themselves gathered together. ",
         {
           "c": 22,
           "v": 35
@@ -11614,7 +12412,10 @@
           "c": 22,
           "v": 37
         },
-        "Jesus declared, “‘Love the Lord your God with all your heart and with all your soul and with all your mind.’",
+        {
+          "name": "jesus"
+        },
+        " declared, “‘Love the Lord your God with all your heart and with all your soul and with all your mind.’",
         {
           "fn": "22-37"
         },
@@ -11666,12 +12467,21 @@
           "c": 22,
           "v": 41
         },
-        "While the Pharisees were assembled, Jesus questioned them: ",
+        "While the Pharisees were assembled, ",
+        {
+          "name": "jesus"
+        },
+        " questioned them: ",
         {
           "c": 22,
           "v": 42
         },
-        "“What do you think about the Anointed One? Whose son is he?”"
+        "“What do you think about ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "? Whose son is he?”"
       ],
       "classes": [
         "m"
@@ -11695,7 +12505,10 @@
           "c": 22,
           "v": 43
         },
-        "Jesus said to them, “How then does David in the Spirit call him ‘Lord’? For he says:"
+        {
+          "name": "jesus"
+        },
+        " said to them, “How then does David in the Spirit call him ‘Lord’? For he says:"
       ],
       "classes": [
         "m"
@@ -11805,7 +12618,11 @@
           "c": 23,
           "v": 1
         },
-        "Then Jesus spoke to the crowds and to his disciples: ",
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " spoke to the crowds and to his disciples: ",
         {
           "c": 23,
           "v": 2
@@ -11876,7 +12693,12 @@
           "c": 23,
           "v": 10
         },
-        "Nor are you to be called instructors, for you have one Instructor, the Anointed One. ",
+        "Nor are you to be called instructors, for you have one Instructor, ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ". ",
         {
           "c": 23,
           "v": 11
@@ -11997,12 +12819,22 @@
           "c": 23,
           "v": 25
         },
-        "Woe to you, scribes and Pharisees, you hypocrites! You purify the outside of the cup and dish, but inside they are full of greed and self-indulgence. ",
+        "Woe to you, scribes and Pharisees, you hypocrites! You ",
+        {
+          "slot": "baptizo",
+          "form": "base"
+        },
+        " the outside of the cup and dish, but inside they are full of greed and self-indulgence. ",
         {
           "c": 23,
           "v": 26
         },
-        "Blind Pharisee! First purify the inside of the cup and dish,",
+        "Blind Pharisee! First ",
+        {
+          "slot": "baptizo",
+          "form": "base"
+        },
+        " the inside of the cup and dish,",
         {
           "fn": "23-26"
         },
@@ -12167,7 +12999,11 @@
           "c": 24,
           "v": 1
         },
-        "As Jesus left the temple and was walking away, his disciples came up to him to point out its buildings."
+        "As ",
+        {
+          "name": "jesus"
+        },
+        " left the temple and was walking away, his disciples came up to him to point out its buildings."
       ],
       "classes": [
         "m",
@@ -12196,7 +13032,11 @@
           "c": 24,
           "v": 3
         },
-        "While Jesus was sitting on the Mount of Olives, the disciples came to him privately. “Tell us,” they said, “when will these things happen, and what will be the sign of your coming and of the end of the age?”"
+        "While ",
+        {
+          "name": "jesus"
+        },
+        " was sitting on the Mount of Olives, the disciples came to him privately. “Tell us,” they said, “when will these things happen, and what will be the sign of your coming and of the end of the age?”"
       ],
       "classes": [
         "m"
@@ -12210,12 +13050,20 @@
           "c": 24,
           "v": 4
         },
-        "Jesus answered, “See to it that no one deceives you. ",
+        {
+          "name": "jesus"
+        },
+        " answered, “See to it that no one deceives you. ",
         {
           "c": 24,
           "v": 5
         },
-        "For many will come in my name, claiming, ‘I am the Anointed One,’ and will deceive many. ",
+        "For many will come in my name, claiming, ‘I am ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ",’ and will deceive many. ",
         {
           "c": 24,
           "v": 6
@@ -12393,7 +13241,12 @@
           "c": 24,
           "v": 23
         },
-        "At that time, if anyone says to you, ‘Look, here is the Anointed One!’ or ‘There he is!’ do not believe it. ",
+        "At that time, if anyone says to you, ‘Look, here is ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "!’ or ‘There he is!’ do not believe it. ",
         {
           "c": 24,
           "v": 24
@@ -12622,7 +13475,12 @@
           "c": 24,
           "v": 38
         },
-        "For in the days before the flood, people were eating and drinking, marrying and giving in marriage, up to the day Noah entered the shrine box.",
+        "For in the days before the flood, people were eating and drinking, marrying and giving in marriage, up to the day Noah entered the ",
+        {
+          "fmt": "add",
+          "text": "shrine"
+        },
+        " box.",
         {
           "fn": "24-38"
         },
@@ -13078,7 +13936,12 @@
           "c": 25,
           "v": 31
         },
-        "When the Son of Man comes in his glory, and all his messengers with him, he will sit on his glorious throne. ",
+        "When the Son of Man comes in his glory, and all ",
+        {
+          "fmt": "add",
+          "text": "his"
+        },
+        " messengers with him, he will sit on his glorious throne. ",
         {
           "c": 25,
           "v": 32
@@ -13254,7 +14117,11 @@
           "c": 26,
           "v": 1
         },
-        "When Jesus had finished saying all these things, he told his disciples, ",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " had finished saying all these things, he told his disciples, ",
         {
           "c": 26,
           "v": 2
@@ -13279,7 +14146,11 @@
           "c": 26,
           "v": 4
         },
-        "and they conspired to arrest Jesus covertly and kill him. ",
+        "and they conspired to arrest ",
+        {
+          "name": "jesus"
+        },
+        " covertly and kill him. ",
         {
           "c": 26,
           "v": 5
@@ -13313,7 +14184,11 @@
           "c": 26,
           "v": 6
         },
-        "While Jesus was in Bethany in the home of Simon the Leper, ",
+        "While ",
+        {
+          "name": "jesus"
+        },
+        " was in Bethany in the home of Simon the Leper, ",
         {
           "c": 26,
           "v": 7
@@ -13351,7 +14226,11 @@
           "c": 26,
           "v": 10
         },
-        "Aware of this, Jesus asked, “Why are you bothering this woman? She has done a beautiful deed to me. ",
+        "Aware of this, ",
+        {
+          "name": "jesus"
+        },
+        " asked, “Why are you bothering this woman? She has done a beautiful deed to me. ",
         {
           "c": 26,
           "v": 11
@@ -13409,7 +14288,11 @@
           "c": 26,
           "v": 16
         },
-        "So from then on Judah looked for an opportunity to betray Jesus."
+        "So from then on Judah looked for an opportunity to betray ",
+        {
+          "name": "jesus"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -13438,11 +14321,25 @@
           "c": 26,
           "v": 17
         },
-        "On the first day of the Feast of Unleavened Bread,",
+        "On the first ",
+        {
+          "fmt": "add",
+          "text": "day"
+        },
+        " of the ",
+        {
+          "fmt": "add",
+          "text": "Feast of"
+        },
+        " Unleavened Bread,",
         {
           "fn": "26-17"
         },
-        " the disciples came to Jesus and asked, “Where do you want us to prepare for you to eat the Passover?”"
+        " the disciples came to ",
+        {
+          "name": "jesus"
+        },
+        " and asked, “Where do you want us to prepare for you to eat the Passover?”"
       ],
       "classes": [
         "m"
@@ -13461,7 +14358,11 @@
           "c": 26,
           "v": 19
         },
-        "So the disciples did as Jesus had directed them and prepared the Passover."
+        "So the disciples did as ",
+        {
+          "name": "jesus"
+        },
+        " had directed them and prepared the Passover."
       ],
       "classes": [
         "m"
@@ -13490,7 +14391,11 @@
           "c": 26,
           "v": 20
         },
-        "When evening came, Jesus was reclining with the twelve disciples.",
+        "When evening came, ",
+        {
+          "name": "jesus"
+        },
+        " was reclining with the twelve disciples.",
         {
           "fn": "26-20"
         },
@@ -13527,7 +14432,10 @@
           "c": 26,
           "v": 23
         },
-        "Jesus answered, “The one who has dipped his hand into the bowl with me will betray me. ",
+        {
+          "name": "jesus"
+        },
+        " answered, “The one who has dipped his hand into the bowl with me will betray me. ",
         {
           "c": 26,
           "v": 24
@@ -13556,7 +14464,10 @@
       "type": "p",
       "c": 26,
       "parts": [
-        "Jesus answered, “You have said it yourself.”"
+        {
+          "name": "jesus"
+        },
+        " answered, “You have said it yourself.”"
       ],
       "classes": [
         "m"
@@ -13570,7 +14481,11 @@
           "c": 26,
           "v": 26
         },
-        "While they were eating, Jesus took bread, spoke a blessing and broke it, and gave it to the disciples, saying, “Take and eat; this is my body.”"
+        "While they were eating, ",
+        {
+          "name": "jesus"
+        },
+        " took bread, spoke a blessing and broke it, and gave it to the disciples, saying, “Take and eat; this is my body.”"
       ],
       "classes": [
         "m"
@@ -13641,7 +14556,11 @@
           "c": 26,
           "v": 31
         },
-        "Then Jesus said to them, “This very night you will all fall away on account of me. For it is written:"
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " said to them, “This very night you will all fall away on account of me. For it is written:"
       ],
       "classes": [
         "m"
@@ -13710,7 +14629,11 @@
           "c": 26,
           "v": 34
         },
-        "“Truly I tell you,” Jesus declared, “this very night, before the rooster crows, you will deny me three times.”"
+        "“Truly I tell you,” ",
+        {
+          "name": "jesus"
+        },
+        " declared, “this very night, before the rooster crows, you will deny me three times.”"
       ],
       "classes": [
         "m"
@@ -13753,7 +14676,11 @@
           "c": 26,
           "v": 36
         },
-        "Then Jesus went with his disciples to a place called Gethsemane, and he told them, “Sit here while I go over there and pray.”"
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " went with his disciples to a place called Gethsemane, and he told them, “Sit here while I go over there and pray.”"
       ],
       "classes": [
         "m"
@@ -13800,7 +14727,11 @@
           "c": 26,
           "v": 40
         },
-        "Then Jesus returned to the disciples and found them sleeping. “Were you not able to keep watch with me for one hour?” he asked Rock. ",
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " returned to the disciples and found them sleeping. “Were you not able to keep watch with me for one hour?” he asked Rock. ",
         {
           "c": 26,
           "v": 41
@@ -13824,7 +14755,11 @@
           "c": 26,
           "v": 43
         },
-        "And again Jesus returned and found them sleeping, for their eyes were heavy."
+        "And again ",
+        {
+          "name": "jesus"
+        },
+        " returned and found them sleeping, for their eyes were heavy."
       ],
       "classes": [
         "m"
@@ -13877,7 +14812,11 @@
           "c": 26,
           "v": 47
         },
-        "While Jesus was still speaking, Judah, one of the Twelve, arrived, accompanied by a large crowd armed with swords and clubs, sent from the chief priests and elders of the people."
+        "While ",
+        {
+          "name": "jesus"
+        },
+        " was still speaking, Judah, one of the Twelve, arrived, accompanied by a large crowd armed with swords and clubs, sent from the chief priests and elders of the people."
       ],
       "classes": [
         "m"
@@ -13896,7 +14835,11 @@
           "c": 26,
           "v": 49
         },
-        "Going directly to Jesus, he said, “Greetings, Rabbi!” and kissed him."
+        "Going directly to ",
+        {
+          "name": "jesus"
+        },
+        ", he said, “Greetings, Rabbi!” and kissed him."
       ],
       "classes": [
         "m"
@@ -13910,7 +14853,11 @@
           "c": 26,
           "v": 50
         },
-        "“Friend,” Jesus replied, “do what you came for.”",
+        "“Friend,” ",
+        {
+          "name": "jesus"
+        },
+        " replied, “do what you came for.”",
         {
           "fn": "26-50"
         }
@@ -13923,12 +14870,20 @@
       "type": "p",
       "c": 26,
       "parts": [
-        "Then the men stepped forward, seized Jesus, and arrested him. ",
+        "Then the men stepped forward, seized ",
+        {
+          "name": "jesus"
+        },
+        ", and arrested him. ",
         {
           "c": 26,
           "v": 51
         },
-        "At this, one of Jesus’ companions drew his sword and struck the servant of the high priest, cutting off his ear."
+        "At this, one of ",
+        {
+          "name": "jesus"
+        },
+        "’ companions drew his sword and struck the servant of the high priest, cutting off his ear."
       ],
       "classes": [
         "m"
@@ -13942,12 +14897,21 @@
           "c": 26,
           "v": 52
         },
-        "“Put your sword back in its place,” Jesus said to him. “For all who draw the sword will die by the sword. ",
+        "“Put your sword back in its place,” ",
+        {
+          "name": "jesus"
+        },
+        " said to him. “For all who draw the sword will die by the sword. ",
         {
           "c": 26,
           "v": 53
         },
-        "Are you not aware that I can call on my Father, and he will at once put at my disposal more than twelve legions of heavenly messengers? ",
+        "Are you not aware that I can call on my Father, and he will at once put at my disposal more than twelve legions of ",
+        {
+          "fmt": "add",
+          "text": "heavenly"
+        },
+        " messengers? ",
         {
           "c": 26,
           "v": 54
@@ -13966,7 +14930,11 @@
           "c": 26,
           "v": 55
         },
-        "At that time Jesus said to the crowd, “Have you come out with swords and clubs to arrest me as you would an outlaw? Every day I sat teaching in the temple courts, and you did not arrest me. ",
+        "At that time ",
+        {
+          "name": "jesus"
+        },
+        " said to the crowd, “Have you come out with swords and clubs to arrest me as you would an outlaw? Every day I sat teaching in the temple courts, and you did not arrest me. ",
         {
           "c": 26,
           "v": 56
@@ -14010,7 +14978,11 @@
           "c": 26,
           "v": 57
         },
-        "Those who had arrested Jesus led him away to the house of Caiaphas the high priest, where the scribes and elders had gathered. ",
+        "Those who had arrested ",
+        {
+          "name": "jesus"
+        },
+        " led him away to the house of Caiaphas the high priest, where the scribes and elders had gathered. ",
         {
           "c": 26,
           "v": 58
@@ -14029,7 +15001,11 @@
           "c": 26,
           "v": 59
         },
-        "Now the chief priests and the whole High Council were seeking false testimony against Jesus in order to put him to death. ",
+        "Now the chief priests and the whole High Council were seeking false testimony against ",
+        {
+          "name": "jesus"
+        },
+        " in order to put him to death. ",
         {
           "c": 26,
           "v": 60
@@ -14077,7 +15053,11 @@
           "c": 26,
           "v": 63
         },
-        "But Jesus remained silent."
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " remained silent."
       ],
       "classes": [
         "m"
@@ -14087,7 +15067,12 @@
       "type": "p",
       "c": 26,
       "parts": [
-        "Then the high priest said to him, “I charge you under oath by the living God: Tell us if you are the Anointed One, the Son of God.”"
+        "Then the high priest said to him, “I charge you under oath by the living God: Tell us if you are ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", the Son of God.”"
       ],
       "classes": [
         "m"
@@ -14101,7 +15086,11 @@
           "c": 26,
           "v": 64
         },
-        "“You have said it yourself,” Jesus answered. “But I say to all of you, from now on you will see the Son of Man sitting at the right hand of Power",
+        "“You have said it yourself,” ",
+        {
+          "name": "jesus"
+        },
+        " answered. “But I say to all of you, from now on you will see the Son of Man sitting at the right hand of Power",
         {
           "fn": "26-64"
         },
@@ -14185,7 +15174,11 @@
           "c": 26,
           "v": 69
         },
-        "Meanwhile, Rock was sitting out in the courtyard, and a servant girl came up to him. “You also were with Jesus the Galilean,” she said."
+        "Meanwhile, Rock was sitting out in the courtyard, and a servant girl came up to him. “You also were with ",
+        {
+          "name": "jesus"
+        },
+        " the Galilean,” she said."
       ],
       "classes": [
         "m"
@@ -14213,7 +15206,11 @@
           "c": 26,
           "v": 71
         },
-        "When he had gone out to the gateway, another servant girl saw him and said to the people there, “This man was with Jesus of Nazareth.”"
+        "When he had gone out to the gateway, another servant girl saw him and said to the people there, “This man was with ",
+        {
+          "name": "jesus"
+        },
+        " of Nazareth.”"
       ],
       "classes": [
         "m"
@@ -14279,7 +15276,11 @@
           "c": 26,
           "v": 75
         },
-        "Then Rock remembered the word that Jesus had spoken: “Before the rooster crows, you will deny me three times.” And he went outside and wept bitterly."
+        "Then Rock remembered the word that ",
+        {
+          "name": "jesus"
+        },
+        " had spoken: “Before the rooster crows, you will deny me three times.” And he went outside and wept bitterly."
       ],
       "classes": [
         "m"
@@ -14313,7 +15314,11 @@
           "c": 27,
           "v": 1
         },
-        "When morning came, all the chief priests and elders of the people conspired against Jesus to put him to death. ",
+        "When morning came, all the chief priests and elders of the people conspired against ",
+        {
+          "name": "jesus"
+        },
+        " to put him to death. ",
         {
           "c": 27,
           "v": 2
@@ -14348,7 +15353,11 @@
           "c": 27,
           "v": 3
         },
-        "When Judah, who had betrayed him, saw that Jesus was condemned, he was filled with remorse and returned the thirty pieces of silver to the chief priests and elders. ",
+        "When Judah, who had betrayed him, saw that ",
+        {
+          "name": "jesus"
+        },
+        " was condemned, he was filled with remorse and returned the thirty pieces of silver to the chief priests and elders. ",
         {
           "c": 27,
           "v": 4
@@ -14483,7 +15492,11 @@
           "c": 27,
           "v": 11
         },
-        "Meanwhile Jesus stood before the governor, who questioned him: “Are you the King of the Jews?”",
+        "Meanwhile ",
+        {
+          "name": "jesus"
+        },
+        " stood before the governor, who questioned him: “Are you the King of the Jews?”",
         {
           "fn": "27-11"
         }
@@ -14496,7 +15509,11 @@
       "type": "p",
       "c": 27,
       "parts": [
-        "“You have said so,” Jesus replied."
+        "“You have said so,” ",
+        {
+          "name": "jesus"
+        },
+        " replied."
       ],
       "classes": [
         "m"
@@ -14538,7 +15555,11 @@
           "c": 27,
           "v": 14
         },
-        "But Jesus gave no answer, not even to a single charge, much to the governor’s amazement."
+        "But ",
+        {
+          "name": "jesus"
+        },
+        " gave no answer, not even to a single charge, much to the governor’s amazement."
       ],
       "classes": [
         "m"
@@ -14581,12 +15602,25 @@
           "c": 27,
           "v": 17
         },
-        "So when the crowd had assembled, Pilate asked them, “Which one do you want me to release to you: Barabbas, or Jesus who is called ‘the Anointed One’?” ",
+        "So when the crowd had assembled, Pilate asked them, “Which one do you want me to release to you: Barabbas, or ",
+        {
+          "name": "jesus"
+        },
+        " who is called ‘",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "’?” ",
         {
           "c": 27,
           "v": 18
         },
-        "For he knew it was out of envy that they had handed Jesus over to him."
+        "For he knew it was out of envy that they had handed ",
+        {
+          "name": "jesus"
+        },
+        " over to him."
       ],
       "classes": [
         "m"
@@ -14614,7 +15648,11 @@
           "c": 27,
           "v": 20
         },
-        "But the chief priests and elders persuaded the crowds to ask for Barabbas and to have Jesus put to death."
+        "But the chief priests and elders persuaded the crowds to ask for Barabbas and to have ",
+        {
+          "name": "jesus"
+        },
+        " put to death."
       ],
       "classes": [
         "m"
@@ -14652,7 +15690,16 @@
           "c": 27,
           "v": 22
         },
-        "“What then should I do with Jesus who is called ‘the Anointed One’?” Pilate asked."
+        "“What then should I do with ",
+        {
+          "name": "jesus"
+        },
+        " who is called ‘",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "’?” Pilate asked."
       ],
       "classes": [
         "m"
@@ -14747,7 +15794,11 @@
           "c": 27,
           "v": 26
         },
-        "So Pilate released Barabbas to them. But he had Jesus flogged, and handed him over to be crucified."
+        "So Pilate released Barabbas to them. But he had ",
+        {
+          "name": "jesus"
+        },
+        " flogged, and handed him over to be crucified."
       ],
       "classes": [
         "m"
@@ -14776,7 +15827,11 @@
           "c": 27,
           "v": 27
         },
-        "Then the governor’s soldiers took Jesus into the Praetorium and gathered the whole company around him. ",
+        "Then the governor’s soldiers took ",
+        {
+          "name": "jesus"
+        },
+        " into the Praetorium and gathered the whole company around him. ",
         {
           "c": 27,
           "v": 28
@@ -14838,7 +15893,11 @@
           "c": 27,
           "v": 32
         },
-        "Along the way they found a man from Cyrene, named Simon, and they forced him to carry the cross of Jesus."
+        "Along the way they found a man from Cyrene, named Simon, and they forced him to carry the cross of ",
+        {
+          "name": "jesus"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -15031,7 +16090,11 @@
           "c": 27,
           "v": 46
         },
-        "About the ninth hour Jesus cried out in a loud voice, “Eli, Eli,",
+        "About the ninth hour ",
+        {
+          "name": "jesus"
+        },
+        " cried out in a loud voice, “Eli, Eli,",
         {
           "fn": "27-46"
         },
@@ -15061,7 +16124,11 @@
         {
           "fn": "27-48"
         },
-        " put it on a reed, and held it up for Jesus to drink.",
+        " put it on a reed, and held it up for ",
+        {
+          "name": "jesus"
+        },
+        " to drink.",
         {
           "fn": "27-48b"
         }
@@ -15095,7 +16162,11 @@
           "c": 27,
           "v": 50
         },
-        "When Jesus had cried out again in a loud voice, he yielded up his spirit. ",
+        "When ",
+        {
+          "name": "jesus"
+        },
+        " had cried out again in a loud voice, he yielded up his spirit. ",
         {
           "c": 27,
           "v": 51
@@ -15105,12 +16176,21 @@
           "c": 27,
           "v": 52
         },
-        "The tombs broke open, and the bodies of many holy people who had fallen asleep were raised. ",
+        "The tombs broke open, and the bodies of many holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        " who had fallen asleep were raised. ",
         {
           "c": 27,
           "v": 53
         },
-        "After Jesus’ resurrection, when they had come out of the tombs, they entered the holy city and appeared to many people."
+        "After ",
+        {
+          "name": "jesus"
+        },
+        "’ resurrection, when they had come out of the tombs, they entered the holy city and appeared to many people."
       ],
       "classes": [
         "m"
@@ -15124,7 +16204,11 @@
           "c": 27,
           "v": 54
         },
-        "When the centurion and those with him who were guarding Jesus saw the earthquake and all that had happened, they were terrified and said, “Truly this was the Son of God.”"
+        "When the centurion and those with him who were guarding ",
+        {
+          "name": "jesus"
+        },
+        " saw the earthquake and all that had happened, they were terrified and said, “Truly this was the Son of God.”"
       ],
       "classes": [
         "m"
@@ -15138,7 +16222,11 @@
           "c": 27,
           "v": 55
         },
-        "And many women were there, watching from a distance. They had followed Jesus from Galilee to minister to him. ",
+        "And many women were there, watching from a distance. They had followed ",
+        {
+          "name": "jesus"
+        },
+        " from Galilee to minister to him. ",
         {
           "c": 27,
           "v": 56
@@ -15147,7 +16235,14 @@
         {
           "note": "Miriam"
         },
-        "Miriam the Magdalene, Miriam the mother of ",
+        {
+          "name": "miriam"
+        },
+        " the Magdalene, ",
+        {
+          "name": "miriam"
+        },
+        " the mother of ",
         {
           "note": "Jacob"
         },
@@ -15180,12 +16275,20 @@
           "c": 27,
           "v": 57
         },
-        "When it was evening, there came a rich man from Arimathea named Joseph, who himself was a disciple of Jesus. ",
+        "When it was evening, there came a rich man from Arimathea named Joseph, who himself was a disciple of ",
+        {
+          "name": "jesus"
+        },
+        ". ",
         {
           "c": 27,
           "v": 58
         },
-        "He went to Pilate to ask for the body of Jesus, and Pilate ordered that it be given to him. ",
+        "He went to Pilate to ask for the body of ",
+        {
+          "name": "jesus"
+        },
+        ", and Pilate ordered that it be given to him. ",
         {
           "c": 27,
           "v": 59
@@ -15200,7 +16303,14 @@
           "c": 27,
           "v": 61
         },
-        "Miriam the Magdalene and the other Miriam were sitting there opposite the tomb."
+        {
+          "name": "miriam"
+        },
+        " the Magdalene and the other ",
+        {
+          "name": "miriam"
+        },
+        " were sitting there opposite the tomb."
       ],
       "classes": [
         "m"
@@ -15295,7 +16405,14 @@
         {
           "note": "Miriam"
         },
-        "Miriam the Magdalene and the other Miriam went to see the tomb."
+        {
+          "name": "miriam"
+        },
+        " the Magdalene and the other ",
+        {
+          "name": "miriam"
+        },
+        " went to see the tomb."
       ],
       "classes": [
         "m",
@@ -15334,7 +16451,11 @@
           "c": 28,
           "v": 5
         },
-        "But the messenger said to the women, “Do not be afraid, for I know that you are looking for Jesus, who was crucified. ",
+        "But the messenger said to the women, “Do not be afraid, for I know that you are looking for ",
+        {
+          "name": "jesus"
+        },
+        ", who was crucified. ",
         {
           "c": 28,
           "v": 6
@@ -15371,12 +16492,20 @@
         {
           "fn": "28-9"
         },
-        " Jesus met them and said, “Greetings!” They came to him, grasped his feet, and worshiped him. ",
+        " ",
+        {
+          "name": "jesus"
+        },
+        " met them and said, “Greetings!” They came to him, grasped his feet, and worshiped him. ",
         {
           "c": 28,
           "v": 10
         },
-        "“Do not be afraid,” said Jesus. “Go and tell my brothers to go to Galilee. There they will see me.”"
+        "“Do not be afraid,” said ",
+        {
+          "name": "jesus"
+        },
+        ". “Go and tell my brothers to go to Galilee. There they will see me.”"
       ],
       "classes": [
         "m"
@@ -15462,7 +16591,11 @@
           "c": 28,
           "v": 16
         },
-        "Meanwhile, the eleven disciples went to Galilee, to the mountain Jesus had designated. ",
+        "Meanwhile, the eleven disciples went to Galilee, to the mountain ",
+        {
+          "name": "jesus"
+        },
+        " had designated. ",
         {
           "c": 28,
           "v": 17
@@ -15481,7 +16614,11 @@
           "c": 28,
           "v": 18
         },
-        "Then Jesus came to them and said, “All authority in heaven and on earth has been given to me. ",
+        "Then ",
+        {
+          "name": "jesus"
+        },
+        " came to them and said, “All authority in heaven and on earth has been given to me. ",
         {
           "c": 28,
           "v": 19
