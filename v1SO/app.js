@@ -71,6 +71,7 @@ const BOOKS = [
 
 let lexicon = null;
 let namesData = null;
+let namesByLower = null;
 let bookData = null;
 let prefs = null;
 let uiWired = false;
@@ -103,6 +104,7 @@ async function init() {
 
     lexicon = await lexRes.json();
     namesData = await namesRes.json();
+    namesByLower = null;
 
     prefs = loadPrefs();
     if (!uiWired) {
@@ -378,10 +380,26 @@ function wireControls() {
   }
 }
 
+function getNameEntry(key) {
+  const map = namesData?.names || {};
+  if (map[key]) return map[key];
+
+  if (!namesByLower) {
+    namesByLower = new Map();
+    for (const [k, v] of Object.entries(map)) {
+      namesByLower.set(k.toLowerCase(), v);
+    }
+  }
+  return namesByLower.get(String(key).toLowerCase());
+}
+
 function resolveName(key) {
-  const entry = namesData.names?.[key];
+  const entry = getNameEntry(key);
   if (!entry) return key;
-  return entry[prefs.nameStyle] || entry.traditional || entry.transliterated || key;
+
+  const val = entry[prefs.nameStyle];
+  if (val !== undefined) return val;
+  return entry.traditional || entry.transliterated || key;
 }
 
 function resolveSlot(part) {
