@@ -198,9 +198,7 @@ async function loadBook(bookCode) {
     bookData = null;
     const meta = BOOKS.find((b) => b.code === code);
     const label = meta?.title || code;
-    const titleEl = document.getElementById("bookTitle");
-    if (titleEl) titleEl.textContent = label;
-    document.title = `${label} — Reader`;
+    document.title = `${label} — Open Roots Bible`;
     populateChapterSelect(code, null);
     showError(`data/books/${code}.json isn't available yet (status ${res.status}).`);
     return;
@@ -208,9 +206,7 @@ async function loadBook(bookCode) {
 
   bookData = await res.json();
   const title = bookData.title || BOOKS.find((b) => b.code === code)?.title || code;
-  const titleEl = document.getElementById("bookTitle");
-  if (titleEl) titleEl.textContent = title;
-  document.title = `${title} — Reader`;
+  document.title = `${title} — Open Roots Bible`;
 
   populateChapterSelect(code, bookData);
   renderBook();
@@ -514,6 +510,15 @@ function renderBook() {
   const reader = document.getElementById("reader");
   if (!reader) return;
   reader.innerHTML = "";
+
+  const bookHeading = document.createElement("h2");
+  bookHeading.className = "center";
+  if (Array.isArray(bookData?.title_parts) && bookData.title_parts.length) {
+    renderParts(bookData.title_parts, bookHeading, { count: 0 });
+  } else {
+    bookHeading.textContent = bookData?.title || "";
+  }
+  reader.appendChild(bookHeading);
 
   const fnState = { count: 0 };
   let currentChapter = null;
