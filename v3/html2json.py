@@ -12,7 +12,6 @@ HEADING_TAGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
 BLOCK_TAGS = ["h1", "h2", "h3", "h4", "h5", "h6", "p", "ul", "ol", "blockquote"]
 ALLOWED_NOTE_TAGS = {"a", "b", "strong", "i", "em", "span", "u", "sub", "sup", "br"}
 
-# Inline tags/classes we want to preserve in body parts (mapped to CSS classes)
 INLINE_FORMAT_CLASSES = {
     "add", "addpn", "bd", "bdit", "bk", "dc", "em", "fk", "fl", "fp", "fq",
     "fqa", "fr", "ft", "fv", "it", "k", "lik", "lit", "litl", "nd", "ndx",
@@ -134,9 +133,33 @@ def detect_inline_format(node: Tag) -> str | None:
     return None
 
 
+def extract_formatted_text_parts(el: Tag) -> list:
+    parts = []
+
+    def walk(node, active_fmt: str | None = None):
+        if isinstance(node, NavigableString):
+            text = str(node).replace("\u2060", "")
+            if text:
+                parts.append({"fmt": active_fmt, "text": text} if active_fmt else text)
+            return
+        if not isinstance(node, Tag):
+            return
+        next_fmt = detect_inline_format(node) or active_fmt
+        for child in node.children:
+            walk(child, next_fmt)
+
+    for child in el.children:
+        walk(child)
+    return clean_parts(parts)
+
+
 def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = None) -> dict:
     soup = BeautifulSoup(html_text, "html.parser")
     body = soup.body or soup
+
+    h2_title = body.find("h2", class_="center")
+    title_parts = extract_formatted_text_parts(h2_title) if h2_title else []
+    h2_plain = re.sub(r"\s+", " ", h2_title.get_text(" ", strip=True)).strip() if h2_title else ""
 
     current_c = 1
     current_v = None
@@ -161,13 +184,11 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
             if not isinstance(node, Tag):
                 return
 
-            # Chapter bold marker like <b>1</b> (only when not inside a formatted span)
             if active_fmt is None and node.name == "b" and node.get_text(strip=True).isdigit():
                 current_c = int(node.get_text(strip=True))
                 parts.append({"c_marker": current_c})
                 return
 
-            # Verse marker <span class="versemarker" id="1-1">¹⁠</span>
             classes = node.get("class") or []
             if "versemarker" in classes:
                 m = VERSE_ID_RE.match(node.get("id", ""))
@@ -177,14 +198,12 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
                     parts.append({"c": current_c, "v": current_v})
                 return
 
-            # Bullet note link
             href = node.get("href", "")
             if node.name == "a" and "BulletNotes.html#" in href:
                 note_key = href.split("#", 1)[1]
                 parts.append({"note": note_key})
                 return
 
-            # Footnote link
             if node.name == "a" and "fn" in classes:
                 fn_id = node.get("id", "").removeprefix("ref-")
                 if fn_id:
@@ -201,8 +220,8 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
         if el.find_parent(BLOCK_TAGS) is not None:
             continue
 
-        # Skip <li> elements inside the bottom Notes section so they aren't rendered as body lists.
-        if el.name in ("ul", "ol") and el.find_parent("section", class_="notes-section") is not None:
+        # Ignore anything inside the v1 bottom Notes section so it is not duplicated in blocks.
+        if el.find_parent("section", class_="notes-section") is not None:
             continue
 
         if not past_chrome:
@@ -257,7 +276,6 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
                 blocks.append(block)
             continue
 
-        # <p> or <blockquote>
         classes = el.get("class", [])
         if "section-reference" in classes:
             blocks.append({
@@ -281,19 +299,22 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
                 block["classes"] = classes
             blocks.append(block)
 
-    resolved_title = title
+    resolved_title = title or h2_plain
     if not resolved_title:
         first_heading = next((b["text"] for b in blocks if b.get("type") == "heading" and b.get("text")), None)
         resolved_title = first_heading or book_code
 
     footnotes = extract_footnotes(soup)
 
-    return {
+    payload = {
         "book": book_code,
         "title": resolved_title,
         "blocks": blocks,
         "footnotes": footnotes,
     }
+    if title_parts:
+        payload["title_parts"] = title_parts
+    return payload
 
 
 def main():
