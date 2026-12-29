@@ -419,7 +419,6 @@ function appendFootnoteBody(li, fnId) {
     return;
   }
 
-  // Parse inline markup safely via DOMParser and strip <script>/event handlers
   const doc = new DOMParser().parseFromString(`<span>${entry.html}</span>`, "text/html");
   const wrapper = doc.body.firstElementChild;
   if (wrapper) {
@@ -499,6 +498,13 @@ function renderParts(parts, container, fnState) {
       if (defaultKey && chosenKey !== defaultKey) {
         span.className = "swapped";
       }
+      container.appendChild(span);
+      continue;
+    }
+    if (part.fmt && part.text !== undefined) {
+      const span = document.createElement("span");
+      span.className = part.fmt;
+      span.textContent = part.text;
       container.appendChild(span);
     }
   }
