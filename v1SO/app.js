@@ -794,7 +794,3 @@ function renderBook() {
 }
 
 init();
-```[cite: 1]
-
-### One small thing to watch for
-In `ods2names.py`, there isn't a separate "varying spelling" column yet—only `transliterated_yahu_cons` and `hyper_yahu_cons`—so `"Show when spelling varies in the text"` will currently fall back to the base `transliterated`/`hyper` value unless you add a varying column/field to `names.json` (or store per-occurrence text on the book JSON tokens).
