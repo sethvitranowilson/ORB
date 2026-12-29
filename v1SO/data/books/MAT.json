@@ -959,7 +959,11 @@
           "c": 1,
           "v": 20
         },
-        "But after he had pondered these things, a messenger of the Lord appeared to him in a dream and said, “",
+        "But after he had pondered these things, a messenger of ",
+        {
+          "name": "HWHI"
+        },
+        " appeared to him in a dream and said, “",
         {
           "name": "Joseph2"
         },
@@ -998,7 +1002,11 @@
           "c": 1,
           "v": 22
         },
-        "All this took place to fulfill what the Lord had said through the prophet:"
+        "All this took place to fulfill what ",
+        {
+          "name": "HWHI"
+        },
+        " had said through the prophet:"
       ],
       "classes": [
         "m"
@@ -1071,7 +1079,11 @@
         {
           "name": "Joseph2"
         },
-        " woke up, he did as the messenger of the Lord had commanded him and embraced ",
+        " woke up, he did as the messenger of ",
+        {
+          "name": "HWHI"
+        },
+        " had commanded him and embraced ",
         {
           "name": "miriam"
         },
@@ -1347,7 +1359,11 @@
           "c": 2,
           "v": 13
         },
-        "When the Magi had gone, a messenger of the Lord appeared to ",
+        "When the Magi had gone, a messenger of ",
+        {
+          "name": "HWHI"
+        },
+        " appeared to ",
         {
           "name": "Joseph2"
         },
@@ -1378,7 +1394,11 @@
         {
           "name": "Herod"
         },
-        ". This fulfilled what the Lord had spoken through the prophet: “Out of Egypt I called my Son.”",
+        ". This fulfilled what ",
+        {
+          "name": "HWHI"
+        },
+        " had spoken through the prophet: “Out of Egypt I called my Son.”",
         {
           "fn": "2-15"
         }
@@ -1517,7 +1537,11 @@
         {
           "name": "Herod"
         },
-        " died, a messenger of the Lord appeared in a dream to ",
+        " died, a messenger of ",
+        {
+          "name": "HWHI"
+        },
+        " appeared in a dream to ",
         {
           "name": "Joseph2"
         },
@@ -1648,7 +1672,11 @@
       "type": "p",
       "c": 3,
       "parts": [
-        "‘Prepare the way for the Lord,"
+        "‘Prepare the way for ",
+        {
+          "name": "HWHI"
+        },
+        ","
       ],
       "classes": [
         "q2"
@@ -2061,7 +2089,11 @@
         {
           "name": "jesus"
         },
-        " replied, “It is also written: ‘Do not put the Lord your God to the test.’”",
+        " replied, “It is also written: ‘Do not put ",
+        {
+          "name": "HWHI"
+        },
+        " your God to the test.’”",
         {
           "fn": "4-7"
         }
@@ -2105,7 +2137,11 @@
         {
           "name": "jesus"
         },
-        " told him. “For it is written: ‘Worship the Lord your God and serve him only.’”",
+        " told him. “For it is written: ‘Worship ",
+        {
+          "name": "HWHI"
+        },
+        " your God and serve him only.’”",
         {
           "fn": "4-10"
         }
@@ -3042,7 +3078,11 @@
           "c": 5,
           "v": 33
         },
-        "Again, you have heard that it was said to the ancients, ‘Do not break your oath, but fulfill your vows to the Lord.’",
+        "Again, you have heard that it was said to the ancients, ‘Do not break your oath, but fulfill your vows to ",
+        {
+          "name": "HWHI"
+        },
+        ".’",
         {
           "fn": "5-33"
         },
@@ -5285,7 +5325,11 @@
           "c": 9,
           "v": 38
         },
-        "Ask the Lord of the harvest, therefore, to send out workers into his harvest.”"
+        "Ask ",
+        {
+          "name": "HWHI"
+        },
+        " of the harvest, therefore, to send out workers into his harvest.”"
       ],
       "classes": [
         "m"
@@ -7960,8 +8004,11 @@
         },
         "Accuser. The harvest is the end of the age, and the harvesters are ",
         {
+          "name": "HWHI"
+        },
+        {
           "fmt": "add",
-          "text": "the Lord’s"
+          "text": "’s"
         },
         " messengers."
       ],
@@ -11921,7 +11968,11 @@
           "c": 21,
           "v": 3
         },
-        "If anyone questions you, tell him that the Lord needs them, and he will send them right away.”"
+        "If anyone questions you, tell him that ",
+        {
+          "name": "HWHI"
+        },
+        " needs them, and he will send them right away.”"
       ],
       "classes": [
         "m",
@@ -12067,7 +12118,11 @@
       "type": "p",
       "c": 21,
       "parts": [
-        "“Blessed is he who comes in the name of the Lord!”",
+        "“Blessed is he who comes in the name of ",
+        {
+          "name": "HWHI"
+        },
+        "!”",
         {
           "fn": "21-9b"
         }
@@ -12726,7 +12781,11 @@
       "type": "p",
       "c": 21,
       "parts": [
-        "This is from the Lord,"
+        "This is from ",
+        {
+          "name": "HWHI"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -13304,7 +13363,11 @@
         {
           "name": "jesus"
         },
-        " declared, “‘Love the Lord your God with all your heart and with all your soul and with all your mind.’",
+        " declared, “‘Love ",
+        {
+          "name": "HWHI"
+        },
+        " your God with all your heart and with all your soul and with all your mind.’",
         {
           "fn": "22-37"
         },
@@ -13419,7 +13482,11 @@
           "c": 22,
           "v": 44
         },
-        "‘The Lord said to my Lord,"
+        "‘",
+        {
+          "name": "HWHI"
+        },
+        " said to my Lord,"
       ],
       "classes": [
         "q1",
@@ -13879,7 +13946,11 @@
           "c": 23,
           "v": 39
         },
-        "For I tell you that you will not see me again until you say, ‘Blessed is he who comes in the name of the Lord.’”",
+        "For I tell you that you will not see me again until you say, ‘Blessed is he who comes in the name of ",
+        {
+          "name": "HWHI"
+        },
+        ".’”",
         {
           "fn": "23-39"
         }
@@ -16441,7 +16512,11 @@
       "type": "p",
       "c": 27,
       "parts": [
-        "as the Lord had commanded me.”",
+        "as ",
+        {
+          "name": "HWHI"
+        },
+        " had commanded me.”",
         {
           "fn": "27-10"
         }
@@ -16976,7 +17051,11 @@
       "type": "p",
       "c": 27,
       "parts": [
-        "THIS IS JESUS,"
+        "THIS IS ",
+        {
+          "name": "Jesus"
+        },
+        ","
       ],
       "classes": [
         "pc"
@@ -17495,7 +17574,11 @@
           "c": 28,
           "v": 2
         },
-        "Suddenly there was a great earthquake, for a messenger of the Lord descended from heaven, rolled away the stone, and sat on it. ",
+        "Suddenly there was a great earthquake, for a messenger of ",
+        {
+          "name": "HWHI"
+        },
+        " descended from heaven, rolled away the stone, and sat on it. ",
         {
           "c": 28,
           "v": 3
