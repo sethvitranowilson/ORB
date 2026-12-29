@@ -520,8 +520,10 @@ function renderBook() {
   }
   reader.appendChild(bookHeading);
 
+  const plainBookTitle = (bookData?.title || "").trim().toLowerCase();
   const fnState = { count: 0 };
   let currentChapter = null;
+  let skippedDuplicateTitleBlock = false;
   const footnotesByChapter = new Map();
 
   const collectFootnotes = (parts) => {
@@ -546,6 +548,15 @@ function renderBook() {
     }
 
     if (block.type === "heading") {
+      if (
+        !skippedDuplicateTitleBlock &&
+        block.tag === "h2" &&
+        plainBookTitle &&
+        (block.text || "").trim().toLowerCase() === plainBookTitle
+      ) {
+        skippedDuplicateTitleBlock = true;
+        continue;
+      }
       const h = document.createElement(block.tag || "h4");
       if (block.id) h.id = block.id;
       if (block.classes) h.className = block.classes.join(" ");
