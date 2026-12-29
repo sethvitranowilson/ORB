@@ -99,6 +99,19 @@ function isUsableVariant(val) {
   return trimmed !== "" && trimmed.toLowerCase() !== "(blank)";
 }
 
+function parseNameKey(key) {
+  const raw = String(key ?? "").trim();
+  const asteriskIdx = raw.indexOf("*");
+  if (asteriskIdx === -1) {
+    return { raw, base: raw, hasAsterisk: false };
+  }
+  return {
+    raw,
+    base: raw.slice(0, asteriskIdx),
+    hasAsterisk: true
+  };
+}
+
 async function init() {
   try {
     const [lexRes, namesRes] = await Promise.all([
@@ -298,6 +311,9 @@ function ensureTranslitSuboptionsUI(nameSelect) {
   container = document.createElement("div");
   container.id = "translitOptions";
   container.className = "translit-suboptions";
+  container.style.marginLeft = "1.25rem";
+  container.style.paddingLeft = "0.75rem";
+  container.style.borderLeft = "2px solid currentColor";
 
   const consistencyRow = document.createElement("div");
   consistencyRow.className = "slot-row";
@@ -307,7 +323,7 @@ function ensureTranslitSuboptionsUI(nameSelect) {
   const consistencySelect = document.createElement("select");
   consistencySelect.id = "spellingConsistencySelect";
   for (const [val, text] of [
-    ["consistent", "Keep spelling consistent"],
+    ["consistent", "Keep spelling of names consistent"],
     ["varying", "Show when spelling varies in the text"]
   ]) {
     const opt = document.createElement("option");
@@ -521,35 +537,39 @@ function getNameEntry(key) {
 }
 
 function resolveName(key) {
-  const entry = getNameEntry(key);
-  if (!entry) return key;
+  const parsed = parseNameKey(key);
+  const isTranslit = TRANSLIT_STYLES.has(prefs.nameStyle);
 
-  const isTranslitOrHyper = TRANSLIT_STYLES.has(prefs.nameStyle);
+  // Non-transliterated styles (e.g. traditional, ot_aligned) always use the exact entry's own row.
+  if (!isTranslit) {
+    const entry = getNameEntry(parsed.raw);
+    if (!entry) return "(blank)";
+    const val = entry[prefs.nameStyle];
+    return isUsableVariant(val) ? val : "(blank)";
+  }
 
-  if (isTranslitOrHyper && prefs.yahuPrefix === "yahu") {
+  // Transliterated / hypertransliterated:
+  let lookupKey = parsed.raw;
+  if (prefs.spellingConsistency === "consistent") {
+    if (parsed.base.toLowerCase() === "jesus") {
+      lookupKey = "Joshua";
+    } else if (parsed.hasAsterisk) {
+      lookupKey = parsed.base;
+    }
+  }
+
+  const entry = getNameEntry(lookupKey);
+  if (!entry) return "(blank)";
+
+  if (prefs.yahuPrefix === "yahu") {
     const yahuVal = prefs.nameStyle === "hyper"
       ? entry.hyper_yahu_cons
       : entry.transliterated_yahu_cons;
     if (isUsableVariant(yahuVal)) return yahuVal;
   }
 
-  if (isTranslitOrHyper && prefs.spellingConsistency === "varying") {
-    const varyingObj = entry.varying;
-    if (varyingObj && typeof varyingObj === "object") {
-      const vList = varyingObj[prefs.nameStyle === "hyper" ? "hypertransliterated" : "transliterated"];
-      if (Array.isArray(vList) && vList.length && isUsableVariant(vList[0])) {
-        return vList[0];
-      }
-    }
-    const varyingField = prefs.nameStyle === "hyper"
-      ? entry.hyper_varying
-      : entry.transliterated_varying;
-    if (isUsableVariant(varyingField)) return varyingField;
-  }
-
   const val = entry[prefs.nameStyle];
-  if (isUsableVariant(val)) return val;
-  return entry.traditional || entry.transliterated || key;
+  return isUsableVariant(val) ? val : "(blank)";
 }
 
 function resolveSlot(part) {
