@@ -5,7 +5,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString, Tag
 
 # =====================================================================
-# Constants & Configuration (from usfm2html.py and html2json.py)
+# Constants & Configuration
 # =====================================================================
 
 SFM_EXTENSIONS = {".usfm", ".sfm", ".txt"}
@@ -170,31 +170,79 @@ BIBLE_BOOKS: list[tuple[str, str]] = [
     ("Revelation", "Revelation.html"),
 ]
 
-BOOK_CODE_TO_FILE = {
-    "GEN": "Genesis.html", "EXO": "Exodus.html", "LEV": "Leviticus.html",
-    "NUM": "Numbers.html", "DEU": "Deuteronomy.html", "JOS": "Joshua.html",
-    "JDG": "Judges.html", "RUT": "Ruth.html", "1SA": "1_Samuel.html",
-    "2SA": "2_Samuel.html", "1KI": "1_Kings.html", "2KI": "2_Kings.html",
-    "1CH": "1_Chronicles.html", "2CH": "2_Chronicles.html", "EZR": "Ezra.html",
-    "NEH": "Nehemiah.html", "EST": "Esther.html", "JOB": "Job.html",
-    "PSA": "Psalms.html", "PRO": "Proverbs.html", "ECC": "Ecclesiastes.html",
-    "SNG": "Song_of_Solomon.html", "ISA": "Isaiah.html", "JER": "Jeremiah.html",
-    "LAM": "Lamentations.html", "EZK": "Ezekiel.html", "DAN": "Daniel.html",
-    "HOS": "Hosea.html", "JOL": "Joel.html", "AMO": "Amos.html",
-    "OBA": "Obadiah.html", "JON": "Jonah.html", "MIC": "Micah.html",
-    "NAM": "Nahum.html", "HAB": "Habakkuk.html", "ZEP": "Zephaniah.html",
-    "HAG": "Haggai.html", "ZEC": "Zechariah.html", "MAL": "Malachi.html",
-    "MAT": "Matthew.html", "MRK": "Mark.html", "LUK": "Luke.html",
-    "JHN": "John.html", "ACT": "Acts.html", "ROM": "Romans.html",
-    "1CO": "1_Corinthians.html", "2CO": "2_Corinthians.html", "GAL": "Galatians.html",
-    "EPH": "Ephesians.html", "PHP": "Philippians.html", "COL": "Colossians.html",
-    "1TH": "1_Thessalonians.html", "2TH": "2_Thessalonians.html", "1TI": "1_Timothy.html",
-    "2TI": "2_Timothy.html", "TIT": "Titus.html", "PHM": "Philemon.html",
-    "HEB": "Hebrews.html", "JAS": "James.html", "1PE": "1_Peter.html",
-    "2PE": "2_Peter.html", "1JN": "1_John.html", "2JN": "2_John.html",
-    "3JN": "3_John.html", "JUD": "Jude.html", "REV": "Revelation.html",
+# Keyed by NNXXX prefix so edition suffixes like OSB3 can change freely.
+# Value tuple: (book_code, html_filename, display_title)
+BOOK_PREFIX_MAP: dict[str, tuple[str, str, str]] = {
+    "01GEN": ("GEN", "Genesis.html", "Genesis"),
+    "02EXO": ("EXO", "Exodus.html", "Exodus"),
+    "03LEV": ("LEV", "Leviticus.html", "Leviticus"),
+    "04NUM": ("NUM", "Numbers.html", "Numbers"),
+    "05DEU": ("DEU", "Deuteronomy.html", "Deuteronomy"),
+    "06JOS": ("JOS", "Joshua.html", "Joshua"),
+    "07JDG": ("JDG", "Judges.html", "Judges"),
+    "08RUT": ("RUT", "Ruth.html", "Ruth"),
+    "091SA": ("1SA", "1_Samuel.html", "1 Samuel"),
+    "102SA": ("2SA", "2_Samuel.html", "2 Samuel"),
+    "111KI": ("1KI", "1_Kings.html", "1 Kings"),
+    "122KI": ("2KI", "2_Kings.html", "2 Kings"),
+    "131CH": ("1CH", "1_Chronicles.html", "1 Chronicles"),
+    "142CH": ("2CH", "2_Chronicles.html", "2 Chronicles"),
+    "15EZR": ("EZR", "Ezra.html", "Ezra"),
+    "16NEH": ("NEH", "Nehemiah.html", "Nehemiah"),
+    "17EST": ("EST", "Esther.html", "Esther"),
+    "18JOB": ("JOB", "Job.html", "Job"),
+    "19PSA": ("PSA", "Psalms.html", "Psalms"),
+    "20PRO": ("PRO", "Proverbs.html", "Proverbs"),
+    "21ECC": ("ECC", "Ecclesiastes.html", "Ecclesiastes"),
+    "22SNG": ("SNG", "Song_of_Solomon.html", "Song of Solomon"),
+    "23ISA": ("ISA", "Isaiah.html", "Isaiah"),
+    "24JER": ("JER", "Jeremiah.html", "Jeremiah"),
+    "25LAM": ("LAM", "Lamentations.html", "Lamentations"),
+    "26EZK": ("EZK", "Ezekiel.html", "Ezekiel"),
+    "27DAN": ("DAN", "Daniel.html", "Daniel"),
+    "28HOS": ("HOS", "Hosea.html", "Hosea"),
+    "29JOL": ("JOL", "Joel.html", "Joel"),
+    "30AMO": ("AMO", "Amos.html", "Amos"),
+    "31OBA": ("OBA", "Obadiah.html", "Obadiah"),
+    "32JON": ("JON", "Jonah.html", "Jonah"),
+    "33MIC": ("MIC", "Micah.html", "Micah"),
+    "34NAM": ("NAM", "Nahum.html", "Nahum"),
+    "35HAB": ("HAB", "Habakkuk.html", "Habakkuk"),
+    "36ZEP": ("ZEP", "Zephaniah.html", "Zephaniah"),
+    "37HAG": ("HAG", "Haggai.html", "Haggai"),
+    "38ZEC": ("ZEC", "Zechariah.html", "Zechariah"),
+    "39MAL": ("MAL", "Malachi.html", "Malachi"),
+    "41MAT": ("MAT", "Matthew.html", "Matthew"),
+    "42MRK": ("MRK", "Mark.html", "Mark"),
+    "43LUK": ("LUK", "Luke.html", "Luke"),
+    "44JHN": ("JHN", "John.html", "John"),
+    "45ACT": ("ACT", "Acts.html", "Acts"),
+    "46ROM": ("ROM", "Romans.html", "Romans"),
+    "471CO": ("1CO", "1_Corinthians.html", "1 Corinthians"),
+    "482CO": ("2CO", "2_Corinthians.html", "2 Corinthians"),
+    "49GAL": ("GAL", "Galatians.html", "Galatians"),
+    "50EPH": ("EPH", "Ephesians.html", "Ephesians"),
+    "51PHP": ("PHP", "Philippians.html", "Philippians"),
+    "52COL": ("COL", "Colossians.html", "Colossians"),
+    "531TH": ("1TH", "1_Thessalonians.html", "1 Thessalonians"),
+    "542TH": ("2TH", "2_Thessalonians.html", "2 Thessalonians"),
+    "551TI": ("1TI", "1_Timothy.html", "1 Timothy"),
+    "562TI": ("2TI", "2_Timothy.html", "2 Timothy"),
+    "57TIT": ("TIT", "Titus.html", "Titus"),
+    "58PHM": ("PHM", "Philemon.html", "Philemon"),
+    "59HEB": ("HEB", "Hebrews.html", "Hebrews"),
+    "60JAS": ("JAS", "James.html", "James"),
+    "611PE": ("1PE", "1_Peter.html", "1 Peter"),
+    "622PE": ("2PE", "2_Peter.html", "2 Peter"),
+    "631JN": ("1JN", "1_John.html", "1 John"),
+    "642JN": ("2JN", "2_John.html", "2 John"),
+    "653JN": ("3JN", "3_John.html", "3 John"),
+    "66JUD": ("JUD", "Jude.html", "Jude"),
+    "67REV": ("REV", "Revelation.html", "Revelation"),
 }
-FILE_TO_BOOK_CODE = {v.lower(): k for k, v in BOOK_CODE_TO_FILE.items()}
+
+BOOK_CODE_TO_FILE = {code: fname for code, fname, _ in BOOK_PREFIX_MAP.values()}
+FILE_TO_BOOK_CODE = {fname.lower(): code for code, fname, _ in BOOK_PREFIX_MAP.values()}
 
 BOOK_NAME_TO_FILE: dict[str, str] = {}
 for _title, _fname in BIBLE_BOOKS:
@@ -231,8 +279,19 @@ ORDINAL_UNICODE_MAP = {
 ORDINAL_UNICODE_PATTERN = re.compile(r"(?<!\w)(?:1ˢᵗ|2ⁿᵈ|3ʳᵈ|1st|2nd|3rd)(?!\w)", re.IGNORECASE)
 
 # =====================================================================
-# USFM / Bullet Notes / HTML Rendering Functions (from usfm2html.py)
+# USFM / Bullet Notes / HTML Rendering Functions
 # =====================================================================
+
+def match_book_prefix(path: Path) -> tuple[str, str, str] | None:
+    stem = path.stem.upper()
+    prefix = stem[:5]
+    if prefix in BOOK_PREFIX_MAP:
+        return BOOK_PREFIX_MAP[prefix]
+    for key, entry in BOOK_PREFIX_MAP.items():
+        if stem.startswith(key):
+            return entry
+    return None
+
 
 def to_superscript(num_str: str) -> str:
     return num_str.translate(SUPERSCRIPT_DIGITS)
@@ -955,7 +1014,7 @@ def get_output_filename(parsed: dict) -> str:
 
 
 # =====================================================================
-# HTML -> JSON Conversion & Tagging Functions (from html2json.py)
+# HTML -> JSON Conversion & Tagging Functions
 # =====================================================================
 
 def clean_parts(parts: list) -> list:
@@ -1339,6 +1398,9 @@ def tag_book_data(data: dict, rules: list) -> dict:
 
 
 def infer_book_code(usfm_text: str, input_path: Path, html_filename: str) -> str:
+    mapped = match_book_prefix(input_path)
+    if mapped:
+        return mapped[0]
     m = re.search(r"^\\id\s+([A-Za-z0-9]{3})\b", usfm_text, flags=re.MULTILINE)
     if m:
         code = m.group(1).upper()
@@ -1365,8 +1427,17 @@ def process_sfm_file(
 
     usfm_text = input_path.read_text(encoding="utf-8")
     parsed = parse_usfm(usfm_text)
-    html_name = get_output_filename(parsed)
-    book_code = infer_book_code(usfm_text, input_path, html_name)
+
+    mapped = match_book_prefix(input_path)
+    if mapped:
+        book_code, html_name, display_title = mapped
+        if not parsed.get("book_name"):
+            parsed["book_name"] = display_title
+        if not parsed.get("picker_book_name"):
+            parsed["picker_book_name"] = display_title
+    else:
+        html_name = get_output_filename(parsed)
+        book_code = infer_book_code(usfm_text, input_path, html_name)
 
     # 1) v1 HTML (numbered names stripped)
     html_dir.mkdir(parents=True, exist_ok=True)
