@@ -4,15 +4,6 @@
   "blocks": [
     {
       "type": "heading",
-      "tag": "h2",
-      "c": 1,
-      "text": "The Good News According to Matthew",
-      "classes": [
-        "center"
-      ]
-    },
-    {
-      "type": "heading",
       "tag": "h4",
       "c": 1,
       "text": "The Genealogy of Jesus",
