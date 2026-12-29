@@ -32,7 +32,7 @@
         },
         "This is the record of the genealogy of ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " ",
         {
@@ -253,9 +253,12 @@
         },
         " by ",
         {
-          "name": "Rahhab2"
+          "name": "Rahhab"
         },
-        ","
+        ",",
+        {
+          "fn": "1-5"
+        }
       ],
       "classes": [
         "q1",
@@ -347,7 +350,12 @@
         {
           "name": "Uriah"
         },
-        "’s wife,"
+        "’s ",
+        {
+          "fmt": "add",
+          "text": "wife"
+        },
+        ","
       ],
       "classes": [
         "q1",
@@ -678,7 +686,11 @@
         {
           "name": "Zerubbabel"
         },
-        " the father of Abiud,"
+        " the father of ",
+        {
+          "name": "Abihud"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -688,7 +700,10 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Abiud the father of ",
+        {
+          "name": "Abihud"
+        },
+        " the father of ",
         {
           "name": "Eliakim"
         },
@@ -745,7 +760,7 @@
         {
           "name": "Zadok"
         },
-        " the father of Achim,"
+        " the father of Akhim,"
       ],
       "classes": [
         "q1"
@@ -755,7 +770,11 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "and Achim the father of Eliud."
+        "and Akhim the father of ",
+        {
+          "name": "Elihud"
+        },
+        "."
       ],
       "classes": [
         "q1"
@@ -769,7 +788,10 @@
           "c": 1,
           "v": 15
         },
-        "Eliud was the father of ",
+        {
+          "name": "Elihud"
+        },
+        " was the father of ",
         {
           "name": "Eleazar"
         },
@@ -828,11 +850,11 @@
         },
         " the father of ",
         {
-          "name": "Joseph2"
+          "name": "Joseph"
         },
         ", the husband of ",
         {
-          "name": "miriam"
+          "name": "Miriam"
         },
         ",",
         {
@@ -849,7 +871,7 @@
       "parts": [
         "of whom was born ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ", who is called “",
         {
@@ -870,7 +892,12 @@
           "c": 1,
           "v": 17
         },
-        "In all, then, there were fourteen generations from ",
+        "In all, then, ",
+        {
+          "fmt": "add",
+          "text": "there are"
+        },
+        " fourteen generations from ",
         {
           "name": "Abraham"
         },
@@ -918,7 +945,7 @@
         },
         "This is how the birth of ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " ",
         {
@@ -930,11 +957,11 @@
           "note": "Miriam"
         },
         {
-          "name": "miriam"
+          "name": "Miriam"
         },
         " was pledged in marriage to ",
         {
-          "name": "Joseph2"
+          "name": "Joseph"
         },
         ", but before they came together, she was found to be with child through the Holy Spirit. ",
         {
@@ -943,7 +970,7 @@
         },
         "Because ",
         {
-          "name": "Joseph2"
+          "name": "Joseph"
         },
         " her husband was a righteous man and was unwilling to disgrace her publicly, he resolved to divorce her quietly."
       ],
@@ -965,7 +992,7 @@
         },
         " appeared to him in a dream and said, “",
         {
-          "name": "Joseph2"
+          "name": "Joseph"
         },
         ", son of ",
         {
@@ -973,16 +1000,16 @@
         },
         ", do not be afraid to embrace ",
         {
-          "name": "miriam"
+          "name": "Miriam"
         },
-        " as your wife, for the One conceived in her is from the Holy Spirit. ",
+        " as your wife, for the one conceived in her is from the Holy Spirit. ",
         {
           "c": 1,
           "v": 21
         },
-        "She will give birth to a Son, and you are to give him the name ",
+        "She will give birth to a son, and you are to give him the name ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ",",
         {
@@ -1041,11 +1068,7 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "and they will call him ",
-        {
-          "name": "Immanuel"
-        },
-        "”",
+        "and they will call him Immanuel2”",
         {
           "fn": "1-23"
         }
@@ -1077,7 +1100,7 @@
         },
         "When ",
         {
-          "name": "Joseph2"
+          "name": "Joseph"
         },
         " woke up, he did as the messenger of ",
         {
@@ -1085,9 +1108,10 @@
         },
         " had commanded him and embraced ",
         {
-          "name": "miriam"
+          "fmt": "add",
+          "text": "her as"
         },
-        " as his wife. ",
+        " his wife. ",
         {
           "c": 1,
           "v": 25
@@ -1098,7 +1122,7 @@
         },
         " until she gave birth to a son. And he gave him the name ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         "."
       ],
@@ -1136,7 +1160,7 @@
         },
         "After ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was born in Bethlehem in Judea, during the time of King ",
         {
@@ -1310,7 +1334,7 @@
           "note": "Miriam"
         },
         {
-          "name": "miriam"
+          "name": "Miriam"
         },
         ", and they fell down and worshiped him. Then they opened their treasures and presented him with gifts of gold and frankincense and myrrh."
       ],
@@ -1365,7 +1389,7 @@
         },
         " appeared to ",
         {
-          "name": "Joseph2"
+          "name": "Joseph"
         },
         " in a dream. “Get up!” he said. “Take the child and his mother and flee to Egypt. Stay there until I tell you, for ",
         {
@@ -1398,7 +1422,7 @@
         {
           "name": "HWHI"
         },
-        " had spoken through the prophet: “Out of Egypt I called my Son.”",
+        " had spoken through the prophet: “Out of Egypt I called my son.”",
         {
           "fn": "2-15"
         }
@@ -1543,7 +1567,7 @@
         },
         " appeared in a dream to ",
         {
-          "name": "Joseph2"
+          "name": "Joseph"
         },
         " in Egypt. ",
         {
@@ -1570,7 +1594,7 @@
         },
         "So ",
         {
-          "name": "Joseph2"
+          "name": "Joseph"
         },
         " got up, took the child and his mother, and went to the land of ",
         {
@@ -1833,7 +1857,7 @@
         },
         "At that time ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " came from Galilee to the Jordan to be cleansed by ",
         {
@@ -1864,7 +1888,7 @@
         },
         "“Let it be so now,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied. “It is fitting for us to fulfill all righteousness in this way.” Then ",
         {
@@ -1886,7 +1910,7 @@
         },
         "As soon as ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was cleansed, he went up out of the water. Suddenly the heavens were opened,",
         {
@@ -1937,7 +1961,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was led by the Spirit into the wilderness to be tempted by the Accuser.",
         {
@@ -1979,7 +2003,7 @@
         },
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " answered, “It is written:"
       ],
@@ -2087,7 +2111,7 @@
           "v": 7
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “It is also written: ‘Do not put ",
         {
@@ -2135,7 +2159,7 @@
         },
         "Satan!” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " told him. “For it is written: ‘Worship ",
         {
@@ -2194,7 +2218,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " heard that ",
         {
@@ -2337,7 +2361,7 @@
         },
         "From that time on ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " began to proclaim: “Repent, for the kingdom of heaven is near.”"
       ],
@@ -2370,7 +2394,7 @@
         },
         "As ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was walking beside the Sea of Galilee, he saw two brothers, ",
         {
@@ -2391,7 +2415,7 @@
         },
         "“Come, follow me,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said, “and I will make you fishers of men.” ",
         {
@@ -2433,7 +2457,7 @@
         },
         ", mending their nets. ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " called them, ",
         {
@@ -2470,7 +2494,7 @@
           "v": 23
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " went throughout Galilee, teaching in their synagogues, proclaiming the good news of the kingdom, and healing every disease and sickness among the people. ",
         {
@@ -2526,7 +2550,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " saw the crowds, he went up on the mountain and sat down. His disciples came to him, ",
         {
@@ -4086,7 +4110,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had finished saying these things, the crowds were astonished at his teaching, ",
         {
@@ -4129,7 +4153,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " came down from the mountain, large crowds followed him. ",
         {
@@ -4156,7 +4180,7 @@
           "v": 3
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " reached out his hand and touched the man. “I am willing,” he said. “Be purified!” And immediately he was purified from his leprosy."
       ],
@@ -4174,7 +4198,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " instructed him, “See that you don’t tell anyone. But go, show yourself to the priest and offer the gift prescribed by Moses, as a testimony to them.”",
         {
@@ -4210,7 +4234,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had entered Capernaum, a centurion came and pleaded with him, ",
         {
@@ -4237,7 +4261,7 @@
         },
         "“I will go and heal him,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied."
       ],
@@ -4274,7 +4298,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " heard this, he marveled and said to those following him, “Truly I tell you, I have not found anyone in ",
         {
@@ -4318,7 +4342,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said to the centurion, “Go! As you have believed, so will it be done for you.” And his servant was healed at that very hour."
       ],
@@ -4351,7 +4375,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " arrived at ",
         {
@@ -4383,7 +4407,7 @@
         },
         "When evening came, many who were demon-possessed were brought to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ", and he drove out the spirits with a word and healed all the sick. ",
         {
@@ -4449,7 +4473,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " saw a large crowd around him, he gave orders to cross to the other side of the sea.",
         {
@@ -4475,7 +4499,7 @@
           "v": 20
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “Foxes have dens and birds of the air have nests, but the Son of Man has no place to lay his head.”"
       ],
@@ -4507,7 +4531,7 @@
         },
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " told him, “Follow me, and let the dead bury their own dead.”"
       ],
@@ -4545,7 +4569,7 @@
         },
         "Suddenly a violent storm came up on the sea, so that the boat was engulfed by the waves. But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was sleeping. ",
         {
@@ -4568,7 +4592,7 @@
         },
         "“You of little faith,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “why are you so afraid?” Then he got up and rebuked the winds and the sea, and it was perfectly calm."
       ],
@@ -4615,7 +4639,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " arrived on the other side in the region of the Gadarenes,",
         {
@@ -4656,7 +4680,7 @@
         },
         "So the demons begged ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ", “If you drive us out, send us into the herd of pigs.”"
       ],
@@ -4693,7 +4717,7 @@
         },
         "Then the whole town went out to meet ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ". And when they saw him, they begged him to leave their region."
       ],
@@ -4730,7 +4754,7 @@
           "v": 1
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " got into a boat, crossed over, and came to his own town. ",
         {
@@ -4744,7 +4768,7 @@
         },
         " brought to him a paralytic lying on a mat. When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " saw their faith, he said to the paralytic, “Take courage, son; your sins are forgiven.”"
       ],
@@ -4777,7 +4801,7 @@
         },
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " knew",
         {
@@ -4843,7 +4867,7 @@
         },
         "As ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " went on from there, he saw a man named ",
         {
@@ -4869,7 +4893,7 @@
         },
         "Later, as ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was dining at ",
         {
@@ -4896,7 +4920,7 @@
         },
         "On hearing this, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said, “It is not the healthy who need a doctor, but the sick. ",
         {
@@ -4945,7 +4969,7 @@
         },
         "’s disciples came to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " and asked, “Why is it that we and the Pharisees fast so often,",
         {
@@ -4966,7 +4990,7 @@
           "v": 15
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “How can the guests of the bridegroom mourn while he is with them? But the time will come when the bridegroom will be taken from them; then they will fast."
       ],
@@ -5042,7 +5066,7 @@
         },
         "While ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was saying these things, a synagogue leader came and knelt before him. “My daughter has just died,” he said. “But come and place your hand on her, and she will live.”"
       ],
@@ -5060,7 +5084,7 @@
         },
         "So ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " got up and went with him, along with his disciples. ",
         {
@@ -5087,7 +5111,7 @@
           "v": 22
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " turned and saw her. “Take courage, daughter,” he said, “your faith has healed you.” And the woman was healed from that very hour."
       ],
@@ -5105,7 +5129,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " entered the house of the synagogue leader, he saw the flute players and the noisy crowd. ",
         {
@@ -5128,7 +5152,7 @@
         },
         "After the crowd had been put outside, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " went in and took the girl by the hand, and she got up. ",
         {
@@ -5166,7 +5190,7 @@
         },
         "As ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " went on from there, two blind men followed him, crying out, “Have mercy on us, Son of ",
         {
@@ -5188,7 +5212,7 @@
         },
         "After ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had entered the house, the blind men came to him. “Do you believe that I am able to do this?” he asked."
       ],
@@ -5221,7 +5245,7 @@
         },
         "And their eyes were opened. ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " warned them sternly, “See that no one finds out about this!” ",
         {
@@ -5244,7 +5268,7 @@
         },
         "As they were leaving, a demon-possessed man who was mute was brought to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ". ",
         {
@@ -5299,7 +5323,7 @@
           "v": 35
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " went through all the towns and villages, teaching in their synagogues, proclaiming the good news of the kingdom, and healing every disease and sickness. ",
         {
@@ -5365,7 +5389,7 @@
         },
         "And calling his twelve disciples to him, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " gave them authority over impure spirits, so that they could drive them out and heal every disease and sickness."
       ],
@@ -5466,7 +5490,7 @@
         },
         ", who betrayed ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ".",
         {
@@ -5502,7 +5526,7 @@
         },
         "These twelve ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " sent out with the following instructions: “Do not go onto the road of the Gentiles or enter any town of the Samaritans. ",
         {
@@ -6003,7 +6027,7 @@
         },
         "After ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had finished instructing his twelve disciples, he went on from there to teach and preach in their cities.",
         {
@@ -6056,7 +6080,7 @@
           "v": 4
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “Go back and report to ",
         {
@@ -6114,7 +6138,7 @@
         },
         "’s disciples were leaving, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " began to speak to the crowds about ",
         {
@@ -6346,7 +6370,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " began to denounce the cities in which most of his miracles had been performed, because they did not repent. ",
         {
@@ -6417,7 +6441,7 @@
         },
         "At that time ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " declared, “I praise you, Father, Lord of heaven and earth, because you have hidden these things from the wise and learned, and revealed them to little children. ",
         {
@@ -6498,7 +6522,7 @@
         },
         "At that time ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " went through the grainfields on the Sabbath. His disciples were hungry and began to pick the heads of grain and eat them. ",
         {
@@ -6521,7 +6545,7 @@
           "v": 3
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “Have you not read what ",
         {
@@ -6609,7 +6633,7 @@
         },
         "Moving on from there, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " entered their synagogue, ",
         {
@@ -6618,7 +6642,7 @@
         },
         "and a man with a withered hand was there. In order to accuse ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ", they asked him, “Is it lawful to heal on the Sabbath?”"
       ],
@@ -6655,7 +6679,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said to the man, “Stretch out your hand.” So he stretched it out, and it was restored to full use, just like the other. ",
         {
@@ -6664,7 +6688,7 @@
         },
         "But the Pharisees went out and plotted how they might kill ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         "."
       ],
@@ -6697,7 +6721,7 @@
         },
         "Aware of this, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " withdrew from that place. Large crowds followed him, and he healed them all, ",
         {
@@ -6884,7 +6908,7 @@
         },
         "Then a demon-possessed man who was blind and mute was brought to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ", and he healed the man so that he could speak and see. ",
         {
@@ -6929,7 +6953,7 @@
         },
         "Knowing their thoughts, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said to them, “Every kingdom divided against itself will be laid waste, and every city or household divided against itself will not stand. ",
         {
@@ -7105,7 +7129,7 @@
           "v": 39
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “A wicked and adulterous generation demands a sign, but none will be given it except the sign of the prophet ",
         {
@@ -7225,7 +7249,7 @@
         },
         "While ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was still speaking to the crowds, his mother and brothers stood outside, wanting to speak to him. ",
         {
@@ -7251,7 +7275,7 @@
         },
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “Who is my mother, and who are my brothers?” ",
         {
@@ -7299,7 +7323,7 @@
         },
         "That same day ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " went out of the house and sat by the sea. ",
         {
@@ -7426,7 +7450,7 @@
         },
         "Then the disciples came to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " and asked, “Why do you speak to the people in ",
         {
@@ -7748,7 +7772,7 @@
           "v": 24
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " put before them another parable: “The kingdom of heaven is like a man who sowed good seed in his field. ",
         {
@@ -7910,7 +7934,7 @@
           "v": 34
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " spoke all these things to the crowds in parables. He did not tell them anything without using a parable. ",
         {
@@ -7972,7 +7996,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " dismissed the crowds and went into the house. His disciples came to him and said, “Explain to us the parable of the weeds in the field.”"
       ],
@@ -8212,7 +8236,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had finished these parables, he withdrew from that place. ",
         {
@@ -8229,7 +8253,7 @@
           "note": "Miriam"
         },
         {
-          "name": "miriam"
+          "name": "Miriam"
         },
         ", and aren’t his brothers ",
         {
@@ -8240,7 +8264,7 @@
         },
         ", ",
         {
-          "name": "Joseph2"
+          "name": "Joseph"
         },
         ",",
         {
@@ -8276,7 +8300,7 @@
       "parts": [
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said to them, “Only in his hometown and in his own household is a prophet without honor.” ",
         {
@@ -8323,7 +8347,7 @@
         },
         " the tetrarch heard the reports about ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " ",
         {
@@ -8500,7 +8524,7 @@
         },
         "’s disciples came and took his body and buried it. And they went and informed ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         "."
       ],
@@ -8533,7 +8557,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " heard about ",
         {
@@ -8574,7 +8598,7 @@
         },
         "“They do not need to go away,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied. “You give them something to eat.”"
       ],
@@ -8606,7 +8630,7 @@
         },
         "“Bring them here to me,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said. ",
         {
@@ -8663,7 +8687,7 @@
         },
         "Immediately ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " made the disciples get into the boat and go on ahead of him to the other side, while he dismissed the crowds. ",
         {
@@ -8699,7 +8723,7 @@
         },
         " ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " went out to them, walking on the sea. ",
         {
@@ -8722,7 +8746,7 @@
         },
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " spoke up at once: “Take courage! It is I. Do not be afraid.”"
       ],
@@ -8758,7 +8782,7 @@
         },
         "“Come,” said ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         "."
       ],
@@ -8772,7 +8796,7 @@
       "parts": [
         "Then Rock got down out of the boat, walked on the water, and came toward ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ". ",
         {
@@ -8799,7 +8823,7 @@
         },
         "Immediately ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " reached out his hand and took hold of him. “You of little faith,” he said, “why did you doubt?”"
       ],
@@ -8856,7 +8880,7 @@
         },
         "And when the men of that place recognized ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ", they sent word to all the surrounding region. People brought all the sick to him ",
         {
@@ -8899,7 +8923,7 @@
         },
         "Then some Pharisees and scribes came to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " from Jerusalem and asked, ",
         {
@@ -8922,7 +8946,7 @@
           "v": 3
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “And why do you break the command of God for the sake of your tradition? ",
         {
@@ -9042,7 +9066,7 @@
           "v": 10
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " called the crowd to him and said, “Listen and understand. ",
         {
@@ -9079,7 +9103,7 @@
         },
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “Every plant that my heavenly Father has not planted will be pulled up by its roots. ",
         {
@@ -9127,7 +9151,7 @@
         },
         "“Do you still not understand?” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " asked. ",
         {
@@ -9180,7 +9204,7 @@
         },
         "Leaving that place, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " withdrew to the district of Tyre and Sidon. ",
         {
@@ -9207,7 +9231,7 @@
         },
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " did not answer a word. So his disciples came and urged him, “Send her away, for she keeps crying out after us.”"
       ],
@@ -9257,7 +9281,7 @@
         },
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “It is not right to take the children’s bread and toss it to the dogs.”"
       ],
@@ -9293,7 +9317,7 @@
         },
         "“O woman,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " answered, “your faith is great! Let it be done for you as you desire.” And her daughter was healed from that very hour."
       ],
@@ -9326,7 +9350,7 @@
         },
         "Moving on from there, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " went along the Sea of Galilee. Then he went up on a mountain and sat down. ",
         {
@@ -9358,7 +9382,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " called his disciples to him and said, “I have compassion for this crowd, because they have already been with me three days and have nothing to eat. I do not want to send them away hungry, or they may faint along the way.”"
       ],
@@ -9390,7 +9414,7 @@
         },
         "“How many loaves do you have?” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " asked."
       ],
@@ -9456,7 +9480,7 @@
         },
         "After ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had dismissed the crowds, he got into the boat and went to the region of Magadan."
       ],
@@ -9494,7 +9518,7 @@
         },
         "Then the Pharisees and Sadducees came and tested ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " by asking him to show them a sign from heaven."
       ],
@@ -9565,7 +9589,7 @@
         },
         "“Watch out!” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " told them. “Beware of the leaven of the Pharisees and Sadducees.”"
       ],
@@ -9597,7 +9621,7 @@
         },
         "Aware of their conversation, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said, “You of little faith, why are you debating among yourselves about having no bread? ",
         {
@@ -9659,7 +9683,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " came to the region of Caesarea Philippi, he questioned his disciples: “Who do people say the Son of Man is?”"
       ],
@@ -9707,7 +9731,7 @@
         },
         "“But what about you?” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " asked. “Who do you say I am?”"
       ],
@@ -9750,7 +9774,7 @@
           "v": 17
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “Blessed are you, ",
         {
@@ -9764,7 +9788,12 @@
         {
           "fn": "16-17"
         },
-        " For this was not revealed to you by flesh and blood, but by my Father in heaven. ",
+        " For ",
+        {
+          "fmt": "add",
+          "text": "this"
+        },
+        " was not revealed to you by flesh and blood, but by my Father in heaven. ",
         {
           "c": 16,
           "v": 18
@@ -9837,7 +9866,7 @@
         },
         "From that time on ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         {
           "fn": "16-21"
@@ -9872,7 +9901,7 @@
         },
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " turned and said to Rock, “Get behind me, satan!",
         {
@@ -9909,7 +9938,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " told his disciples, “If anyone wants to come after me, he must deny himself and take up his cross and follow me. ",
         {
@@ -9976,7 +10005,7 @@
         },
         "After six days ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " took with him ",
         {
@@ -10019,7 +10048,7 @@
         },
         " appeared before them, talking with ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ". ",
         {
@@ -10028,7 +10057,7 @@
         },
         "Rock said to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ", “Lord, it is good for us to be here. If you wish, I will put up three shelters",
         {
@@ -10077,7 +10106,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " came over and touched them. “Get up,” he said. “Do not be afraid.” ",
         {
@@ -10086,7 +10115,7 @@
         },
         "And when they looked up, they saw no one except ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         "."
       ],
@@ -10104,7 +10133,7 @@
         },
         "As they were coming down the mountain, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " commanded them, “Do not tell anyone about this vision until the Son of Man has been raised from the dead.”"
       ],
@@ -10139,7 +10168,7 @@
           "v": 11
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “",
         {
@@ -10206,7 +10235,7 @@
         },
         "When they came to the crowd, a man came up to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " and knelt before him. ",
         {
@@ -10234,7 +10263,7 @@
         },
         "“O unbelieving and perverse generation!” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied. “How long must I remain with you? How long must I put up with you? Bring the boy here to me.” ",
         {
@@ -10243,7 +10272,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " rebuked the demon, and it came out of the boy, and he was healed from that moment."
       ],
@@ -10276,7 +10305,7 @@
         },
         "Afterward the disciples came to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " privately and asked, “Why couldn’t we drive it out?”"
       ],
@@ -10326,7 +10355,7 @@
         },
         "When they gathered together in Galilee, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " told them, “The Son of Man is about to be delivered into the hands of men. ",
         {
@@ -10387,7 +10416,7 @@
       "parts": [
         "When he entered the house, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " preempted him. “What do you think, ",
         {
@@ -10419,7 +10448,7 @@
       "parts": [
         "“Then the sons are exempt,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said to him. ",
         {
@@ -10466,7 +10495,7 @@
         },
         "At that time the disciples came to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " and asked, “Who then is the greatest in the kingdom of heaven?”"
       ],
@@ -10484,7 +10513,7 @@
           "v": 2
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " invited a little child to stand among them. ",
         {
@@ -10760,7 +10789,7 @@
         },
         "Rock came to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " and asked, “Lord, how many times shall I forgive my brother who sins against me? Up to seven times?”"
       ],
@@ -10777,7 +10806,7 @@
           "v": 22
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " answered, “I tell you, not just seven times, but seventy-seven times!",
         {
@@ -10972,7 +11001,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had finished saying these things, he left Galilee and went into the region of Judea beyond the Jordan. ",
         {
@@ -11009,7 +11038,7 @@
           "v": 4
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " answered, “Have you not read that from the beginning the Creator ‘made them male and female,’",
         {
@@ -11061,7 +11090,7 @@
           "v": 8
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “Moses permitted you to divorce your wives because of your hardness of heart. But it was not this way from the beginning. ",
         {
@@ -11135,7 +11164,7 @@
         },
         "Then little children were brought to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " for him to place his hands on them and pray for them. And the disciples rebuked those who brought them. ",
         {
@@ -11144,7 +11173,7 @@
         },
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said, “Let the little children come to me, and do not hinder them! For the kingdom of heaven belongs to such as these.” ",
         {
@@ -11182,7 +11211,7 @@
         },
         "Just then a man came up to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " and inquired, “Teacher, what good thing must I do to obtain eternal life?”"
       ],
@@ -11204,7 +11233,7 @@
         },
         " ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied. “There is only One who is good. If you want to enter life, keep the commandments.”"
       ],
@@ -11231,7 +11260,7 @@
       "c": 19,
       "parts": [
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " answered, “‘Do not murder, do not commit adultery, do not steal, do not bear false witness, ",
         {
@@ -11270,7 +11299,7 @@
           "v": 21
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " told him, “If you want to be perfect, go, sell your possessions and give to the poor, and you will have treasure in heaven. Then come, follow me.”"
       ],
@@ -11302,7 +11331,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said to his disciples, “Truly I tell you, it is hard for a rich man to enter the kingdom of heaven. ",
         {
@@ -11338,7 +11367,7 @@
           "v": 26
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " looked at them and said, “With man this is impossible, but with God all things are possible.”"
       ],
@@ -11373,7 +11402,7 @@
           "v": 28
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said to them, “Truly I tell you, in the renewal of all things,",
         {
@@ -11647,7 +11676,7 @@
         },
         "As ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was going up to Jerusalem, he took the twelve disciples aside and said, ",
         {
@@ -11694,7 +11723,7 @@
         },
         "’s sons came to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " with her sons and knelt down to make a request of him."
       ],
@@ -11736,7 +11765,7 @@
         },
         "“You do not know what you are asking,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied. “Can you drink the cup I am going to drink?”",
         {
@@ -11771,7 +11800,7 @@
         },
         " ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said. “But to sit at my right or left is not mine to grant. These seats belong to those for whom my Father has prepared them.”"
       ],
@@ -11794,7 +11823,7 @@
         },
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " called them aside and said, “You know that the rulers of the Gentiles lord it over them, and their superiors exercise authority over them. ",
         {
@@ -11847,7 +11876,7 @@
         },
         "And there were two blind men sitting beside the road. When they heard that ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was passing by, they cried out, “Lord, Son of ",
         {
@@ -11886,7 +11915,7 @@
           "v": 32
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " stopped and called them. “What do you want me to do for you?” he asked."
       ],
@@ -11918,7 +11947,7 @@
         },
         "Moved with compassion, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " touched their eyes, and at once they received their sight and followed him."
       ],
@@ -11956,7 +11985,7 @@
         },
         "As they approached Jerusalem and came to Bethphage on the Mount of Olives, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " sent out two disciples, ",
         {
@@ -12051,7 +12080,7 @@
         },
         "So the disciples went and did as ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had directed them. ",
         {
@@ -12060,7 +12089,7 @@
         },
         "They brought the donkey and the colt and laid their cloaks on them, and ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " sat on them."
       ],
@@ -12156,7 +12185,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had entered Jerusalem, the whole city was stirred and asked, “Who is this?”"
       ],
@@ -12174,7 +12203,7 @@
         },
         "The crowds replied, “This is ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ", the prophet from Nazareth in Galilee.”"
       ],
@@ -12207,7 +12236,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " entered the temple courts",
         {
@@ -12274,7 +12303,7 @@
       "parts": [
         "“Yes,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " answered. “Have you never read:"
       ],
@@ -12345,7 +12374,7 @@
         },
         "In the morning, as ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was returning to the city, he was hungry. ",
         {
@@ -12382,7 +12411,7 @@
         },
         "“Truly I tell you,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “if you have faith and do not doubt, not only will you do what was done to the fig tree, but even if you say to this mountain, ‘Be lifted up and thrown into the sea,’ it will happen. ",
         {
@@ -12420,7 +12449,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " returned to the temple courts and began to teach, the chief priests and elders of the people came up to him. “By what authority are you doing these things?” they asked. “And who gave you this authority?”"
       ],
@@ -12438,7 +12467,7 @@
         },
         "“I will also ask you one question,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “and if you answer me, I will tell you by what authority I am doing these things. ",
         {
@@ -12489,7 +12518,7 @@
       "parts": [
         "And ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “Neither will I tell you by what authority I am doing these things."
       ],
@@ -12595,7 +12624,7 @@
       "c": 21,
       "parts": [
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said to them, “Truly I tell you, the tax collectors and prostitutes are entering the kingdom of God before you. ",
         {
@@ -12748,7 +12777,7 @@
           "v": 42
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said to them, “Have you never read in the Scriptures:"
       ],
@@ -12836,7 +12865,7 @@
         },
         "When the chief priests and Pharisees heard his parables, they knew that ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was speaking about them. ",
         {
@@ -12879,7 +12908,7 @@
         },
         "Once again, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " spoke to them in ",
         {
@@ -13055,7 +13084,7 @@
         },
         "Then the Pharisees went out and conspired to trap ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " in his words. ",
         {
@@ -13087,7 +13116,7 @@
         },
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " knew their evil intent and said, “You hypocrites, why are you testing me? ",
         {
@@ -13151,7 +13180,7 @@
       "parts": [
         "So ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " told them, “Give to ",
         {
@@ -13206,7 +13235,7 @@
         },
         "That same day the Sadducees, who say there is no resurrection, came to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " and questioned him. ",
         {
@@ -13252,7 +13281,7 @@
           "v": 29
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " answered, “You are mistaken because you do not know the Scriptures or the power of God. ",
         {
@@ -13334,7 +13363,7 @@
         },
         "And when the Pharisees heard that ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had silenced the Sadducees, they themselves gathered together. ",
         {
@@ -13361,7 +13390,7 @@
           "v": 37
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " declared, “‘Love ",
         {
@@ -13421,7 +13450,7 @@
         },
         "While the Pharisees were assembled, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " questioned them: ",
         {
@@ -13462,7 +13491,7 @@
           "v": 43
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said to them, “How then does ",
         {
@@ -13592,7 +13621,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " spoke to the crowds and to his disciples: ",
         {
@@ -13989,7 +14018,7 @@
         },
         "As ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " left the temple and was walking away, his disciples came up to him to point out its buildings."
       ],
@@ -14022,7 +14051,7 @@
         },
         "While ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was sitting on the Mount of Olives, the disciples came to him privately. “Tell us,” they said, “when will these things happen, and what will be the sign of your coming and of the end of the age?”"
       ],
@@ -14039,7 +14068,7 @@
           "v": 4
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " answered, “See to it that no one deceives you. ",
         {
@@ -15115,7 +15144,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had finished saying all these things, he told his disciples, ",
         {
@@ -15148,7 +15177,7 @@
         },
         "and they conspired to arrest ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " covertly and kill him. ",
         {
@@ -15186,7 +15215,7 @@
         },
         "While ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was in Bethany in the home of ",
         {
@@ -15232,7 +15261,7 @@
         },
         "Aware of this, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " asked, “Why are you bothering this woman? She has done a beautiful deed to me. ",
         {
@@ -15306,7 +15335,7 @@
         },
         " looked for an opportunity to betray ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         "."
       ],
@@ -15353,7 +15382,7 @@
         },
         " the disciples came to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " and asked, “Where do you want us to prepare for you to eat the Passover?”"
       ],
@@ -15376,7 +15405,7 @@
         },
         "So the disciples did as ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had directed them and prepared the Passover."
       ],
@@ -15409,7 +15438,7 @@
         },
         "When evening came, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was reclining with the twelve disciples.",
         {
@@ -15449,7 +15478,7 @@
           "v": 23
         },
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " answered, “The one who has dipped his hand into the bowl with me will betray me. ",
         {
@@ -15485,7 +15514,7 @@
       "c": 26,
       "parts": [
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " answered, “You have said it yourself.”"
       ],
@@ -15503,7 +15532,7 @@
         },
         "While they were eating, ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " took bread, spoke a blessing and broke it, and gave it to the disciples, saying, “Take and eat; this is my body.”"
       ],
@@ -15578,7 +15607,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said to them, “This very night you will all fall away on account of me. For it is written:"
       ],
@@ -15651,7 +15680,7 @@
         },
         "“Truly I tell you,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " declared, “this very night, before the rooster crows, you will deny me three times.”"
       ],
@@ -15698,7 +15727,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " went with his disciples to a place called Gethsemane, and he told them, “Sit here while I go over there and pray.”"
       ],
@@ -15753,7 +15782,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " returned to the disciples and found them sleeping. “Were you not able to keep watch with me for one hour?” he asked Rock. ",
         {
@@ -15781,7 +15810,7 @@
         },
         "And again ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " returned and found them sleeping, for their eyes were heavy."
       ],
@@ -15838,7 +15867,7 @@
         },
         "While ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was still speaking, ",
         {
@@ -15865,7 +15894,7 @@
         },
         "Going directly to ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ", he said, “Greetings, Rabbi!” and kissed him."
       ],
@@ -15883,7 +15912,7 @@
         },
         "“Friend,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied, “do what you came for.”",
         {
@@ -15900,7 +15929,7 @@
       "parts": [
         "Then the men stepped forward, seized ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ", and arrested him. ",
         {
@@ -15909,7 +15938,7 @@
         },
         "At this, one of ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         "’ companions drew his sword and struck the servant of the high priest, cutting off his ear."
       ],
@@ -15927,7 +15956,7 @@
         },
         "“Put your sword back in its place,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said to him. “For all who draw the sword will die by the sword. ",
         {
@@ -15960,7 +15989,7 @@
         },
         "At that time ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " said to the crowd, “Have you come out with swords and clubs to arrest me as you would an outlaw? Every day I sat teaching in the temple courts, and you did not arrest me. ",
         {
@@ -16008,7 +16037,7 @@
         },
         "Those who had arrested ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " led him away to the house of ",
         {
@@ -16035,7 +16064,7 @@
         },
         "Now the chief priests and the whole High Council were seeking false testimony against ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " in order to put him to death. ",
         {
@@ -16087,7 +16116,7 @@
         },
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " remained silent."
       ],
@@ -16120,7 +16149,7 @@
         },
         "“You have said it yourself,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " answered. “But I say to all of you, from now on you will see the Son of Man sitting at the right hand of Power",
         {
@@ -16208,7 +16237,7 @@
         },
         "Meanwhile, Rock was sitting out in the courtyard, and a servant girl came up to him. “You also were with ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " the Galilean,” she said."
       ],
@@ -16240,7 +16269,7 @@
         },
         "When he had gone out to the gateway, another servant girl saw him and said to the people there, “This man was with ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " of Nazareth.”"
       ],
@@ -16310,7 +16339,7 @@
         },
         "Then Rock remembered the word that ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had spoken: “Before the rooster crows, you will deny me three times.” And he went outside and wept bitterly."
       ],
@@ -16348,7 +16377,7 @@
         },
         "When morning came, all the chief priests and elders of the people conspired against ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " to put him to death. ",
         {
@@ -16395,7 +16424,7 @@
         },
         ", who had betrayed him, saw that ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " was condemned, he was filled with remorse and returned the thirty pieces of silver to the chief priests and elders. ",
         {
@@ -16550,7 +16579,7 @@
         },
         "Meanwhile ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " stood before the governor, who questioned him: “Are you the King of the Jews?”",
         {
@@ -16567,7 +16596,7 @@
       "parts": [
         "“You have said so,” ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " replied."
       ],
@@ -16617,7 +16646,7 @@
         },
         "But ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " gave no answer, not even to a single charge, much to the governor’s amazement."
       ],
@@ -16668,7 +16697,7 @@
         },
         " asked them, “Which one do you want me to release to you: Barabbas, or ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " who is called ‘",
         {
@@ -16682,7 +16711,7 @@
         },
         "For he knew it was out of envy that they had handed ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " over to him."
       ],
@@ -16718,7 +16747,7 @@
         },
         "But the chief priests and elders persuaded the crowds to ask for Barabbas and to have ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " put to death."
       ],
@@ -16760,7 +16789,7 @@
         },
         "“What then should I do with ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " who is called ‘",
         {
@@ -16880,7 +16909,7 @@
         },
         " released Barabbas to them. But he had ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " flogged, and handed him over to be crucified."
       ],
@@ -16913,7 +16942,7 @@
         },
         "Then the governor’s soldiers took ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " into the Praetorium and gathered the whole company around him. ",
         {
@@ -16983,7 +17012,7 @@
         },
         ", and they forced him to carry the cross of ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         "."
       ],
@@ -17188,7 +17217,7 @@
         },
         "About the ninth hour ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " cried out in a loud voice, “",
         {
@@ -17234,7 +17263,7 @@
         },
         " put it on a reed, and held it up for ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " to drink.",
         {
@@ -17276,7 +17305,7 @@
         },
         "When ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had cried out again in a loud voice, he yielded up his spirit. ",
         {
@@ -17300,7 +17329,7 @@
         },
         "After ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         "’ resurrection, when they had come out of the tombs, they entered the holy city and appeared to many people."
       ],
@@ -17318,7 +17347,7 @@
         },
         "When the centurion and those with him who were guarding ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " saw the earthquake and all that had happened, they were terrified and said, “Truly this was the Son of God.”"
       ],
@@ -17336,7 +17365,7 @@
         },
         "And many women were there, watching from a distance. They had followed ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " from Galilee to minister to him. ",
         {
@@ -17348,11 +17377,11 @@
           "note": "Miriam"
         },
         {
-          "name": "miriam"
+          "name": "Miriam"
         },
         " the Magdalene, ",
         {
-          "name": "miriam"
+          "name": "Miriam"
         },
         " the mother of ",
         {
@@ -17363,7 +17392,7 @@
         },
         " and ",
         {
-          "name": "Joseph2"
+          "name": "Joseph"
         },
         ", and the mother of ",
         {
@@ -17400,11 +17429,11 @@
         },
         "When it was evening, there came a rich man from Arimathea named ",
         {
-          "name": "Joseph2"
+          "name": "Joseph"
         },
         ", who himself was a disciple of ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ". ",
         {
@@ -17417,7 +17446,7 @@
         },
         " to ask for the body of ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ", and ",
         {
@@ -17430,7 +17459,7 @@
         },
         "So ",
         {
-          "name": "Joseph2"
+          "name": "Joseph"
         },
         " took the body, wrapped it in a clean linen cloth, ",
         {
@@ -17443,11 +17472,11 @@
           "v": 61
         },
         {
-          "name": "miriam"
+          "name": "Miriam"
         },
         " the Magdalene and the other ",
         {
-          "name": "miriam"
+          "name": "Miriam"
         },
         " were sitting there opposite the tomb."
       ],
@@ -17553,11 +17582,11 @@
           "note": "Miriam"
         },
         {
-          "name": "miriam"
+          "name": "Miriam"
         },
         " the Magdalene and the other ",
         {
-          "name": "miriam"
+          "name": "Miriam"
         },
         " went to see the tomb."
       ],
@@ -17604,7 +17633,7 @@
         },
         "But the messenger said to the women, “Do not be afraid, for I know that you are looking for ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ", who was crucified. ",
         {
@@ -17645,7 +17674,7 @@
         },
         " ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " met them and said, “Greetings!” They came to him, grasped his feet, and worshiped him. ",
         {
@@ -17654,7 +17683,7 @@
         },
         "“Do not be afraid,” said ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         ". “Go and tell my brothers to go to Galilee. There they will see me.”"
       ],
@@ -17744,7 +17773,7 @@
         },
         "Meanwhile, the eleven disciples went to Galilee, to the mountain ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " had designated. ",
         {
@@ -17767,7 +17796,7 @@
         },
         "Then ",
         {
-          "name": "jesus"
+          "name": "Jesus"
         },
         " came to them and said, “All authority in heaven and on earth has been given to me. ",
         {
@@ -17796,6 +17825,7 @@
   ],
   "footnotes": {
     "1-3": "Greek <span class=\"tl\">Aram</span>, a variant of <span class=\"fqa\">Ram</span>; also in verse 4; see <a href=\"1_Chronicles.html#2-9\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:9–10</a>.",
+    "1-5": "Greek <span class=\"tl\">Rakhab</span>, traditionally <span class=\"fqa\">Rahab</span> but spelled <span class=\"fq\">Rahhab</span> here to distinguish between Rahab the woman (Hebrew <span class=\"tl\">Raḥab</span>) and Rahab the mythical sea monster that represents Egypt (Hebrew <span class=\"tl\">Rahab</span>; see for example <a href=\"Psalms.html#89-10\" rel=\"noopener noreferrer\" target=\"_blank\">Psalm 89:10</a>)",
     "1-7": "Greek <span class=\"tl\">Asaph</span>, a variant of <span class=\"fqa\">Asa</span>; also in verse 8; see <a href=\"1_Chronicles.html#3-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 3:10</a>.",
     "1-10": "Greek <span class=\"tl\">Amōs</span>, a variant spelling of <span class=\"fqa\">Amon</span>; twice in this verse; see <a href=\"1_Chronicles.html#3-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 3:14</a>.",
     "1-16": "Traditionally <span class=\"fqa\">Mary</span>; see <a href=\"BulletNotes.html#Miriam\">•</a>Miriam.",
@@ -17808,7 +17838,7 @@
     "2-6": "<a href=\"Micah.html#5-2\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 5:2</a>; see also <a href=\"2_Samuel.html#5-2\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:2</a>.",
     "2-15": "<a href=\"Hosea.html#11-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 11:1</a>",
     "2-18": "<a href=\"Jeremiah.html#31-15\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 31:15</a>",
-    "3-1": "More literally <span class=\"fqa\">Cleanser</span> ; Greek <span class=\"tl\">baptistes</span> from <span class=\"tl\">baptizo</span> “to submerge, dip, wash,” often with the sense of ceremonially cleansing of impurity by submerging in water. See <a href=\"BulletNotes.html#cleanse\">•</a>cleanse.",
+    "3-1": "More literally <span class=\"fqa\">Cleanser</span>; Greek <span class=\"tl\">baptistes</span>, from <span class=\"tl\">baptizo</span> “to submerge, dip, wash,” often with the sense of ceremonially cleansing of impurity by submerging in water. See <a href=\"BulletNotes.html#cleanse\">•</a>cleanse.",
     "3-3": "<a href=\"Isaiah.html#40-3\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:3</a> (see also Septuagint Greek)",
     "3-11": "Or <span class=\"fqa\">in water</span>",
     "3-11b": "Or <span class=\"fqa\">in the Holy Spirit and in fire</span>",
