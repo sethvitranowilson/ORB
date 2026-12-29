@@ -322,7 +322,7 @@ def format_ordinal_book_title(text: str) -> str:
 
 def strip_numbered_names(text: str) -> str:
     def _repl_name(m: re.Match) -> str:
-        return m.group(1) or m.group(2) or m.group(3) or m.group(4) or m.group(0)
+        return next((g for g in m.groups() if g is not None), m.group(0))
     return _replace_outside_tags(text, NUMBERED_NAME_PATTERN, _repl_name)
 
 

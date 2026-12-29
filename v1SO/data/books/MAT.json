@@ -1057,7 +1057,11 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "and they will call him Immanuel2”",
+        "and they will call him ",
+        {
+          "name": "Immanuel"
+        },
+        "”",
         {
           "fn": "1-23"
         }
