@@ -664,7 +664,11 @@
       "type": "p",
       "c": 2,
       "parts": [
-        "I will sing your praises in the midst of the •community gathering.”",
+        "I will sing your praises in the midst of the ",
+        {
+          "note": "community"
+        },
+        "community gathering.”",
         {
           "fn": "2-12"
         }
@@ -733,7 +737,11 @@
           "c": 2,
           "v": 14
         },
-        "Now since the children have flesh and blood, he too shared in their humanity, so that by his death he might destroy him who holds the power of death, that is, the •Accuser, ",
+        "Now since the children have flesh and blood, he too shared in their humanity, so that by his death he might destroy him who holds the power of death, that is, the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser, ",
         {
           "c": 2,
           "v": 15
@@ -2299,7 +2307,11 @@
           "c": 8,
           "v": 2
         },
-        "and who ministers in the sanctuary and true •home set up by the Lord, not by man. ",
+        "and who ministers in the sanctuary and true ",
+        {
+          "note": "home"
+        },
+        "home set up by the Lord, not by man. ",
         {
           "c": 8,
           "v": 3
@@ -2716,7 +2728,11 @@
           "c": 9,
           "v": 2
         },
-        "A •home was prepared. In its first room were the lampstand, the table, and the consecrated bread.",
+        "A ",
+        {
+          "note": "home"
+        },
+        "home was prepared. In its first room were the lampstand, the table, and the consecrated bread.",
         {
           "fn": "9-2"
         },
@@ -3941,7 +3957,11 @@
         {
           "name": "Abraham"
         },
-        " reasoned that God could raise the dead, and as a •parable, he did receive ",
+        " reasoned that God could raise the dead, and as a ",
+        {
+          "note": "parable"
+        },
+        "parable, he did receive ",
         {
           "name": "Isaac"
         },
@@ -4175,7 +4195,7 @@
         },
         "By faith the prostitute ",
         {
-          "name": "Rahhab2"
+          "name": "Rahhab"
         },
         ", because she welcomed the spies in peace, did not perish with those who were disobedient."
       ],
@@ -4845,7 +4865,11 @@
           "c": 13,
           "v": 10
         },
-        "We have an altar from which those who serve at the •home have no right to eat."
+        "We have an altar from which those who serve at the ",
+        {
+          "note": "home"
+        },
+        "home have no right to eat."
       ],
       "classes": [
         "m"
@@ -5126,7 +5150,7 @@
     "9-3": "Or <span class=\"fqa\">the Holy of Holies</span>",
     "9-5": "Or <span class=\"fqa\">atonement cover</span>",
     "9-8": "Or <span class=\"fqa\">the Holy Place</span>; also in verses 12 and 25",
-    "9-9": "A <span class=\"fq\">parable</span> or <span class=\"fqa\">proverb</span> (neither Greek nor Hebrew make a distinction between the two) is an example or illustration, intended to be pondered in order to gain wisdom. We might more colloquially call them “food for thought.” See •parable.",
+    "9-9": "A <span class=\"fq\">parable</span> or <span class=\"fqa\">proverb</span> (neither Greek nor Hebrew make a distinction between the two) is an example or illustration, intended to be pondered in order to gain wisdom. We might more colloquially call them “food for thought.” See <a href=\"BulletNotes.html#parable\">•</a>parable.",
     "9-11": "BYZ and TR <span class=\"fqa\">that are to come</span>",
     "9-14": "BYZ and TR <span class=\"fqa\">your</span>",
     "9-16": "Greek <span class=\"tl\">diathēkē</span> is also translated as <span class=\"fq\">covenant</span> throughout this chapter.",

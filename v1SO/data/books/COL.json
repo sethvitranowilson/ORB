@@ -297,7 +297,11 @@
           "fmt": "add",
           "text": "his"
         },
-        " •community; he is the beginning and firstborn from among the dead, so that in all things he may have preeminence. ",
+        " ",
+        {
+          "note": "community"
+        },
+        "community; he is the beginning and firstborn from among the dead, so that in all things he may have preeminence. ",
         {
           "c": 1,
           "v": 19
@@ -394,7 +398,11 @@
           "fmt": "add",
           "text": "declassified"
         },
-        " •secret that was hidden for ages and generations but is now revealed to his holy ",
+        " ",
+        {
+          "note": "secret"
+        },
+        "secret that was hidden for ages and generations but is now revealed to his holy ",
         {
           "fmt": "add",
           "text": "people"
@@ -486,7 +494,11 @@
           "fmt": "add",
           "text": "declassified"
         },
-        " •secret of God—",
+        " ",
+        {
+          "note": "secret"
+        },
+        "secret of God—",
         {
           "slot": "mashiach",
           "form": "with_one"
@@ -634,7 +646,11 @@
           "c": 2,
           "v": 12
         },
-        "And having been buried with him in •cleansing, you were raised with him through your faith in the power of God, who raised him from the dead."
+        "And having been buried with him in ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing, you were raised with him through your faith in the power of God, who raised him from the dead."
       ],
       "classes": [
         "m"
@@ -866,7 +882,11 @@
           "c": 3,
           "v": 11
         },
-        "Here there is no Greek or •Jew, circumcised or uncircumcised, barbarian, Scythian, slave, or free, but ",
+        "Here there is no Greek or ",
+        {
+          "note": "Jews"
+        },
+        "Jew, circumcised or uncircumcised, barbarian, Scythian, slave, or free, but ",
         {
           "slot": "mashiach",
           "form": "with_one"
@@ -1120,7 +1140,11 @@
           "fmt": "add",
           "text": "declassified"
         },
-        " •secret of ",
+        " ",
+        {
+          "note": "secret"
+        },
+        "secret of ",
         {
           "slot": "mashiach",
           "form": "with_one"
@@ -1281,7 +1305,11 @@
           "c": 4,
           "v": 15
         },
-        "Greet the brothers in Laodicea, as well as Nympha and the •community that meets at her house."
+        "Greet the brothers in Laodicea, as well as Nympha and the ",
+        {
+          "note": "community"
+        },
+        "community that meets at her house."
       ],
       "classes": [
         "m"

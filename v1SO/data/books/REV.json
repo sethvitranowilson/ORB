@@ -113,7 +113,11 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "To the seven •communities ",
+        "To the seven ",
+        {
+          "note": "community"
+        },
+        "communities ",
         {
           "fmt": "add",
           "text": "of the Lord"
@@ -327,7 +331,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld."
       ],
       "classes": [
         "m"
@@ -351,7 +359,11 @@
           "fmt": "add",
           "text": "meaning of the"
         },
-        " •secret of the seven stars you saw in my right hand and of the seven golden lampstands: The seven stars are the messengers of the seven communities, and the seven lampstands are the seven communities."
+        " ",
+        {
+          "note": "secret"
+        },
+        "secret of the seven stars you saw in my right hand and of the seven golden lampstands: The seven stars are the messengers of the seven communities, and the seven lampstands are the seven communities."
       ],
       "classes": [
         "m"
@@ -385,7 +397,11 @@
           "c": 2,
           "v": 1
         },
-        "“To the messenger of the •community in Ephesus write:"
+        "“To the messenger of the ",
+        {
+          "note": "community"
+        },
+        "community in Ephesus write:"
       ],
       "classes": [
         "m",
@@ -521,7 +537,15 @@
           "c": 2,
           "v": 9
         },
-        "I know your affliction and your poverty—though you are rich! And I am aware of the slander of those who falsely claim to be •Jews, but are in fact a synagogue of the •Satan."
+        "I know your affliction and your poverty—though you are rich! And I am aware of the slander of those who falsely claim to be ",
+        {
+          "note": "Jews"
+        },
+        "Jews, but are in fact a synagogue of the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan."
       ],
       "classes": [
         "pmo",
@@ -536,7 +560,11 @@
           "c": 2,
           "v": 10
         },
-        "Do not fear what you are about to suffer. Behold, the •Accuser is about to throw some of you into prison to test you, and you will suffer tribulation for ten days. Be faithful even unto death, and I will give you the crown of life."
+        "Do not fear what you are about to suffer. Behold, the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser is about to throw some of you into prison to test you, and you will suffer tribulation for ten days. Be faithful even unto death, and I will give you the crown of life."
       ],
       "classes": [
         "pmo",
@@ -835,7 +863,11 @@
           "c": 3,
           "v": 1
         },
-        "“To the messenger of the •community in Sardis write:"
+        "“To the messenger of the ",
+        {
+          "note": "community"
+        },
+        "community in Sardis write:"
       ],
       "classes": [
         "m",
@@ -977,7 +1009,15 @@
           "c": 3,
           "v": 9
         },
-        "As for those who belong to the synagogue of the •Satan, who claim to be •Jews but are liars instead, I will make them come and bow down at your feet, and they will know that I love you."
+        "As for those who belong to the synagogue of the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan, who claim to be ",
+        {
+          "note": "Jews"
+        },
+        "Jews but are liars instead, I will make them come and bow down at your feet, and they will know that I love you."
       ],
       "classes": [
         "pmo",
@@ -1867,7 +1907,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld followed close behind. And they were given authority over a fourth of the earth, to kill by sword, by famine, by plague, and by the beasts of the earth."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld followed close behind. And they were given authority over a fourth of the earth, to kill by sword, by famine, by plague, and by the beasts of the earth."
       ],
       "classes": [
         "m"
@@ -2377,7 +2421,11 @@
       "type": "p",
       "c": 7,
       "parts": [
-        "will spread his tent •home over them."
+        "will spread his tent ",
+        {
+          "note": "home"
+        },
+        "home over them."
       ],
       "classes": [
         "q2"
@@ -2692,7 +2740,11 @@
           "c": 9,
           "v": 1
         },
-        "Then the fifth messenger sounded his trumpet, and I saw a star that had fallen from heaven to earth, and it was given the key to the pit of the •deep. ",
+        "Then the fifth messenger sounded his trumpet, and I saw a star that had fallen from heaven to earth, and it was given the key to the pit of the ",
+        {
+          "note": "deep"
+        },
+        "deep. ",
         {
           "c": 9,
           "v": 2
@@ -2956,7 +3008,11 @@
           "c": 10,
           "v": 7
         },
-        "But in the days of the voice of the seventh messenger, when he begins to sound his trumpet, God’s •declassified plan will be fulfilled, just as he proclaimed to his servants the prophets.”"
+        "But in the days of the voice of the seventh messenger, when he begins to sound his trumpet, God’s ",
+        {
+          "note": "secret"
+        },
+        "declassified plan will be fulfilled, just as he proclaimed to his servants the prophets.”"
       ],
       "classes": [
         "m"
@@ -3117,7 +3173,11 @@
           "c": 11,
           "v": 7
         },
-        "When the two witnesses have finished their testimony, the beast that comes up from the •deep will wage war with them, and will overpower and kill them. ",
+        "When the two witnesses have finished their testimony, the beast that comes up from the ",
+        {
+          "note": "deep"
+        },
+        "deep will wage war with them, and will overpower and kill them. ",
         {
           "c": 11,
           "v": 8
@@ -3469,7 +3529,11 @@
           "c": 12,
           "v": 4
         },
-        "His tail swept a third of the stars from the sky, hurling them to the earth. And the •monster stood before the woman who was about to give birth, ready to devour her child as soon as she gave birth."
+        "His tail swept a third of the stars from the sky, hurling them to the earth. And the ",
+        {
+          "note": "monster"
+        },
+        "monster stood before the woman who was about to give birth, ready to devour her child as soon as she gave birth."
       ],
       "classes": [
         "m"
@@ -3526,7 +3590,15 @@
           "c": 12,
           "v": 9
         },
-        "And the huge monster was hurled down—that ancient snake called the •Accuser and the •Satan, the deceiver of the whole world. He was hurled to the earth, and his messengers with him."
+        "And the huge monster was hurled down—that ancient snake called the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser and the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan, the deceiver of the whole world. He was hurled to the earth, and his messengers with him."
       ],
       "classes": [
         "m"
@@ -3803,7 +3875,11 @@
           "fmt": "add",
           "text": "snake"
         },
-        " •monster gave the beast his power and his throne and great authority."
+        " ",
+        {
+          "note": "monster"
+        },
+        "monster gave the beast his power and his throne and great authority."
       ],
       "classes": [
         "m",
@@ -3823,7 +3899,11 @@
           "c": 13,
           "v": 4
         },
-        "They worshiped the •monster who had given authority to the beast, and they worshiped the beast, saying, “Who is like the beast, and who can wage war against it?”"
+        "They worshiped the ",
+        {
+          "note": "monster"
+        },
+        "monster who had given authority to the beast, and they worshiped the beast, saying, “Who is like the beast, and who can wage war against it?”"
       ],
       "classes": [
         "m"
@@ -4780,7 +4860,11 @@
           "fmt": "add",
           "text": "snake"
         },
-        " •monster, the beast, and the false prophet. ",
+        " ",
+        {
+          "note": "monster"
+        },
+        "monster, the beast, and the false prophet. ",
         {
           "c": 16,
           "v": 14
@@ -4938,7 +5022,11 @@
           "c": 17,
           "v": 5
         },
-        "And on her forehead a •secret name was written:"
+        "And on her forehead a ",
+        {
+          "note": "secret"
+        },
+        "secret name was written:"
       ],
       "classes": [
         "m"
@@ -5034,7 +5122,11 @@
           "c": 17,
           "v": 8
         },
-        "The beast that you saw—it was, and now is no more, but is about to come up out of the •deep and go to its destruction. And those who dwell on the earth whose names were not written in the Book of Life from the foundation of the world will marvel when they see the beast that was, and is not, and yet will be."
+        "The beast that you saw—it was, and now is no more, but is about to come up out of the ",
+        {
+          "note": "deep"
+        },
+        "deep and go to its destruction. And those who dwell on the earth whose names were not written in the Book of Life from the foundation of the world will marvel when they see the beast that was, and is not, and yet will be."
       ],
       "classes": [
         "m"
@@ -6621,12 +6713,24 @@
           "c": 20,
           "v": 1
         },
-        "Then I saw a messenger coming down from heaven with the key to the •deep, holding in his hand a great chain. ",
+        "Then I saw a messenger coming down from heaven with the key to the ",
+        {
+          "note": "deep"
+        },
+        "deep, holding in his hand a great chain. ",
         {
           "c": 20,
           "v": 2
         },
-        "He seized the •monster —that ancient snake who is the •Accuser and the •Satan—and bound him for a thousand years. ",
+        "He seized the ",
+        {
+          "note": "monster"
+        },
+        "monster —that ancient snake who is the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser and the •Satan—and bound him for a thousand years. ",
         {
           "c": 20,
           "v": 3
@@ -6790,7 +6894,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld gave up their dead, and each one was judged according to his deeds."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld gave up their dead, and each one was judged according to his deeds."
       ],
       "classes": [
         "m"
@@ -6882,7 +6990,11 @@
       "type": "p",
       "c": 21,
       "parts": [
-        "“Behold, God’s •home is with man,"
+        "“Behold, God’s ",
+        {
+          "note": "home"
+        },
+        "home is with man,"
       ],
       "classes": [
         "q1",
@@ -7522,7 +7634,11 @@
         {
           "name": "Jesus"
         },
-        ", have sent my messenger to give you this testimony for the •communities. I am the Root and the Offspring of ",
+        ", have sent my messenger to give you this testimony for the ",
+        {
+          "note": "community"
+        },
+        "communities. I am the Root and the Offspring of ",
         {
           "name": "David"
         },
@@ -7670,7 +7786,7 @@
     "11-17": "TR includes <span class=\"fqa\">and who is to come</span>.",
     "11-18": "See <a href=\"Psalms.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:1</a>.",
     "11-18b": "See <a href=\"Daniel.html#12-2\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:2</a>.",
-    "12-3": "Or <span class=\"fqa\">a large fiery dragon</span> (Greek <span class=\"tl\">drakon</span>); see •monster. Also verses 4, 7, 9, 13, 16, and 17.",
+    "12-3": "Or <span class=\"fqa\">a large fiery dragon</span> (Greek <span class=\"tl\">drakon</span>); see <a href=\"BulletNotes.html#monster\">•</a>monster. Also verses 4, 7, 9, 13, 16, and 17.",
     "12-5": "See <a href=\"Psalms.html#2-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:9</a> (see also Septuagint Greek).",
     "12-17": "More literally <span class=\"fqa\">And it stood on the sand of the sea</span>. BYZ and TR <span class=\"fqa\">And I stood on the sand of the sea</span>. Some texts number this sentence as verse 18; others include it with <a href=\"Revelation.html#13-1\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 13:1</a>.",
     "13-8": "Or <span class=\"fqa\">written in the Book of Life belonging to the Lamb who was slain from the foundation of the world.</span>",

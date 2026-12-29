@@ -79,7 +79,11 @@
         {
           "name": "Solomon"
         },
-        " and the whole •community went to the high place at Gibeon because it was the location of God’s meeting tent, which Moses the servant of ",
+        " and the whole ",
+        {
+          "note": "community"
+        },
+        "community went to the high place at Gibeon because it was the location of God’s meeting tent, which Moses the servant of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -111,7 +115,11 @@
         {
           "fn": "1-5"
         },
-        " the •home of ",
+        " the ",
+        {
+          "note": "home"
+        },
+        "home of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -864,7 +872,11 @@
           "c": 3,
           "v": 7
         },
-        "He overlaid its beams, thresholds, walls, and doors with gold, and he carved •kerubs on the walls."
+        "He overlaid its beams, thresholds, walls, and doors with gold, and he carved ",
+        {
+          "note": "kerub"
+        },
+        "kerubs on the walls."
       ],
       "classes": [
         "m"
@@ -1691,7 +1703,11 @@
         {
           "fn": "5-7"
         },
-        " beneath the wings of the •kerubs. ",
+        " beneath the wings of the ",
+        {
+          "note": "kerub"
+        },
+        "kerubs. ",
         {
           "c": 5,
           "v": 8
@@ -1929,7 +1945,11 @@
           "c": 6,
           "v": 3
         },
-        "And as the whole •community of ",
+        "And as the whole ",
+        {
+          "note": "community"
+        },
+        "community of ",
         {
           "name": "Israel"
         },
@@ -2794,7 +2814,11 @@
         {
           "name": "Israel"
         },
-        " with him—a very great •community gathering from Lebo-hamath to the Brook of Egypt—kept the feast",
+        " with him—a very great ",
+        {
+          "note": "community"
+        },
+        "community gathering from Lebo-hamath to the Brook of Egypt—kept the feast",
         {
           "fn": "7-8"
         },
@@ -7923,7 +7947,11 @@
         {
           "name": "Jehoshaphat"
         },
-        " stood in the •community gathering of ",
+        " stood in the ",
+        {
+          "note": "community"
+        },
+        "community gathering of ",
         {
           "name": "Judah"
         },
@@ -8079,7 +8107,11 @@
         {
           "name": "Asaph"
         },
-        "’s descendants, as he stood in the midst of the •community. ",
+        "’s descendants, as he stood in the midst of the ",
+        {
+          "note": "community"
+        },
+        "community. ",
         {
           "c": 20,
           "v": 15
@@ -9480,7 +9512,11 @@
           "c": 23,
           "v": 3
         },
-        "the whole •community made a covenant with the king in the house of God."
+        "the whole ",
+        {
+          "note": "community"
+        },
+        "community made a covenant with the king in the house of God."
       ],
       "classes": [
         "m",
@@ -9908,7 +9944,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " and by the •community of ",
+        " and by the ",
+        {
+          "note": "community"
+        },
+        "community of ",
         {
           "name": "Israel"
         },
@@ -11778,7 +11818,11 @@
           "c": 28,
           "v": 14
         },
-        "So the armed men left the captives and the plunder before the leaders and the whole •community. ",
+        "So the armed men left the captives and the plunder before the leaders and the whole ",
+        {
+          "note": "community"
+        },
+        "community. ",
         {
           "c": 28,
           "v": 15
@@ -12158,7 +12202,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " our God. They abandoned him, turned their faces away from the •home of ",
+        " our God. They abandoned him, turned their faces away from the ",
+        {
+          "note": "home"
+        },
+        "home of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -12528,7 +12576,11 @@
           "c": 29,
           "v": 23
         },
-        "Then they brought the goats for the sin offering before the king and the •community, who laid their hands on them. ",
+        "Then they brought the goats for the sin offering before the king and the ",
+        {
+          "note": "community"
+        },
+        "community, who laid their hands on them. ",
         {
           "c": 29,
           "v": 24
@@ -12824,7 +12876,11 @@
           "c": 30,
           "v": 2
         },
-        "For the king and his officials and the whole •community in Jerusalem had decided to keep the Passover in the second month,",
+        "For the king and his officials and the whole ",
+        {
+          "note": "community"
+        },
+        "community in Jerusalem had decided to keep the Passover in the second month,",
         {
           "fn": "30-2"
         },
@@ -13055,7 +13111,11 @@
           "c": 30,
           "v": 13
         },
-        "In the second month, a vast •community gathering assembled in Jerusalem to celebrate the Feast of Unleavened Bread.",
+        "In the second month, a vast ",
+        {
+          "note": "community"
+        },
+        "community gathering assembled in Jerusalem to celebrate the Feast of Unleavened Bread.",
         {
           "fn": "30-13"
         },
@@ -13615,7 +13675,11 @@
           "c": 31,
           "v": 18
         },
-        "The genealogy included all the little ones, wives, sons, and daughters of the whole •community. For they had faithfully consecrated themselves as holy."
+        "The genealogy included all the little ones, wives, sons, and daughters of the whole ",
+        {
+          "note": "community"
+        },
+        "community. For they had faithfully consecrated themselves as holy."
       ],
       "classes": [
         "m"
@@ -16623,7 +16687,7 @@
     "5-10": "That is, Mount Sinai, or possibly a mountain in the range containing Mount Sinai",
     "6-13": "The platform was approximately 7.5 feet in length and width, and 4.5 feet high (2.3 meters in length and width, and 1.4 meters high).",
     "7-8": "That is, the Feast of Tabernacles (or Booths or Shelters); see <a href=\"Leviticus.html#23-33\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:33–36</a>.",
-    "7-20": "See •parable",
+    "7-20": "See <a href=\"BulletNotes.html#parable\">•</a>parable",
     "7-21": "Some Septuagint Greek manuscripts, Syriac, and Arabic; Masoretic Hebrew <span class=\"fqa\">And though this temple is now exalted</span>; see also <a href=\"1_Kings.html#9-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 9:8</a>.",
     "8-2": "Hebrew <span class=\"tl\">Huram</span>, a variant of <span class=\"fqa\">Hiram</span>; also in verse 18",
     "8-6": "Or <span class=\"fqa\">horsemen</span> or <span class=\"fqa\">charioteers</span>",
@@ -16732,7 +16796,7 @@
     "32-5": "Hebrew <span class=\"tl\">Millo</span>",
     "32-8": "Or <span class=\"fqa\">He has only the strength of his own flesh</span>",
     "32-14": "Forms of the Hebrew <span class=\"tl\">cherem</span> refer to the giving over of things or persons to <span class=\"nd\">the LORD</span>, either by destroying them or by giving them as an offering.",
-    "32-18": "That is, Hebrew, or perhaps the dialect of Hebrew specific to the land of Judah (see •Judean)",
+    "32-18": "That is, Hebrew, or perhaps the dialect of Hebrew specific to the land of Judah (see <a href=\"BulletNotes.html#Jews\">•</a>Judean)",
     "33-6": "More literally <span class=\"fqa\">made his sons pass through the fire</span>",
     "33-18": "That is, Judah; in 2 Chronicles, Judah is occasionally called Israel, as representative of the true Israel.",
     "33-19": "Or <span class=\"fqa\">the Records of the Hozai</span> or <span class=\"fqa\">the Annals of the Prophets</span>",

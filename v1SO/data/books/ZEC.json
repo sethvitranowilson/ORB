@@ -771,7 +771,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " said to the •Accuser: “",
+        " said to the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser: “",
         {
           "fmt": "nd",
           "text": "The LORD"
@@ -2216,7 +2220,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " of Hosts says: “In those days ten men from the nations of every tongue will tightly grasp the robe of a •Judean, saying, ‘Let us go with you, for we have heard that God is with you.’”"
+        " of Hosts says: “In those days ten men from the nations of every tongue will tightly grasp the robe of a ",
+        {
+          "note": "Jews"
+        },
+        "Judean, saying, ‘Let us go with you, for we have heard that God is with you.’”"
       ],
       "classes": [
         "m"
@@ -5213,7 +5221,7 @@
     "2-8": "Or <span class=\"fqa\">After the Glorious One has sent me</span> or <span class=\"fqa\">After he has honored me and sent me</span>",
     "2-8b": "Or <span class=\"fqa\">the pupil</span>",
     "3-1": "Or <span class=\"fqa\">Messenger</span>; also in verses 3, 4, 5, and 6",
-    "3-1b": "Hebrew <span class=\"tl\">ha-satan</span> (see •Accuser); here and in verse 2",
+    "3-1b": "Hebrew <span class=\"tl\">ha-satan</span> (see <a href=\"BulletNotes.html#Accuser\">•</a>Accuser); here and in verse 2",
     "3-2": "That is, a burning stick",
     "3-9": "Or <span class=\"fqa\">facets</span>",
     "4-10": "Or <span class=\"fqa\">facets</span>",

@@ -45,7 +45,11 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "To the •community of the Thessalonians in God the Father and the Lord ",
+        "To the ",
+        {
+          "note": "community"
+        },
+        "community of the Thessalonians in God the Father and the Lord ",
         {
           "name": "Jesus"
         },
@@ -304,7 +308,11 @@
           "c": 2,
           "v": 14
         },
-        "For you, brothers, became imitators of God’s •communities in Judea that are in ",
+        "For you, brothers, became imitators of God’s ",
+        {
+          "note": "community"
+        },
+        "communities in Judea that are in ",
         {
           "name": "Jesus"
         },
@@ -313,7 +321,11 @@
           "slot": "mashiach",
           "form": "base"
         },
-        ". You suffered from your own countrymen the very things they suffered from the •Jews, ",
+        ". You suffered from your own countrymen the very things they suffered from the ",
+        {
+          "note": "Jews"
+        },
+        "Jews, ",
         {
           "c": 2,
           "v": 15
@@ -359,7 +371,11 @@
           "c": 2,
           "v": 18
         },
-        "For we wanted to come to you—indeed I, Paul, tried again and again—but the •Satan obstructed us. ",
+        "For we wanted to come to you—indeed I, Paul, tried again and again—but the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan obstructed us. ",
         {
           "c": 2,
           "v": 19

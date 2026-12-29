@@ -3543,7 +3543,11 @@
       "type": "p",
       "c": 4,
       "parts": [
-        "Mered also took a •Judean wife, who gave birth to Jered the father of Gedor, Heber the father of Soco, and Jekuthiel the father of Zanoah."
+        "Mered also took a ",
+        {
+          "note": "Jews"
+        },
+        "Judean wife, who gave birth to Jered the father of Gedor, Heber the father of Soco, and Jekuthiel the father of Zanoah."
       ],
       "classes": [
         "li2",
@@ -5167,7 +5171,11 @@
           "c": 6,
           "v": 32
         },
-        "They ministered with song before the •home, the meeting tent, until ",
+        "They ministered with song before the ",
+        {
+          "note": "home"
+        },
+        "home, the meeting tent, until ",
         {
           "name": "Solomon"
         },
@@ -10607,7 +10615,11 @@
           "c": 13,
           "v": 2
         },
-        "And he said to the whole •community of ",
+        "And he said to the whole ",
+        {
+          "note": "community"
+        },
+        "community of ",
         {
           "name": "Israel"
         },
@@ -12868,7 +12880,11 @@
         {
           "name": "Zadok"
         },
-        " the priest and his fellow priests before the •home of ",
+        " the priest and his fellow priests before the ",
+        {
+          "note": "home"
+        },
+        "home of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -13053,7 +13069,11 @@
         {
           "fn": "17-5"
         },
-        " until this day, but I have moved from tent to tent and •home to home. ",
+        " until this day, but I have moved from tent to tent and ",
+        {
+          "note": "home"
+        },
+        "home to home. ",
         {
           "c": 17,
           "v": 6
@@ -14948,7 +14968,11 @@
           "c": 21,
           "v": 29
         },
-        "For the •home of ",
+        "For the ",
+        {
+          "note": "home"
+        },
+        "home of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -15915,7 +15939,11 @@
           "c": 23,
           "v": 26
         },
-        "So now the Levites no longer need to carry the •home or any of the articles for its service.”"
+        "So now the Levites no longer need to carry the ",
+        {
+          "note": "home"
+        },
+        "home or any of the articles for its service.”"
       ],
       "classes": [
         "m"
@@ -18900,7 +18928,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        "’s •community, and in the hearing of our God, keep and seek out all the commandments of ",
+        "’s ",
+        {
+          "note": "community"
+        },
+        "community, and in the hearing of our God, keep and seek out all the commandments of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -19131,7 +19163,11 @@
       "type": "p",
       "c": 28,
       "parts": [
-        "and the plans for the chariot of the gold •kerubs that spread their wings and overshadowed ",
+        "and the plans for the chariot of the gold ",
+        {
+          "note": "kerub"
+        },
+        "kerubs that spread their wings and overshadowed ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -19229,7 +19265,11 @@
         {
           "name": "David"
         },
-        " said to the whole •community, “My son ",
+        " said to the whole ",
+        {
+          "note": "community"
+        },
+        "community, “My son ",
         {
           "name": "Solomon"
         },

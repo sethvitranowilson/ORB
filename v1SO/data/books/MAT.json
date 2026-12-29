@@ -952,7 +952,10 @@
           "slot": "mashiach",
           "form": "base"
         },
-        " came about: His mother •",
+        " came about: His mother ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -1318,7 +1321,10 @@
           "c": 2,
           "v": 11
         },
-        "On coming to the house, they saw the child with his mother •",
+        "On coming to the house, they saw the child with his mother ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -1710,7 +1716,11 @@
           "c": 3,
           "v": 6
         },
-        "Confessing their sins, they were being •cleansed by him in the Jordan River."
+        "Confessing their sins, they were being ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed by him in the Jordan River."
       ],
       "classes": [
         "m"
@@ -2009,7 +2019,11 @@
           "c": 4,
           "v": 5
         },
-        "Then the •Accuser took him to the holy city and set him on the pinnacle of the temple. ",
+        "Then the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser took him to the holy city and set him on the pinnacle of the temple. ",
         {
           "c": 4,
           "v": 6
@@ -2111,7 +2125,11 @@
           "c": 4,
           "v": 10
         },
-        "“Away from me, •Satan!” ",
+        "“Away from me, ",
+        {
+          "note": "Accuser"
+        },
+        "Satan!” ",
         {
           "name": "Jesus"
         },
@@ -4323,7 +4341,11 @@
         {
           "name": "Jesus"
         },
-        " arrived at •Rock’s house, he saw ",
+        " arrived at ",
+        {
+          "note": "Rock"
+        },
+        "Rock’s house, he saw ",
         {
           "fmt": "add",
           "text": "Rock"
@@ -5348,11 +5370,18 @@
         {
           "name": "Simon"
         },
-        " (called “•Rock”) and his brother ",
+        " (called “",
+        {
+          "note": "Rock"
+        },
+        "Rock”) and his brother ",
         {
           "name": "Andrew"
         },
-        "; •",
+        "; ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -5384,7 +5413,10 @@
         {
           "name": "Matthew"
         },
-        " the tax collector; •",
+        " the tax collector; ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -6329,7 +6361,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld! For if the miracles that were performed in you had been performed in Sodom, it would have remained to this day. ",
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld! For if the miracles that were performed in you had been performed in Sodom, it would have remained to this day. ",
         {
           "c": 11,
           "v": 24
@@ -6884,7 +6920,11 @@
           "c": 12,
           "v": 26
         },
-        "If the •Satan drives out the Satan, he is divided against himself. How then can his kingdom stand? ",
+        "If the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan drives out the Satan, he is divided against himself. How then can his kingdom stand? ",
         {
           "c": 12,
           "v": 27
@@ -7372,7 +7412,11 @@
         {
           "name": "Jesus"
         },
-        " and asked, “Why do you speak to the people in •parables?”"
+        " and asked, “Why do you speak to the people in ",
+        {
+          "note": "parable"
+        },
+        "parables?”"
       ],
       "classes": [
         "m"
@@ -7938,7 +7982,11 @@
           "c": 13,
           "v": 39
         },
-        "and the enemy who sows them is the •Accuser. The harvest is the end of the age, and the harvesters are ",
+        "and the enemy who sows them is the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser. The harvest is the end of the age, and the harvesters are ",
         {
           "fmt": "add",
           "text": "the Lord’s"
@@ -8157,11 +8205,17 @@
           "c": 13,
           "v": 55
         },
-        "“Isn’t this the carpenter’s son? Isn’t his mother’s name •",
+        "“Isn’t this the carpenter’s son? Isn’t his mother’s name ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
-        ", and aren’t his brothers •",
+        ", and aren’t his brothers ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -8665,7 +8719,11 @@
           "c": 14,
           "v": 28
         },
-        "“Lord, if it is you,” •Rock replied, “command me to come to you on the water.”"
+        "“Lord, if it is you,” ",
+        {
+          "note": "Rock"
+        },
+        "Rock replied, “command me to come to you on the water.”"
       ],
       "classes": [
         "m"
@@ -9027,7 +9085,10 @@
           "c": 15,
           "v": 15
         },
-        "•Rock said to him, “Explain this parable",
+        {
+          "note": "Rock"
+        },
+        "Rock said to him, “Explain this parable",
         {
           "fn": "15-15"
         },
@@ -9646,7 +9707,11 @@
         {
           "name": "Simon"
         },
-        " the •Rock answered, “You are ",
+        " the ",
+        {
+          "note": "Rock"
+        },
+        "Rock answered, “You are ",
         {
           "slot": "mashiach",
           "form": "with_one"
@@ -9690,12 +9755,20 @@
           "c": 16,
           "v": 18
         },
-        "And I tell you that you are Rock, and on this bedrock I will build my •community, and the gates of ",
+        "And I tell you that you are Rock, and on this bedrock I will build my ",
+        {
+          "note": "community"
+        },
+        "community, and the gates of ",
         {
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld will not prevail against it. ",
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld will not prevail against it. ",
         {
           "c": 16,
           "v": 19
@@ -9891,7 +9964,14 @@
         {
           "name": "Jesus"
         },
-        " took with him •Rock, •",
+        " took with him ",
+        {
+          "note": "Rock"
+        },
+        "Rock, ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -10575,7 +10655,15 @@
           "c": 18,
           "v": 17
         },
-        "If he refuses to listen to them, tell the •community gathering. And if he refuses to listen even to the •community, regard him as you would a pagan or a tax collector."
+        "If he refuses to listen to them, tell the ",
+        {
+          "note": "community"
+        },
+        "community gathering. And if he refuses to listen even to the ",
+        {
+          "note": "community"
+        },
+        "community, regard him as you would a pagan or a tax collector."
       ],
       "classes": [
         "m"
@@ -10652,7 +10740,11 @@
           "c": 18,
           "v": 21
         },
-        "Then •Rock came to ",
+        "Then ",
+        {
+          "note": "Rock"
+        },
+        "Rock came to ",
         {
           "name": "Jesus"
         },
@@ -11248,7 +11340,11 @@
           "c": 19,
           "v": 27
         },
-        "“Look,” •Rock replied, “we have left everything to follow you. What then will there be for us?”"
+        "“Look,” ",
+        {
+          "note": "Rock"
+        },
+        "Rock replied, “we have left everything to follow you. What then will there be for us?”"
       ],
       "classes": [
         "m"
@@ -12331,7 +12427,11 @@
         {
           "name": "John"
         },
-        "’s •cleansing? Was it from heaven or from men?”"
+        "’s ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing? Was it from heaven or from men?”"
       ],
       "classes": [
         "m"
@@ -12513,7 +12613,11 @@
           "c": 21,
           "v": 33
         },
-        "Listen to another •parable: There was a landowner who planted a vineyard. He put a wall around it, dug a winepress in it, and built a tower. Then he rented it out to some tenants and went away on a journey."
+        "Listen to another ",
+        {
+          "note": "parable"
+        },
+        "parable: There was a landowner who planted a vineyard. He put a wall around it, dug a winepress in it, and built a tower. Then he rented it out to some tenants and went away on a journey."
       ],
       "classes": [
         "m"
@@ -12751,7 +12855,11 @@
         {
           "name": "Jesus"
         },
-        " spoke to them in •parables: ",
+        " spoke to them in ",
+        {
+          "note": "parable"
+        },
+        "parables: ",
         {
           "c": 22,
           "v": 2
@@ -14251,7 +14359,11 @@
           "c": 24,
           "v": 32
         },
-        "Now learn this •parable from the fig tree: As soon as its branches become tender and sprout leaves, you know that summer is near. ",
+        "Now learn this ",
+        {
+          "note": "parable"
+        },
+        "parable from the fig tree: As soon as its branches become tender and sprout leaves, you know that summer is near. ",
         {
           "c": 24,
           "v": 33
@@ -14873,7 +14985,11 @@
           "c": 25,
           "v": 41
         },
-        "Then he will say to those on his left, ‘Depart from me, you who are cursed, into the eternal fire prepared for the •Accuser and his messengers. ",
+        "Then he will say to those on his left, ‘Depart from me, you who are cursed, into the eternal fire prepared for the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser and his messengers. ",
         {
           "c": 25,
           "v": 42
@@ -15478,7 +15594,10 @@
           "c": 26,
           "v": 33
         },
-        "•Rock said to him, “Even if all fall away on account of you, I never will.”"
+        {
+          "note": "Rock"
+        },
+        "Rock said to him, “Even if all fall away on account of you, I never will.”"
       ],
       "classes": [
         "m"
@@ -16764,7 +16883,11 @@
           "c": 27,
           "v": 29
         },
-        "And they twisted together a crown of thorns and set it on his head. They put a staff in his right hand, knelt down before him, and mocked him, saying, “Hail, King of the •Jews!” ",
+        "And they twisted together a crown of thorns and set it on his head. They put a staff in his right hand, knelt down before him, and mocked him, saying, “Hail, King of the ",
+        {
+          "note": "Jews"
+        },
+        "Jews!” ",
         {
           "c": 27,
           "v": 30
@@ -17178,7 +17301,10 @@
           "c": 27,
           "v": 56
         },
-        "Among them were •",
+        "Among them were ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -17186,7 +17312,10 @@
         {
           "name": "Miriam"
         },
-        " the mother of •",
+        " the mother of ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -17377,7 +17506,10 @@
         {
           "fn": "28-1"
         },
-        " •",
+        " ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -17531,7 +17663,11 @@
           "c": 28,
           "v": 15
         },
-        "So the guards took the money and did as they were instructed. And this account has been circulated among the •Jews to this very day."
+        "So the guards took the money and did as they were instructed. And this account has been circulated among the ",
+        {
+          "note": "Jews"
+        },
+        "Jews to this very day."
       ],
       "classes": [
         "m"
@@ -17596,7 +17732,11 @@
         {
           "fn": "28-19"
         },
-        " of all nations, •cleansing them in the name of the Father and of the Son and of the Holy Spirit, ",
+        " of all nations, ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing them in the name of the Father and of the Son and of the Holy Spirit, ",
         {
           "c": 28,
           "v": 20
@@ -17613,30 +17753,30 @@
     "1-5": "Greek <span class=\"tl\">Rakhab</span>, traditionally <span class=\"fqa\">Rahab</span> but spelled <span class=\"fq\">Rahhab</span> here to distinguish between Rahab the woman (Hebrew <span class=\"tl\">Raḥab</span>) and Rahab the mythical sea monster that represents Egypt (Hebrew <span class=\"tl\">Rahab</span>; see for example <a href=\"Psalms.html#89-10\" rel=\"noopener noreferrer\" target=\"_blank\">Psalm 89:10</a>)",
     "1-7": "Greek <span class=\"tl\">Asaph</span>, a variant of <span class=\"fqa\">Asa</span>; also in verse 8; see <a href=\"1_Chronicles.html#3-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 3:10</a>.",
     "1-10": "Greek <span class=\"tl\">Amōs</span>, a variant spelling of <span class=\"fqa\">Amon</span>; twice in this verse; see <a href=\"1_Chronicles.html#3-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 3:14</a>.",
-    "1-16": "Traditionally <span class=\"fqa\">Mary</span>; see •Miriam.",
+    "1-16": "Traditionally <span class=\"fqa\">Mary</span>; see <a href=\"BulletNotes.html#Miriam\">•</a>Miriam.",
     "1-21": "<span class=\"fq\">Jesus</span> means <span class=\"fqa\"><span class=\"nd\">the LORD</span></span> saves.",
     "1-23": "More literally <span class=\"fqa\">they will call his name Immanuel</span>; <a href=\"Isaiah.html#7-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 7:14</a> (see also Dead Sea Scrolls)",
     "1-23b": "See <a href=\"Isaiah.html#7-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 7:14</a>, <a href=\"Isaiah.html#8-8\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:8</a>, and <a href=\"Isaiah.html#8-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:10</a>.",
     "1-25": "More literally <span class=\"fqa\">he did not know her</span>",
-    "2-2": "Or <span class=\"fqa\">of the Judeans</span>; see •Jews.",
+    "2-2": "Or <span class=\"fqa\">of the Judeans</span>; see <a href=\"BulletNotes.html#Jews\">•</a>Jews.",
     "2-2b": "Or <span class=\"fqa\">as it rose</span>",
     "2-6": "<a href=\"Micah.html#5-2\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 5:2</a>; see also <a href=\"2_Samuel.html#5-2\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:2</a>.",
     "2-15": "<a href=\"Hosea.html#11-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 11:1</a>",
     "2-18": "<a href=\"Jeremiah.html#31-15\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 31:15</a>",
-    "3-1": "More literally <span class=\"fqa\">Cleanser</span>; Greek <span class=\"tl\">baptistes</span>, from <span class=\"tl\">baptizo</span> “to submerge, dip, wash,” often with the sense of ceremonially cleansing of impurity by submerging in water. See •cleanse.",
+    "3-1": "More literally <span class=\"fqa\">Cleanser</span>; Greek <span class=\"tl\">baptistes</span>, from <span class=\"tl\">baptizo</span> “to submerge, dip, wash,” often with the sense of ceremonially cleansing of impurity by submerging in water. See <a href=\"BulletNotes.html#cleanse\">•</a>cleanse.",
     "3-3": "<a href=\"Isaiah.html#40-3\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:3</a> (see also Septuagint Greek)",
     "3-11": "Or <span class=\"fqa\">in water</span>",
     "3-11b": "Or <span class=\"fqa\">in the Holy Spirit and in fire</span>",
     "3-16": "NA, BYZ, and TR <span class=\"fqa\">the heavens were opened to him</span>",
     "3-16b": "Or <span class=\"fqa\">and he saw</span>; see <a href=\"John.html#1-32\" rel=\"noopener noreferrer\" target=\"_blank\">John 1:32–33</a>.",
-    "4-1": "Greek <span class=\"tl\">o diabolos</span>; traditionally <span class=\"fqa\">the devil</span>, but see •Accuser. Here and throughout the New Testament.",
+    "4-1": "Greek <span class=\"tl\">o diabolos</span>; traditionally <span class=\"fqa\">the devil</span>, but see <a href=\"BulletNotes.html#Accuser\">•</a>Accuser. Here and throughout the New Testament.",
     "4-4": "<a href=\"Deuteronomy.html#8-3\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 8:3</a>",
     "4-6": "<a href=\"Psalms.html#91-11\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 91:11–12</a>",
     "4-7": "<a href=\"Deuteronomy.html#6-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 6:16</a>",
     "4-10": "<a href=\"Deuteronomy.html#6-13\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 6:13</a>",
     "4-16": "<a href=\"Isaiah.html#9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 9:1–2</a>",
-    "4-18": "Greek <span class=\"tl\">Petros</span>, traditionally “Peter.” See •Rock.",
-    "4-21": "Traditionally <span class=\"fqa\">James</span>; Greek <span class=\"tl\">Iakobos</span>, the Hellenized form of Jacob. See •Jacob.",
+    "4-18": "Greek <span class=\"tl\">Petros</span>, traditionally “Peter.” See <a href=\"BulletNotes.html#Rock\">•</a>Rock.",
+    "4-21": "Traditionally <span class=\"fqa\">James</span>; Greek <span class=\"tl\">Iakobos</span>, the Hellenized form of Jacob. See <a href=\"BulletNotes.html#Jacob\">•</a>Jacob.",
     "4-25": "That is, the Ten Cities",
     "5-5": "Or <span class=\"fqa\">Blessed are those who exercise strength under control, for they will inherit the land</span>; see <a href=\"Psalms.html#37-11\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 37:11</a>.",
     "5-14": "More literally <span class=\"fqa\">A city lying on a hill</span>",
@@ -17684,7 +17824,7 @@
     "11-5": "A <span class=\"fq\">leper</span> was one afflicted with a skin disease. See Leviticus 13.",
     "11-6": "Or <span class=\"fqa\">who is not offended by me</span>",
     "11-10": "<a href=\"Malachi.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 3:1</a>",
-    "11-11": "More literally <span class=\"fqa\">Cleanser</span> (also in verse 12); see •cleanse",
+    "11-11": "More literally <span class=\"fqa\">Cleanser</span> (also in verse 12); see <a href=\"BulletNotes.html#cleanse\">•</a>cleanse",
     "11-12": "Or <span class=\"fqa\">has been forcefully advancing</span>",
     "11-14": "See <a href=\"Malachi.html#4-5\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 4:5</a>.",
     "11-15": "BYZ and TR <span class=\"fqa\">ears to hear</span>",
@@ -17693,7 +17833,7 @@
     "12-21": "<a href=\"Isaiah.html#42-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 42:1–4</a> (see also Septuagint Greek)",
     "12-24": "WH <span class=\"fqa\">Beezeboul</span>; Vulgate <span class=\"fqa\">Beelzebub</span>; also in verse 27",
     "12-47": "WH does not include verse 47.",
-    "13-3": "A <span class=\"fq\">parable</span> or <span class=\"fqa\">proverb</span> (neither Greek nor Hebrew make a distinction between the two) is an example, illustration, comparison, or riddle, intended to be pondered in order to gain wisdom. We might more colloquially call them “food for thought.” See •parable.",
+    "13-3": "A <span class=\"fq\">parable</span> or <span class=\"fqa\">proverb</span> (neither Greek nor Hebrew make a distinction between the two) is an example, illustration, comparison, or riddle, intended to be pondered in order to gain wisdom. We might more colloquially call them “food for thought.” See <a href=\"BulletNotes.html#parable\">•</a>parable.",
     "13-9": "BYZ and TR <span class=\"fqa\">ears to hear</span>; also in verse 43",
     "13-11": "More literally <span class=\"fqa\">Because to you#0 it has been given to know</span>",
     "13-11b": "Or <span class=\"fqa\">inside scoop</span> (Greek <span class=\"tl\">mysteria</span>); see •secret(s)",
@@ -17703,7 +17843,7 @@
     "13-35": "<a href=\"Psalms.html#78-2\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 78:2</a> (see also Septuagint Greek); SBL, NE, and WH do not include <span class=\"fq\">of the world</span>.",
     "13-43": "See <a href=\"Daniel.html#12-3\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:3</a>.",
     "13-55": "BYZ and TR Joses; see <a href=\"Mark.html#6-3\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:3</a>.",
-    "14-2": "More literally <span class=\"fqa\">Cleanser</span> (also in verse 8); see •cleanse",
+    "14-2": "More literally <span class=\"fqa\">Cleanser</span> (also in verse 8); see <a href=\"BulletNotes.html#cleanse\">•</a>cleanse",
     "14-24": "More literally <span class=\"fqa\">many stadia</span>; a stadion was about 607 feet or 185 meters",
     "14-25": "That is, between three and six in the morning",
     "14-30": "More literally <span class=\"fqa\">when he saw the strong wind</span>; NE and WH do not include <span class=\"fqa\">strong</span>.",
@@ -17712,16 +17852,16 @@
     "15-6": "NE and TR (see also <a href=\"Mark.html#7-12\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:12</a>); more literally <span class=\"fqa\">he need not honor his father or mother</span>; SBL, NA, WH, and BYZ do not include <span class=\"fq\">or mother</span>.",
     "15-9": "<a href=\"Isaiah.html#29-13\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 29:13</a> (see also Septuagint Greek)",
     "15-14": "Or <span class=\"fqa\">blind guides of the blind</span>",
-    "15-15": "The word <span class=\"fq\">parable</span> here is used in the broader sense of an illustration, story, or saying, whether short or long, meant to provoke thought and impart wisdom. Here we might also call it a <span class=\"fqa\">proverb</span> or <span class=\"fqa\">riddle</span>. See •parable.",
+    "15-15": "The word <span class=\"fq\">parable</span> here is used in the broader sense of an illustration, story, or saying, whether short or long, meant to provoke thought and impart wisdom. Here we might also call it a <span class=\"fqa\">proverb</span> or <span class=\"fqa\">riddle</span>. See <a href=\"BulletNotes.html#parable\">•</a>parable.",
     "15-27": "Or <span class=\"fqa\">puppies</span>",
     "16-3": "Several manuscripts do not include <span class=\"fq\">When evening comes...of the times.</span> from verses 2 and 3.",
-    "16-14": "More literally <span class=\"fqa\">Cleanser</span>; see •cleanse",
+    "16-14": "More literally <span class=\"fqa\">Cleanser</span>; see <a href=\"BulletNotes.html#cleanse\">•</a>cleanse",
     "16-17": "More literally <span class=\"fqa\">Simon Bar-Jonah</span>",
     "16-21": "NE and WH <span class=\"fqa\">Jesus the Anointed</span>",
-    "16-23": "Or <span class=\"fqa\">Satan</span>, though as a title and not a name (from Hebrew <span class=\"tl\">satan</span>; see •accuser)",
+    "16-23": "Or <span class=\"fqa\">Satan</span>, though as a title and not a name (from Hebrew <span class=\"tl\">satan</span>; see <a href=\"BulletNotes.html#Accuser\">•</a>accuser)",
     "17-4": "Or <span class=\"fqa\">three tabernacles</span>",
     "17-5": "Cited in <a href=\"2_Peter.html#1-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 1:17</a>",
-    "17-13": "More literally <span class=\"fqa\">Cleanser</span>; see •cleanse",
+    "17-13": "More literally <span class=\"fqa\">Cleanser</span>; see <a href=\"BulletNotes.html#cleanse\">•</a>cleanse",
     "17-20": "BYZ and TR include <span class=\"fqa\">²¹But this kind does not come out except by prayer and fasting</span>; see <a href=\"Mark.html#9-29\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:29</a>.",
     "17-24": "Greek <span class=\"tl\">didrachma</span>; twice in this verse",
     "17-27": "Greek <span class=\"tl\">stater</span>; that is, a silver coin worth approximately one shekel",
@@ -17746,7 +17886,7 @@
     "20-6": "That is, about five in the afternoon; also in verse 9",
     "20-7": "BYZ and TR include <span class=\"fqa\">and whatever is right, you shall receive</span>.",
     "20-16": "BYZ and TR include <span class=\"fqa\">For many are called, but few are chosen</span>.",
-    "20-22": "BYZ includes <span class=\"fqa\">or be •cleansed with the •cleansing with which I am cleansed?</span> TR is similar.",
+    "20-22": "BYZ includes <span class=\"fqa\">or be <a href=\"BulletNotes.html#cleanse\">•</a>cleansed with the <a href=\"BulletNotes.html#cleanse\">•</a>cleansing with which I am cleansed?</span> TR is similar.",
     "20-23": "BYZ and TR include <span class=\"fqa\">and be cleansed with the cleansing with which I am cleansed</span>.",
     "21-5": "<a href=\"Zechariah.html#9-9\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 9:9</a>",
     "21-9": "<span class=\"fq\">Hosanna</span> is a transliteration of the Hebrew <span class=\"tl\">Hoshia-na</span>, meaning <span class=\"fqa\">Save, we pray</span> or <span class=\"fqa\">Save now</span>, which became a shout of praise; see <a href=\"Psalms.html#118-25\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:25</a>; also in verse 15.",
@@ -17794,7 +17934,7 @@
     "26-64": "Or <span class=\"fqa\">the right hand of the Mighty One</span>",
     "26-64b": "See <a href=\"Psalms.html#110-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 110:1</a> and <a href=\"Daniel.html#7-13\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:13</a>.",
     "27-10": "See <a href=\"Jeremiah.html#19-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 19:1–15</a>, <a href=\"Jeremiah.html#32-6\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 32:6–9</a>, and <a href=\"Zechariah.html#11-12\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 11:12–13</a>.",
-    "27-11": "Or <span class=\"fqa\">of the Judeans</span>; see •Jews. Also in verses 29 and 37.",
+    "27-11": "Or <span class=\"fqa\">of the Judeans</span>; see <a href=\"BulletNotes.html#Jews\">•</a>Jews. Also in verses 29 and 37.",
     "27-16": "SBL and NA <span class=\"fqa\">Jesus Barabbas</span>; also in verse 17, but universally called <span class=\"fq\">Barabbas</span> in verses 20, 21, and 26",
     "27-24": "More literally <span class=\"fqa\">this blood</span>; BYZ and TR <span class=\"fqa\">this righteous blood</span>",
     "27-35": "See <a href=\"Psalms.html#22-18\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:18</a>; TR includes <span class=\"fqa\">to fulfill what was said through the prophet: “They divided my garments among them, and cast lots for my clothing.”</span>",

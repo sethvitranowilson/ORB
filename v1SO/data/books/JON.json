@@ -460,7 +460,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld I called for help,"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld I called for help,"
       ],
       "classes": [
         "q1"
@@ -593,7 +597,11 @@
       "type": "p",
       "c": 2,
       "parts": [
-        "the •deep closed around me;"
+        "the ",
+        {
+          "note": "deep"
+        },
+        "deep closed around me;"
       ],
       "classes": [
         "q1"

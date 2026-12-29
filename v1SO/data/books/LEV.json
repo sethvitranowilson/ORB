@@ -875,7 +875,11 @@
         {
           "name": "Israel"
         },
-        " strays unintentionally and the matter escapes the notice of the •community so that they violate any of ",
+        " strays unintentionally and the matter escapes the notice of the ",
+        {
+          "note": "community"
+        },
+        "community so that they violate any of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -2412,7 +2416,11 @@
           "c": 8,
           "v": 10
         },
-        "Next, Moses took the anointing oil and anointed the •home and everything in it; and so he consecrated them. ",
+        "Next, Moses took the anointing oil and anointed the ",
+        {
+          "note": "home"
+        },
+        "home and everything in it; and so he consecrated them. ",
         {
           "c": 8,
           "v": 11
@@ -5884,7 +5892,11 @@
         {
           "name": "Israel"
         },
-        " separate from their impurity, so that they do not die by defiling my •home, which is among them."
+        " separate from their impurity, so that they do not die by defiling my ",
+        {
+          "note": "home"
+        },
+        "home, which is among them."
       ],
       "classes": [
         "m"
@@ -6188,7 +6200,11 @@
         {
           "name": "Aaron"
         },
-        " goes in to make atonement in the Most Holy Place until he leaves, after he has made atonement for himself, his household, and the whole •community of ",
+        " goes in to make atonement in the Most Holy Place until he leaves, after he has made atonement for himself, his household, and the whole ",
+        {
+          "note": "community"
+        },
+        "community of ",
         {
           "name": "Israel"
         },
@@ -10669,7 +10685,11 @@
           "c": 26,
           "v": 11
         },
-        "And I will make my •home among you, and my soul will not despise",
+        "And I will make my ",
+        {
+          "note": "home"
+        },
+        "home among you, and my soul will not despise",
         {
           "fn": "26-11"
         },

@@ -1038,7 +1038,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld in peace."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld in peace."
       ],
       "classes": [
         "m"
@@ -1089,7 +1093,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld in blood.”"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld in blood.”"
       ],
       "classes": [
         "m"
@@ -3799,7 +3807,11 @@
           "c": 6,
           "v": 23
         },
-        "In the inner sanctuary he made two •kerubs, each ten cubits high, out of olive wood. ",
+        "In the inner sanctuary he made two ",
+        {
+          "note": "kerub"
+        },
+        "kerubs, each ten cubits high, out of olive wood. ",
         {
           "c": 6,
           "v": 24
@@ -4408,7 +4420,11 @@
           "c": 7,
           "v": 29
         },
-        "and on the panels between the uprights were lions, oxen, and •kerubs. On the uprights was a pedestal above, and below the lions and oxen were wreaths of beveled work."
+        "and on the panels between the uprights were lions, oxen, and ",
+        {
+          "note": "kerub"
+        },
+        "kerubs. On the uprights was a pedestal above, and below the lions and oxen were wreaths of beveled work."
       ],
       "classes": [
         "m"
@@ -5056,7 +5072,11 @@
         {
           "fn": "8-6"
         },
-        " beneath the wings of the •kerubs. ",
+        " beneath the wings of the ",
+        {
+          "note": "kerub"
+        },
+        "kerubs. ",
         {
           "c": 8,
           "v": 7
@@ -5236,7 +5256,11 @@
           "c": 8,
           "v": 14
         },
-        "And as the whole •community of ",
+        "And as the whole ",
+        {
+          "note": "community"
+        },
+        "community of ",
         {
           "name": "Israel"
         },
@@ -6050,7 +6074,11 @@
         {
           "name": "Israel"
         },
-        " with him—a great •gathering of the community from Lebo-hamath to the Brook of Egypt—kept the feast before ",
+        " with him—a great ",
+        {
+          "note": "community"
+        },
+        "gathering of the community from Lebo-hamath to the Brook of Egypt—kept the feast before ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -7885,7 +7913,11 @@
           "c": 12,
           "v": 3
         },
-        "So they sent for Jeroboam, and he and the whole •community of ",
+        "So they sent for Jeroboam, and he and the whole ",
+        {
+          "note": "community"
+        },
+        "community of ",
         {
           "name": "Israel"
         },
@@ -15685,7 +15717,7 @@
     "4-24": "Or <span class=\"fqa\">beyond the River</span>",
     "4-26": "Some Septuagint Greek manuscripts (see also <a href=\"2_Chronicles.html#9-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 9:25</a>); Masoretic Hebrew <span class=\"fqa\">40,000</span>",
     "4-26b": "Or <span class=\"fqa\">horsemen</span> or <span class=\"fqa\">charioteers</span>",
-    "4-32": "Or <span class=\"fqa\">proverbs</span> (see •parable). The Hebrew term here is usually translated <span class=\"tl\">parabole</span> in Greek, from which we get the word <span class=\"fq\">parable</span>, as it is frequently translated in the New Testament for Jesus’s parables. While in English many would think of a <span class=\"fq\">proverb</span> as a short, pithy saying and a <span class=\"fq\">parable</span> as a longer example story, the biblical languages do not make this distinction, putting both into the category of thought-provoking examples or lessons that give us wisdom when we meditate upon them with the help of God’s Spirit. The use of <span class=\"fq\">parable</span> here reinforces the idea that, like Solomon, Jesus imparts wisdom through illustrations and picture lessons that require contemplation.",
+    "4-32": "Or <span class=\"fqa\">proverbs</span> (see <a href=\"BulletNotes.html#parable\">•</a>parable). The Hebrew term here is usually translated <span class=\"tl\">parabole</span> in Greek, from which we get the word <span class=\"fq\">parable</span>, as it is frequently translated in the New Testament for Jesus’s parables. While in English many would think of a <span class=\"fq\">proverb</span> as a short, pithy saying and a <span class=\"fq\">parable</span> as a longer example story, the biblical languages do not make this distinction, putting both into the category of thought-provoking examples or lessons that give us wisdom when we meditate upon them with the help of God’s Spirit. The use of <span class=\"fq\">parable</span> here reinforces the idea that, like Solomon, Jesus imparts wisdom through illustrations and picture lessons that require contemplation.",
     "5-8": "Or <span class=\"fqa\">pine</span> or <span class=\"fqa\">juniper</span> or <span class=\"fqa\">fir</span>; also in verse 10",
     "5-9": "That is, the Mediterranean Sea, also called the Great Sea",
     "5-11": "20,000 cors is approximately 124,800 bushels or 4.4 million liters (probably about 3,800 tons or 3,400 metric tons of wheat).",
@@ -15737,7 +15769,7 @@
     "8-9": "That is, Mount Sinai, or possibly a mountain in the range containing Mount Sinai",
     "8-12": "Some Septuagint Greek manuscripts <span class=\"fqa\">The Lord has set the sun in the heavens, but</span>",
     "8-66": "More literally <span class=\"fqa\">On the eighth day</span>, probably referring to the day following the seven-day feast; see <a href=\"2_Chronicles.html#7-9\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 7:9–10</a>.",
-    "9-7": "See •parable",
+    "9-7": "See <a href=\"BulletNotes.html#parable\">•</a>parable",
     "9-8": "Some Septuagint Greek manuscripts, Syriac, and Arabic; Masoretic Hebrew <span class=\"fqa\">And though this temple is now exalted</span>; see also <a href=\"2_Chronicles.html#7-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 7:21</a>.",
     "9-11": "Or <span class=\"fqa\">pine</span> or <span class=\"fqa\">juniper</span> or <span class=\"fqa\">fir</span>",
     "9-13": "<span class=\"fq\">Cabul</span> sounds like the Hebrew for “good-for-nothing.”",

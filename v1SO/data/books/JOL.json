@@ -1728,7 +1728,11 @@
           "c": 2,
           "v": 16
         },
-        "Gather the people, sanctify the •community,"
+        "Gather the people, sanctify the ",
+        {
+          "note": "community"
+        },
+        "community,"
       ],
       "classes": [
         "q1"

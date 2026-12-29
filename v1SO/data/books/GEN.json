@@ -45,7 +45,11 @@
           "c": 1,
           "v": 2
         },
-        "Now the earth was formless and void, and darkness was over the surface of the •deep. And the Spirit of God was hovering over the surface of the waters."
+        "Now the earth was formless and void, and darkness was over the surface of the ",
+        {
+          "note": "deep"
+        },
+        "deep. And the Spirit of God was hovering over the surface of the waters."
       ],
       "classes": [
         "m"
@@ -322,7 +326,11 @@
           "c": 1,
           "v": 21
         },
-        "So God created the huge •monsters ",
+        "So God created the huge ",
+        {
+          "note": "monster"
+        },
+        "monsters ",
         {
           "fmt": "add",
           "text": "of the sea"
@@ -3416,7 +3424,11 @@
         {
           "name": "Noah"
         },
-        "’s life, on the seventeenth day of the second month, all the fountains of the great •deep burst forth, and the floodgates of the heavens were opened. ",
+        "’s life, on the seventeenth day of the second month, all the fountains of the great ",
+        {
+          "note": "deep"
+        },
+        "deep burst forth, and the floodgates of the heavens were opened. ",
         {
           "c": 7,
           "v": 12
@@ -3596,7 +3608,11 @@
           "c": 8,
           "v": 2
         },
-        "The springs of the •deep and the floodgates of the heavens were closed, and the rain from the sky was restrained. ",
+        "The springs of the ",
+        {
+          "note": "deep"
+        },
+        "deep and the floodgates of the heavens were closed, and the rain from the sky was restrained. ",
         {
           "c": 8,
           "v": 3
@@ -19852,7 +19868,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld mourning for my son.” So his father wept for him."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld mourning for my son.” So his father wept for him."
       ],
       "classes": [
         "m"
@@ -22234,7 +22254,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld in sorrow.”"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld in sorrow.”"
       ],
       "classes": [
         "m"
@@ -23104,7 +23128,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld in sorrow.’"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld in sorrow.’"
       ],
       "classes": [
         "m"
@@ -23128,7 +23156,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld in sorrow. ",
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld in sorrow. ",
         {
           "c": 44,
           "v": 32
@@ -26451,7 +26483,11 @@
       "type": "p",
       "c": 49,
       "parts": [
-        "with blessings of the •deep below,"
+        "with blessings of the ",
+        {
+          "note": "deep"
+        },
+        "deep below,"
       ],
       "classes": [
         "q2"
@@ -27126,7 +27162,7 @@
     "3-15": "Or <span class=\"fqa\">He will bruise your head, and you will bruise his heel</span>. The same Hebrew root for “crush,” “bruise,” or “strike” appears twice in this verse.",
     "3-16": "Or <span class=\"fqa\">You will desire to control your husband</span>",
     "3-20": "<span class=\"fq\">Eve</span> sounds like the Hebrew for <span class=\"fq\">living</span> or <span class=\"fqa\">giving life</span>.",
-    "3-24": "Hebrew <span class=\"tl\">kerubim</span>; see •kerubs",
+    "3-24": "Hebrew <span class=\"tl\">kerubim</span>; see <a href=\"BulletNotes.html#kerub\">•</a>kerubs",
     "4-1": "<span class=\"fq\">Cain</span> sounds like the Hebrew for <span class=\"fq\">brought forth</span> or <span class=\"fqa\">acquired</span>.",
     "4-7": "Or <span class=\"fqa\">it desires to control you</span>",
     "4-8": "Samaritan Pentateuch, Septuagint Greek, Syriac, and Vulgate; Masoretic Hebrew <span class=\"fqa\">Then Cain spoke to his brother Abel</span>.",

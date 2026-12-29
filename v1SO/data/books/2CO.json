@@ -50,7 +50,11 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "To God’s •community in Corinth, together with all his holy ",
+        "To God’s ",
+        {
+          "note": "community"
+        },
+        "community in Corinth, together with all his holy ",
         {
           "fmt": "add",
           "text": "people"
@@ -445,7 +449,11 @@
           "c": 2,
           "v": 11
         },
-        "in order that the •Satan should not outwit us. For we are not unaware of his schemes."
+        "in order that the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan should not outwit us. For we are not unaware of his schemes."
       ],
       "classes": [
         "m"
@@ -1745,7 +1753,11 @@
           "c": 8,
           "v": 1
         },
-        "Now, brothers, we want you to know about the grace that God has given the •communities of Macedonia. ",
+        "Now, brothers, we want you to know about the grace that God has given the ",
+        {
+          "note": "community"
+        },
+        "communities of Macedonia. ",
         {
           "c": 8,
           "v": 2
@@ -2497,7 +2509,11 @@
           "c": 11,
           "v": 8
         },
-        "I robbed other •communities by accepting their support in order to serve you. ",
+        "I robbed other ",
+        {
+          "note": "community"
+        },
+        "communities by accepting their support in order to serve you. ",
         {
           "c": 11,
           "v": 9
@@ -2546,7 +2562,11 @@
           "c": 11,
           "v": 14
         },
-        "And no wonder, for the •Satan himself masquerades as a messenger of light. ",
+        "And no wonder, for the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan himself masquerades as a messenger of light. ",
         {
           "c": 11,
           "v": 15
@@ -2639,7 +2659,11 @@
           "c": 11,
           "v": 24
         },
-        "Five times I received from the •Jews the forty lashes minus one. ",
+        "Five times I received from the ",
+        {
+          "note": "Jews"
+        },
+        "Jews the forty lashes minus one. ",
         {
           "c": 11,
           "v": 25
@@ -2682,7 +2706,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •communities. ",
+        " ",
+        {
+          "note": "community"
+        },
+        "communities. ",
         {
           "c": 11,
           "v": 29
@@ -2822,7 +2850,11 @@
         {
           "fn": "12-7"
         },
-        " I was given a thorn in my flesh, a messenger of the •Satan, to torment me. ",
+        " I was given a thorn in my flesh, a messenger of the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan, to torment me. ",
         {
           "c": 12,
           "v": 8
@@ -2881,7 +2913,11 @@
           "c": 12,
           "v": 13
         },
-        "In what way were you inferior to the other •communities ",
+        "In what way were you inferior to the other ",
+        {
+          "note": "community"
+        },
+        "communities ",
         {
           "fmt": "add",
           "text": "of the Lord"

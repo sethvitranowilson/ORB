@@ -4785,7 +4785,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld."
       ],
       "classes": [
         "q2"

@@ -54,7 +54,11 @@
           "c": 1,
           "v": 2
         },
-        "To the •community of God in Corinth, to those sanctified in ",
+        "To the ",
+        {
+          "note": "community"
+        },
+        "community of God in Corinth, to those sanctified in ",
         {
           "name": "Jesus"
         },
@@ -275,7 +279,11 @@
           "slot": "mashiach",
           "form": "with_one"
         },
-        " divided? Was Paul crucified for you? Were you •cleansed into the name of Paul? ",
+        " divided? Was Paul crucified for you? Were you ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed into the name of Paul? ",
         {
           "c": 1,
           "v": 14
@@ -401,7 +409,10 @@
           "c": 1,
           "v": 22
         },
-        "•Jews demand signs and Greeks search for wisdom, ",
+        {
+          "note": "Jews"
+        },
+        "Jews demand signs and Greeks search for wisdom, ",
         {
           "c": 1,
           "v": 23
@@ -546,7 +557,11 @@
           "fmt": "add",
           "text": "declassified"
         },
-        " •secret to you. ",
+        " ",
+        {
+          "note": "secret"
+        },
+        "secret to you. ",
         {
           "c": 2,
           "v": 2
@@ -610,7 +625,11 @@
           "c": 2,
           "v": 7
         },
-        "No, we speak God’s •declassified ",
+        "No, we speak God’s ",
+        {
+          "note": "secret"
+        },
+        "declassified ",
         {
           "fmt": "add",
           "text": "yet"
@@ -1060,7 +1079,11 @@
           "fmt": "add",
           "text": "declassified"
         },
-        " •secrets of God. ",
+        " ",
+        {
+          "note": "secret"
+        },
+        "secrets of God. ",
         {
           "c": 4,
           "v": 2
@@ -1242,7 +1265,11 @@
         {
           "fn": "4-17"
         },
-        " which is exactly what I teach everywhere in every •community."
+        " which is exactly what I teach everywhere in every ",
+        {
+          "note": "community"
+        },
+        "community."
       ],
       "classes": [
         "m"
@@ -1346,7 +1373,11 @@
           "c": 5,
           "v": 5
         },
-        "hand this man over to the •Satan for the destruction of the flesh, so that his spirit may be saved on the Day of the Lord.",
+        "hand this man over to the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan for the destruction of the flesh, so that his spirit may be saved on the Day of the Lord.",
         {
           "fn": "5-5"
         }
@@ -1431,7 +1462,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •community? Are you not to judge those inside? ",
+        " ",
+        {
+          "note": "community"
+        },
+        "community? Are you not to judge those inside? ",
         {
           "c": 5,
           "v": 13
@@ -1518,7 +1553,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •community? ",
+        " ",
+        {
+          "note": "community"
+        },
+        "community? ",
         {
           "c": 6,
           "v": 5
@@ -1774,7 +1813,11 @@
           "c": 7,
           "v": 5
         },
-        "Do not deprive each other, except by mutual consent and for a time, so you may devote yourselves to prayer. Then come together again, so that the •Satan will not tempt you through your lack of self-control. ",
+        "Do not deprive each other, except by mutual consent and for a time, so you may devote yourselves to prayer. Then come together again, so that the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan will not tempt you through your lack of self-control. ",
         {
           "c": 7,
           "v": 6
@@ -1898,7 +1941,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •communities. ",
+        " ",
+        {
+          "note": "community"
+        },
+        "communities. ",
         {
           "c": 7,
           "v": 18
@@ -2502,7 +2549,11 @@
           "c": 9,
           "v": 20
         },
-        "To the •Jews I became like a Jew, to win the Jews. To those under the law I became like one under the law (though I myself am not under the law), to win those under the law. ",
+        "To the ",
+        {
+          "note": "Jews"
+        },
+        "Jews I became like a Jew, to win the Jews. To those under the law I became like one under the law (though I myself am not under the law), to win those under the law. ",
         {
           "c": 9,
           "v": 21
@@ -2609,7 +2660,11 @@
           "c": 10,
           "v": 2
         },
-        "They were all •cleansed into Moses in the cloud and in the sea. ",
+        "They were all ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed into Moses in the cloud and in the sea. ",
         {
           "c": 10,
           "v": 3
@@ -2905,7 +2960,11 @@
           "c": 10,
           "v": 32
         },
-        "Do not become a stumbling block, whether to •Jews or to Greeks or to God’s •community— ",
+        "Do not become a stumbling block, whether to ",
+        {
+          "note": "Jews"
+        },
+        "Jews or to Greeks or to God’s •community— ",
         {
           "c": 10,
           "v": 33
@@ -3079,7 +3138,11 @@
           "c": 11,
           "v": 16
         },
-        "If anyone is inclined to dispute this, we have no other practice, nor do God’s •communities."
+        "If anyone is inclined to dispute this, we have no other practice, nor do God’s ",
+        {
+          "note": "community"
+        },
+        "communities."
       ],
       "classes": [
         "m"
@@ -3398,7 +3461,15 @@
           "c": 12,
           "v": 13
         },
-        "For in one Spirit we were all •cleansed into one body, whether •Jews or Greeks, slave or free, and we were all given one Spirit to drink."
+        "For in one Spirit we were all ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed into one body, whether ",
+        {
+          "note": "Jews"
+        },
+        "Jews or Greeks, slave or free, and we were all given one Spirit to drink."
       ],
       "classes": [
         "m"
@@ -3539,7 +3610,11 @@
           "fmt": "add",
           "text": "his"
         },
-        " •community God has appointed first of all emissaries, second prophets, third teachers, then workers of miracles, and those with gifts of healing, helping, administration, and various tongues. ",
+        " ",
+        {
+          "note": "community"
+        },
+        "community God has appointed first of all emissaries, second prophets, third teachers, then workers of miracles, and those with gifts of healing, helping, administration, and various tongues. ",
         {
           "c": 12,
           "v": 29
@@ -3598,7 +3673,11 @@
           "c": 13,
           "v": 2
         },
-        "If I have the gift of prophecy and can fathom all •secrets and all knowledge, and if I have absolute faith so as to move mountains, but have not love, I am nothing. ",
+        "If I have the gift of prophecy and can fathom all ",
+        {
+          "note": "secret"
+        },
+        "secrets and all knowledge, and if I have absolute faith so as to move mountains, but have not love, I am nothing. ",
         {
           "c": 13,
           "v": 3
@@ -3742,7 +3821,11 @@
           "c": 14,
           "v": 4
         },
-        "The one who speaks in a tongue edifies himself, but the one who prophesies edifies the •community."
+        "The one who speaks in a tongue edifies himself, but the one who prophesies edifies the ",
+        {
+          "note": "community"
+        },
+        "community."
       ],
       "classes": [
         "m",
@@ -4212,7 +4295,10 @@
           "c": 15,
           "v": 7
         },
-        "Then he appeared to •",
+        "Then he appeared to ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -4235,7 +4321,11 @@
           "c": 15,
           "v": 9
         },
-        "For I am the least of the emissaries and am unworthy to be called an emissary, because I persecuted God’s •community. ",
+        "For I am the least of the emissaries and am unworthy to be called an emissary, because I persecuted God’s ",
+        {
+          "note": "community"
+        },
+        "community. ",
         {
           "c": 15,
           "v": 10
@@ -4463,7 +4553,11 @@
           "c": 15,
           "v": 29
         },
-        "If these things are not so, what will those do who are •cleansed for the dead? If the dead are not raised at all, why are people cleansed for them? ",
+        "If these things are not so, what will those do who are ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed for the dead? If the dead are not raised at all, why are people cleansed for them? ",
         {
           "c": 15,
           "v": 30
@@ -4715,7 +4809,11 @@
           "fmt": "add",
           "text": "declassified"
         },
-        " •secret: We will not all sleep, but we will all be changed— ",
+        " ",
+        {
+          "note": "secret"
+        },
+        "secret: We will not all sleep, but we will all be changed— ",
         {
           "c": 15,
           "v": 52
@@ -4859,7 +4957,11 @@
           "fmt": "add",
           "text": "people"
         },
-        ", you are to do as I directed the •communities of Galatia: ",
+        ", you are to do as I directed the ",
+        {
+          "note": "community"
+        },
+        "communities of Galatia: ",
         {
           "c": 16,
           "v": 2
@@ -5217,7 +5319,7 @@
     }
   ],
   "footnotes": {
-    "1-12": "That is, •Rock (Peter)",
+    "1-12": "That is, <a href=\"BulletNotes.html#Rock\">•</a>Rock (Peter)",
     "1-19": "<a href=\"Isaiah.html#29-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 29:14</a> (see also Septuagint Greek)",
     "1-23": "<span class=\"fq\">Messiah</span>: Or <span class=\"fqa\">Anointed One</span> (Greek <span class=\"tl\">Christos</span>), the same word as in verse 24",
     "1-23b": "BYZ and TR <span class=\"fqa\">to Greeks</span>",
@@ -5230,7 +5332,7 @@
     "3-16": "Or <span class=\"fqa\">among</span>",
     "3-19": "<a href=\"Job.html#5-13\" rel=\"noopener noreferrer\" target=\"_blank\">Job 5:13</a>",
     "3-20": "<a href=\"Psalms.html#94-11\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 94:11</a>",
-    "3-22": "That is, •Rock (Peter)",
+    "3-22": "That is, <a href=\"BulletNotes.html#Rock\">•</a>Rock (Peter)",
     "4-17": "BYZ and TR <span class=\"fqa\">my way of life in the Anointed One,</span>",
     "5-4": "Or <span class=\"fqa\">In the name of our Lord Jesus, when you are assembled</span>",
     "5-5": "BYZ and TR <span class=\"fqa\">the Lord Jesus</span>",
@@ -5245,7 +5347,7 @@
     "7-37": "More literally <span class=\"fqa\">in his heart to keep the virgin or in his heart to keep the betrothed</span>",
     "7-39": "More literally <span class=\"fqa\">she is free to be married to whom she wishes, only in the Lord</span>",
     "9-5": "More literally <span class=\"fqa\">take along a sister—a wife—</span>",
-    "9-5b": "That is, •Rock (Peter)",
+    "9-5b": "That is, <a href=\"BulletNotes.html#Rock\">•</a>Rock (Peter)",
     "9-6": "More literally <span class=\"fqa\">Or is it only Barnabas and I who do not have authority not to work?</span>",
     "9-9": "<a href=\"Deuteronomy.html#25-4\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 25:4</a>",
     "10-7": "Or <span class=\"fqa\">to play</span>; <a href=\"Exodus.html#32-6\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 32:6</a>",
@@ -5266,7 +5368,7 @@
     "14-33": "Or <span class=\"fqa\">of peace. As in all the communities of his holy people:</span> Thus, some translators begin the new paragraph after peace.",
     "14-35": "Some manuscripts place verses 34–35 after verse 40.",
     "14-38": "BYZ and TR <span class=\"fqa\">let him be ignorant</span>",
-    "15-5": "That is, •Rock (Peter)",
+    "15-5": "That is, <a href=\"BulletNotes.html#Rock\">•</a>Rock (Peter)",
     "15-27": "<a href=\"Psalms.html#8-6\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 8:6</a>",
     "15-32": "<a href=\"Isaiah.html#22-13\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 22:13</a>",
     "15-33": "Probably a quote from the Greek comedy Thais by Menander",
@@ -5274,7 +5376,7 @@
     "15-53": "Or <span class=\"fqa\">clothe itself</span>",
     "15-54": "WH does not include <span class=\"fqa\">and the mortal with immortality.</span>",
     "15-54b": "<a href=\"Isaiah.html#25-8\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 25:8</a>",
-    "15-55": "<a href=\"Hosea.html#13-14\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 13:14</a> (see also Septuagint Greek); BYZ and TR <span class=\"fqa\">“Where, O Death, is your sting? Where, O •Underworld, is your victory?”</span>",
+    "15-55": "<a href=\"Hosea.html#13-14\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 13:14</a> (see also Septuagint Greek); BYZ and TR <span class=\"fqa\">“Where, O Death, is your sting? Where, O <a href=\"BulletNotes.html#Underworld\">•</a>Underworld, is your victory?”</span>",
     "16-8": "That is, Shavuot, the late spring feast of pilgrimage to Jerusalem; it is also known as the Feast of Harvest (see <a href=\"Exodus.html#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a>) or the Feast of Weeks (see <a href=\"Exodus.html#34-22\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 34:22</a>).",
     "16-19": "Asia was a Roman province in what is now western Turkey.",
     "16-19b": "<span class=\"fq\">Prisca</span> is a variant of <span class=\"fqa\">Priscilla</span>; see <a href=\"Acts.html#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 18:2</a>.",

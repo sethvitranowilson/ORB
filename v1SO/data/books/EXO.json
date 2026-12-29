@@ -2845,7 +2845,11 @@
           "fmt": "add",
           "text": "snake"
         },
-        " •monster."
+        " ",
+        {
+          "note": "monster"
+        },
+        "monster."
       ],
       "classes": [
         "m"
@@ -6512,7 +6516,11 @@
           "c": 15,
           "v": 5
         },
-        "The •depths have covered them;"
+        "The ",
+        {
+          "note": "deep"
+        },
+        "depths have covered them;"
       ],
       "classes": [
         "q1"
@@ -7349,7 +7357,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        "’s hand in the land of Egypt!” they said. “There we sat by pots of meat and ate our fill of bread, but you have brought us into this desert to starve this whole •community to death!”"
+        "’s hand in the land of Egypt!” they said. “There we sat by pots of meat and ate our fill of bread, but you have brought us into this desert to starve this whole ",
+        {
+          "note": "community"
+        },
+        "community to death!”"
       ],
       "classes": [
         "m",
@@ -11245,7 +11257,11 @@
           "c": 25,
           "v": 9
         },
-        "You must make the •home and design all its furnishings according to the pattern I show you."
+        "You must make the ",
+        {
+          "note": "home"
+        },
+        "home and design all its furnishings according to the pattern I show you."
       ],
       "classes": [
         "m"
@@ -11372,7 +11388,11 @@
           "c": 25,
           "v": 19
         },
-        "one •kerub on one end and one on the other, all made from one piece of gold. ",
+        "one ",
+        {
+          "note": "kerub"
+        },
+        "kerub on one end and one on the other, all made from one piece of gold. ",
         {
           "c": 25,
           "v": 20
@@ -11668,7 +11688,15 @@
           "c": 26,
           "v": 1
         },
-        "“You are to construct the •home itself with ten curtains of finely spun linen, each with blue, purple, and scarlet yarn, and •kerubs skillfully worked into them. ",
+        "“You are to construct the ",
+        {
+          "note": "home"
+        },
+        "home itself with ten curtains of finely spun linen, each with blue, purple, and scarlet yarn, and ",
+        {
+          "note": "kerub"
+        },
+        "kerubs skillfully worked into them. ",
         {
           "c": 26,
           "v": 2
@@ -12234,7 +12262,11 @@
           "c": 27,
           "v": 9
         },
-        "You are also to make a courtyard for the •home. On the south side of the courtyard make curtains of finely spun linen, a hundred cubits long",
+        "You are also to make a courtyard for the ",
+        {
+          "note": "home"
+        },
+        "home. On the south side of the courtyard make curtains of finely spun linen, a hundred cubits long",
         {
           "fn": "27-9"
         },
@@ -16263,7 +16295,11 @@
           "c": 35,
           "v": 11
         },
-        "the •home with its tent and covering, its clasps and frames, its crossbars, posts, and bases;"
+        "the ",
+        {
+          "note": "home"
+        },
+        "home with its tent and covering, its clasps and frames, its crossbars, posts, and bases;"
       ],
       "classes": [
         "li1",
@@ -16781,7 +16817,15 @@
           "c": 36,
           "v": 8
         },
-        "All the skilled craftsmen among the workmen made the ten curtains for the •home. They were made of finely spun linen, as well as blue, purple, and scarlet yarn, with •kerubs skillfully worked into them. ",
+        "All the skilled craftsmen among the workmen made the ten curtains for the ",
+        {
+          "note": "home"
+        },
+        "home. They were made of finely spun linen, as well as blue, purple, and scarlet yarn, with ",
+        {
+          "note": "kerub"
+        },
+        "kerubs skillfully worked into them. ",
         {
           "c": 36,
           "v": 9
@@ -17229,7 +17273,11 @@
           "c": 37,
           "v": 7
         },
-        "He made two •kerubs of hammered gold at the ends of the mercy seat, ",
+        "He made two ",
+        {
+          "note": "kerub"
+        },
+        "kerubs of hammered gold at the ends of the mercy seat, ",
         {
           "c": 37,
           "v": 8
@@ -17718,7 +17766,11 @@
           "c": 38,
           "v": 20
         },
-        "All the tent pegs for the •home and for the surrounding courtyard were bronze."
+        "All the tent pegs for the ",
+        {
+          "note": "home"
+        },
+        "home and for the surrounding courtyard were bronze."
       ],
       "classes": [
         "m"
@@ -18383,7 +18435,11 @@
           "c": 39,
           "v": 32
         },
-        "So all the work for the •home, the meeting tent, was completed. The Israelites did everything just as ",
+        "So all the work for the ",
+        {
+          "note": "home"
+        },
+        "home, the meeting tent, was completed. The Israelites did everything just as ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -18649,7 +18705,11 @@
           "c": 40,
           "v": 2
         },
-        "“On the first day of the first month you are to set up the •home, the meeting tent. ",
+        "“On the first day of the first month you are to set up the ",
+        {
+          "note": "home"
+        },
+        "home, the meeting tent. ",
         {
           "c": 40,
           "v": 3
@@ -19110,7 +19170,7 @@
     "6-15": "<span class=\"fq\">Zohar</span> is a variant of <span class=\"fqa\">Zerah</span> (see <a href=\"Numbers.html#26-13\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 26:13</a> and <a href=\"1_Chronicles.html#4-24\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 4:24</a>).",
     "6-22": "<span class=\"fq\">Elzaphan</span> is a variant of <span class=\"fqa\">Elizaphan</span> (see <a href=\"Numbers.html#3-30\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 3:30</a>).",
     "6-24": "<span class=\"fq\">Abiasaph</span> is a variant of <span class=\"fqa\">Ebiasaph</span> (see <a href=\"1_Chronicles.html#6-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:23</a> and <a href=\"1_Chronicles.html#9-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:19</a>).",
-    "7-9": "Hebrew <span class=\"tl\">tannin</span>, here and in verses 10 and 12. The word <span class=\"tl\">tannin</span> here is either a synonym of <span class=\"fq\">snake</span> which Moses’ staff became (<a href=\"Exodus.html#4-3\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 4:3</a>), or possibly used instead of snake and referring to some other <span class=\"tl\">tannin</span> (“monstrous creature”). See •monster.",
+    "7-9": "Hebrew <span class=\"tl\">tannin</span>, here and in verses 10 and 12. The word <span class=\"tl\">tannin</span> here is either a synonym of <span class=\"fq\">snake</span> which Moses’ staff became (<a href=\"Exodus.html#4-3\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 4:3</a>), or possibly used instead of snake and referring to some other <span class=\"tl\">tannin</span> (“monstrous creature”). See <a href=\"BulletNotes.html#monster\">•</a>monster.",
     "7-13": "Or <span class=\"fqa\">stiffened</span> or <span class=\"fqa\">strengthened</span>; also in verse 22",
     "7-14": "Or <span class=\"fqa\">heavy</span> or <span class=\"fqa\">stubborn</span>",
     "8-15": "Or <span class=\"fqa\">made heavy</span>; also in verse 32",
@@ -19200,7 +19260,7 @@
     "25-16": "The <span class=\"fq\">witness <span class=\"add\">tablets</span></span> refer to the stone tablets in the covenant box (traditionally “ark of the covenant”) inscribed with the Ten Commandments, which act as a witness to the covenant contract between <span class=\"nd\">HWHI</span> and Israel; also in verses 21 and 22.",
     "25-17": "Or <span class=\"fqa\">an atonement cover</span>; here and throughout Exodus",
     "25-17b": "The mercy seat was approximately 3.75 feet long and 2.25 feet wide (114.3 centimeters long and 68.6 centimeters wide).",
-    "25-18": "Hebrew <span class=\"tl\">cherubim</span>; here and throughout this translation. See •kerubs.",
+    "25-18": "Hebrew <span class=\"tl\">cherubim</span>; here and throughout this translation. See <a href=\"BulletNotes.html#kerub\">•</a>kerubs.",
     "25-22": "That is, the covenant box, which contained the tablets that witnessed to the covenant",
     "25-23": "The table was approximately 3 feet long, 1.5 feet wide, and 2.25 feet high (91.4 centimeters long, 45.7 centimeters wide, and 68.6 centimeters high).",
     "25-25": "A handbreadth is approximately 2.9 inches or 7.4 centimeters.",

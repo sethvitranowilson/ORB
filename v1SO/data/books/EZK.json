@@ -3361,7 +3361,11 @@
         {
           "name": "Israel"
         },
-        " rose from above the •kerubs, where it had been, and moved to the threshold of the temple. And he called to the man clothed in linen who had the writing kit at his side. ",
+        " rose from above the ",
+        {
+          "note": "kerub"
+        },
+        "kerubs, where it had been, and moved to the threshold of the temple. And he called to the man clothed in linen who had the writing kit at his side. ",
         {
           "c": 9,
           "v": 4
@@ -3527,7 +3531,11 @@
           "c": 10,
           "v": 1
         },
-        "And I looked and saw above the expanse, above the heads of the •kerubs, the likeness of a throne of sapphire. ",
+        "And I looked and saw above the expanse, above the heads of the ",
+        {
+          "note": "kerub"
+        },
+        "kerubs, the likeness of a throne of sapphire. ",
         {
           "c": 10,
           "v": 2
@@ -6091,7 +6099,11 @@
           "c": 17,
           "v": 2
         },
-        "“Son of man, pose a riddle; speak a •parable to the house of ",
+        "“Son of man, pose a riddle; speak a ",
+        {
+          "note": "parable"
+        },
+        "parable to the house of ",
         {
           "name": "Israel"
         },
@@ -9086,7 +9098,11 @@
           "fmt": "nd",
           "text": "GOD"
         },
-        ", they are saying of me, ‘Is he not just telling •parables?’”"
+        ", they are saying of me, ‘Is he not just telling ",
+        {
+          "note": "parable"
+        },
+        "parables?’”"
       ],
       "classes": [
         "m"
@@ -11245,7 +11261,11 @@
           "c": 24,
           "v": 3
         },
-        "Now speak a •parable to this rebellious house and tell them that this is what the Lord ",
+        "Now speak a ",
+        {
+          "note": "parable"
+        },
+        "parable to this rebellious house and tell them that this is what the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -12601,7 +12621,11 @@
           "fmt": "nd",
           "text": "GOD"
         },
-        " says: ‘When I make you a desolate city like other deserted cities, and when I raise up the •deep against you so that the mighty waters cover you, ",
+        " says: ‘When I make you a desolate city like other deserted cities, and when I raise up the ",
+        {
+          "note": "deep"
+        },
+        "deep against you so that the mighty waters cover you, ",
         {
           "c": 26,
           "v": 20
@@ -14436,7 +14460,11 @@
           "c": 28,
           "v": 14
         },
-        "You were anointed as a guardian •kerub,"
+        "You were anointed as a guardian ",
+        {
+          "note": "kerub"
+        },
+        "kerub,"
       ],
       "classes": [
         "q1",
@@ -15054,7 +15082,11 @@
       "type": "p",
       "c": 29,
       "parts": [
-        "O great •monster who lies"
+        "O great ",
+        {
+          "note": "monster"
+        },
+        "monster who lies"
       ],
       "classes": [
         "q1"
@@ -16634,7 +16666,11 @@
       "type": "p",
       "c": 31,
       "parts": [
-        "the •deep springs made it tall,"
+        "the ",
+        {
+          "note": "deep"
+        },
+        "deep springs made it tall,"
       ],
       "classes": [
         "q2"
@@ -17023,7 +17059,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld, I caused mourning. I covered the deep because of it; I held back its rivers; its abundant waters were restrained. I made Lebanon mourn for it, and all the trees of the field fainted because of it. ",
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld, I caused mourning. I covered the deep because of it; I held back its rivers; its abundant waters were restrained. I made Lebanon mourn for it, and all the trees of the field fainted because of it. ",
         {
           "c": 31,
           "v": 16
@@ -17033,7 +17073,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld with those who descend to the Pit."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld with those who descend to the Pit."
       ],
       "classes": [
         "m"
@@ -17053,7 +17097,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld, to those slain by the sword. As its allies they had lived in its shade among the nations."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld, to those slain by the sword. As its allies they had lived in its shade among the nations."
       ],
       "classes": [
         "m"
@@ -17133,7 +17181,11 @@
       "type": "p",
       "c": 32,
       "parts": [
-        "you are like a •monster in the seas."
+        "you are like a ",
+        {
+          "note": "monster"
+        },
+        "monster in the seas."
       ],
       "classes": [
         "q2"
@@ -17947,7 +17999,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld"
       ],
       "classes": [
         "q1",
@@ -18423,7 +18479,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld"
       ],
       "classes": [
         "q1"
@@ -20901,7 +20961,11 @@
           "c": 37,
           "v": 27
         },
-        "My •home will be with them; I will be their God, and they will be my people.",
+        "My ",
+        {
+          "note": "home"
+        },
+        "home will be with them; I will be their God, and they will be my people.",
         {
           "fn": "37-27"
         },
@@ -22560,7 +22624,11 @@
           "c": 41,
           "v": 18
         },
-        "were alternating carved •kerubs and palm trees. Each kerub had two faces: ",
+        "were alternating carved ",
+        {
+          "note": "kerub"
+        },
+        "kerubs and palm trees. Each kerub had two faces: ",
         {
           "c": 41,
           "v": 19
@@ -25616,8 +25684,8 @@
     "11-3": "Or <span class=\"fqa\">cauldron</span>",
     "11-24": "Or <span class=\"fqa\">Babylonia</span>",
     "12-11": "More literally <span class=\"fqa\">‘I am a sign to you.’ Just as I have done</span>; some translators close the quotation at the end of the verse.",
-    "12-22": "See •parable; also in verse 23",
-    "14-8": "See •parable",
+    "12-22": "See <a href=\"BulletNotes.html#parable\">•</a>parable; also in verse 23",
+    "14-8": "See <a href=\"BulletNotes.html#parable\">•</a>parable",
     "14-13": "More literally <span class=\"fqa\">staff</span>",
     "16-29": "Or <span class=\"fqa\">Babylonia</span>",
     "16-30": "Or <span class=\"fqa\">How feverish is your heart,</span>",
@@ -25628,7 +25696,7 @@
     "17-5": "More literally <span class=\"fqa\">in a field of seed</span>",
     "17-13": "More literally <span class=\"fqa\">the royal seed</span>",
     "17-21": "Many Hebrew manuscripts; Masoretic Hebrew <span class=\"fqa\">All his fleeing troops</span>",
-    "18-2": "See •parable; also in verse 3",
+    "18-2": "See <a href=\"BulletNotes.html#parable\">•</a>parable; also in verse 3",
     "18-17": "Masoretic Hebrew; Septuagint Greek <span class=\"fqa\">He withholds his hand from iniquity</span>",
     "19-7": "Or <span class=\"fqa\">He knew their widows</span> or <span class=\"fqa\">He seized their widows</span>",
     "19-10": "Some Hebrew manuscripts; most Hebrew manuscripts <span class=\"fqa\">in your bloodline</span>",

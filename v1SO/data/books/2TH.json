@@ -45,7 +45,11 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "To the •community of the Thessalonians in God our Father and the Lord ",
+        "To the ",
+        {
+          "note": "community"
+        },
+        "community of the Thessalonians in God our Father and the Lord ",
         {
           "name": "Jesus"
         },
@@ -275,7 +279,11 @@
           "c": 2,
           "v": 7
         },
-        "For the •secret of lawlessness is already at work, but the one who now restrains it will continue until he is taken out of the way. ",
+        "For the ",
+        {
+          "note": "secret"
+        },
+        "secret of lawlessness is already at work, but the one who now restrains it will continue until he is taken out of the way. ",
         {
           "c": 2,
           "v": 8
@@ -298,7 +306,11 @@
           "c": 2,
           "v": 9
         },
-        "The coming of the lawless one will be accompanied by the working of the •Satan, with every kind of power, sign, and false wonder, ",
+        "The coming of the lawless one will be accompanied by the working of the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan, with every kind of power, sign, and false wonder, ",
         {
           "c": 2,
           "v": 10

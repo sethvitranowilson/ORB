@@ -494,7 +494,11 @@
           "c": 2,
           "v": 18
         },
-        "urging them to plead for mercy from the God of heaven concerning this •secret, so that Daniel and his friends would not be killed with the rest of the wise men of Babylon."
+        "urging them to plead for mercy from the God of heaven concerning this ",
+        {
+          "note": "secret"
+        },
+        "secret, so that Daniel and his friends would not be killed with the rest of the wise men of Babylon."
       ],
       "classes": [
         "m"
@@ -1135,7 +1139,11 @@
         {
           "fn": "3-8"
         },
-        " came forward and maliciously accused the •Judeans, ",
+        " came forward and maliciously accused the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans, ",
         {
           "c": 3,
           "v": 9
@@ -1538,7 +1546,11 @@
           "c": 4,
           "v": 9
         },
-        "“O Belteshazzar, chief of the magicians, I know that the spirit of the holy gods is in you and that no •secret baffles you. So explain to me the visions I saw in my dream, and their interpretation. ",
+        "“O Belteshazzar, chief of the magicians, I know that the spirit of the holy gods is in you and that no ",
+        {
+          "note": "secret"
+        },
+        "secret baffles you. So explain to me the visions I saw in my dream, and their interpretation. ",
         {
           "c": 4,
           "v": 10

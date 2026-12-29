@@ -631,7 +631,7 @@
         },
         "In the same way, was not even ",
         {
-          "name": "Rahhab2"
+          "name": "Rahhab"
         },
         " the prostitute justified by her actions when she welcomed the messengers and sent them off on another route? ",
         {
@@ -961,7 +961,11 @@
           "c": 4,
           "v": 7
         },
-        "Submit yourselves, then, to God. Resist the •Accuser, and he will flee from you. ",
+        "Submit yourselves, then, to God. Resist the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser, and he will flee from you. ",
         {
           "c": 4,
           "v": 8
@@ -1242,7 +1246,11 @@
           "c": 5,
           "v": 14
         },
-        "Is any one of you sick? He should call the elders of the •community to pray over him and anoint him with oil in the name of the Lord. ",
+        "Is any one of you sick? He should call the elders of the ",
+        {
+          "note": "community"
+        },
+        "community to pray over him and anoint him with oil in the name of the Lord. ",
         {
           "c": 5,
           "v": 15
@@ -1311,7 +1319,7 @@
     }
   ],
   "footnotes": {
-    "1-1": "Traditionally <span class=\"fqa\">James</span>; Greek <span class=\"tl\">Iakobos</span>, the Hellenized form of Jacob. See •Jacob.",
+    "1-1": "Traditionally <span class=\"fqa\">James</span>; Greek <span class=\"tl\">Iakobos</span>, the Hellenized form of Jacob. See <a href=\"BulletNotes.html#Jacob\">•</a>Jacob.",
     "1-1b": "More literally <span class=\"fqa\">To the twelve tribes in the Diaspora</span>. Originally referring to the Jewish people living outside the land of Israel, the Diaspora is applied here to the Jewish believers scattered abroad.",
     "1-17": "Or <span class=\"fqa\">no change or shadow of turning.</span>",
     "1-18": "Or <span class=\"fqa\">of his creatures.</span>",

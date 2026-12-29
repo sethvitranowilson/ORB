@@ -76,7 +76,11 @@
         {
           "name": "John"
         },
-        " •cleansed with water, but in a few days you will be cleansed with the Holy Spirit.”",
+        " ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed with water, but in a few days you will be cleansed with the Holy Spirit.”",
         {
           "fn": "1-5"
         }
@@ -195,7 +199,11 @@
           "c": 1,
           "v": 13
         },
-        "When they arrived, they went to the upper room where they were staying: •Rock and ",
+        "When they arrived, they went to the upper room where they were staying: ",
+        {
+          "note": "Rock"
+        },
+        "Rock and ",
         {
           "name": "John"
         },
@@ -226,7 +234,10 @@
         {
           "name": "Matthew"
         },
-        ", •",
+        ", ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -251,7 +262,10 @@
           "c": 1,
           "v": 14
         },
-        "With one accord they all continued in prayer, along with the women and •",
+        "With one accord they all continued in prayer, along with the women and ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -533,7 +547,11 @@
         {
           "fn": "2-5"
         },
-        " in Jerusalem God-fearing •Jews from every nation under heaven. ",
+        " in Jerusalem God-fearing ",
+        {
+          "note": "Jews"
+        },
+        "Jews from every nation under heaven. ",
         {
           "c": 2,
           "v": 6
@@ -638,7 +656,15 @@
           "c": 2,
           "v": 14
         },
-        "Then •Rock stood up with the Eleven, lifted up his voice, and addressed the crowd: “Men of •Judea and all who dwell in Jerusalem, let this be known to you, and listen carefully to my words. ",
+        "Then ",
+        {
+          "note": "Rock"
+        },
+        "Rock stood up with the Eleven, lifted up his voice, and addressed the crowd: “Men of ",
+        {
+          "note": "Judea"
+        },
+        "Judea and all who dwell in Jerusalem, let this be known to you, and listen carefully to my words. ",
         {
           "c": 2,
           "v": 15
@@ -953,7 +979,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld,"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld,"
       ],
       "classes": [
         "q1"
@@ -1181,7 +1211,11 @@
           "c": 2,
           "v": 38
         },
-        "Rock replied, “Repent and be •cleansed, every one of you, in the name of ",
+        "Rock replied, “Repent and be ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed, every one of you, in the name of ",
         {
           "name": "Jesus"
         },
@@ -1322,7 +1356,11 @@
           "c": 3,
           "v": 1
         },
-        "One afternoon •Rock and ",
+        "One afternoon ",
+        {
+          "note": "Rock"
+        },
+        "Rock and ",
         {
           "name": "John"
         },
@@ -1747,7 +1785,11 @@
           "c": 4,
           "v": 8
         },
-        "Then •Rock, filled with the Holy Spirit, said to them, “Rulers and elders of the people! ",
+        "Then ",
+        {
+          "note": "Rock"
+        },
+        "Rock, filled with the Holy Spirit, said to them, “Rulers and elders of the people! ",
         {
           "c": 4,
           "v": 9
@@ -2239,7 +2281,15 @@
           "c": 5,
           "v": 3
         },
-        "Then •Rock said, “Ananias, how is it that the •Satan has filled your heart to lie to the Holy Spirit and withhold some of the proceeds from the land? ",
+        "Then ",
+        {
+          "note": "Rock"
+        },
+        "Rock said, “Ananias, how is it that the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan has filled your heart to lie to the Holy Spirit and withhold some of the proceeds from the land? ",
         {
           "c": 5,
           "v": 4
@@ -2325,7 +2375,11 @@
           "c": 5,
           "v": 11
         },
-        "And great fear came over the whole •community and all who heard about these events."
+        "And great fear came over the whole ",
+        {
+          "note": "community"
+        },
+        "community and all who heard about these events."
       ],
       "classes": [
         "m"
@@ -3459,7 +3513,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •community in the wilderness with the messenger who spoke to him on Mount Sinai, and with our fathers. And he received living words to pass on to us.",
+        " ",
+        {
+          "note": "community"
+        },
+        "community in the wilderness with the messenger who spoke to him on Mount Sinai, and with our fathers. And he received living words to pass on to us.",
         {
           "fn": "7-38"
         }
@@ -3897,7 +3955,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •community in Jerusalem, and all except the emissaries were scattered throughout Judea and Samaria. ",
+        " ",
+        {
+          "note": "community"
+        },
+        "community in Jerusalem, and all except the emissaries were scattered throughout Judea and Samaria. ",
         {
           "c": 8,
           "v": 2
@@ -4033,7 +4095,11 @@
           "slot": "mashiach",
           "form": "base"
         },
-        ", they were •cleansed, both men and women. ",
+        ", they were ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed, both men and women. ",
         {
           "c": 8,
           "v": 13
@@ -4060,7 +4126,11 @@
           "c": 8,
           "v": 14
         },
-        "When the emissaries in Jerusalem heard that Samaria had received the word of God, they sent •Rock and ",
+        "When the emissaries in Jerusalem heard that Samaria had received the word of God, they sent ",
+        {
+          "note": "Rock"
+        },
+        "Rock and ",
         {
           "name": "John"
         },
@@ -4716,7 +4786,11 @@
           "c": 9,
           "v": 18
         },
-        "At that instant, something like scales fell from Saul’s eyes, and his sight was restored. He got up and was •cleansed, ",
+        "At that instant, something like scales fell from Saul’s eyes, and his sight was restored. He got up and was ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed, ",
         {
           "c": 9,
           "v": 19
@@ -4777,7 +4851,11 @@
           "c": 9,
           "v": 22
         },
-        "But Saul was empowered all the more, and he confounded the •Jews living in Damascus by proving that ",
+        "But Saul was empowered all the more, and he confounded the ",
+        {
+          "note": "Jews"
+        },
+        "Jews living in Damascus by proving that ",
         {
           "name": "Jesus"
         },
@@ -4810,7 +4888,11 @@
           "c": 9,
           "v": 23
         },
-        "After many days had passed, the •Jews conspired to kill him, ",
+        "After many days had passed, the ",
+        {
+          "note": "Jews"
+        },
+        "Jews conspired to kill him, ",
         {
           "c": 9,
           "v": 24
@@ -4918,7 +5000,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •community throughout Judea, Galilee, and Samaria experienced a time of peace. It grew in strength and numbers, living in the fear of the Lord and the encouragement of the Holy Spirit."
+        " ",
+        {
+          "note": "community"
+        },
+        "community throughout Judea, Galilee, and Samaria experienced a time of peace. It grew in strength and numbers, living in the fear of the Lord and the encouragement of the Holy Spirit."
       ],
       "classes": [
         "m"
@@ -4932,7 +5018,11 @@
           "c": 9,
           "v": 32
         },
-        "As •Rock traveled throughout the area, he went to visit the ",
+        "As ",
+        {
+          "note": "Rock"
+        },
+        "Rock traveled throughout the area, he went to visit the ",
         {
           "fmt": "add",
           "text": "Lord’s"
@@ -5152,7 +5242,11 @@
         {
           "name": "Simon"
         },
-        " who is called ‘•Rock.’. ",
+        " who is called ‘",
+        {
+          "note": "Rock"
+        },
+        "Rock.’. ",
         {
           "c": 10,
           "v": 6
@@ -5383,7 +5477,11 @@
           "c": 10,
           "v": 22
         },
-        "“Cornelius the centurion has sent us,” they said. “He is a righteous and God-fearing man with a good reputation among the whole •Jewish nation. A holy messenger instructed him to request your presence in his home so he could hear a message from you.”"
+        "“Cornelius the centurion has sent us,” they said. “He is a righteous and God-fearing man with a good reputation among the whole ",
+        {
+          "note": "Jews"
+        },
+        "Jewish nation. A holy messenger instructed him to request your presence in his home so he could hear a message from you.”"
       ],
       "classes": [
         "m"
@@ -5455,7 +5553,11 @@
           "c": 10,
           "v": 28
         },
-        "He said to them, “You know how unlawful it is for a •Jew to associate with a foreigner or visit him. But God has shown me that I should not call any man defiled or impure. ",
+        "He said to them, “You know how unlawful it is for a ",
+        {
+          "note": "Jews"
+        },
+        "Jew to associate with a foreigner or visit him. But God has shown me that I should not call any man defiled or impure. ",
         {
           "c": 10,
           "v": 29
@@ -5571,7 +5673,11 @@
           "c": 10,
           "v": 37
         },
-        "You yourselves know what has happened throughout Judea, beginning in Galilee with the •cleansing that ",
+        "You yourselves know what has happened throughout Judea, beginning in Galilee with the ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing that ",
         {
           "name": "John"
         },
@@ -5588,7 +5694,11 @@
         {
           "name": "Jesus"
         },
-        " went around doing good and healing all who were oppressed by the •Accuser, because God was with him."
+        " went around doing good and healing all who were oppressed by the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser, because God was with him."
       ],
       "classes": [
         "m"
@@ -5729,7 +5839,11 @@
           "c": 11,
           "v": 2
         },
-        "So when •Rock went up to Jerusalem, the circumcised believers",
+        "So when ",
+        {
+          "note": "Rock"
+        },
+        "Rock went up to Jerusalem, the circumcised believers",
         {
           "fn": "11-2"
         },
@@ -5870,7 +5984,11 @@
         {
           "name": "John"
         },
-        " •cleansed with water, but you will be cleansed with the Holy Spirit.’",
+        " ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed with water, but you will be cleansed with the Holy Spirit.’",
         {
           "fn": "11-16"
         },
@@ -5926,7 +6044,11 @@
           "c": 11,
           "v": 19
         },
-        "Meanwhile those scattered by the persecution that began with Stephen traveled as far as Phoenicia, Cyprus, and Antioch, speaking the message only to •Jews. ",
+        "Meanwhile those scattered by the persecution that began with Stephen traveled as far as Phoenicia, Cyprus, and Antioch, speaking the message only to ",
+        {
+          "note": "Jews"
+        },
+        "Jews. ",
         {
           "c": 11,
           "v": 20
@@ -5963,7 +6085,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •community in Jerusalem, they sent Barnabas to Antioch. ",
+        " ",
+        {
+          "note": "community"
+        },
+        "community in Jerusalem, they sent Barnabas to Antioch. ",
         {
           "c": 11,
           "v": 23
@@ -6079,12 +6205,19 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •community. ",
+        " ",
+        {
+          "note": "community"
+        },
+        "community. ",
         {
           "c": 12,
           "v": 2
         },
-        "He had •",
+        "He had ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -6107,11 +6240,19 @@
           "c": 12,
           "v": 3
         },
-        "And seeing that this pleased the •Jews, ",
+        "And seeing that this pleased the ",
+        {
+          "note": "Jews"
+        },
+        "Jews, ",
         {
           "name": "Herod"
         },
-        " proceeded to seize •Rock during the Feast of Unleavened Bread.",
+        " proceeded to seize ",
+        {
+          "note": "Rock"
+        },
+        "Rock during the Feast of Unleavened Bread.",
         {
           "fn": "12-3"
         },
@@ -6213,7 +6354,11 @@
         {
           "name": "Herod"
         },
-        "’s grasp and from everything the •Jewish people were anticipating.”"
+        "’s grasp and from everything the ",
+        {
+          "note": "Jews"
+        },
+        "Jewish people were anticipating.”"
       ],
       "classes": [
         "m"
@@ -6227,7 +6372,10 @@
           "c": 12,
           "v": 12
         },
-        "And when he had realized this, he went to the house of •",
+        "And when he had realized this, he went to the house of ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -6444,7 +6592,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •community at Antioch there were prophets and teachers: Barnabas, ",
+        " ",
+        {
+          "note": "community"
+        },
+        "community at Antioch there were prophets and teachers: Barnabas, ",
         {
           "name": "Simeon"
         },
@@ -6488,7 +6640,11 @@
           "c": 13,
           "v": 5
         },
-        "When they arrived at Salamis, they proclaimed the word of God in the •Jewish synagogues. And ",
+        "When they arrived at Salamis, they proclaimed the word of God in the ",
+        {
+          "note": "Jews"
+        },
+        "Jewish synagogues. And ",
         {
           "name": "John"
         },
@@ -6539,7 +6695,11 @@
           "c": 13,
           "v": 10
         },
-        "and said, “O child of the •Accuser and enemy of all righteousness, you are full of all kinds of deceit and trickery! Will you never stop perverting the straight ways of the Lord? ",
+        "and said, “O child of the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser and enemy of all righteousness, you are full of all kinds of deceit and trickery! Will you never stop perverting the straight ways of the Lord? ",
         {
           "c": 13,
           "v": 11
@@ -6712,7 +6872,11 @@
         {
           "name": "John"
         },
-        " proclaimed a •cleansing of repentance to all the people of ",
+        " proclaimed a ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing of repentance to all the people of ",
         {
           "name": "Israel"
         },
@@ -7177,7 +7341,11 @@
           "c": 14,
           "v": 1
         },
-        "At Iconium, Paul and Barnabas went as usual into the •Jewish synagogue, where they spoke so well that a great number of Jews and Greeks believed. ",
+        "At Iconium, Paul and Barnabas went as usual into the ",
+        {
+          "note": "Jews"
+        },
+        "Jewish synagogue, where they spoke so well that a great number of Jews and Greeks believed. ",
         {
           "c": 14,
           "v": 2
@@ -7380,7 +7548,11 @@
           "c": 14,
           "v": 23
         },
-        "Paul and Barnabas appointed elders for them in each •community, praying and fasting as they entrusted them to the Lord, in whom they had believed."
+        "Paul and Barnabas appointed elders for them in each ",
+        {
+          "note": "community"
+        },
+        "community, praying and fasting as they entrusted them to the Lord, in whom they had believed."
       ],
       "classes": [
         "m"
@@ -7482,7 +7654,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •community, they passed through Phoenicia and Samaria, recounting the conversion of the Gentiles and bringing great joy to all the brothers. ",
+        " ",
+        {
+          "note": "community"
+        },
+        "community, they passed through Phoenicia and Samaria, recounting the conversion of the Gentiles and bringing great joy to all the brothers. ",
         {
           "c": 15,
           "v": 4
@@ -7587,7 +7763,10 @@
           "c": 15,
           "v": 13
         },
-        "When they had finished speaking, •",
+        "When they had finished speaking, ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -8036,7 +8215,11 @@
           "c": 16,
           "v": 1
         },
-        "Paul came to Derbe and then to Lystra, where he found a disciple named Timothy, the son of a believing •Jewish woman and a Greek father. ",
+        "Paul came to Derbe and then to Lystra, where he found a disciple named Timothy, the son of a believing ",
+        {
+          "note": "Jews"
+        },
+        "Jewish woman and a Greek father. ",
         {
           "c": 16,
           "v": 2
@@ -8071,7 +8254,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •communities were strengthened in the faith and grew daily in numbers."
+        " ",
+        {
+          "note": "community"
+        },
+        "communities were strengthened in the faith and grew daily in numbers."
       ],
       "classes": [
         "m"
@@ -8208,7 +8395,11 @@
           "c": 16,
           "v": 15
         },
-        "And when she and her household had been •cleansed, she urged us, “If you consider me a believer in the Lord, come and stay at my house.” And she persuaded us."
+        "And when she and her household had been ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed, she urged us, “If you consider me a believer in the Lord, come and stay at my house.” And she persuaded us."
       ],
       "classes": [
         "m"
@@ -8517,7 +8708,11 @@
           "c": 17,
           "v": 1
         },
-        "When they had passed through Amphipolis and Apollonia, they came to Thessalonica, where there was a •Jewish synagogue. ",
+        "When they had passed through Amphipolis and Apollonia, they came to Thessalonica, where there was a ",
+        {
+          "note": "Jews"
+        },
+        "Jewish synagogue. ",
         {
           "c": 17,
           "v": 2
@@ -8561,7 +8756,11 @@
           "c": 17,
           "v": 5
         },
-        "The •Jews, however, became jealous. So they brought in some troublemakers from the marketplace, formed a mob, and sent the city into an uproar. They raided Jason’s house in search of Paul and Silas, hoping to bring them out to the people. ",
+        "The ",
+        {
+          "note": "Jews"
+        },
+        "Jews, however, became jealous. So they brought in some troublemakers from the marketplace, formed a mob, and sent the city into an uproar. They raided Jason’s house in search of Paul and Silas, hoping to bring them out to the people. ",
         {
           "c": 17,
           "v": 6
@@ -8943,7 +9142,11 @@
           "c": 18,
           "v": 2
         },
-        "There he found a •Jew named Aquila, a native of Pontus, who had recently come from Italy with his wife Priscilla because Claudius had ordered all the Jews to leave Rome. Paul went to visit them, ",
+        "There he found a ",
+        {
+          "note": "Jews"
+        },
+        "Jew named Aquila, a native of Pontus, who had recently come from Italy with his wife Priscilla because Claudius had ordered all the Jews to leave Rome. Paul went to visit them, ",
         {
           "c": 18,
           "v": 3
@@ -9005,7 +9208,11 @@
           "c": 18,
           "v": 8
         },
-        "Crispus, the synagogue leader, and his whole household believed in the Lord. And many of the Corinthians who heard the message believed and were •cleansed."
+        "Crispus, the synagogue leader, and his whole household believed in the Lord. And many of the Corinthians who heard the message believed and were ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed."
       ],
       "classes": [
         "m"
@@ -9176,7 +9383,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •community. Then he went down to Antioch."
+        " ",
+        {
+          "note": "community"
+        },
+        "community. Then he went down to Antioch."
       ],
       "classes": [
         "m"
@@ -9337,7 +9548,11 @@
           "c": 19,
           "v": 3
         },
-        "“Into what, then, were you •cleansed?” Paul asked."
+        "“Into what, then, were you ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed?” Paul asked."
       ],
       "classes": [
         "m"
@@ -9449,7 +9664,11 @@
         {
           "fn": "19-10"
         },
-        " •Jews and Greeks alike, heard the word of the Lord."
+        " ",
+        {
+          "note": "Jews"
+        },
+        "Jews and Greeks alike, heard the word of the Lord."
       ],
       "classes": [
         "m"
@@ -9496,7 +9715,11 @@
           "c": 19,
           "v": 13
         },
-        "Now there were some itinerant •Jewish exorcists who tried to invoke the name of the Lord ",
+        "Now there were some itinerant ",
+        {
+          "note": "Jews"
+        },
+        "Jewish exorcists who tried to invoke the name of the Lord ",
         {
           "name": "Jesus"
         },
@@ -9724,7 +9947,11 @@
           "c": 19,
           "v": 32
         },
-        "Meanwhile the •assembly was in turmoil. Some were shouting one thing and some another, and most of them did not even know why they were there. ",
+        "Meanwhile the ",
+        {
+          "note": "community"
+        },
+        "assembly was in turmoil. Some were shouting one thing and some another, and most of them did not even know why they were there. ",
         {
           "c": 19,
           "v": 33
@@ -9839,7 +10066,11 @@
           "c": 20,
           "v": 3
         },
-        "where he stayed three months. And when the •Jews formed a plot against him as he was about to sail for Syria, he decided to go back through Macedonia."
+        "where he stayed three months. And when the ",
+        {
+          "note": "Jews"
+        },
+        "Jews formed a plot against him as he was about to sail for Syria, he decided to go back through Macedonia."
       ],
       "classes": [
         "m",
@@ -10038,7 +10269,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •community."
+        " ",
+        {
+          "note": "community"
+        },
+        "community."
       ],
       "classes": [
         "m"
@@ -10377,7 +10612,11 @@
           "c": 21,
           "v": 11
         },
-        "Coming over to us, he took Paul’s belt, bound his own feet and hands, and said, “The Holy Spirit says: ‘In this way the •Jews of Jerusalem will bind the owner of this belt and hand him over to the Gentiles.’” ",
+        "Coming over to us, he took Paul’s belt, bound his own feet and hands, and said, “The Holy Spirit says: ‘In this way the ",
+        {
+          "note": "Jews"
+        },
+        "Jews of Jerusalem will bind the owner of this belt and hand him over to the Gentiles.’” ",
         {
           "c": 21,
           "v": 12
@@ -10453,7 +10692,10 @@
           "c": 21,
           "v": 18
         },
-        "The next day Paul went in with us to see •",
+        "The next day Paul went in with us to see ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -10773,7 +11015,11 @@
           "c": 22,
           "v": 3
         },
-        "“I am a •Jew, born in Tarsus of Cilicia, but raised in this city. I was educated at the feet of Gamaliel in strict conformity to the law of our fathers. I was just as zealous for God as any of you are today."
+        "“I am a ",
+        {
+          "note": "Jews"
+        },
+        "Jew, born in Tarsus of Cilicia, but raised in this city. I was educated at the feet of Gamaliel in strict conformity to the law of our fathers. I was just as zealous for God as any of you are today."
       ],
       "classes": [
         "m"
@@ -10916,7 +11162,11 @@
           "c": 22,
           "v": 16
         },
-        "And now what are you waiting for? Get up, be •cleansed, and wash your sins away, calling on his name.’"
+        "And now what are you waiting for? Get up, be ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed, and wash your sins away, calling on his name.’"
       ],
       "classes": [
         "m"
@@ -11641,7 +11891,11 @@
           "c": 24,
           "v": 5
         },
-        "We have found this man to be a pestilence, stirring up dissension among the •Jews all over the world. He is a ringleader of the sect of the Nazarenes, ",
+        "We have found this man to be a pestilence, stirring up dissension among the ",
+        {
+          "note": "Jews"
+        },
+        "Jews all over the world. He is a ringleader of the sect of the Nazarenes, ",
         {
           "c": 24,
           "v": 6
@@ -11890,7 +12144,11 @@
           "c": 25,
           "v": 2
         },
-        "where the chief priests and •Jewish leaders presented their case against Paul. They urged Festus ",
+        "where the chief priests and ",
+        {
+          "note": "Jews"
+        },
+        "Jewish leaders presented their case against Paul. They urged Festus ",
         {
           "c": 25,
           "v": 3
@@ -11934,7 +12192,11 @@
           "c": 25,
           "v": 7
         },
-        "When Paul arrived, the •Jews who had come down from Jerusalem stood around him, bringing many serious charges that they could not prove."
+        "When Paul arrived, the ",
+        {
+          "note": "Jews"
+        },
+        "Jews who had come down from Jerusalem stood around him, bringing many serious charges that they could not prove."
       ],
       "classes": [
         "m"
@@ -12251,12 +12513,20 @@
           "c": 26,
           "v": 2
         },
-        "“King Agrippa, I consider myself fortunate to stand before you today to defend myself against all the accusations of the •Jews, ",
+        "“King Agrippa, I consider myself fortunate to stand before you today to defend myself against all the accusations of the ",
+        {
+          "note": "Jews"
+        },
+        "Jews, ",
         {
           "c": 26,
           "v": 3
         },
-        "especially since you are acquainted with all the •Jewish customs and controversies. I beg you, therefore, to listen to me patiently."
+        "especially since you are acquainted with all the ",
+        {
+          "note": "Jews"
+        },
+        "Jewish customs and controversies. I beg you, therefore, to listen to me patiently."
       ],
       "classes": [
         "m"
@@ -12399,7 +12669,11 @@
           "c": 26,
           "v": 18
         },
-        "to open their eyes, so that they may turn from darkness to light and from the power of the •Satan to God, that they may receive forgiveness of sins and an inheritance among those sanctified by faith in me.’"
+        "to open their eyes, so that they may turn from darkness to light and from the power of the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan to God, that they may receive forgiveness of sins and an inheritance among those sanctified by faith in me.’"
       ],
       "classes": [
         "m"
@@ -13475,9 +13749,9 @@
   ],
   "footnotes": {
     "1-4": "Or <span class=\"fqa\">eating together</span>",
-    "1-5": "Or <span class=\"fqa\">For John •cleansed in water, but in a few days you will be cleansed in the Holy Spirit</span>; cited in <a href=\"Acts.html#11-16\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 11:16</a>",
+    "1-5": "Or <span class=\"fqa\">For John <a href=\"BulletNotes.html#cleanse\">•</a>cleansed in water, but in a few days you will be cleansed in the Holy Spirit</span>; cited in <a href=\"Acts.html#11-16\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 11:16</a>",
     "1-12": "A Sabbath day’s journey is 2,000 cubits (approximately 3,000 feet or 914.4 meters)",
-    "1-13": "Traditionally <span class=\"fqa\">James</span>; Greek <span class=\"tl\">Iakobos</span>, the Hellenized form of Jacob. See •Jacob. Also twice more in this verse.",
+    "1-13": "Traditionally <span class=\"fqa\">James</span>; Greek <span class=\"tl\">Iakobos</span>, the Hellenized form of Jacob. See <a href=\"BulletNotes.html#Jacob\">•</a>Jacob. Also twice more in this verse.",
     "1-20": "<a href=\"Psalms.html#69-25\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 69:25</a>",
     "1-20b": "<a href=\"Psalms.html#109-8\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 109:8</a>",
     "2-1": "That is, Shavuot, the late spring feast of pilgrimage to Jerusalem; it is also known as the Feast of Harvest (see <a href=\"Exodus.html#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a>) or the Feast of Weeks (see <a href=\"Exodus.html#34-22\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 34:22</a>).",

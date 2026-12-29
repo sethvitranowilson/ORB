@@ -187,7 +187,11 @@
           "fmt": "add",
           "text": "declassified"
         },
-        " •secret of his will according to his good pleasure, which he purposed in ",
+        " ",
+        {
+          "note": "secret"
+        },
+        "secret of his will according to his good pleasure, which he purposed in ",
         {
           "slot": "mashiach",
           "form": "with_one"
@@ -364,7 +368,11 @@
           "fmt": "add",
           "text": "his"
         },
-        " •community, ",
+        " ",
+        {
+          "note": "community"
+        },
+        "community, ",
         {
           "c": 1,
           "v": 23
@@ -736,7 +744,11 @@
           "fmt": "add",
           "text": "declassified"
         },
-        " •secret made known to me by revelation, as I have already written briefly. ",
+        " ",
+        {
+          "note": "secret"
+        },
+        "secret made known to me by revelation, as I have already written briefly. ",
         {
           "c": 3,
           "v": 4
@@ -823,7 +835,11 @@
           "fmt": "add",
           "text": "his"
         },
-        " •community, the manifold wisdom of God should be made known to the rulers and authorities in the heavenly realms, ",
+        " ",
+        {
+          "note": "community"
+        },
+        "community, the manifold wisdom of God should be made known to the rulers and authorities in the heavenly realms, ",
         {
           "c": 3,
           "v": 11
@@ -1025,7 +1041,11 @@
           "c": 4,
           "v": 5
         },
-        "one Lord, one faith, one •cleansing; ",
+        "one Lord, one faith, one ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing; ",
         {
           "c": 4,
           "v": 6
@@ -1292,7 +1312,11 @@
           "c": 4,
           "v": 27
         },
-        "and do not give the •Accuser a foothold."
+        "and do not give the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser a foothold."
       ],
       "classes": [
         "m"
@@ -1681,7 +1705,11 @@
           "fmt": "add",
           "text": "his"
         },
-        " •community, his body, of which he is the Savior. ",
+        " ",
+        {
+          "note": "community"
+        },
+        "community, his body, of which he is the Savior. ",
         {
           "c": 5,
           "v": 24
@@ -1790,7 +1818,11 @@
           "fmt": "add",
           "text": "declassified"
         },
-        " •secret is profound, but I am speaking about ",
+        " ",
+        {
+          "note": "secret"
+        },
+        "secret is profound, but I am speaking about ",
         {
           "slot": "mashiach",
           "form": "with_one"
@@ -1964,7 +1996,11 @@
           "c": 6,
           "v": 11
         },
-        "Put on the full armor of God, so that you can make your stand against the •Accuser’s schemes. ",
+        "Put on the full armor of God, so that you can make your stand against the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser’s schemes. ",
         {
           "c": 6,
           "v": 12
@@ -2032,7 +2068,11 @@
           "fmt": "add",
           "text": "declassified"
         },
-        " •secret of the good news, ",
+        " ",
+        {
+          "note": "secret"
+        },
+        "secret of the good news, ",
         {
           "c": 6,
           "v": 20

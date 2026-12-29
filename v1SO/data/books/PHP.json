@@ -1089,7 +1089,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •community; as to righteousness in the law, faultless."
+        " ",
+        {
+          "note": "community"
+        },
+        "community; as to righteousness in the law, faultless."
       ],
       "classes": [
         "m"
@@ -1493,7 +1497,11 @@
           "c": 4,
           "v": 15
         },
-        "And as you Philippians know, in the early days of the good news, when I left Macedonia, no •community but you partnered with me in the matter of giving and receiving. ",
+        "And as you Philippians know, in the early days of the good news, when I left Macedonia, no ",
+        {
+          "note": "community"
+        },
+        "community but you partnered with me in the matter of giving and receiving. ",
         {
           "c": 4,
           "v": 16

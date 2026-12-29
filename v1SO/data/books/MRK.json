@@ -138,12 +138,20 @@
         {
           "fn": "1-4"
         },
-        " appeared in the wilderness, proclaiming a •cleansing of repentance for the forgiveness of sins. ",
+        " appeared in the wilderness, proclaiming a ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing of repentance for the forgiveness of sins. ",
         {
           "c": 1,
           "v": 5
         },
-        "People went out to him from all of Jerusalem and the countryside of Judea. Confessing their sins, they were being •cleansed by him in the Jordan River."
+        "People went out to him from all of Jerusalem and the countryside of Judea. Confessing their sins, they were being ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed by him in the Jordan River."
       ],
       "classes": [
         "m"
@@ -260,7 +268,11 @@
           "c": 1,
           "v": 13
         },
-        "and he was there for forty days, being tempted by the •Satan. He was with the wild animals, and the ",
+        "and he was there for forty days, being tempted by the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan. He was with the wild animals, and the ",
         {
           "fmt": "add",
           "text": "heavenly"
@@ -1560,7 +1572,10 @@
         {
           "name": "Thomas"
         },
-        ", •",
+        ", ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -1682,7 +1697,11 @@
         {
           "fn": "3-23"
         },
-        " “How can the •Satan drive out the Satan? ",
+        " “How can the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan drive out the Satan? ",
         {
           "c": 3,
           "v": 24
@@ -1988,7 +2007,11 @@
         {
           "name": "Jesus"
         },
-        " was alone with the Twelve and those around him, they asked him about the •parable."
+        " was alone with the Twelve and those around him, they asked him about the ",
+        {
+          "note": "parable"
+        },
+        "parable."
       ],
       "classes": [
         "m"
@@ -2116,7 +2139,11 @@
         {
           "fn": "4-15"
         },
-        " along the path, where the word is sown. As soon as they hear it, the •Satan comes and takes away the word that was sown in them."
+        " along the path, where the word is sown. As soon as they hear it, the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan comes and takes away the word that was sown in them."
       ],
       "classes": [
         "m"
@@ -2929,7 +2956,14 @@
           "c": 5,
           "v": 37
         },
-        "And he did not allow anyone to accompany him except •Rock, •",
+        "And he did not allow anyone to accompany him except ",
+        {
+          "note": "Rock"
+        },
+        "Rock, ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -3049,11 +3083,17 @@
           "c": 6,
           "v": 3
         },
-        "Isn’t this the carpenter, the son of •",
+        "Isn’t this the carpenter, the son of ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
-        " and the brother of •",
+        " and the brother of ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -3911,7 +3951,11 @@
           "c": 7,
           "v": 3
         },
-        "Now in holding to the tradition of the elders, the Pharisees and all the •Jews do not eat until they wash their hands ceremonially.",
+        "Now in holding to the tradition of the elders, the Pharisees and all the ",
+        {
+          "note": "Jews"
+        },
+        "Jews do not eat until they wash their hands ceremonially.",
         {
           "fn": "7-3"
         },
@@ -4132,7 +4176,11 @@
         {
           "name": "Jesus"
         },
-        " had left the crowd and gone into the house, his disciples inquired about the •parable."
+        " had left the crowd and gone into the house, his disciples inquired about the ",
+        {
+          "note": "parable"
+        },
+        "parable."
       ],
       "classes": [
         "m"
@@ -4902,7 +4950,10 @@
       "type": "p",
       "c": 8,
       "parts": [
-        "•Rock answered, “You are ",
+        {
+          "note": "Rock"
+        },
+        "Rock answered, “You are ",
         {
           "slot": "mashiach",
           "form": "with_one"
@@ -5100,7 +5151,14 @@
         {
           "name": "Jesus"
         },
-        " took with him •Rock, •",
+        " took with him ",
+        {
+          "note": "Rock"
+        },
+        "Rock, ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -6210,7 +6268,10 @@
           "c": 10,
           "v": 28
         },
-        "•Rock began to say to him, “Look, we have left everything and followed you.”"
+        {
+          "note": "Rock"
+        },
+        "Rock began to say to him, “Look, we have left everything and followed you.”"
       ],
       "classes": [
         "m"
@@ -6314,7 +6375,10 @@
           "c": 10,
           "v": 35
         },
-        "Then •",
+        "Then ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -6376,7 +6440,11 @@
         {
           "name": "Jesus"
         },
-        " replied. “Can you drink the cup I will drink, or be •cleansed with the cleansing I am cleansed with?”"
+        " replied. “Can you drink the cup I will drink, or be ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed with the cleansing I am cleansed with?”"
       ],
       "classes": [
         "m"
@@ -6986,7 +7054,10 @@
           "c": 11,
           "v": 21
         },
-        "•Rock remembered it and said, “Look, Rabbi! The fig tree you cursed has withered.”"
+        {
+          "note": "Rock"
+        },
+        "Rock remembered it and said, “Look, Rabbi! The fig tree you cursed has withered.”"
       ],
       "classes": [
         "m"
@@ -7175,7 +7246,11 @@
         {
           "name": "Jesus"
         },
-        " began to speak to them in •parables: “A man planted a vineyard. He put a wall around it, dug a wine vat, and built a watchtower. Then he rented it out to some tenants and went away on a journey."
+        " began to speak to them in ",
+        {
+          "note": "parable"
+        },
+        "parables: “A man planted a vineyard. He put a wall around it, dug a wine vat, and built a watchtower. Then he rented it out to some tenants and went away on a journey."
       ],
       "classes": [
         "m",
@@ -8024,7 +8099,14 @@
         {
           "name": "Jesus"
         },
-        " was sitting on the Mount of Olives opposite the temple, •Rock, •",
+        " was sitting on the Mount of Olives opposite the temple, ",
+        {
+          "note": "Rock"
+        },
+        "Rock, ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -8365,7 +8447,11 @@
           "c": 13,
           "v": 28
         },
-        "Now learn this •parable from the fig tree: As soon as its branches become tender and sprout leaves, you know that summer is near. ",
+        "Now learn this ",
+        {
+          "note": "parable"
+        },
+        "parable from the fig tree: As soon as its branches become tender and sprout leaves, you know that summer is near. ",
         {
           "c": 13,
           "v": 29
@@ -8982,7 +9068,10 @@
           "c": 14,
           "v": 29
         },
-        "•Rock declared, “Even if all fall away, I never will.”"
+        {
+          "note": "Rock"
+        },
+        "Rock declared, “Even if all fall away, I never will.”"
       ],
       "classes": [
         "m"
@@ -9061,7 +9150,10 @@
           "c": 14,
           "v": 33
         },
-        "He took with him Rock, •",
+        "He took with him Rock, ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -9841,7 +9933,11 @@
           "c": 15,
           "v": 9
         },
-        "“Do you want me to release to you the King of the •Jews?” ",
+        "“Do you want me to release to you the King of the ",
+        {
+          "note": "Jews"
+        },
+        "Jews?” ",
         {
           "name": "Pilate"
         },
@@ -10374,7 +10470,10 @@
           "c": 15,
           "v": 40
         },
-        "And there were also women watching from a distance. Among them were •",
+        "And there were also women watching from a distance. Among them were ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -10382,7 +10481,10 @@
         {
           "name": "Miriam"
         },
-        " the mother of •",
+        " the mother of ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -10557,7 +10659,10 @@
           "c": 16,
           "v": 1
         },
-        "When the Sabbath was over, •",
+        "When the Sabbath was over, ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -10565,7 +10670,10 @@
         {
           "name": "Miriam"
         },
-        " the mother of •",
+        " the mother of ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -10625,7 +10733,11 @@
           "c": 16,
           "v": 7
         },
-        "But go, tell his disciples and •Rock, ‘He is going ahead of you into Galilee. There you will see him, just as he told you.’”"
+        "But go, tell his disciples and ",
+        {
+          "note": "Rock"
+        },
+        "Rock, ‘He is going ahead of you into Galilee. There you will see him, just as he told you.’”"
       ],
       "classes": [
         "m"
@@ -10796,7 +10908,11 @@
           "c": 16,
           "v": 16
         },
-        "Whoever believes and is •cleansed will be saved, but whoever does not believe will be condemned. ",
+        "Whoever believes and is ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed will be saved, but whoever does not believe will be condemned. ",
         {
           "c": 16,
           "v": 17
@@ -10872,12 +10988,12 @@
     "1-2": "BYZ and TR <span class=\"fqa\">in the prophets:</span>",
     "1-2b": "<a href=\"Malachi.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 3:1</a>",
     "1-3": "<a href=\"Isaiah.html#40-3\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:3</a> (see also Septuagint Greek)",
-    "1-4": "More literally <span class=\"fqa\">the Cleanser</span> or <span class=\"fqa\">the one who cleanses</span>; Greek <span class=\"tl\">o baptizon</span>, from <span class=\"tl\">baptizo</span> “to submerge, dip, wash,” often with the sense of ceremonially cleansing of impurity by submerging in water. See •cleanse.",
+    "1-4": "More literally <span class=\"fqa\">the Cleanser</span> or <span class=\"fqa\">the one who cleanses</span>; Greek <span class=\"tl\">o baptizon</span>, from <span class=\"tl\">baptizo</span> “to submerge, dip, wash,” often with the sense of ceremonially cleansing of impurity by submerging in water. See <a href=\"BulletNotes.html#cleanse\">•</a>cleanse.",
     "1-8": "Or <span class=\"fqa\">in water</span>",
     "1-8b": "Or <span class=\"fqa\">in the Holy Spirit</span>",
     "1-10": "Or <span class=\"fqa\">he saw</span>; see <a href=\"John.html#1-32\" rel=\"noopener noreferrer\" target=\"_blank\">John 1:32–33</a>",
     "1-14": "BYZ and TR <span class=\"fqa\">the good news of the kingdom of God</span>",
-    "1-19": "Traditionally <span class=\"fqa\">James</span>; Greek <span class=\"tl\">Iakobos</span>, the Hellenized form of Jacob. See •Jacob.",
+    "1-19": "Traditionally <span class=\"fqa\">James</span>; Greek <span class=\"tl\">Iakobos</span>, the Hellenized form of Jacob. See <a href=\"BulletNotes.html#Jacob\">•</a>Jacob.",
     "1-40": "A <span class=\"fq\">leper</span> was one afflicted with a skin disease. See Leviticus 13.",
     "1-41": "SBL <span class=\"fqa\">Moved with indignation</span>",
     "1-44": "See <a href=\"Leviticus.html#14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 14:1–32</a>.",
@@ -10887,15 +11003,15 @@
     "3-14": "ECM, SBL, NE, BYZ, and TR do not include <span class=\"fqa\">whom he designated as emissaries</span>.",
     "3-15": "BYZ and TR include <span class=\"fqa\">to heal sicknesses, and</span>",
     "3-16": "SBL, NE, and WH; ECM, BYZ, and TR do not include <span class=\"fq\">These are the twelve he appointed</span>.",
-    "3-16b": "Greek <span class=\"tl\">Petros</span>, traditionally “Peter.” See •Rock.",
+    "3-16b": "Greek <span class=\"tl\">Petros</span>, traditionally “Peter.” See <a href=\"BulletNotes.html#Rock\">•</a>Rock.",
     "3-18": "Greek <span class=\"tl\">Cananean</span>",
     "3-19": "More literally <span class=\"fqa\">who also betrayed him</span>",
     "3-20": "More literally <span class=\"fqa\">Then he comes to a house</span>",
     "3-22": "WH <span class=\"fqa\">Beezeboul</span>; Vulgate <span class=\"fqa\">Beelzebub</span>",
-    "3-23": "Or <span class=\"fqa\">examples</span> (see •parable)",
+    "3-23": "Or <span class=\"fqa\">examples</span> (see <a href=\"BulletNotes.html#parable\">•</a>parable)",
     "3-32": "ECM, SBL, WH, and TR; NE and BYZ include <span class=\"fqa\">and your sisters</span>.",
-    "4-2": "A <span class=\"fq\">parable</span> or <span class=\"fqa\">proverb</span> (neither Greek nor Hebrew make a distinction between the two) is an example, illustration, comparison, or riddle, intended to be pondered in order to gain wisdom. We might more colloquially call them “food for thought.” See •parable.",
-    "4-11": "Or <span class=\"fqa\">inside scoop</span> (Greek <span class=\"tl\">mysterion</span>); see •secret",
+    "4-2": "A <span class=\"fq\">parable</span> or <span class=\"fqa\">proverb</span> (neither Greek nor Hebrew make a distinction between the two) is an example, illustration, comparison, or riddle, intended to be pondered in order to gain wisdom. We might more colloquially call them “food for thought.” See <a href=\"BulletNotes.html#parable\">•</a>parable.",
+    "4-11": "Or <span class=\"fqa\">inside scoop</span> (Greek <span class=\"tl\">mysterion</span>); see <a href=\"BulletNotes.html#secret\">•</a>secret",
     "4-12": "<a href=\"Isaiah.html#6-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 6:9–10</a> (see also Septuagint Greek)",
     "4-15": "Or <span class=\"fqa\">the word</span>; similarly in verses 16, 18, and 20; more literally <span class=\"fqa\">Now these are the ones</span>",
     "4-29": "See <a href=\"Joel.html#3-13\" rel=\"noopener noreferrer\" target=\"_blank\">Joel 3:13</a>, including Septuagint Greek.",
@@ -10906,7 +11022,7 @@
     "6-8": "Or <span class=\"fqa\">copper coins</span>",
     "6-11": "BYZ and TR include <span class=\"fqa\">Truly I tell you, it will be more tolerable for Sodom and Gomorrah on the day of judgment than for that town</span>; see <a href=\"Matthew.html#10-15\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 10:15</a>.",
     "6-14": "More literally <span class=\"fqa\">they were saying</span>; some manuscripts <span class=\"fqa\">he was saying</span>",
-    "6-14b": "More literally <span class=\"fqa\">John the Cleanser</span> or <span class=\"fqa\">John, the one who was cleansing</span> (also in verses 24); see •cleanse",
+    "6-14b": "More literally <span class=\"fqa\">John the Cleanser</span> or <span class=\"fqa\">John, the one who was cleansing</span> (also in verses 24); see <a href=\"BulletNotes.html#cleanse\">•</a>cleanse",
     "6-22": "Some early manuscripts <span class=\"fqa\">When his daughter Herodias</span>",
     "6-37": "A denarius was customarily a day’s wage for a laborer; see <a href=\"Matthew.html#20-2\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 20:2</a>.",
     "6-48": "That is, between three and six in the morning",
@@ -10927,8 +11043,8 @@
     "8-9": "<span class=\"fq\">Men</span> is implied here, that is, in addition to women and children; see <a href=\"Matthew.html#15-38\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 15:38</a>.",
     "8-18": "See <a href=\"Deuteronomy.html#29-4\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 29:4</a>, <a href=\"Isaiah.html#42-20\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 42:20</a>, <a href=\"Jeremiah.html#5-21\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 5:21</a>, and <a href=\"Ezekiel.html#12-2\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 12:2</a>.",
     "8-26": "BYZ and TR <span class=\"fqa\">“Do not go and tell anyone in the village.”</span>",
-    "8-28": "More literally <span class=\"fqa\">Cleanser</span>; see •cleanse",
-    "8-33": "Or <span class=\"fqa\">Satan</span>, though as a title and not a name (from Hebrew <span class=\"tl\">satan</span>; see •accuser).",
+    "8-28": "More literally <span class=\"fqa\">Cleanser</span>; see <a href=\"BulletNotes.html#cleanse\">•</a>cleanse",
+    "8-33": "Or <span class=\"fqa\">Satan</span>, though as a title and not a name (from Hebrew <span class=\"tl\">satan</span>; see <a href=\"BulletNotes.html#Accuser\">•</a>accuser).",
     "9-5": "Or <span class=\"fqa\">three tabernacles</span>",
     "9-18": "Or <span class=\"fqa\">and is withering away</span>",
     "9-24": "BYZ and TR <span class=\"fqa\">cried out with tears</span>",
@@ -10977,7 +11093,7 @@
     "14-62b": "See <a href=\"Psalms.html#110-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 110:1</a> and <a href=\"Daniel.html#7-13\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:13</a>.",
     "14-68": "NE and WH do not include <span class=\"fq\">and the rooster crowed</span>.",
     "14-70": "BYZ and TR include <span class=\"fqa\">and your speech is similar</span>.",
-    "15-2": "Or <span class=\"fqa\">Judeans</span>; see •Jews. Also throughout this chapter.",
+    "15-2": "Or <span class=\"fqa\">Judeans</span>; see <a href=\"BulletNotes.html#Jews\">•</a>Jews. Also throughout this chapter.",
     "15-6": "More literally <span class=\"fqa\">Now at the feast he would release to them</span>",
     "15-24": "See <a href=\"Psalms.html#22-18\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:18</a>.",
     "15-25": "That is, nine in the morning",

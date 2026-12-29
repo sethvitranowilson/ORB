@@ -686,7 +686,11 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "to enter your •community."
+        "to enter your ",
+        {
+          "note": "community"
+        },
+        "community."
       ],
       "classes": [
         "q2"

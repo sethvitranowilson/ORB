@@ -2877,7 +2877,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " of Hosts, who is enthroned between the •kerubs that are on it."
+        " of Hosts, who is enthroned between the ",
+        {
+          "note": "kerub"
+        },
+        "kerubs that are on it."
       ],
       "classes": [
         "m",
@@ -3496,7 +3500,11 @@
           "c": 7,
           "v": 6
         },
-        "For I have not lived in a house from the day I brought the Israelites up out of Egypt until this day, but I have moved about with a tent as my •home. ",
+        "For I have not lived in a house from the day I brought the Israelites up out of Egypt until this day, but I have moved about with a tent as my ",
+        {
+          "note": "home"
+        },
+        "home. ",
         {
           "c": 7,
           "v": 7
@@ -11266,7 +11274,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld entangled me;"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld entangled me;"
       ],
       "classes": [
         "q1"
@@ -11437,7 +11449,11 @@
           "c": 22,
           "v": 11
         },
-        "He mounted a •kerub and flew;"
+        "He mounted a ",
+        {
+          "note": "kerub"
+        },
+        "kerub and flew;"
       ],
       "classes": [
         "q1"

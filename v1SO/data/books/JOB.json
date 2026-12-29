@@ -126,7 +126,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " to the •Accuser."
+        " to the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser."
       ],
       "classes": [
         "m"
@@ -421,7 +425,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        ", and the •Accuser also came with them to present himself before him."
+        ", and the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser also came with them to present himself before him."
       ],
       "classes": [
         "m",
@@ -3564,7 +3572,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld does not come back up."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld does not come back up."
       ],
       "classes": [
         "q2"
@@ -3637,7 +3649,11 @@
           "c": 7,
           "v": 12
         },
-        "Am I the sea, or the •monster of the deep,"
+        "Am I the sea, or the ",
+        {
+          "note": "monster"
+        },
+        "monster of the deep,"
       ],
       "classes": [
         "q1"
@@ -4786,7 +4802,7 @@
       "parts": [
         "the helpers of ",
         {
-          "name": "Rahhab2"
+          "name": "Rahhab"
         },
         " cower beneath him."
       ],
@@ -8268,7 +8284,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld"
       ],
       "classes": [
         "q1",
@@ -10340,7 +10360,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld as my home,"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld as my home,"
       ],
       "classes": [
         "q1"
@@ -10417,7 +10441,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld?"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld?"
       ],
       "classes": [
         "q1"
@@ -10941,7 +10969,11 @@
           "c": 18,
           "v": 21
         },
-        "Surely such is the •home of the wicked"
+        "Surely such is the ",
+        {
+          "note": "home"
+        },
+        "home of the wicked"
       ],
       "classes": [
         "q1"
@@ -12772,7 +12804,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld in peace.",
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld in peace.",
         {
           "fn": "21-13"
         }
@@ -14998,7 +15034,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld steals those who have sinned."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld steals those who have sinned."
       ],
       "classes": [
         "q2"
@@ -15647,7 +15687,7 @@
       "parts": [
         "by his understanding he shattered ",
         {
-          "name": "Rahhab2"
+          "name": "Rahhab"
         },
         "."
       ],
@@ -16661,7 +16701,11 @@
           "c": 28,
           "v": 14
         },
-        "The •deep says, ‘It is not in me,’"
+        "The ",
+        {
+          "note": "deep"
+        },
+        "deep says, ‘It is not in me,’"
       ],
       "classes": [
         "q1"
@@ -18441,7 +18485,11 @@
       "type": "p",
       "c": 30,
       "parts": [
-        "I stand up in the •community gathering and cry for help."
+        "I stand up in the ",
+        {
+          "note": "community"
+        },
+        "community gathering and cry for help."
       ],
       "classes": [
         "q2"
@@ -24353,7 +24401,11 @@
       "type": "p",
       "c": 38,
       "parts": [
-        "or walked in the trenches of the •deep?"
+        "or walked in the trenches of the ",
+        {
+          "note": "deep"
+        },
+        "deep?"
       ],
       "classes": [
         "q2"
@@ -27153,7 +27205,11 @@
       "type": "p",
       "c": 41,
       "parts": [
-        "one would think the •deep had white hair!"
+        "one would think the ",
+        {
+          "note": "deep"
+        },
+        "deep had white hair!"
       ],
       "classes": [
         "q2"
@@ -27545,7 +27601,7 @@
     }
   ],
   "footnotes": {
-    "1-6": "Hebrew <span class=\"tl\">ha-satan</span> (see •Accuser); here and throughout Job",
+    "1-6": "Hebrew <span class=\"tl\">ha-satan</span> (see <a href=\"BulletNotes.html#Accuser\">•</a>Accuser); here and throughout Job",
     "2-9": "Or <span class=\"fqa\">Bless</span>",
     "3-8": "Or <span class=\"fqa\">curse the sea</span>",
     "4-15": "Or <span class=\"fqa\">a wind</span>",
@@ -27576,16 +27632,16 @@
     "21-13": "Or <span class=\"fqa\">in an instant</span>",
     "21-24": "More literally <span class=\"fqa\">His pails are full of milk</span>",
     "22-14": "Or <span class=\"fqa\">heaven’s horizon or the circle of the sky</span>",
-    "26-6": "More literally <span class=\"fqa\"><span class=\"add\">The</span></span> •Underworld",
+    "26-6": "More literally <span class=\"fqa\"><span class=\"add\">The</span></span> <a href=\"BulletNotes.html#Underworld\">•</a>Underworld",
     "26-6b": "Hebrew <span class=\"tl\">Abaddon</span>",
     "26-9": "Or <span class=\"fqa\">of His throne</span>",
     "26-12": "Or <span class=\"fqa\">stilled</span>",
     "26-13": "Hebrew <span class=\"tl\">nachash</span>; translated in most cases as <span class=\"fqa\">snake</span>",
-    "27-1": "Or <span class=\"fqa\">lift up his parable</span> (see •parable)",
+    "27-1": "Or <span class=\"fqa\">lift up his parable</span> (see <a href=\"BulletNotes.html#parable\">•</a>parable)",
     "28-11": "Masoretic Hebrew; Septuagint Greek and Vulgate <span class=\"fqa\">He searches</span>",
     "28-19": "That is, the upper Nile region",
     "28-22": "Hebrew <span class=\"tl\">Abaddon</span>",
-    "29-1": "Or <span class=\"fqa\">lift up his parable</span> (see •parable)",
+    "29-1": "Or <span class=\"fqa\">lift up his parable</span> (see <a href=\"BulletNotes.html#parable\">•</a>parable)",
     "29-4": "More literally <span class=\"fqa\">in the time of my harvest</span>",
     "30-4": "Or <span class=\"fqa\">their fuel</span>",
     "30-11": "More literally <span class=\"fqa\">the bridle</span>",

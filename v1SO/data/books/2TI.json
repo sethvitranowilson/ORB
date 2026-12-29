@@ -725,7 +725,11 @@
           "c": 2,
           "v": 26
         },
-        "Then they will come to their senses and escape the snare of the •Accuser, who has taken them captive to his will."
+        "Then they will come to their senses and escape the snare of the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser, who has taken them captive to his will."
       ],
       "classes": [
         "m"
@@ -1209,7 +1213,7 @@
     "2-14": "SBL, BYZ, and TR <span class=\"fqa\">the Lord</span>",
     "2-19": "<a href=\"Numbers.html#16-5\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 16:5</a> (see also Septuagint Greek)",
     "2-21": "More literally <span class=\"fqa\">purifies himself of these</span>",
-    "3-3": "Or <span class=\"fqa\">accusatory</span>; this is the same word translated <span class=\"fq\">Accuser</span> at the end of the previous chapter (see •Accuser).",
+    "3-3": "Or <span class=\"fqa\">accusatory</span>; this is the same word translated <span class=\"fq\">Accuser</span> at the end of the previous chapter (see <a href=\"BulletNotes.html#Accuser\">•</a>Accuser).",
     "3-8": "See Jasher 79:27. The <span class=\"it\">Book of Jashar</span> or the <span class=\"it\">Book of the Upright One</span> is often cited as <span class=\"it\">Jasher</span>.",
     "4-19": "<span class=\"fq\">Prisca</span> is a variant of <span class=\"fqa\">Priscilla</span>; see <a href=\"Acts.html#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 18:2</a>.",
     "4-22": "BYZ and TR include <span class=\"fqa\">Amen.</span>"

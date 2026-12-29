@@ -99,7 +99,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •community about your love. You will do well to send them on their way in a manner worthy of God. ",
+        " ",
+        {
+          "note": "community"
+        },
+        "community about your love. You will do well to send them on their way in a manner worthy of God. ",
         {
           "c": 1,
           "v": 7

@@ -46,7 +46,10 @@
           "slot": "mashiach",
           "form": "base"
         },
-        " and a brother of •",
+        " and a brother of ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -182,7 +185,11 @@
           "c": 1,
           "v": 9
         },
-        "But even the archmessenger Michael, when he disputed with the •Accuser over the body of Moses, did not presume to bring a slanderous charge against him, but said, “The Lord rebuke you!”",
+        "But even the archmessenger Michael, when he disputed with the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser over the body of Moses, did not presume to bring a slanderous charge against him, but said, “The Lord rebuke you!”",
         {
           "fn": "1-9"
         },

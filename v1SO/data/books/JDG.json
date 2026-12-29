@@ -9870,7 +9870,11 @@
         {
           "name": "Israel"
         },
-        " presented themselves in the •gathering of God’s people: 400,000 men on foot, armed with swords. ",
+        " presented themselves in the ",
+        {
+          "note": "community"
+        },
+        "gathering of God’s people: 400,000 men on foot, armed with swords. ",
         {
           "c": 20,
           "v": 3
@@ -10609,7 +10613,11 @@
         {
           "name": "Israel"
         },
-        " did not come to the •community gathering before ",
+        " did not come to the ",
+        {
+          "note": "community"
+        },
+        "community gathering before ",
         {
           "fmt": "nd",
           "text": "the LORD"

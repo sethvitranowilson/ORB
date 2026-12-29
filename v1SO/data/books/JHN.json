@@ -255,7 +255,11 @@
         {
           "name": "John"
         },
-        "’s testimony when the •Jewish ",
+        "’s testimony when the ",
+        {
+          "note": "Jews"
+        },
+        "Jewish ",
         {
           "fmt": "add",
           "text": "leaders"
@@ -396,7 +400,10 @@
           "c": 1,
           "v": 25
         },
-        "asked him, “Why then do you •",
+        "asked him, “Why then do you ",
+        {
+          "note": "cleanse"
+        },
         {
           "slot": "baptizo",
           "form": "base"
@@ -424,7 +431,10 @@
           "c": 1,
           "v": 26
         },
-        "“I •",
+        "“I ",
+        {
+          "note": "cleanse"
+        },
         {
           "slot": "baptizo",
           "form": "base"
@@ -460,7 +470,11 @@
         {
           "name": "John"
         },
-        " was •cleansing."
+        " was ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing."
       ],
       "classes": [
         "m"
@@ -507,7 +521,11 @@
           "c": 1,
           "v": 31
         },
-        "I myself did not know him, but the reason I came •cleansing with water was that he might be revealed to ",
+        "I myself did not know him, but the reason I came ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing with water was that he might be revealed to ",
         {
           "name": "Israel"
         },
@@ -534,12 +552,18 @@
           "c": 1,
           "v": 33
         },
-        "I myself did not know him, but the One who sent me to •",
+        "I myself did not know him, but the One who sent me to ",
+        {
+          "note": "cleanse"
+        },
         {
           "slot": "baptizo",
           "form": "base"
         },
-        " with water told me, ‘The man on whom you see the Spirit descend and rest is he who will •",
+        " with water told me, ‘The man on whom you see the Spirit descend and rest is he who will ",
+        {
+          "note": "cleanse"
+        },
         {
           "slot": "baptizo",
           "form": "base"
@@ -668,7 +692,11 @@
         {
           "name": "Simon"
         },
-        " the •Rock’s brother, was one of the two who heard ",
+        " the ",
+        {
+          "note": "Rock"
+        },
+        "Rock’s brother, was one of the two who heard ",
         {
           "name": "John"
         },
@@ -1007,7 +1035,11 @@
           "c": 2,
           "v": 6
         },
-        "Now six stone water jars had been set there for the •Jewish rites of purification. Each could hold from twenty to thirty gallons.",
+        "Now six stone water jars had been set there for the ",
+        {
+          "note": "Jews"
+        },
+        "Jewish rites of purification. Each could hold from twenty to thirty gallons.",
         {
           "fn": "2-6"
         },
@@ -1303,7 +1335,11 @@
           "c": 3,
           "v": 1
         },
-        "Now there was a man of the Pharisees named Nicodemus, a leader of the •Jews. ",
+        "Now there was a man of the Pharisees named Nicodemus, a leader of the ",
+        {
+          "note": "Jews"
+        },
+        "Jews. ",
         {
           "c": 3,
           "v": 2
@@ -1543,7 +1579,15 @@
         {
           "name": "Jesus"
         },
-        " and his disciples went into the •Judean countryside, where he spent some time with them and was •cleansing people."
+        " and his disciples went into the ",
+        {
+          "note": "Jews"
+        },
+        "Judean countryside, where he spent some time with them and was ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing people."
       ],
       "classes": [
         "m"
@@ -1730,7 +1774,11 @@
         {
           "fn": "4-1"
         },
-        " was gaining and •cleansing more disciples than ",
+        " was gaining and ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing more disciples than ",
         {
           "name": "John"
         },
@@ -1829,7 +1877,11 @@
           "c": 4,
           "v": 9
         },
-        "“You are a •Jew,” said the woman. “How can you ask for a drink from me, a Samaritan woman?” (For Jews do not associate with Samaritans.)",
+        "“You are a ",
+        {
+          "note": "Jews"
+        },
+        "Jew,” said the woman. “How can you ask for a drink from me, a Samaritan woman?” (For Jews do not associate with Samaritans.)",
         {
           "fn": "4-9"
         }
@@ -2467,7 +2519,11 @@
           "c": 5,
           "v": 1
         },
-        "Some time later there was a •Jewish feast, and ",
+        "Some time later there was a ",
+        {
+          "note": "Jews"
+        },
+        "Jewish feast, and ",
         {
           "name": "Jesus"
         },
@@ -3103,7 +3159,11 @@
           "c": 6,
           "v": 4
         },
-        "Now the •Jewish Feast of the Passover was near. ",
+        "Now the ",
+        {
+          "note": "Jews"
+        },
+        "Jewish Feast of the Passover was near. ",
         {
           "c": 6,
           "v": 5
@@ -3164,7 +3224,11 @@
         {
           "name": "Simon"
         },
-        " the •Rock’s brother, said to him, ",
+        " the ",
+        {
+          "note": "Rock"
+        },
+        "Rock’s brother, said to him, ",
         {
           "c": 6,
           "v": 9
@@ -3584,7 +3648,11 @@
           "c": 6,
           "v": 41
         },
-        "At this, the •Jews began to grumble about ",
+        "At this, the ",
+        {
+          "note": "Jews"
+        },
+        "Jews began to grumble about ",
         {
           "name": "Jesus"
         },
@@ -3928,7 +3996,11 @@
         {
           "name": "Jesus"
         },
-        " answered them, “Have I not chosen you, the Twelve? Yet one of you is an •accuser!” ",
+        " answered them, “Have I not chosen you, the Twelve? Yet one of you is an ",
+        {
+          "note": "Accuser"
+        },
+        "accuser!” ",
         {
           "c": 6,
           "v": 71
@@ -3986,7 +4058,11 @@
         {
           "name": "Jesus"
         },
-        " traveled throughout Galilee. He did not want to travel in Judea, because the •Judean ",
+        " traveled throughout Galilee. He did not want to travel in Judea, because the ",
+        {
+          "note": "Jews"
+        },
+        "Judean ",
         {
           "fmt": "add",
           "text": "leaders"
@@ -4988,7 +5064,11 @@
           "c": 8,
           "v": 22
         },
-        "So the •Judeans began to ask, “Will he kill himself, since he says, ‘Where I am going, you cannot come’?”"
+        "So the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans began to ask, “Will he kill himself, since he says, ‘Where I am going, you cannot come’?”"
       ],
       "classes": [
         "m"
@@ -5279,7 +5359,11 @@
           "c": 8,
           "v": 44
         },
-        "You belong to your father, the •Accuser, and you want to carry out his desires. He was a murderer from the beginning, refusing to uphold the truth, because there is no truth in him. When he lies, he speaks his native language, because he is a liar and the father of lies. ",
+        "You belong to your father, the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser, and you want to carry out his desires. He was a murderer from the beginning, refusing to uphold the truth, because there is no truth in him. When he lies, he speaks his native language, because he is a liar and the father of lies. ",
         {
           "c": 8,
           "v": 45
@@ -5781,7 +5865,11 @@
           "c": 9,
           "v": 18
         },
-        "The •Jewish ",
+        "The ",
+        {
+          "note": "Jews"
+        },
+        "Jewish ",
         {
           "fmt": "add",
           "text": "leaders"
@@ -6286,7 +6374,11 @@
           "c": 10,
           "v": 19
         },
-        "Again there was division among the •Judeans because of ",
+        "Again there was division among the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans because of ",
         {
           "name": "Jesus"
         },
@@ -6536,7 +6628,11 @@
         {
           "name": "John"
         },
-        " had first been •cleansing, and he stayed there. ",
+        " had first been ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing, and he stayed there. ",
         {
           "c": 10,
           "v": 41
@@ -6583,7 +6679,10 @@
           "c": 11,
           "v": 1
         },
-        "At this time a man named Lazarus was sick. He lived in Bethany, the village of •",
+        "At this time a man named Lazarus was sick. He lived in Bethany, the village of ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -6670,7 +6769,11 @@
           "c": 11,
           "v": 8
         },
-        "“Rabbi,” they replied, “the •Judeans just tried to stone you, and you are going back there?”"
+        "“Rabbi,” they replied, “the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans just tried to stone you, and you are going back there?”"
       ],
       "classes": [
         "m"
@@ -7373,7 +7476,11 @@
           "c": 11,
           "v": 55
         },
-        "Now the •Jewish Passover was near, and many people went up from the country to Jerusalem to ",
+        "Now the ",
+        {
+          "note": "Jews"
+        },
+        "Jewish Passover was near, and many people went up from the country to Jerusalem to ",
         {
           "slot": "baptizo",
           "form": "base"
@@ -7444,7 +7551,10 @@
           "c": 12,
           "v": 3
         },
-        "Then •",
+        "Then ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -7547,7 +7657,11 @@
           "c": 12,
           "v": 9
         },
-        "Meanwhile a large crowd of •Judeans learned that ",
+        "Meanwhile a large crowd of ",
+        {
+          "note": "Jews"
+        },
+        "Judeans learned that ",
         {
           "name": "Jesus"
         },
@@ -8266,7 +8380,11 @@
           "c": 13,
           "v": 2
         },
-        "The evening meal was underway, and the •Accuser had already put into the heart of ",
+        "The evening meal was underway, and the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser had already put into the heart of ",
         {
           "name": "Judah"
         },
@@ -8328,7 +8446,11 @@
         {
           "name": "Simon"
         },
-        " the •Rock, who asked him, “Lord, are you going to wash my feet?”"
+        " the ",
+        {
+          "note": "Rock"
+        },
+        "Rock, who asked him, “Lord, are you going to wash my feet?”"
       ],
       "classes": [
         "m"
@@ -8607,7 +8729,11 @@
         {
           "name": "Judah"
         },
-        " had taken the morsel, the •Satan entered into him."
+        " had taken the morsel, the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan entered into him."
       ],
       "classes": [
         "m"
@@ -8716,7 +8842,11 @@
           "c": 13,
           "v": 33
         },
-        "Little children, I am with you only a little while longer. You will look for me, and as I said to the •Judeans, so now I say to you: ‘Where I am going, you cannot come.’"
+        "Little children, I am with you only a little while longer. You will look for me, and as I said to the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans, so now I say to you: ‘Where I am going, you cannot come.’"
       ],
       "classes": [
         "m"
@@ -10297,7 +10427,11 @@
         {
           "name": "Simon"
         },
-        " the •Rock drew his sword and struck the servant of the high priest, cutting off his right ear. The servant’s name was ",
+        " the ",
+        {
+          "note": "Rock"
+        },
+        "Rock drew his sword and struck the servant of the high priest, cutting off his right ear. The servant’s name was ",
         {
           "name": "Malchus"
         },
@@ -10333,7 +10467,11 @@
           "c": 18,
           "v": 12
         },
-        "Then the band of soldiers, with its commander and the •Jewish officers, arrested ",
+        "Then the band of soldiers, with its commander and the ",
+        {
+          "note": "Jews"
+        },
+        "Jewish officers, arrested ",
         {
           "name": "Jesus"
         },
@@ -10498,7 +10636,11 @@
         {
           "name": "Jesus"
         },
-        " answered. “I always taught in the synagogues and at the temple, where all the •Jews come together. I said nothing in secret. ",
+        " answered. “I always taught in the synagogues and at the temple, where all the ",
+        {
+          "note": "Jews"
+        },
+        "Jews come together. I said nothing in secret. ",
         {
           "c": 18,
           "v": 21
@@ -10959,7 +11101,11 @@
           "c": 19,
           "v": 3
         },
-        "And they went up to him again and again, saying, “Hail, King of the •Jews!” and slapping him in the face."
+        "And they went up to him again and again, saying, “Hail, King of the ",
+        {
+          "note": "Jews"
+        },
+        "Jews!” and slapping him in the face."
       ],
       "classes": [
         "m",
@@ -11033,7 +11179,11 @@
           "c": 19,
           "v": 7
         },
-        "“We have a law,” answered the •Jewish ",
+        "“We have a law,” answered the ",
+        {
+          "note": "Jews"
+        },
+        "Jewish ",
         {
           "fmt": "add",
           "text": "leaders"
@@ -11442,7 +11592,10 @@
         {
           "name": "Jesus"
         },
-        " stood his mother and her sister, as well as •",
+        " stood his mother and her sister, as well as ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -11765,7 +11918,10 @@
         {
           "fn": "20-1"
         },
-        " while it was still dark, •",
+        " while it was still dark, ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -11778,7 +11934,11 @@
         {
           "name": "Simon"
         },
-        " the •Rock and the other disciple, the one whom ",
+        " the ",
+        {
+          "note": "Rock"
+        },
+        "Rock and the other disciple, the one whom ",
         {
           "name": "Jesus"
         },
@@ -12067,7 +12227,11 @@
           "c": 20,
           "v": 19
         },
-        "It was the first day of the week, and that very evening, while the disciples were together with the doors locked for fear of the •Jewish ",
+        "It was the first day of the week, and that very evening, while the disciples were together with the doors locked for fear of the ",
+        {
+          "note": "Jews"
+        },
+        "Jewish ",
         {
           "fmt": "add",
           "text": "leaders"
@@ -12338,7 +12502,11 @@
         {
           "name": "Simon"
         },
-        " the •Rock, ",
+        " the ",
+        {
+          "note": "Rock"
+        },
+        "Rock, ",
         {
           "name": "Thomas"
         },
@@ -12855,7 +13023,7 @@
   ],
   "footnotes": {
     "1-5": "Or <span class=\"fqa\">comprehended</span>",
-    "1-14": "Or <span class=\"fqa\">and pitched his tent among us</span>. See •home.",
+    "1-14": "Or <span class=\"fqa\">and pitched his tent among us</span>. See <a href=\"BulletNotes.html#home\">•</a>home.",
     "1-14b": "Or <span class=\"fqa\">the Only Begotten</span> or <span class=\"fqa\">the Unique One</span>",
     "1-18": "Or <span class=\"fqa\">but the only begotten God, who</span>; BYZ and TR <span class=\"fqa\">but the only begotten Son, who</span>",
     "1-18b": "More literally <span class=\"fqa\">in the Father’s bosom</span>",

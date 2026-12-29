@@ -680,7 +680,11 @@
           "c": 3,
           "v": 8
         },
-        "The one who practices sin is of the •Accuser, because the Accuser has been sinning from the very start. This is why the Son of God was revealed, to destroy the works of the Accuser."
+        "The one who practices sin is of the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser, because the Accuser has been sinning from the very start. This is why the Son of God was revealed, to destroy the works of the Accuser."
       ],
       "classes": [
         "m"

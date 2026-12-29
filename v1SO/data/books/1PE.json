@@ -30,7 +30,10 @@
           "c": 1,
           "v": 1
         },
-        "•Rock, an emissary of ",
+        {
+          "note": "Rock"
+        },
+        "Rock, an emissary of ",
         {
           "name": "Jesus"
         },
@@ -1329,7 +1332,11 @@
           "c": 3,
           "v": 21
         },
-        "And this water symbolizes the •cleansing that now saves you also—not the removal of dirt from the body, but the pledge of",
+        "And this water symbolizes the ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing that now saves you also—not the removal of dirt from the body, but the pledge of",
         {
           "fn": "3-21"
         },
@@ -1756,7 +1763,11 @@
           "c": 5,
           "v": 8
         },
-        "Be sober-minded and alert. Your adversary the •Accuser prowls around like a roaring lion, seeking someone to devour. ",
+        "Be sober-minded and alert. Your adversary the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser prowls around like a roaring lion, seeking someone to devour. ",
         {
           "c": 5,
           "v": 9
@@ -1834,7 +1845,14 @@
         "The ",
         {
           "fmt": "add",
-          "text": "Lord’s •community"
+          "text": "Lord’s "
+        },
+        {
+          "note": "community"
+        },
+        {
+          "fmt": "add",
+          "text": "community"
         },
         " in Babylon,",
         {

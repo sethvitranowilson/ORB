@@ -1900,7 +1900,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld?"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld?"
       ],
       "classes": [
         "q2"
@@ -5784,7 +5788,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld,"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld,"
       ],
       "classes": [
         "q1"
@@ -6565,7 +6573,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld entangled me;"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld entangled me;"
       ],
       "classes": [
         "q1"
@@ -6731,7 +6743,11 @@
           "c": 18,
           "v": 10
         },
-        "He mounted a •kerub and flew;"
+        "He mounted a ",
+        {
+          "note": "kerub"
+        },
+        "kerub and flew;"
       ],
       "classes": [
         "q1"
@@ -9888,7 +9904,11 @@
       "type": "p",
       "c": 22,
       "parts": [
-        "I will praise you in the midst of the •community gathering.",
+        "I will praise you in the midst of the ",
+        {
+          "note": "community"
+        },
+        "community gathering.",
         {
           "fn": "22-22"
         }
@@ -9996,7 +10016,11 @@
           "c": 22,
           "v": 25
         },
-        "My praise for you resounds in the great •gathering of the community;"
+        "My praise for you resounds in the great ",
+        {
+          "note": "community"
+        },
+        "gathering of the community;"
       ],
       "classes": [
         "q1",
@@ -11797,7 +11821,11 @@
       "type": "p",
       "c": 26,
       "parts": [
-        "the place where your glory makes its •home."
+        "the place where your glory makes its ",
+        {
+          "note": "home"
+        },
+        "home."
       ],
       "classes": [
         "q2"
@@ -12205,7 +12233,11 @@
       "type": "p",
       "c": 27,
       "parts": [
-        "At his •home I will offer sacrifices with shouts of joy;"
+        "At his ",
+        {
+          "note": "home"
+        },
+        "home I will offer sacrifices with shouts of joy;"
       ],
       "classes": [
         "q1"
@@ -13459,7 +13491,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld;"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld;"
       ],
       "classes": [
         "q1"
@@ -14429,7 +14465,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld."
       ],
       "classes": [
         "q2"
@@ -15388,7 +15428,11 @@
       "type": "p",
       "c": 33,
       "parts": [
-        "he puts the •depths into storehouses."
+        "he puts the ",
+        {
+          "note": "deep"
+        },
+        "depths into storehouses."
       ],
       "classes": [
         "q2"
@@ -17070,7 +17114,11 @@
           "c": 35,
           "v": 18
         },
-        "Then I will give you thanks in the great •gathering of the community;"
+        "Then I will give you thanks in the great ",
+        {
+          "note": "community"
+        },
+        "gathering of the community;"
       ],
       "classes": [
         "q1"
@@ -17629,7 +17677,11 @@
       "type": "p",
       "c": 36,
       "parts": [
-        "your judgments are like the great •deep."
+        "your judgments are like the great ",
+        {
+          "note": "deep"
+        },
+        "deep."
       ],
       "classes": [
         "q2"
@@ -20554,7 +20606,11 @@
           "c": 40,
           "v": 9
         },
-        "I proclaim righteousness in the great •gathering of the community;"
+        "I proclaim righteousness in the great ",
+        {
+          "note": "community"
+        },
+        "gathering of the community;"
       ],
       "classes": [
         "q1",
@@ -20624,7 +20680,11 @@
       "type": "p",
       "c": 40,
       "parts": [
-        "from the great •gathering of the community."
+        "from the great ",
+        {
+          "note": "community"
+        },
+        "gathering of the community."
       ],
       "classes": [
         "q2"
@@ -21623,7 +21683,10 @@
           "c": 42,
           "v": 7
         },
-        "•Deep calls to deep"
+        {
+          "note": "deep"
+        },
+        "Deep calls to deep"
       ],
       "classes": [
         "q1"
@@ -21964,7 +22027,11 @@
       "type": "p",
       "c": 43,
       "parts": [
-        "and to your •home."
+        "and to your ",
+        {
+          "note": "home"
+        },
+        "home."
       ],
       "classes": [
         "q2"
@@ -23516,7 +23583,11 @@
       "type": "p",
       "c": 46,
       "parts": [
-        "the holy place where the Most High has his •home."
+        "the holy place where the Most High has his ",
+        {
+          "note": "home"
+        },
+        "home."
       ],
       "classes": [
         "q2"
@@ -24648,7 +24719,11 @@
           "c": 49,
           "v": 4
         },
-        "I will incline my ear to a •parable;"
+        "I will incline my ear to a ",
+        {
+          "note": "parable"
+        },
+        "parable;"
       ],
       "classes": [
         "q1"
@@ -24936,7 +25011,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld."
       ],
       "classes": [
         "q1"
@@ -24971,7 +25050,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld,"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld,"
       ],
       "classes": [
         "q2"
@@ -25000,7 +25083,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld,"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld,"
       ],
       "classes": [
         "q1"
@@ -27827,7 +27914,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld alive,"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld alive,"
       ],
       "classes": [
         "q2"
@@ -36431,7 +36522,11 @@
       "type": "p",
       "c": 71,
       "parts": [
-        "Even from the •depths of the earth"
+        "Even from the ",
+        {
+          "note": "deep"
+        },
+        "depths of the earth"
       ],
       "classes": [
         "q1"
@@ -38232,7 +38327,11 @@
       "type": "p",
       "c": 74,
       "parts": [
-        "they have defiled the •home of your Name."
+        "they have defiled the ",
+        {
+          "note": "home"
+        },
+        "home of your Name."
       ],
       "classes": [
         "q2"
@@ -38411,7 +38510,11 @@
       "type": "p",
       "c": 74,
       "parts": [
-        "you smashed the heads of the •monsters on the water;"
+        "you smashed the heads of the ",
+        {
+          "note": "monster"
+        },
+        "monsters on the water;"
       ],
       "classes": [
         "q2"
@@ -39862,7 +39965,11 @@
       "type": "p",
       "c": 77,
       "parts": [
-        "even the •depths were shaken."
+        "even the ",
+        {
+          "note": "deep"
+        },
+        "depths were shaken."
       ],
       "classes": [
         "q2"
@@ -40074,7 +40181,11 @@
           "c": 78,
           "v": 2
         },
-        "I will open my mouth in •parables;"
+        "I will open my mouth in ",
+        {
+          "note": "parable"
+        },
+        "parables;"
       ],
       "classes": [
         "q1",
@@ -40497,7 +40608,11 @@
       "type": "p",
       "c": 78,
       "parts": [
-        "and gave them drink as abundant as the •depths."
+        "and gave them drink as abundant as the ",
+        {
+          "note": "deep"
+        },
+        "depths."
       ],
       "classes": [
         "q2"
@@ -40868,7 +40983,11 @@
       "type": "p",
       "c": 78,
       "parts": [
-        "all around their •homes."
+        "all around their ",
+        {
+          "note": "home"
+        },
+        "homes."
       ],
       "classes": [
         "q2"
@@ -42629,7 +42748,11 @@
       "type": "p",
       "c": 80,
       "parts": [
-        "you who sit enthroned between the •kerubs,"
+        "you who sit enthroned between the ",
+        {
+          "note": "kerub"
+        },
+        "kerubs,"
       ],
       "classes": [
         "q1"
@@ -44483,7 +44606,11 @@
           "c": 84,
           "v": 1
         },
-        "How lovely is your •home,"
+        "How lovely is your ",
+        {
+          "note": "home"
+        },
+        "home,"
       ],
       "classes": [
         "q1",
@@ -45699,7 +45826,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld."
       ],
       "classes": [
         "q2"
@@ -45914,7 +46045,11 @@
       "type": "p",
       "c": 87,
       "parts": [
-        "more than all the •homes of ",
+        "more than all the ",
+        {
+          "note": "home"
+        },
+        "homes of ",
         {
           "name": "Jacob"
         },
@@ -45968,7 +46103,7 @@
         },
         "“I will mention ",
         {
-          "name": "Rahhab2"
+          "name": "Rahhab"
         },
         {
           "fn": "87-4"
@@ -46222,7 +46357,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld."
       ],
       "classes": [
         "q2"
@@ -46850,7 +46989,11 @@
       "type": "p",
       "c": 89,
       "parts": [
-        "in the •community gathering of the holy ones."
+        "in the ",
+        {
+          "note": "community"
+        },
+        "community gathering of the holy ones."
       ],
       "classes": [
         "q2"
@@ -46987,7 +47130,7 @@
         },
         "You crushed ",
         {
-          "name": "Rahhab2"
+          "name": "Rahhab"
         },
         " like a carcass;"
       ],
@@ -48001,7 +48144,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld?"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld?"
       ],
       "classes": [
         "q2"
@@ -52036,7 +52183,11 @@
       "type": "p",
       "c": 99,
       "parts": [
-        "He is enthroned above the •kerubs;"
+        "He is enthroned above the ",
+        {
+          "note": "kerub"
+        },
+        "kerubs;"
       ],
       "classes": [
         "q1"
@@ -54543,7 +54694,11 @@
           "c": 104,
           "v": 6
         },
-        "You covered it with the •deep like a garment;"
+        "You covered it with the ",
+        {
+          "note": "deep"
+        },
+        "deep like a garment;"
       ],
       "classes": [
         "q1"
@@ -56959,7 +57114,11 @@
       "type": "p",
       "c": 106,
       "parts": [
-        "he led them through the •depths as through a desert."
+        "he led them through the ",
+        {
+          "note": "deep"
+        },
+        "depths as through a desert."
       ],
       "classes": [
         "q2"
@@ -58774,7 +58933,11 @@
           "c": 107,
           "v": 26
         },
-        "They mounted up to the heavens, then sunk to the •depths;"
+        "They mounted up to the heavens, then sunk to the ",
+        {
+          "note": "deep"
+        },
+        "depths;"
       ],
       "classes": [
         "q1"
@@ -58936,7 +59099,11 @@
           "c": 107,
           "v": 32
         },
-        "Let them exalt him in the •community gathering of the people"
+        "Let them exalt him in the ",
+        {
+          "note": "community"
+        },
+        "community gathering of the people"
       ],
       "classes": [
         "q1"
@@ -62637,7 +62804,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld overcame me;"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld overcame me;"
       ],
       "classes": [
         "q2"
@@ -71714,7 +71885,11 @@
       "type": "p",
       "c": 132,
       "parts": [
-        "a •home for the Mighty One of ",
+        "a ",
+        {
+          "note": "home"
+        },
+        "home for the Mighty One of ",
         {
           "name": "Jacob"
         },
@@ -72645,7 +72820,11 @@
       "type": "p",
       "c": 135,
       "parts": [
-        "in the seas and in all their •depths."
+        "in the seas and in all their ",
+        {
+          "note": "deep"
+        },
+        "depths."
       ],
       "classes": [
         "q2"
@@ -74684,7 +74863,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld, you are there."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld, you are there."
       ],
       "classes": [
         "q2"
@@ -75910,7 +76093,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld."
       ],
       "classes": [
         "q2"
@@ -79144,12 +79331,20 @@
       "type": "p",
       "c": 148,
       "parts": [
-        "you •monsters ",
+        "you ",
+        {
+          "note": "monster"
+        },
+        "monsters ",
         {
           "fmt": "add",
           "text": "of the sea"
         },
-        " and all you •depths,"
+        " and all you ",
+        {
+          "note": "deep"
+        },
+        "depths,"
       ],
       "classes": [
         "q2"
@@ -79422,7 +79617,11 @@
       "type": "p",
       "c": 149,
       "parts": [
-        "his praise in the •community gathering of the godly."
+        "his praise in the ",
+        {
+          "note": "community"
+        },
+        "community gathering of the godly."
       ],
       "classes": [
         "q2"
@@ -79877,7 +80076,7 @@
     "22-15": "Masoretic Hebrew; or <span class=\"fqa\">My mouth</span>, a possible reading of the original Hebrew text",
     "22-16": "Dead Sea Scrolls, Septuagint Greek, Vulgate, and Syriac; most Masoretic Hebrew <span class=\"fqa\">like a lion at my hands and feet</span>",
     "22-18": "Cited in <a href=\"John.html#19-24\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:24</a>; see also <a href=\"Matthew.html#27-35\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 27:35</a>, <a href=\"Mark.html#15-24\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:24</a>, and <a href=\"Luke.html#23-34\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:34</a>",
-    "22-22": "Septuagint Greek <span class=\"fqa\">I will sing your praises in the midst of the •community gathering</span>; cited in <a href=\"Hebrews.html#2-12\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 2:12</a>.",
+    "22-22": "Septuagint Greek <span class=\"fqa\">I will sing your praises in the midst of the <a href=\"BulletNotes.html#community\">•</a>community gathering</span>; cited in <a href=\"Hebrews.html#2-12\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 2:12</a>.",
     "23-1": "See <a href=\"Revelation.html#7-17\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 7:17</a>.",
     "23-4": "Or <span class=\"fqa\">the valley of deep darkness</span>",
     "23-6": "More literally <span class=\"fqa\">for a length of days</span>",
@@ -79887,7 +80086,7 @@
     "25-25:0": "<b>25:25:0</b> This psalm is an acrostic poem, each verse beginning with the successive letters of the Hebrew alphabet.",
     "25-21": "Or <span class=\"fqa\">because my hope is in you</span>; Septuagint Greek <span class=\"fqa\">because I wait for you, O Lord</span>",
     "26-2": "More literally <span class=\"fqa\">my kidneys</span>",
-    "26-5": "Hebrew <span class=\"tl\">qahal</span>; see •community",
+    "26-5": "Hebrew <span class=\"tl\">qahal</span>; see <a href=\"BulletNotes.html#community\">•</a>community",
     "28-2": "Or <span class=\"fqa\">your innermost sanctuary</span> or <span class=\"fqa\">your Most Holy Place</span>",
     "29-1": "Or <span class=\"fqa\">sons of God</span> or <span class=\"fqa\">sons of might</span>",
     "29-2": "Or <span class=\"fqa\">in holy attire</span>",
@@ -79926,7 +80125,7 @@
     "42-2": "Or <span class=\"fqa\">and see the face of God?</span>",
     "44-44:0": "<b>44:44:0</b> <span class=\"fq\">Maskil</span> is probably a musical or liturgical term; used for Psalms 32, 42, 44–45, 52–55, 74, 78, 88–89, and 142.",
     "44-6": "Or <span class=\"fqa\">give me victory</span>; similarly in verse 7",
-    "44-14": "See •parable",
+    "44-14": "See <a href=\"BulletNotes.html#parable\">•</a>parable",
     "44-14b": "More literally <span class=\"fqa\">a shaking of the head</span>",
     "44-19": "Or <span class=\"fqa\">serpents</span> or <span class=\"fqa\">dragons</span>",
     "44-22": "Cited in <a href=\"Romans.html#8-36\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 8:36</a>",
@@ -79984,7 +80183,7 @@
     "69-4": "See <a href=\"John.html#15-25\" rel=\"noopener noreferrer\" target=\"_blank\">John 15:25</a>",
     "69-9": "Cited in <a href=\"John.html#2-17\" rel=\"noopener noreferrer\" target=\"_blank\">John 2:17</a>",
     "69-9b": "Cited in <a href=\"Romans.html#15-3\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 15:3</a>",
-    "69-11": "See •parable",
+    "69-11": "See <a href=\"BulletNotes.html#parable\">•</a>parable",
     "69-22": "A slight revocalization of the Hebrew (see also Septuagint Greek, Syriac, and Vulgate); more literally <span class=\"fqa\">may their prosperity be a trap</span>; cited in <a href=\"Romans.html#11-9\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 11:9</a>",
     "69-23": "Septuagint Greek; Masoretic Hebrew <span class=\"fqa\">and may their loins tremble continually</span>; cited in <a href=\"Romans.html#11-10\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 11:10</a>",
     "69-25": "Cited in <a href=\"Acts.html#1-20\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 1:20</a>",

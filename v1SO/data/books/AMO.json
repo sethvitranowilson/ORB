@@ -4881,7 +4881,11 @@
           "fmt": "nd",
           "text": "GOD"
         },
-        " was calling for judgment by fire. It consumed the great •deep and devoured the land. ",
+        " was calling for judgment by fire. It consumed the great ",
+        {
+          "note": "deep"
+        },
+        "deep and devoured the land. ",
         {
           "c": 7,
           "v": 5
@@ -6057,7 +6061,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld,"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld,"
       ],
       "classes": [
         "q1"

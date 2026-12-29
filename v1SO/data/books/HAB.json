@@ -1029,7 +1029,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld,"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld,"
       ],
       "classes": [
         "q1"
@@ -2165,7 +2169,11 @@
       "type": "p",
       "c": 3,
       "parts": [
-        "The •deep roared with its voice"
+        "The ",
+        {
+          "note": "deep"
+        },
+        "deep roared with its voice"
       ],
       "classes": [
         "q1"
@@ -2600,7 +2608,7 @@
     "2-4": "Septuagint Greek <span class=\"fqa\">If he should draw back, my soul has no pleasure in him</span>",
     "2-4b": "Or <span class=\"fqa\">faithfulness</span>; cited in <a href=\"Romans.html#1-17\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 1:17</a>, <a href=\"Galatians.html#3-11\" rel=\"noopener noreferrer\" target=\"_blank\">Galatians 3:11</a>, and <a href=\"Hebrews.html#10-38\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:38</a>",
     "2-5": "Dead Sea Scrolls; Masoretic Hebrew <span class=\"fqa\">wine</span>",
-    "2-6": "Or <span class=\"fqa\">lift up a •parable</span>",
+    "2-6": "Or <span class=\"fqa\">lift up a <a href=\"BulletNotes.html#parable\">•</a>parable</span>",
     "2-10": "More literally <span class=\"fqa\">sinning against your soul</span>",
     "2-16": "Dead Sea Scrolls, Septuagint Greek, and Syriac <span class=\"fqa\">and stagger</span>",
     "3-1": "<span class=\"fq\">Shigionoth</span> is probably a musical term indicating the setting for the prayer.",

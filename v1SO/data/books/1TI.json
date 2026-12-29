@@ -298,7 +298,11 @@
         {
           "name": "Alexander"
         },
-        ", whom I have handed over to the •Satan to be taught not to blaspheme."
+        ", whom I have handed over to the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan to be taught not to blaspheme."
       ],
       "classes": [
         "m"
@@ -549,12 +553,20 @@
           "c": 3,
           "v": 5
         },
-        "For if someone does not know how to manage his own household, how can he care for God’s •community? ",
+        "For if someone does not know how to manage his own household, how can he care for God’s ",
+        {
+          "note": "community"
+        },
+        "community? ",
         {
           "c": 3,
           "v": 6
         },
-        "He must not be a recent convert, or he may become conceited and fall under the same condemnation as the •Accuser. ",
+        "He must not be a recent convert, or he may become conceited and fall under the same condemnation as the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser. ",
         {
           "c": 3,
           "v": 7
@@ -1147,7 +1159,11 @@
           "c": 5,
           "v": 15
         },
-        "For some have already turned aside to follow the •Satan."
+        "For some have already turned aside to follow the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan."
       ],
       "classes": [
         "m"
@@ -1161,7 +1177,11 @@
           "c": 5,
           "v": 16
         },
-        "If any believing woman has dependent widows, she must assist them and not allow the •community to be burdened, so that it can help the widows who are truly in need."
+        "If any believing woman has dependent widows, she must assist them and not allow the ",
+        {
+          "note": "community"
+        },
+        "community to be burdened, so that it can help the widows who are truly in need."
       ],
       "classes": [
         "m"
@@ -1624,9 +1644,9 @@
     "2-15": "More literally <span class=\"fqa\">She, however, will be saved</span>",
     "3-2": "Or <span class=\"fqa\">faithful to his wife</span>; also in verse 12",
     "3-8": "Or <span class=\"fqa\">Deacons</span>; similarly in verse 12",
-    "3-9": "<span class=\"fq\">declassified truth:</span> Greek <span class=\"tl\">mysterion</span>; see •secret. Also in verse 16.",
+    "3-9": "<span class=\"fq\">declassified truth:</span> Greek <span class=\"tl\">mysterion</span>; see <a href=\"BulletNotes.html#secret\">•</a>secret. Also in verse 16.",
     "3-11": "Or <span class=\"fqa\">their wives</span>",
-    "3-11b": "Or <span class=\"fqa\">accusers</span>; this is the same word translated <span class=\"fq\">Accuser</span> above (see •Accuser)",
+    "3-11b": "Or <span class=\"fqa\">accusers</span>; this is the same word translated <span class=\"fq\">Accuser</span> above (see <a href=\"BulletNotes.html#Accuser\">•</a>Accuser)",
     "3-16": "More literally <span class=\"fqa\">He who appeared</span>; BYZ and TR <span class=\"fqa\">God appeared</span>",
     "3-16b": "Or <span class=\"fqa\">vindicated in spirit</span>",
     "4-10": "SBL, BYZ, and TR <span class=\"fqa\">and suffer reproach</span>",

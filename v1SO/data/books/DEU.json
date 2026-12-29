@@ -2691,7 +2691,11 @@
           "fmt": "nd",
           "text": "The LORD"
         },
-        " spoke these commandments in a loud voice to your whole •community out of the fire, the cloud, and the deep darkness on the mountain; he added nothing more. And he wrote them on two tablets of stone and gave them to me."
+        " spoke these commandments in a loud voice to your whole ",
+        {
+          "note": "community"
+        },
+        "community out of the fire, the cloud, and the deep darkness on the mountain; he added nothing more. And he wrote them on two tablets of stone and gave them to me."
       ],
       "classes": [
         "m"
@@ -3672,7 +3676,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " your God is bringing you into a good land, a land of brooks and springs and •deep waters that flow through the valleys and hills; ",
+        " your God is bringing you into a good land, a land of brooks and springs and ",
+        {
+          "note": "deep"
+        },
+        "deep waters that flow through the valleys and hills; ",
         {
           "c": 8,
           "v": 8
@@ -4028,7 +4036,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " spoke to you out of the fire on the mountain on the day of the •gathering. ",
+        " spoke to you out of the fire on the mountain on the day of the ",
+        {
+          "note": "community"
+        },
+        "gathering. ",
         {
           "c": 9,
           "v": 11
@@ -4389,7 +4401,11 @@
         {
           "fn": "10-4"
         },
-        " that he had spoken to you on the mountain out of the fire on the day of the •gathering. ",
+        " that he had spoken to you on the mountain out of the fire on the day of the ",
+        {
+          "note": "community"
+        },
+        "gathering. ",
         {
           "fmt": "nd",
           "text": "The LORD"
@@ -7695,7 +7711,11 @@
         {
           "fn": "18-16"
         },
-        " on the day of the •gathering, when you said, “Let us not hear the voice of ",
+        " on the day of the ",
+        {
+          "note": "community"
+        },
+        "gathering, when you said, “Let us not hear the voice of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -9026,7 +9046,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        "’s •community."
+        "’s ",
+        {
+          "note": "community"
+        },
+        "community."
       ],
       "classes": [
         "m",
@@ -13128,7 +13152,11 @@
           "c": 31,
           "v": 30
         },
-        "Then Moses recited aloud to the whole •community of ",
+        "Then Moses recited aloud to the whole ",
+        {
+          "note": "community"
+        },
+        "community of ",
         {
           "name": "Israel"
         },
@@ -14030,7 +14058,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld;"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld;"
       ],
       "classes": [
         "q2"
@@ -14427,7 +14459,11 @@
           "fmt": "add",
           "text": "snake"
         },
-        " •monsters,",
+        " ",
+        {
+          "note": "monster"
+        },
+        "monsters,",
         {
           "fn": "32-33"
         }
@@ -15701,7 +15737,11 @@
       "type": "p",
       "c": 33,
       "parts": [
-        "and the •deep waters that lie beneath,"
+        "and the ",
+        {
+          "note": "deep"
+        },
+        "deep waters that lie beneath,"
       ],
       "classes": [
         "q2"
@@ -16779,7 +16819,7 @@
     "27-26": "Septuagint Greek <span class=\"fqa\">Cursed is every man who does not continue in all the words of this law</span>; cited in <a href=\"Galatians.html#3-10\" rel=\"noopener noreferrer\" target=\"_blank\">Galatians 3:10</a>",
     "28-20": "More literally <span class=\"fqa\">me</span>",
     "28-22": "Or <span class=\"fqa\">sword</span>",
-    "28-37": "See •parable",
+    "28-37": "See <a href=\"BulletNotes.html#parable\">•</a>parable",
     "28-54": "More literally <span class=\"fqa\">the wife of his bosom</span>",
     "28-55": "Or <span class=\"fqa\">within all your cities</span>; similarly in verse 57",
     "28-56": "More literally <span class=\"fqa\">the husband of her bosom</span>",
@@ -16804,7 +16844,7 @@
     "32-21": "Or <span class=\"fqa\">not a nation</span>; see also Septuagint Greek.",
     "32-21b": "Cited in <a href=\"Romans.html#10-19\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 10:19</a>",
     "32-31": "Masoretic Hebrew; Septuagint Greek <span class=\"fqa\">but our enemies are void of understanding</span>",
-    "32-33": "Hebrew <span class=\"tl\">tanninim</span>; see •monster.",
+    "32-33": "Hebrew <span class=\"tl\">tanninim</span>; see <a href=\"BulletNotes.html#monster\">•</a>monster.",
     "32-35": "Septuagint Greek; <span class=\"fqa\">Hebrew Vengeance is mine, and recompense</span> (cited in <a href=\"Romans.html#12-19\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 12:19</a> and <a href=\"Hebrews.html#10-30\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:30</a>)",
     "32-36": "Or <span class=\"fqa\">will judge his people</span> (see also Septuagint Greek); cited in <a href=\"Hebrews.html#10-30\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:30</a>",
     "32-43": "See Dead Sea Scrolls and Septuagint Greek; Masoretic Hebrew lacks <span class=\"fq\">Rejoice, O heavens, with Him, and let all God’s messengers worship Him</span>. Cited in <a href=\"Hebrews.html#1-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 1:6</a>",

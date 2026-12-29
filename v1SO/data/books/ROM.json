@@ -223,7 +223,11 @@
           "c": 1,
           "v": 16
         },
-        "I am not ashamed of the good news, because it is the power of God for salvation to everyone who believes, first to the •Jew, then to the Greek. ",
+        "I am not ashamed of the good news, because it is the power of God for salvation to everyone who believes, first to the ",
+        {
+          "note": "Jews"
+        },
+        "Jew, then to the Greek. ",
         {
           "c": 1,
           "v": 17
@@ -475,7 +479,11 @@
           "c": 2,
           "v": 9
         },
-        "There will be trouble and distress for every human being who does evil, first for the •Jew, then for the Greek; ",
+        "There will be trouble and distress for every human being who does evil, first for the ",
+        {
+          "note": "Jews"
+        },
+        "Jew, then for the Greek; ",
         {
           "c": 2,
           "v": 10
@@ -675,7 +683,11 @@
           "c": 3,
           "v": 1
         },
-        "What, then, is the advantage of being a •Jew? Or what is the value of circumcision? ",
+        "What, then, is the advantage of being a ",
+        {
+          "note": "Jews"
+        },
+        "Jew? Or what is the value of circumcision? ",
         {
           "c": 3,
           "v": 2
@@ -1864,7 +1876,11 @@
           "c": 6,
           "v": 3
         },
-        "Or aren’t you aware that all of us who were •cleansed into ",
+        "Or aren’t you aware that all of us who were ",
+        {
+          "note": "cleanse"
+        },
+        "cleansed into ",
         {
           "name": "Jesus"
         },
@@ -3183,7 +3199,11 @@
           "c": 9,
           "v": 24
         },
-        "including us, whom he has called not only from the •Jews, but also from the Gentiles? ",
+        "including us, whom he has called not only from the ",
+        {
+          "note": "Jews"
+        },
+        "Jews, but also from the Gentiles? ",
         {
           "c": 9,
           "v": 25
@@ -3573,7 +3593,11 @@
           "c": 10,
           "v": 7
         },
-        "or, ‘Who will descend into the •deep?’",
+        "or, ‘Who will descend into the ",
+        {
+          "note": "deep"
+        },
+        "deep?’",
         {
           "fn": "10-7"
         },
@@ -3637,7 +3661,11 @@
           "c": 10,
           "v": 12
         },
-        "For there is no difference between •Jew and Greek: The same Lord is Lord of all, and gives richly to all who call on him, ",
+        "For there is no difference between ",
+        {
+          "note": "Jews"
+        },
+        "Jew and Greek: The same Lord is Lord of all, and gives richly to all who call on him, ",
         {
           "c": 10,
           "v": 13
@@ -4260,7 +4288,11 @@
           "fmt": "add",
           "text": "declassified"
         },
-        " •secret, brothers, so that you will not be conceited: A hardening in part has come to ",
+        " ",
+        {
+          "note": "secret"
+        },
+        "secret, brothers, so that you will not be conceited: A hardening in part has come to ",
         {
           "name": "Israel"
         },
@@ -5980,7 +6012,11 @@
           "fmt": "add",
           "text": "Lord’s"
         },
-        " •community in Cenchrea. ",
+        " ",
+        {
+          "note": "community"
+        },
+        "community in Cenchrea. ",
         {
           "c": 16,
           "v": 2
@@ -6070,7 +6106,10 @@
           "c": 16,
           "v": 6
         },
-        "Greet •",
+        "Greet ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -6359,7 +6398,11 @@
           "c": 16,
           "v": 20
         },
-        "The God of peace will soon crush the •Satan under your feet. The grace of our Lord ",
+        "The God of peace will soon crush the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan under your feet. The grace of our Lord ",
         {
           "name": "Jesus"
         },
@@ -6484,7 +6527,11 @@
           "fmt": "add",
           "text": "declassified"
         },
-        " •secret that was concealed for ages past, ",
+        " ",
+        {
+          "note": "secret"
+        },
+        "secret that was concealed for ages past, ",
         {
           "c": 16,
           "v": 26

@@ -170,7 +170,11 @@
           "c": 1,
           "v": 6
         },
-        "by understanding •parables and puzzles,"
+        "by understanding ",
+        {
+          "note": "parable"
+        },
+        "parables and puzzles,"
       ],
       "classes": [
         "q1"
@@ -341,7 +345,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld,"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld,"
       ],
       "classes": [
         "q1"
@@ -2035,7 +2043,11 @@
           "c": 3,
           "v": 20
         },
-        "By his knowledge the •depths were broken open,"
+        "By his knowledge the ",
+        {
+          "note": "deep"
+        },
+        "depths were broken open,"
       ],
       "classes": [
         "q1"
@@ -3296,7 +3308,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld.",
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld.",
         {
           "fn": "5-5"
         }
@@ -5395,7 +5411,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld,"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld,"
       ],
       "classes": [
         "q1"
@@ -6010,7 +6030,11 @@
           "c": 8,
           "v": 24
         },
-        "When there were no •depths, I was brought forth,"
+        "When there were no ",
+        {
+          "note": "deep"
+        },
+        "depths, I was brought forth,"
       ],
       "classes": [
         "q1"
@@ -6093,7 +6117,11 @@
       "type": "p",
       "c": 8,
       "parts": [
-        "when he inscribed a circle on the surface of the •deep,"
+        "when he inscribed a circle on the surface of the ",
+        {
+          "note": "deep"
+        },
+        "deep,"
       ],
       "classes": [
         "q2"
@@ -6837,7 +6865,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld."
       ],
       "classes": [
         "q2"
@@ -11444,7 +11476,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld."
       ],
       "classes": [
         "q2"
@@ -17719,7 +17755,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld."
       ],
       "classes": [
         "q2"
@@ -20326,7 +20366,11 @@
       "type": "p",
       "c": 26,
       "parts": [
-        "is a •parable in the mouth of a fool."
+        "is a ",
+        {
+          "note": "parable"
+        },
+        "parable in the mouth of a fool."
       ],
       "classes": [
         "q2"
@@ -20784,7 +20828,11 @@
       "type": "p",
       "c": 26,
       "parts": [
-        "his wickedness will be exposed in the •community."
+        "his wickedness will be exposed in the ",
+        {
+          "note": "community"
+        },
+        "community."
       ],
       "classes": [
         "q2"
@@ -23535,7 +23583,11 @@
           "fmt": "add",
           "text": "The"
         },
-        " •Underworld,"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld,"
       ],
       "classes": [
         "li1",
@@ -24820,7 +24872,7 @@
     }
   ],
   "footnotes": {
-    "1-1": "Or <span class=\"fqa\">proverbs</span> (see •parable), also in verse 6. The Hebrew term here is usually translated <span class=\"tl\">parabole</span> in Greek, from which we get the word <span class=\"fq\">parable</span>, as it is frequently translated in the New Testament for Jesus’s parables. While in English many would think of a <span class=\"fq\">proverb</span> as a short, pithy saying and a <span class=\"fq\">parable</span> as a longer example story, the biblical languages do not make this distinction, putting both into the category of thought-provoking examples or lessons that give us wisdom when we meditate upon them with the help of God’s Spirit. The use of <span class=\"fq\">parable</span> here reinforces the idea that, like Solomon, Jesus imparts wisdom through illustrations and picture lessons that require contemplation.",
+    "1-1": "Or <span class=\"fqa\">proverbs</span> (see <a href=\"BulletNotes.html#parable\">•</a>parable), also in verse 6. The Hebrew term here is usually translated <span class=\"tl\">parabole</span> in Greek, from which we get the word <span class=\"fq\">parable</span>, as it is frequently translated in the New Testament for Jesus’s parables. While in English many would think of a <span class=\"fq\">proverb</span> as a short, pithy saying and a <span class=\"fq\">parable</span> as a longer example story, the biblical languages do not make this distinction, putting both into the category of thought-provoking examples or lessons that give us wisdom when we meditate upon them with the help of God’s Spirit. The use of <span class=\"fq\">parable</span> here reinforces the idea that, like Solomon, Jesus imparts wisdom through illustrations and picture lessons that require contemplation.",
     "1-4": "The Hebrew word rendered <span class=\"fq\">simple</span> in Proverbs refers to one who is naive, without moral direction, or inclined to evil.",
     "1-7": "The Hebrew word rendered as <span class=\"fq\">fool</span> in Proverbs denote one who is morally deficient.",
     "1-21": "Or <span class=\"fqa\">from the top of the wall</span>",
@@ -24855,7 +24907,7 @@
     "9-1": "Masoretic Hebrew; Septuagint Greek, Syriac, and Aramaic Targum <span class=\"fqa\">has set up</span>",
     "9-11": "Septuagint Greek, Syriac, and Aramaic Targum; Masoretic Hebrew <span class=\"fqa\">through me</span>",
     "9-18": "Hebrew <span class=\"tl\">Rephaim</span>",
-    "10-1": "Or <span class=\"fqa\">proverbs</span>; see •parable and footnote at <a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>",
+    "10-1": "Or <span class=\"fqa\">proverbs</span>; see <a href=\"BulletNotes.html#parable\">•</a>parable and footnote at <a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>",
     "10-6": "Or <span class=\"fqa\">but violence covers the mouth of the wicked</span>; also in verse 11",
     "10-10": "Or <span class=\"fqa\">babbling fools will fall</span>",
     "10-12": "See <a href=\"1_Peter.html#4-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:8</a>",
@@ -24864,7 +24916,7 @@
     "14-16": "Or <span class=\"fqa\">fears</span><span class=\"nd\">the LORD</span>",
     "14-22": "Or <span class=\"fqa\">show</span>",
     "14-33": "Masoretic Hebrew; Septuagint Greek and Syriac <span class=\"fqa\">but among fools she is not known</span>",
-    "15-11": "Or <span class=\"fqa\">Sheol and Abaddon</span> (for <span class=\"fqa\">Sheol</span>, see •Underworld)",
+    "15-11": "Or <span class=\"fqa\">Sheol and Abaddon</span> (for <span class=\"fqa\">Sheol</span>, see <a href=\"BulletNotes.html#Underworld\">•</a>Underworld)",
     "16-20": "Or <span class=\"fqa\">Whoever speaks prudently will find what is good</span>",
     "16-27": "Or <span class=\"fqa\">and what is on his lips</span>",
     "17-1": "Or <span class=\"fqa\">sacrifices</span>",
@@ -24888,7 +24940,7 @@
     "23-16": "More literally <span class=\"fqa\">My kidneys</span>",
     "23-27": "Or <span class=\"fqa\">a foreign woman or a wayward wife</span>",
     "24-5": "Septuagint Greek <span class=\"fqa\">The wise are mightier than the strong</span>",
-    "25-1": "Or <span class=\"fqa\">proverbs</span>; see •parable and footnote at <a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>",
+    "25-1": "Or <span class=\"fqa\">proverbs</span>; see <a href=\"BulletNotes.html#parable\">•</a>parable and footnote at <a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>",
     "25-7": "Or <span class=\"fqa\">Even the one</span>",
     "25-20": "Or <span class=\"fqa\">on soda</span>",
     "25-22": "Septuagint Greek; Masoretic Hebrew <span class=\"fqa\">For you will heap burning coals on his head</span>; cited in <a href=\"Romans.html#12-20\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 12:20</a>",
@@ -24896,7 +24948,7 @@
     "26-23": "Masoretic Hebrew; Septuagint Greek <span class=\"fqa\">smooth</span>",
     "27-13": "Or <span class=\"fqa\">a wayward woman</span>",
     "27-17": "More literally <span class=\"fqa\">sharpens the face of another</span> or <span class=\"fqa\">sharpens the countenance of a friend</span>",
-    "27-20": "Or <span class=\"fqa\">Sheol and Abaddon</span> (for <span class=\"fqa\">Sheol</span>, see •Underworld)",
+    "27-20": "Or <span class=\"fqa\">Sheol and Abaddon</span> (for <span class=\"fqa\">Sheol</span>, see <a href=\"BulletNotes.html#Underworld\">•</a>Underworld)",
     "28-14": "Or <span class=\"fqa\">always fears</span><span class=\"add\"><span class=\"nd\">the LORD</span></span>",
     "28-17": "Or <span class=\"fqa\">will be a fugitive until death</span>",
     "28-22": "More literally <span class=\"fqa\">A man whose eye is evil</span>",

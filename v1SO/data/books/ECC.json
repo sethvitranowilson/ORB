@@ -2798,7 +2798,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld, where you are going, there is no work or planning or knowledge or wisdom."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld, where you are going, there is no work or planning or knowledge or wisdom."
       ],
       "classes": [
         "m"
@@ -4317,7 +4321,7 @@
     "10-16": "Or <span class=\"fqa\">a servant</span>",
     "11-5": "Or <span class=\"fqa\">As you do not know the way the spirit comes to the bones</span>",
     "11-10": "Or <span class=\"fqa\">futile</span>",
-    "12-9": "Or <span class=\"fqa\">proverbs</span> (see •parable), also in verse 6. The Hebrew term here is usually translated <span class=\"tl\">parabole</span> in Greek, from which we get the word <span class=\"fq\">parable</span>, as it is frequently translated in the New Testament for Jesus’s parables. While in English many would think of a <span class=\"fq\">proverb</span> as a short, pithy saying and a <span class=\"fq\">parable</span> as a longer example story, the biblical languages do not make this distinction, putting both into the category of thought-provoking examples or lessons that give us wisdom when we meditate upon them with the help of God’s Spirit. The use of <span class=\"fq\">parable</span> here reinforces the idea that, like the Teacher, Jesus imparts wisdom through illustrations and picture lessons that require contemplation.",
+    "12-9": "Or <span class=\"fqa\">proverbs</span> (see <a href=\"BulletNotes.html#parable\">•</a>parable), also in verse 6. The Hebrew term here is usually translated <span class=\"tl\">parabole</span> in Greek, from which we get the word <span class=\"fq\">parable</span>, as it is frequently translated in the New Testament for Jesus’s parables. While in English many would think of a <span class=\"fq\">proverb</span> as a short, pithy saying and a <span class=\"fq\">parable</span> as a longer example story, the biblical languages do not make this distinction, putting both into the category of thought-provoking examples or lessons that give us wisdom when we meditate upon them with the help of God’s Spirit. The use of <span class=\"fq\">parable</span> here reinforces the idea that, like the Teacher, Jesus imparts wisdom through illustrations and picture lessons that require contemplation.",
     "12-10": "Or <span class=\"fqa\">and sought to write what was upright and true</span>",
     "12-11": "Or <span class=\"fqa\">shepherd</span>"
   },

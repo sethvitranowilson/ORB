@@ -918,7 +918,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld and raises up."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld and raises up."
       ],
       "classes": [
         "q2"
@@ -2294,7 +2298,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " of Hosts, who sits enthroned between the •kerubs. And the two sons of ",
+        " of Hosts, who sits enthroned between the ",
+        {
+          "note": "kerub"
+        },
+        "kerubs. And the two sons of ",
         {
           "name": "Eli"
         },
@@ -8774,7 +8782,11 @@
           "c": 17,
           "v": 47
         },
-        "And this whole •community will know that it is not by sword or spear that ",
+        "And this whole ",
+        {
+          "note": "community"
+        },
+        "community will know that it is not by sword or spear that ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -15210,7 +15222,7 @@
     "10-3": "Or <span class=\"fqa\">Terebinth</span> or <span class=\"fqa\">Great Tree</span>",
     "10-5": "Hebrew <span class=\"tl\">Gibeath-Elohim</span>, meaning <span class=\"fqa\">the hill of God</span>",
     "10-10": "<span class=\"fq\">Gibeah</span> means <span class=\"fqa\">the hill</span>.",
-    "10-12": "See •parable",
+    "10-12": "See <a href=\"BulletNotes.html#parable\">•</a>parable",
     "10-21": "Septuagint Greek includes <span class=\"fqa\">And he brought the family of the Matrites near, man by man.</span>",
     "10-27": "Masoretic Hebrew and Septuagint Greek; one Dead Sea Scrolls manuscript includes <span class=\"fqa\">Nahash, king of the Ammonites, had viciously oppressed the people of Gad and Reuben, gouging out the right eye of each Israelite dwelling there. He would not allow anyone to rescue them, and there was no Israelite east of the Jordan whose right eye had not been gouged out. But 7,000 men had escaped from the Ammonites and settled in Jabesh-gilead.</span>",
     "11-1": "Dead Sea Scrolls and Septuagint Greek <span class=\"fqa\">About a month later Nahash</span>",
@@ -15268,7 +15280,7 @@
     "23-11": "Some manuscripts omit this question.",
     "23-28": "<span class=\"fqa\">Sela-hammahlekoth</span> means <span class=\"fqa\">Rock of Escape</span>.",
     "24-3": "More literally <span class=\"fqa\">cover his feet</span>, a euphemism for relieving oneself",
-    "24-13": "See •parable",
+    "24-13": "See <a href=\"BulletNotes.html#parable\">•</a>parable",
     "25-1": "Masoretic Hebrew and some Septuagint Greek manuscripts; other Septuagint Greek manuscripts <span class=\"fqa\">Maon</span>",
     "25-18": "5 seahs is approximately 33 dry quarts or 36.5 liters of roasted grain.",
     "25-22": "Some Septuagint Greek manuscripts; Masoretic Hebrew <span class=\"fqa\">David’s enemies</span>",

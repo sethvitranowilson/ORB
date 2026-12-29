@@ -1874,7 +1874,11 @@
           "c": 2,
           "v": 64
         },
-        "The whole •community numbered 42,360, ",
+        "The whole ",
+        {
+          "note": "community"
+        },
+        "community numbered 42,360, ",
         {
           "c": 2,
           "v": 65
@@ -2526,7 +2530,11 @@
           "c": 4,
           "v": 12
         },
-        "Let it be known to the king that the •Judeans who came from you to us have returned to Jerusalem and are rebuilding that rebellious and wicked city. They are restoring its walls and repairing its foundations."
+        "Let it be known to the king that the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans who came from you to us have returned to Jerusalem and are rebuilding that rebellious and wicked city. They are restoring its walls and repairing its foundations."
       ],
       "classes": [
         "pmo",
@@ -2738,7 +2746,11 @@
         {
           "name": "Zechariah"
         },
-        " son of Iddo prophesied to the •Judeans in ",
+        " son of Iddo prophesied to the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans in ",
         {
           "name": "Judah"
         },
@@ -3156,7 +3168,11 @@
           "c": 6,
           "v": 7
         },
-        "Leave this work on the house of God alone. Let the governor and elders of the •Judeans rebuild this house of God on its original site."
+        "Leave this work on the house of God alone. Let the governor and elders of the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans rebuild this house of God on its original site."
       ],
       "classes": [
         "pmo",
@@ -3253,7 +3269,11 @@
           "c": 6,
           "v": 14
         },
-        "So the •Judean elders built and prospered through the prophesying of Haggai the prophet and ",
+        "So the ",
+        {
+          "note": "Jews"
+        },
+        "Judean elders built and prospered through the prophesying of Haggai the prophet and ",
         {
           "name": "Zechariah"
         },
@@ -4764,7 +4784,11 @@
           "c": 10,
           "v": 1
         },
-        "While Ezra prayed and made this confession, weeping and falling facedown before the house of God, a vast •gathering of Israelites—men, women, and children—gathered around him, and the people wept bitterly as well."
+        "While Ezra prayed and made this confession, weeping and falling facedown before the house of God, a vast ",
+        {
+          "note": "community"
+        },
+        "gathering of Israelites—men, women, and children—gathered around him, and the people wept bitterly as well."
       ],
       "classes": [
         "m",
@@ -4862,7 +4886,11 @@
           "c": 10,
           "v": 8
         },
-        "Whoever failed to appear within three days would forfeit all his property, according to the counsel of the leaders and elders, and would himself be expelled from the •community of the exiles."
+        "Whoever failed to appear within three days would forfeit all his property, according to the counsel of the leaders and elders, and would himself be expelled from the ",
+        {
+          "note": "community"
+        },
+        "community of the exiles."
       ],
       "classes": [
         "m"

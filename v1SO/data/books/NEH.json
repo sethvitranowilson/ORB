@@ -54,7 +54,11 @@
         {
           "name": "Judah"
         },
-        ". So I questioned them about the remnant of the •Judeans who had survived the exile, and also about Jerusalem."
+        ". So I questioned them about the remnant of the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans who had survived the exile, and also about Jerusalem."
       ],
       "classes": [
         "m"
@@ -448,7 +452,11 @@
           "c": 2,
           "v": 16
         },
-        "The officials did not know where I had gone or what I was doing, for I had not yet told the •Judeans or priests or nobles or officials or any other workers. ",
+        "The officials did not know where I had gone or what I was doing, for I had not yet told the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans or priests or nobles or officials or any other workers. ",
         {
           "c": 2,
           "v": 17
@@ -906,7 +914,11 @@
           "c": 4,
           "v": 1
         },
-        "Now when Sanballat heard that we were rebuilding the wall, he was furious and filled with indignation. He ridiculed the •Judeans ",
+        "Now when Sanballat heard that we were rebuilding the wall, he was furious and filled with indignation. He ridiculed the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans ",
         {
           "c": 4,
           "v": 2
@@ -1254,7 +1266,11 @@
           "c": 5,
           "v": 1
         },
-        "About that time there was a great outcry from the people and their wives against their fellow •Judeans."
+        "About that time there was a great outcry from the people and their wives against their fellow ",
+        {
+          "note": "Jews"
+        },
+        "Judeans."
       ],
       "classes": [
         "m",
@@ -1409,7 +1425,11 @@
       "type": "p",
       "c": 5,
       "parts": [
-        "The whole •community said, “Amen,” and they praised ",
+        "The whole ",
+        {
+          "note": "community"
+        },
+        "community said, “Amen,” and they praised ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -1612,7 +1632,11 @@
         {
           "fn": "6-6"
         },
-        " agrees—that you and the •Judeans are plotting to revolt, and this is why you are building the wall. According to these reports, you are to become their king, ",
+        " agrees—that you and the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans are plotting to revolt, and this is why you are building the wall. According to these reports, you are to become their king, ",
         {
           "c": 6,
           "v": 7
@@ -3436,7 +3460,11 @@
           "c": 7,
           "v": 66
         },
-        "The whole •community numbered 42,360, ",
+        "The whole ",
+        {
+          "note": "community"
+        },
+        "community numbered 42,360, ",
         {
           "c": 7,
           "v": 67
@@ -3582,7 +3610,11 @@
           "c": 8,
           "v": 2
         },
-        "On the first day of the seventh month, Ezra the priest brought the Law before the •community, both men and women, all who could listen and understand. ",
+        "On the first day of the seventh month, Ezra the priest brought the Law before the ",
+        {
+          "note": "community"
+        },
+        "community, both men and women, all who could listen and understand. ",
         {
           "c": 8,
           "v": 3
@@ -7938,7 +7970,11 @@
           "c": 13,
           "v": 1
         },
-        "At that time the Book of Moses was read aloud in the hearing of the people, and in it they found the passage stating that no Ammonite or Moabite should ever enter God’s •community,",
+        "At that time the Book of Moses was read aloud in the hearing of the people, and in it they found the passage stating that no Ammonite or Moabite should ever enter God’s ",
+        {
+          "note": "community"
+        },
+        "community,",
         {
           "fn": "13-1"
         },
@@ -8264,7 +8300,11 @@
           "c": 13,
           "v": 23
         },
-        "In those days I also saw •Judeans who had married women from Ashdod, Ammon, and Moab. ",
+        "In those days I also saw ",
+        {
+          "note": "Jews"
+        },
+        "Judeans who had married women from Ashdod, Ammon, and Moab. ",
         {
           "c": 13,
           "v": 24
@@ -8464,7 +8504,7 @@
     "12-39": "Or <span class=\"fqa\">the Old City Gate</span>",
     "13-1": "See <a href=\"Deuteronomy.html#23-3\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 23:3–6</a>.",
     "13-6": "Artaxerxes king of Persia is identified here as the king of Babylon because Persia had conquered the Babylonian Empire.",
-    "13-24": "That is, Hebrew, or perhaps the dialect of Hebrew specific to the land of Judah (see •Judean)"
+    "13-24": "That is, Hebrew, or perhaps the dialect of Hebrew specific to the land of Judah (see <a href=\"BulletNotes.html#Jews\">•</a>Judean)"
   },
   "title_parts": [
     "Nehemiah"

@@ -55,7 +55,11 @@
           "c": 1,
           "v": 2
         },
-        "to Apphia our sister, to Archippus our fellow soldier, and to the •community that meets at your",
+        "to Apphia our sister, to Archippus our fellow soldier, and to the ",
+        {
+          "note": "community"
+        },
+        "community that meets at your",
         {
           "fn": "1-2"
         },

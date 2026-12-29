@@ -4451,7 +4451,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld enlarges its throat"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld enlarges its throat"
       ],
       "classes": [
         "q1"
@@ -6003,7 +6007,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld or the heights of heaven.”"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld or the heights of heaven.”"
       ],
       "classes": [
         "m"
@@ -11541,7 +11549,11 @@
           "fmt": "add",
           "text": "The"
         },
-        " •Underworld beneath is eager"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld beneath is eager"
       ],
       "classes": [
         "q1",
@@ -11645,7 +11657,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld,"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld,"
       ],
       "classes": [
         "q1"
@@ -11834,7 +11850,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld,"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld,"
       ],
       "classes": [
         "q1",
@@ -20235,7 +20255,11 @@
         {
           "fn": "27-1"
         },
-        "—Leviathan the coiling serpent—and he will slay the •monster that is in the sea. ",
+        "—Leviathan the coiling serpent—and he will slay the ",
+        {
+          "note": "monster"
+        },
+        "monster that is in the sea. ",
         {
           "c": 27,
           "v": 2
@@ -21355,7 +21379,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld."
       ],
       "classes": [
         "q2"
@@ -21535,7 +21563,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld will not stand."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld will not stand."
       ],
       "classes": [
         "q2"
@@ -23404,7 +23436,7 @@
       "c": 30,
       "parts": [
         {
-          "name": "Rahhab2"
+          "name": "Rahhab"
         },
         " Who Sits Still.",
         {
@@ -28062,7 +28094,11 @@
           "c": 36,
           "v": 13
         },
-        "Then the Rabshakeh stood and called out loudly in •Judean: “Hear the words of the great king, the king of Assyria! ",
+        "Then the Rabshakeh stood and called out loudly in ",
+        {
+          "note": "Jews"
+        },
+        "Judean: “Hear the words of the great king, the king of Assyria! ",
         {
           "c": 36,
           "v": 14
@@ -28505,7 +28541,11 @@
         {
           "name": "Israel"
         },
-        ", enthroned above the •kerubs, you alone are God over all the kingdoms of the earth. You made the heavens and the earth. ",
+        ", enthroned above the ",
+        {
+          "note": "kerub"
+        },
+        "kerubs, you alone are God over all the kingdoms of the earth. You made the heavens and the earth. ",
         {
           "c": 37,
           "v": 17
@@ -29719,7 +29759,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld"
       ],
       "classes": [
         "q2"
@@ -30071,7 +30115,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld cannot thank you;"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld cannot thank you;"
       ],
       "classes": [
         "q1"
@@ -43393,7 +43441,7 @@
       "parts": [
         "Was it not you who cut ",
         {
-          "name": "Rahhab2"
+          "name": "Rahhab"
         },
         {
           "fn": "51-9"
@@ -43408,7 +43456,11 @@
       "type": "p",
       "c": 51,
       "parts": [
-        "who pierced through the •monster?"
+        "who pierced through the ",
+        {
+          "note": "monster"
+        },
+        "monster?"
       ],
       "classes": [
         "q2"
@@ -43432,7 +43484,11 @@
       "type": "p",
       "c": 51,
       "parts": [
-        "the waters of the great •deep,"
+        "the waters of the great ",
+        {
+          "note": "deep"
+        },
+        "deep,"
       ],
       "classes": [
         "q2"
@@ -48108,7 +48164,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld itself."
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld itself."
       ],
       "classes": [
         "q2"
@@ -53333,7 +53393,11 @@
           "c": 63,
           "v": 13
         },
-        "who led them through the •depths"
+        "who led them through the ",
+        {
+          "note": "deep"
+        },
+        "depths"
       ],
       "classes": [
         "q1"
@@ -56658,7 +56722,7 @@
     "13-6": "Hebrew <span class=\"tl\">Shaddai</span>",
     "13-21": "More literally <span class=\"fqa\">Daughters of an ostrich</span> or <span class=\"fqa\">Daughters of an owl</span>",
     "13-22": "Or <span class=\"fqa\">monstrous creatures</span>",
-    "14-4": "Or <span class=\"fqa\">lift up this •parable</span>",
+    "14-4": "Or <span class=\"fqa\">lift up this <a href=\"BulletNotes.html#parable\">•</a>parable</span>",
     "14-4b": "Dead Sea Scrolls, Septuagint Greek, and Syriac; Masoretic Hebrew <span class=\"fqa\">the golden city</span>",
     "14-8": "Or <span class=\"fqa\">pines</span> or <span class=\"fqa\">junipers</span> or <span class=\"fqa\">firs</span>",
     "14-12": "Or <span class=\"fqa\">morning star</span> or <span class=\"fqa\">shining one</span> or <span class=\"fqa\">Lucifer</span>",
@@ -56724,7 +56788,7 @@
     "35-7": "Or <span class=\"fqa\">serpents</span> or <span class=\"fqa\">dragons</span>",
     "36-2": "Hebrew <span class=\"tl\">Rabshakeh</span> is the title of a high-ranking Assyrian military officer; here and throughout chapters 36 and 37, as well as 2 Kings 18 and 19",
     "36-5": "More literally <span class=\"fqa\">You speak</span> (see Dead Sea Scrolls and <a href=\"2_Kings.html#18-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:20</a>); Masoretic Hebrew <span class=\"fqa\">I speak</span>.",
-    "36-11": "That is, Hebrew, or perhaps the dialect of Hebrew specific to the land of Judah (see •Judean); also in verse 13",
+    "36-11": "That is, Hebrew, or perhaps the dialect of Hebrew specific to the land of Judah (see <a href=\"BulletNotes.html#Jews\">•</a>Judean); also in verse 13",
     "36-16": "Or <span class=\"fqa\">Make a blessing with me</span>",
     "37-9": "That is, the upper Nile region",
     "37-11": "Forms of the Hebrew <span class=\"tl\">cherem</span> refer to the giving over of things or persons, either by destroying them or by giving them as an offering.",

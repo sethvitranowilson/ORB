@@ -400,7 +400,10 @@
           "c": 1,
           "v": 30
         },
-        "So the messenger told her, “Do not be afraid, •",
+        "So the messenger told her, “Do not be afraid, ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -1493,7 +1496,10 @@
           "c": 2,
           "v": 5
         },
-        "He went there to register with •",
+        "He went there to register with ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -2308,7 +2314,11 @@
           "c": 3,
           "v": 3
         },
-        "He went into all the region around the Jordan, proclaiming a •cleansing of repentance for the forgiveness of sins, ",
+        "He went into all the region around the Jordan, proclaiming a ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing of repentance for the forgiveness of sins, ",
         {
           "c": 3,
           "v": 4
@@ -3352,7 +3362,11 @@
           "c": 4,
           "v": 3
         },
-        "The •Accuser said to him, “If you are the Son of God, tell this stone to become bread.”"
+        "The ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser said to him, “If you are the Son of God, tell this stone to become bread.”"
       ],
       "classes": [
         "m"
@@ -4949,7 +4963,10 @@
         {
           "name": "Andrew"
         },
-        "; •",
+        "; ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -5420,7 +5437,11 @@
         {
           "name": "Jesus"
         },
-        " also told them a •parable: “Can a blind man lead a blind man? Will they not both fall into a pit? ",
+        " also told them a ",
+        {
+          "note": "parable"
+        },
+        "parable: “Can a blind man lead a blind man? Will they not both fall into a pit? ",
         {
           "c": 6,
           "v": 40
@@ -5591,7 +5612,11 @@
         {
           "name": "Jesus"
         },
-        ", he sent some •Jewish elders to ask him to come and heal his servant. ",
+        ", he sent some ",
+        {
+          "note": "Jews"
+        },
+        "Jewish elders to ask him to come and heal his servant. ",
         {
           "c": 7,
           "v": 4
@@ -6351,7 +6376,10 @@
           "c": 8,
           "v": 2
         },
-        "as well as some women who had been healed of evil spirits and infirmities: •",
+        "as well as some women who had been healed of evil spirits and infirmities: ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -6413,7 +6441,11 @@
         {
           "name": "Jesus"
         },
-        " from town after town, he told them this •parable: ",
+        " from town after town, he told them this ",
+        {
+          "note": "parable"
+        },
+        "parable: ",
         {
           "c": 8,
           "v": 5
@@ -6562,7 +6594,11 @@
         {
           "fn": "8-12"
         },
-        " along the path are those who hear, but the •Accuser comes and takes away the word from their hearts, so that they may not believe and be saved."
+        " along the path are those who hear, but the ",
+        {
+          "note": "Accuser"
+        },
+        "Accuser comes and takes away the word from their hearts, so that they may not believe and be saved."
       ],
       "classes": [
         "m"
@@ -6895,7 +6931,11 @@
         {
           "name": "Jesus"
         },
-        " not to order them to go into the •deep."
+        " not to order them to go into the ",
+        {
+          "note": "deep"
+        },
+        "deep."
       ],
       "classes": [
         "m"
@@ -7111,7 +7151,11 @@
       "type": "p",
       "c": 8,
       "parts": [
-        "But they all denied it. “Master,” said •Rock,",
+        "But they all denied it. “Master,” said ",
+        {
+          "note": "Rock"
+        },
+        "Rock,",
         {
           "fn": "8-45"
         },
@@ -7215,7 +7259,10 @@
         {
           "name": "John"
         },
-        ", •",
+        ", ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -7641,7 +7688,10 @@
       "type": "p",
       "c": 9,
       "parts": [
-        "•Rock answered, “God’s Anointed!”"
+        {
+          "note": "Rock"
+        },
+        "Rock answered, “God’s Anointed!”"
       ],
       "classes": [
         "m"
@@ -7777,7 +7827,10 @@
         {
           "name": "John"
         },
-        ", and •",
+        ", and ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -8502,7 +8555,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld!"
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld!"
       ],
       "classes": [
         "m"
@@ -8554,7 +8611,11 @@
           "c": 10,
           "v": 18
         },
-        "So he told them, “I saw the •Satan fall like lightning from heaven. ",
+        "So he told them, “I saw the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan fall like lightning from heaven. ",
         {
           "c": 10,
           "v": 19
@@ -8890,7 +8951,10 @@
           "c": 10,
           "v": 39
         },
-        "She had a sister named •",
+        "She had a sister named ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -9249,7 +9313,11 @@
           "c": 11,
           "v": 18
         },
-        "If the •Satan is divided against himself, how can his kingdom stand? After all, you say that I drive out demons by Beelzebul. ",
+        "If the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan is divided against himself, how can his kingdom stand? After all, you say that I drive out demons by Beelzebul. ",
         {
           "c": 11,
           "v": 19
@@ -9964,7 +10032,11 @@
           "c": 12,
           "v": 16
         },
-        "Then he told them a •parable: “The ground of a certain rich man produced an abundance. ",
+        "Then he told them a ",
+        {
+          "note": "parable"
+        },
+        "parable: “The ground of a certain rich man produced an abundance. ",
         {
           "c": 12,
           "v": 17
@@ -10252,7 +10324,11 @@
           "c": 12,
           "v": 41
         },
-        "“Lord,” said •Rock, “are you addressing this parable to us, or to everyone ",
+        "“Lord,” said ",
+        {
+          "note": "Rock"
+        },
+        "Rock, “are you addressing this parable to us, or to everyone ",
         {
           "fmt": "add",
           "text": "else"
@@ -10353,7 +10429,11 @@
           "c": 12,
           "v": 50
         },
-        "But I have a •cleansing to undergo, and how distressed I am until it is accomplished!"
+        "But I have a ",
+        {
+          "note": "cleanse"
+        },
+        "cleansing to undergo, and how distressed I am until it is accomplished!"
       ],
       "classes": [
         "m"
@@ -10561,7 +10641,11 @@
         {
           "name": "Jesus"
         },
-        " told this •parable: “A man had a fig tree that was planted in his vineyard. He went to look for fruit on it but did not find any. ",
+        " told this ",
+        {
+          "note": "parable"
+        },
+        "parable: “A man had a fig tree that was planted in his vineyard. He went to look for fruit on it but did not find any. ",
         {
           "c": 13,
           "v": 7
@@ -10677,7 +10761,11 @@
         {
           "name": "Abraham"
         },
-        ", whom the •Satan has kept bound for eighteen long years, be released from her bondage on the Sabbath day?”"
+        ", whom the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan has kept bound for eighteen long years, be released from her bondage on the Sabbath day?”"
       ],
       "classes": [
         "m"
@@ -11111,7 +11199,11 @@
         {
           "name": "Jesus"
         },
-        " noticed how the guests chose the places of honor, he told them a •parable: ",
+        " noticed how the guests chose the places of honor, he told them a ",
+        {
+          "note": "parable"
+        },
+        "parable: ",
         {
           "c": 14,
           "v": 8
@@ -11527,7 +11619,11 @@
         {
           "name": "Jesus"
         },
-        " told them this •parable: ",
+        " told them this ",
+        {
+          "note": "parable"
+        },
+        "parable: ",
         {
           "c": 15,
           "v": 4
@@ -11981,7 +12077,11 @@
           "c": 16,
           "v": 9
         },
-        "I tell you, use worldly wealth to make friends for yourselves so that when it is gone, they will welcome you into eternal •homes."
+        "I tell you, use worldly wealth to make friends for yourselves so that when it is gone, they will welcome you into eternal ",
+        {
+          "note": "home"
+        },
+        "homes."
       ],
       "classes": [
         "m"
@@ -12169,7 +12269,11 @@
           "fmt": "add",
           "text": "the"
         },
-        " •Underworld, where he was in torment, he looked up and saw ",
+        " ",
+        {
+          "note": "Underworld"
+        },
+        "Underworld, where he was in torment, he looked up and saw ",
         {
           "name": "Abraham"
         },
@@ -12800,7 +12904,11 @@
         {
           "name": "Jesus"
         },
-        " told them a •parable about their need to pray at all times and not lose heart: ",
+        " told them a ",
+        {
+          "note": "parable"
+        },
+        "parable about their need to pray at all times and not lose heart: ",
         {
           "c": 18,
           "v": 2
@@ -13146,7 +13254,11 @@
           "c": 18,
           "v": 28
         },
-        "“Look,” said •Rock, “we have left all we had",
+        "“Look,” said ",
+        {
+          "note": "Rock"
+        },
+        "Rock, “we have left all we had",
         {
           "fn": "18-28"
         },
@@ -13561,7 +13673,11 @@
         {
           "name": "Jesus"
         },
-        " proceeded to tell them a •parable, because he was near Jerusalem and they thought the kingdom of God would appear imminently. ",
+        " proceeded to tell them a ",
+        {
+          "note": "parable"
+        },
+        "parable, because he was near Jerusalem and they thought the kingdom of God would appear imminently. ",
         {
           "c": 19,
           "v": 12
@@ -14208,7 +14324,11 @@
           "c": 20,
           "v": 9
         },
-        "Then he proceeded to tell the people this •parable: “A man planted a vineyard, rented it out to some tenants, and went away for a long time. ",
+        "Then he proceeded to tell the people this ",
+        {
+          "note": "parable"
+        },
+        "parable: “A man planted a vineyard, rented it out to some tenants, and went away for a long time. ",
         {
           "c": 20,
           "v": 10
@@ -15189,7 +15309,11 @@
         {
           "name": "Jesus"
         },
-        " told them a •parable: “Look at the fig tree and all the trees. ",
+        " told them a ",
+        {
+          "note": "parable"
+        },
+        "parable: “Look at the fig tree and all the trees. ",
         {
           "c": 21,
           "v": 30
@@ -15348,7 +15472,11 @@
           "c": 22,
           "v": 3
         },
-        "Then the •Satan entered ",
+        "Then the ",
+        {
+          "note": "Accuser"
+        },
+        "Satan entered ",
         {
           "name": "Judah"
         },
@@ -15423,7 +15551,11 @@
         {
           "name": "Jesus"
         },
-        " sent •Rock and ",
+        " sent ",
+        {
+          "note": "Rock"
+        },
+        "Rock and ",
         {
           "name": "John"
         },
@@ -16971,7 +17103,11 @@
           "c": 23,
           "v": 37
         },
-        "“If you are the King of the •Jews,” they said, “save yourself!”"
+        "“If you are the King of the ",
+        {
+          "note": "Jews"
+        },
+        "Jews,” they said, “save yourself!”"
       ],
       "classes": [
         "m"
@@ -17201,7 +17337,11 @@
           "c": 23,
           "v": 51
         },
-        "who had not consented to their decision or action. He was from the •Judean",
+        "who had not consented to their decision or action. He was from the ",
+        {
+          "note": "Jews"
+        },
+        "Judean",
         {
           "fn": "23-51"
         },
@@ -17360,7 +17500,10 @@
           "c": 24,
           "v": 10
         },
-        "It was •",
+        "It was ",
+        {
+          "note": "Miriam"
+        },
         {
           "name": "Miriam"
         },
@@ -17372,7 +17515,10 @@
         {
           "name": "Miriam"
         },
-        " the mother of •",
+        " the mother of ",
+        {
+          "note": "Jacob"
+        },
         {
           "name": "Jacob"
         },
@@ -17395,7 +17541,10 @@
           "c": 24,
           "v": 12
         },
-        "•Rock, however, got up and ran to the tomb. And after bending down and seeing only the linen cloths, he went away, wondering to himself what had happened."
+        {
+          "note": "Rock"
+        },
+        "Rock, however, got up and ran to the tomb. And after bending down and seeing only the linen cloths, he went away, wondering to himself what had happened."
       ],
       "classes": [
         "m"
@@ -17903,7 +18052,7 @@
   ],
   "footnotes": {
     "1-17": "<a href=\"Malachi.html#4-5\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 4:5–6</a>",
-    "1-27": "Traditionally <span class=\"fqa\">Mary</span>; see •Miriam.",
+    "1-27": "Traditionally <span class=\"fqa\">Mary</span>; see <a href=\"BulletNotes.html#Miriam\">•</a>Miriam.",
     "1-28": "Or <span class=\"fqa\">Rejoice</span>",
     "1-28b": "BYZ and TR include <span class=\"fqa\">Blessed are you among women!</span>",
     "1-35": "TR <span class=\"fqa\">born of you</span>",
@@ -17925,29 +18074,29 @@
     "3-33": "BYZ and TR <span class=\"fqa\">Aram</span>; others <span class=\"fqa\">Ram</span>; see <a href=\"Ruth.html#4-19\" rel=\"noopener noreferrer\" target=\"_blank\">Ruth 4:19</a> and <a href=\"Matthew.html#1-3\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 1:3–4</a>.",
     "3-33b": "WH, BYZ, and TR do not include <span class=\"fq\">the son of Arni</span>.",
     "4-1": "Or <span class=\"fqa\">in the wilderness</span>",
-    "4-2": "Greek <span class=\"tl\">o diabolos</span>; traditionally <span class=\"fqa\">the devil</span>, but see •Accuser. Here and throughout the New Testament.",
+    "4-2": "Greek <span class=\"tl\">o diabolos</span>; traditionally <span class=\"fqa\">the devil</span>, but see <a href=\"BulletNotes.html#Accuser\">•</a>Accuser. Here and throughout the New Testament.",
     "4-4": "<a href=\"Deuteronomy.html#8-3\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 8:3</a>; BYZ and TR <span class=\"fqa\">on bread alone, but on every word of God.</span>",
     "4-8": "<a href=\"Deuteronomy.html#6-13\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 6:13</a>; BYZ and TR <span class=\"fqa\">“Get behind me, Satan! For it is written...</span>",
     "4-11": "<a href=\"Psalms.html#91-11\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 91:11–12</a>",
     "4-12": "<a href=\"Deuteronomy.html#6-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 6:16</a>",
     "4-18": "BYZ and TR <span class=\"fqa\">He has sent me to heal the brokenhearted, to proclaim liberty to the captives</span>",
     "4-19": "Or <span class=\"fqa\">to proclaim the acceptable year of the Lord</span>; <a href=\"Isaiah.html#61-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 61:1–2</a> (see also Septuagint Greek)",
-    "4-23": "See •parable",
+    "4-23": "See <a href=\"BulletNotes.html#parable\">•</a>parable",
     "4-27": "A <span class=\"fq\">leper</span> was one afflicted with a skin disease. See Leviticus 13.",
     "4-33": "Or <span class=\"fqa\">impure deity</span>. In pagan Greek writings, the word <span class=\"tl\">daimonion</span>, from <span class=\"tl\">daimon</span> (the source of our English word “demon”), referred to a minor deity, but Greek-speaking Jews rightly considered these beings to be agents of the Satan. In modern English, to call a demon “impure” is redundant, as it would have been to Luke’s Jewish readers, since all demons are impure. But pagan Gentiles would not have necessarily assumed that a <span class=\"tl\">daimonion</span> was evil (see for example <a href=\"Acts.html#17-18\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 17:18</a>, where people in Athens use the term to describe their flawed understanding of Paul’s message). This being the first time Luke uses the term, his addition of <span class=\"fq\">impure</span> here clarifies to readers from a pagan background that he was not talking about a benevolent minor deity. (This is the only time Luke qualifies the term.) Except when quoting the pagan Athenians, the writers of the New Testament always use the terms <span class=\"tl\">daimonion</span> and <span class=\"tl\">daimon</span> to refer to evil spiritual beings who serve the Satan.",
     "4-44": "BYZ and TR <span class=\"fqa\">Galilee</span>; see <a href=\"Mark.html#1-39\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:39</a>.",
     "5-1": "That is, the Sea of Galilee",
-    "5-8": "Greek <span class=\"tl\">Petros</span>, traditionally “Peter.” See •Rock.",
-    "5-10": "Traditionally <span class=\"fqa\">James</span>; Greek <span class=\"tl\">Iakobos</span>, the Hellenized form of Jacob. See •Jacob.",
+    "5-8": "Greek <span class=\"tl\">Petros</span>, traditionally “Peter.” See <a href=\"BulletNotes.html#Rock\">•</a>Rock.",
+    "5-10": "Traditionally <span class=\"fqa\">James</span>; Greek <span class=\"tl\">Iakobos</span>, the Hellenized form of Jacob. See <a href=\"BulletNotes.html#Jacob\">•</a>Jacob.",
     "5-12": "<span class=\"fq\">Leprosy</span> was a term used for various skin diseases. See Leviticus 13.",
     "5-14": "See <a href=\"Leviticus.html#14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 14:1–32</a>.",
-    "5-36": "A <span class=\"fq\">parable</span> or <span class=\"fqa\">proverb</span> (neither Greek nor Hebrew make a distinction between the two) is an example, illustration, comparison, or riddle, needing to be pondered in order to gain wisdom. We might more colloquially call them “food for thought.” See •parable.",
+    "5-36": "A <span class=\"fq\">parable</span> or <span class=\"fqa\">proverb</span> (neither Greek nor Hebrew make a distinction between the two) is an example, illustration, comparison, or riddle, needing to be pondered in order to gain wisdom. We might more colloquially call them “food for thought.” See <a href=\"BulletNotes.html#parable\">•</a>parable.",
     "6-1": "BYZ and TR <span class=\"fqa\">On the second Sabbath after the first</span>",
     "6-4": "Or <span class=\"fqa\">the Bread of the Presence</span>",
-    "6-14": "Greek <span class=\"tl\">Petros</span>, traditionally “Peter.” See •Rock.",
+    "6-14": "Greek <span class=\"tl\">Petros</span>, traditionally “Peter.” See <a href=\"BulletNotes.html#Rock\">•</a>Rock.",
     "6-48": "BYZ and TR <span class=\"fqa\">because its foundation was on the rock</span>; see <a href=\"Matthew.html#7-25\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 7:25</a>.",
     "7-14": "More literally <span class=\"fqa\">bier, probably a wooden plank or open coffin</span>",
-    "7-20": "More literally <span class=\"fqa\">Cleanser</span> (also in verse 33); see •cleanse",
+    "7-20": "More literally <span class=\"fqa\">Cleanser</span> (also in verse 33); see <a href=\"BulletNotes.html#cleanse\">•</a>cleanse",
     "7-22": "A <span class=\"fq\">leper</span> was one afflicted with a skin disease. See Leviticus 13.",
     "7-23": "Or <span class=\"fqa\">who is not offended by me</span>",
     "7-27": "<a href=\"Malachi.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 3:1</a>",
@@ -17962,7 +18111,7 @@
     "8-45": "BYZ and TR include <span class=\"fqa\">and those who were with him</span>.",
     "9-1": "TR <span class=\"fqa\">his twelve disciples</span>",
     "9-3": "Or <span class=\"fqa\">silver coins</span>",
-    "9-19": "More literally <span class=\"fqa\">Cleanser</span>; see •cleanse",
+    "9-19": "More literally <span class=\"fqa\">Cleanser</span>; see <a href=\"BulletNotes.html#cleanse\">•</a>cleanse",
     "9-33": "Or <span class=\"fqa\">three tabernacles</span>",
     "9-35": "BYZ and TR <span class=\"fqa\">This is my beloved Son</span>; see <a href=\"Matthew.html#17-5\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 17:5</a>.",
     "9-54": "BYZ and TR <span class=\"fqa\">from heaven, just as Elijah did</span>; see <a href=\"2_Kings.html#1-10\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 1:10–12</a>.",
@@ -18030,7 +18179,7 @@
     "22-44": "Some manuscripts do not include verses 43 and 44.",
     "22-64": "BYZ and TR include <span class=\"fqa\">and were striking him on the face.</span>",
     "22-69": "See <a href=\"Psalms.html#110-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 110:1</a>.",
-    "23-3": "Or <span class=\"fqa\">Judeans</span>; see •Jews. Also throughout this chapter.",
+    "23-3": "Or <span class=\"fqa\">Judeans</span>; see <a href=\"BulletNotes.html#Jews\">•</a>Jews. Also throughout this chapter.",
     "23-16": "BYZ and TR include <span class=\"fqa\">¹⁷Now Pilate was obligated to release to the people one prisoner at the feast</span>; see <a href=\"Matthew.html#27-15\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 27:15</a> and <a href=\"Mark.html#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:6</a>.",
     "23-23": "BYZ and TR include <span class=\"fqa\">and that of the chief priests.</span>",
     "23-30": "<a href=\"Hosea.html#10-8\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 10:8</a>",
@@ -18045,7 +18194,7 @@
     "23-45": "Or <span class=\"fqa\">failed</span> or <span class=\"fqa\">was obscured</span>; BYZ and TR <span class=\"fqa\">became dark</span>",
     "23-46": "<a href=\"Psalms.html#31-5\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 31:5</a>",
     "23-47": "Or <span class=\"fqa\">an innocent man</span>",
-    "23-51": "Or <span class=\"fqa\">Jewish town</span> (see •Jews)",
+    "23-51": "Or <span class=\"fqa\">Jewish town</span> (see <a href=\"BulletNotes.html#Jews\">•</a>Jews)",
     "23-54": "Or <span class=\"fqa\">was about to begin</span>",
     "24-1": "More literally <span class=\"fqa\">But on the first of the Sabbaths,</span>",
     "24-13": "More literally <span class=\"fqa\">being sixty stadia in distance</span>; that is, approximately 6.9 miles or 11.1 kilometers",

@@ -10218,7 +10218,11 @@
       "type": "p",
       "c": 9,
       "parts": [
-        "because our •homes have been torn down.’”"
+        "because our ",
+        {
+          "note": "home"
+        },
+        "homes have been torn down.’”"
       ],
       "classes": [
         "q2"
@@ -23133,7 +23137,11 @@
           "c": 26,
           "v": 17
         },
-        "Some of the elders of the land stood up and said to the whole •community of the people, ",
+        "Some of the elders of the land stood up and said to the whole ",
+        {
+          "note": "community"
+        },
+        "community of the people, ",
         {
           "c": 26,
           "v": 18
@@ -27734,7 +27742,11 @@
         {
           "name": "Neriah"
         },
-        ", the son of Mahseiah, in the sight of my cousin Hanamel and the witnesses who were signing the purchase agreement and all the •Judeans sitting in the courtyard of the guard."
+        ", the son of Mahseiah, in the sight of my cousin Hanamel and the witnesses who were signing the purchase agreement and all the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans sitting in the courtyard of the guard."
       ],
       "classes": [
         "m"
@@ -29031,7 +29043,11 @@
           "c": 34,
           "v": 9
         },
-        "that each man should free his Hebrew slaves, both male and female, and no one should hold his fellow •Judean in bondage. ",
+        "that each man should free his Hebrew slaves, both male and female, and no one should hold his fellow ",
+        {
+          "note": "Jews"
+        },
+        "Judean in bondage. ",
         {
           "c": 34,
           "v": 10
@@ -30883,7 +30899,11 @@
         {
           "name": "Jeremiah"
         },
-        ", “I am afraid of the •Judeans who have deserted to the Chaldeans, for the Chaldeans may deliver me into their hands to abuse me.”"
+        ", “I am afraid of the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans who have deserted to the Chaldeans, for the Chaldeans may deliver me into their hands to abuse me.”"
       ],
       "classes": [
         "m"
@@ -31522,7 +31542,11 @@
           "c": 40,
           "v": 11
         },
-        "When all the •Judeans in Moab, Ammon, Edom, and all the other lands heard that the king of Babylon had left a remnant in ",
+        "When all the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans in Moab, Ammon, Edom, and all the other lands heard that the king of Babylon had left a remnant in ",
         {
           "name": "Judah"
         },
@@ -31677,7 +31701,11 @@
         {
           "name": "Ishmael"
         },
-        " also killed all the •Judeans who were with Gedaliah at Mizpah, as well as the Chaldean",
+        " also killed all the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans who were with Gedaliah at Mizpah, as well as the Chaldean",
         {
           "fn": "41-3"
         },
@@ -32453,7 +32481,11 @@
           "c": 43,
           "v": 9
         },
-        "“In the sight of the •Judeans, pick up some large stones and bury them in the clay of the brick pavement at the entrance to Pharaoh’s palace at Tahpanhes."
+        "“In the sight of the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans, pick up some large stones and bury them in the clay of the brick pavement at the entrance to Pharaoh’s palace at Tahpanhes."
       ],
       "classes": [
         "m"
@@ -32547,7 +32579,11 @@
         {
           "name": "Jeremiah"
         },
-        " concerning all the •Judeans living in the land of Egypt",
+        " concerning all the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans living in the land of Egypt",
         {
           "fn": "44-1"
         },
@@ -43182,7 +43218,11 @@
       "type": "p",
       "c": 51,
       "parts": [
-        "he has swallowed me like a •monster;"
+        "he has swallowed me like a ",
+        {
+          "note": "monster"
+        },
+        "monster;"
       ],
       "classes": [
         "q2"
@@ -44923,7 +44963,11 @@
       "type": "p",
       "c": 52,
       "parts": [
-        "in the seventh year, 3,023 •Judeans;"
+        "in the seventh year, 3,023 ",
+        {
+          "note": "Jews"
+        },
+        "Judeans;"
       ],
       "classes": [
         "li1",
@@ -45091,7 +45135,7 @@
     "24-1": "<span class=\"fq\">Jeconiah</span> is a variant of <span class=\"fqa\">Jehoiachin</span>; see <a href=\"2_Kings.html#24-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>.",
     "24-1b": "Or <span class=\"fqa\">metalsmiths, and had brought them from Jerusalem to Babylon</span>",
     "24-5": "That is, the Babylonians",
-    "24-9": "See •parable",
+    "24-9": "See <a href=\"BulletNotes.html#parable\">•</a>parable",
     "25-3": "More literally <span class=\"fqa\">I have spoken to you, rising up early and speaking,</span>",
     "25-4": "More literally <span class=\"fqa\">to you, rising up early and sending</span><span class=\"add\">them</span>,",
     "25-9": "Forms of the Hebrew <span class=\"tl\">cherem</span> refer to the giving over of things or persons, either by destroying them or by giving them as an offering.",

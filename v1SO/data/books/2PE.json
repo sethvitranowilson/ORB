@@ -36,7 +36,11 @@
         {
           "fn": "1-1"
         },
-        " the •Rock, a servant and emissary of ",
+        " the ",
+        {
+          "note": "Rock"
+        },
+        "Rock, a servant and emissary of ",
         {
           "name": "Jesus"
         },

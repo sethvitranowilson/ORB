@@ -363,7 +363,11 @@
           "c": 2,
           "v": 5
         },
-        "Now there was at the citadel of Susa a •Judean from the tribe of ",
+        "Now there was at the citadel of Susa a ",
+        {
+          "note": "Jews"
+        },
+        "Judean from the tribe of ",
         {
           "name": "Benjamin"
         },
@@ -687,7 +691,11 @@
           "c": 3,
           "v": 4
         },
-        "Day after day they warned him, but he would not comply. So they reported it to Haman to see whether Mordecai’s behavior would be tolerated, since he had told them he was a •Judean."
+        "Day after day they warned him, but he would not comply. So they reported it to Haman to see whether Mordecai’s behavior would be tolerated, since he had told them he was a ",
+        {
+          "note": "Jews"
+        },
+        "Judean."
       ],
       "classes": [
         "m"
@@ -877,7 +885,11 @@
           "c": 4,
           "v": 3
         },
-        "In every province to which the king’s command and edict came, there was great mourning among the •Judeans. They fasted, wept, and lamented, and many lay in sackcloth and ashes."
+        "In every province to which the king’s command and edict came, there was great mourning among the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans. They fasted, wept, and lamented, and many lay in sackcloth and ashes."
       ],
       "classes": [
         "m"
@@ -1204,7 +1216,11 @@
           "c": 5,
           "v": 13
         },
-        "Yet none of this satisfies me as long as I see Mordecai the •Judean sitting at the king’s gate.”"
+        "Yet none of this satisfies me as long as I see Mordecai the ",
+        {
+          "note": "Jews"
+        },
+        "Judean sitting at the king’s gate.”"
       ],
       "classes": [
         "m"
@@ -1400,7 +1416,11 @@
           "c": 6,
           "v": 10
         },
-        "“Hurry,” said the king to Haman, “and do just as you proposed. Take the robe and the horse to Mordecai the •Judean, who is sitting at the king’s gate. Do not neglect anything that you have suggested.”"
+        "“Hurry,” said the king to Haman, “and do just as you proposed. Take the robe and the horse to Mordecai the ",
+        {
+          "note": "Jews"
+        },
+        "Judean, who is sitting at the king’s gate. Do not neglect anything that you have suggested.”"
       ],
       "classes": [
         "m"
@@ -1442,7 +1462,11 @@
           "c": 6,
           "v": 13
         },
-        "Haman told his wife Zeresh and all his friends everything that had happened. His advisers and his wife Zeresh said to him, “Since Mordecai, before whom your downfall has begun, is •Judean, you will not prevail against him—for surely you will fall before him.”"
+        "Haman told his wife Zeresh and all his friends everything that had happened. His advisers and his wife Zeresh said to him, “Since Mordecai, before whom your downfall has begun, is ",
+        {
+          "note": "Jews"
+        },
+        "Judean, you will not prevail against him—for surely you will fall before him.”"
       ],
       "classes": [
         "m"
@@ -1671,7 +1695,11 @@
           "c": 8,
           "v": 1
         },
-        "That same day King Xerxes awarded Queen Esther the estate of Haman, the enemy of the •Judeans. And Mordecai entered the king’s presence because Esther had revealed his relation to her. ",
+        "That same day King Xerxes awarded Queen Esther the estate of Haman, the enemy of the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans. And Mordecai entered the king’s presence because Esther had revealed his relation to her. ",
         {
           "c": 8,
           "v": 2
@@ -1896,7 +1924,11 @@
         {
           "fn": "9-1"
         },
-        " the king’s command and edict were to be executed. On this day the enemies of the •Judeans had hoped to overpower them, but their plan was overturned and the Judeans overpowered those who hated them. ",
+        " the king’s command and edict were to be executed. On this day the enemies of the ",
+        {
+          "note": "Jews"
+        },
+        "Judeans had hoped to overpower them, but their plan was overturned and the Judeans overpowered those who hated them. ",
         {
           "c": 9,
           "v": 2
@@ -2243,7 +2275,11 @@
           "c": 10,
           "v": 3
         },
-        "For Mordecai the •Judean was second only to King Xerxes, preeminent among the Judeans and highly favored by his many kinsmen, seeking the good of his people and speaking peace to all his countrymen."
+        "For Mordecai the ",
+        {
+          "note": "Jews"
+        },
+        "Judean was second only to King Xerxes, preeminent among the Judeans and highly favored by his many kinsmen, seeking the good of his people and speaking peace to all his countrymen."
       ],
       "classes": [
         "m"
