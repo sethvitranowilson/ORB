@@ -39,7 +39,15 @@
           "slot": "mashiach",
           "form": "base"
         },
-        ", the son of David, the son of Abraham:"
+        ", the son of ",
+        {
+          "name": "David"
+        },
+        ", the son of ",
+        {
+          "name": "Abraham"
+        },
+        ":"
       ],
       "classes": [
         "m",
@@ -54,7 +62,14 @@
           "c": 1,
           "v": 2
         },
-        "Abraham was the father of Isaac,"
+        {
+          "name": "Abraham"
+        },
+        " was the father of ",
+        {
+          "name": "Isaac"
+        },
+        ","
       ],
       "classes": [
         "q1",
@@ -65,7 +80,14 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Isaac the father of Jacob,"
+        {
+          "name": "Isaac"
+        },
+        " the father of ",
+        {
+          "name": "Jacob"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -75,7 +97,15 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "and Jacob the father of Judah and his brothers."
+        "and ",
+        {
+          "name": "Jacob"
+        },
+        " the father of ",
+        {
+          "name": "Judah"
+        },
+        " and his brothers."
       ],
       "classes": [
         "q1"
@@ -89,7 +119,22 @@
           "c": 1,
           "v": 3
         },
-        "Judah was the father of Perez and Zerah by Tamar,"
+        {
+          "name": "Judah"
+        },
+        " was the father of ",
+        {
+          "name": "Perez"
+        },
+        " and ",
+        {
+          "name": "Zerah"
+        },
+        " by ",
+        {
+          "name": "Tamar"
+        },
+        ","
       ],
       "classes": [
         "q1",
@@ -100,7 +145,14 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Perez the father of Hezron,"
+        {
+          "name": "Perez"
+        },
+        " the father of ",
+        {
+          "name": "Hezron"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -110,7 +162,15 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "and Hezron the father of Ram.",
+        "and ",
+        {
+          "name": "Hezron"
+        },
+        " the father of ",
+        {
+          "name": "Ram"
+        },
+        ".",
         {
           "fn": "1-3"
         }
@@ -127,7 +187,14 @@
           "c": 1,
           "v": 4
         },
-        "Ram was the father of Amminadab,"
+        {
+          "name": "Ram"
+        },
+        " was the father of ",
+        {
+          "name": "Amminadab"
+        },
+        ","
       ],
       "classes": [
         "q1",
@@ -138,7 +205,14 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Amminadab the father of Nahshon,"
+        {
+          "name": "Amminadab"
+        },
+        " the father of ",
+        {
+          "name": "Nahshon"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -148,7 +222,15 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "and Nahshon the father of Salmon."
+        "and ",
+        {
+          "name": "Nahshon"
+        },
+        " the father of ",
+        {
+          "name": "Salmon"
+        },
+        "."
       ],
       "classes": [
         "q1"
@@ -162,7 +244,18 @@
           "c": 1,
           "v": 5
         },
-        "Salmon was the father of Boaz by Rahab,"
+        {
+          "name": "Salmon"
+        },
+        " was the father of ",
+        {
+          "name": "Boaz"
+        },
+        " by ",
+        {
+          "name": "Rahhab2"
+        },
+        ","
       ],
       "classes": [
         "q1",
@@ -173,7 +266,18 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Boaz the father of Obed by Ruth,"
+        {
+          "name": "Boaz"
+        },
+        " the father of ",
+        {
+          "name": "Obed"
+        },
+        " by ",
+        {
+          "name": "Ruth"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -183,7 +287,14 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Obed the father of Jesse,"
+        {
+          "name": "Obed"
+        },
+        " the father of ",
+        {
+          "name": "Jesse"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -197,7 +308,15 @@
           "c": 1,
           "v": 6
         },
-        "and Jesse the father of David the king."
+        "and ",
+        {
+          "name": "Jesse"
+        },
+        " the father of ",
+        {
+          "name": "David"
+        },
+        " the king."
       ],
       "classes": [
         "q1"
@@ -217,7 +336,18 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "David was the father of Solomon by Uriah’s wife,"
+        {
+          "name": "David"
+        },
+        " was the father of ",
+        {
+          "name": "Solomon"
+        },
+        " by ",
+        {
+          "name": "Uriah"
+        },
+        "’s wife,"
       ],
       "classes": [
         "q1",
@@ -232,7 +362,14 @@
           "c": 1,
           "v": 7
         },
-        "Solomon the father of Rehoboam,"
+        {
+          "name": "Solomon"
+        },
+        " the father of ",
+        {
+          "name": "Rehoboam"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -242,7 +379,14 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Rehoboam the father of Abijah,"
+        {
+          "name": "Rehoboam"
+        },
+        " the father of ",
+        {
+          "name": "Abijah"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -252,7 +396,15 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "and Abijah the father of Asa.",
+        "and ",
+        {
+          "name": "Abijah"
+        },
+        " the father of ",
+        {
+          "name": "Asa"
+        },
+        ".",
         {
           "fn": "1-7"
         }
@@ -269,7 +421,14 @@
           "c": 1,
           "v": 8
         },
-        "Asa was the father of Jehoshaphat,"
+        {
+          "name": "Asa"
+        },
+        " was the father of ",
+        {
+          "name": "Jehoshaphat"
+        },
+        ","
       ],
       "classes": [
         "q1",
@@ -280,7 +439,14 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Jehoshaphat the father of Joram,"
+        {
+          "name": "Jehoshaphat"
+        },
+        " the father of ",
+        {
+          "name": "Joram"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -290,7 +456,15 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "and Joram the father of Uzziah."
+        "and ",
+        {
+          "name": "Joram"
+        },
+        " the father of ",
+        {
+          "name": "Uzziah"
+        },
+        "."
       ],
       "classes": [
         "q1"
@@ -304,7 +478,14 @@
           "c": 1,
           "v": 9
         },
-        "Uzziah was the father of Jotham,"
+        {
+          "name": "Uzziah"
+        },
+        " was the father of ",
+        {
+          "name": "Jotham"
+        },
+        ","
       ],
       "classes": [
         "q1",
@@ -315,7 +496,14 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Jotham the father of Ahaz,"
+        {
+          "name": "Jotham"
+        },
+        " the father of ",
+        {
+          "name": "Ahaz"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -325,7 +513,15 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "and Ahaz the father of Hezekiah."
+        "and ",
+        {
+          "name": "Ahaz"
+        },
+        " the father of ",
+        {
+          "name": "Hezekiah"
+        },
+        "."
       ],
       "classes": [
         "q1"
@@ -339,7 +535,14 @@
           "c": 1,
           "v": 10
         },
-        "Hezekiah was the father of Manasseh,"
+        {
+          "name": "Hezekiah"
+        },
+        " was the father of ",
+        {
+          "name": "Manasseh"
+        },
+        ","
       ],
       "classes": [
         "q1",
@@ -350,7 +553,14 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Manasseh the father of Amon,",
+        {
+          "name": "Manasseh"
+        },
+        " the father of ",
+        {
+          "name": "Amon"
+        },
+        ",",
         {
           "fn": "1-10"
         }
@@ -363,7 +573,14 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Amon the father of Josiah,"
+        {
+          "name": "Amon"
+        },
+        " the father of ",
+        {
+          "name": "Josiah"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -377,7 +594,15 @@
           "c": 1,
           "v": 11
         },
-        "and Josiah the father of Jeconiah and his brothers"
+        "and ",
+        {
+          "name": "Josiah"
+        },
+        " the father of ",
+        {
+          "name": "Jeconiah"
+        },
+        " and his brothers"
       ],
       "classes": [
         "q1"
@@ -411,7 +636,14 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Jeconiah was the father of Shealtiel,"
+        {
+          "name": "Jeconiah"
+        },
+        " was the father of ",
+        {
+          "name": "Shealtiel"
+        },
+        ","
       ],
       "classes": [
         "q1",
@@ -422,7 +654,14 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Shealtiel the father of Zerubbabel,"
+        {
+          "name": "Shealtiel"
+        },
+        " the father of ",
+        {
+          "name": "Zerubbabel"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -436,7 +675,10 @@
           "c": 1,
           "v": 13
         },
-        "Zerubbabel the father of Abiud,"
+        {
+          "name": "Zerubbabel"
+        },
+        " the father of Abiud,"
       ],
       "classes": [
         "q1"
@@ -446,7 +688,11 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Abiud the father of Eliakim,"
+        "Abiud the father of ",
+        {
+          "name": "Eliakim"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -456,7 +702,15 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "and Eliakim the father of Azor."
+        "and ",
+        {
+          "name": "Eliakim"
+        },
+        " the father of ",
+        {
+          "name": "Azor"
+        },
+        "."
       ],
       "classes": [
         "q1"
@@ -470,7 +724,14 @@
           "c": 1,
           "v": 14
         },
-        "Azor was the father of Zadok,"
+        {
+          "name": "Azor"
+        },
+        " was the father of ",
+        {
+          "name": "Zadok"
+        },
+        ","
       ],
       "classes": [
         "q1",
@@ -481,7 +742,10 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Zadok the father of Achim,"
+        {
+          "name": "Zadok"
+        },
+        " the father of Achim,"
       ],
       "classes": [
         "q1"
@@ -505,7 +769,11 @@
           "c": 1,
           "v": 15
         },
-        "Eliud was the father of Eleazar,"
+        "Eliud was the father of ",
+        {
+          "name": "Eleazar"
+        },
+        ","
       ],
       "classes": [
         "q1",
@@ -516,7 +784,14 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Eleazar the father of Matthan,"
+        {
+          "name": "Eleazar"
+        },
+        " the father of ",
+        {
+          "name": "Matthan"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -526,7 +801,14 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Matthan the father of Jacob,"
+        {
+          "name": "Matthan"
+        },
+        " the father of ",
+        {
+          "name": "Jacob"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -540,7 +822,15 @@
           "c": 1,
           "v": 16
         },
-        "and Jacob the father of Joseph, the husband of ",
+        "and ",
+        {
+          "name": "Jacob"
+        },
+        " the father of ",
+        {
+          "name": "Joseph2"
+        },
+        ", the husband of ",
         {
           "name": "miriam"
         },
@@ -580,7 +870,19 @@
           "c": 1,
           "v": 17
         },
-        "In all, then, there were fourteen generations from Abraham to David, fourteen from David to the exile to Babylon, and fourteen from the exile to ",
+        "In all, then, there were fourteen generations from ",
+        {
+          "name": "Abraham"
+        },
+        " to ",
+        {
+          "name": "David"
+        },
+        ", fourteen from ",
+        {
+          "name": "David"
+        },
+        " to the exile to Babylon, and fourteen from the exile to ",
         {
           "slot": "mashiach",
           "form": "with_one"
@@ -630,12 +932,20 @@
         {
           "name": "miriam"
         },
-        " was pledged in marriage to Joseph, but before they came together, she was found to be with child through the Holy Spirit. ",
+        " was pledged in marriage to ",
+        {
+          "name": "Joseph2"
+        },
+        ", but before they came together, she was found to be with child through the Holy Spirit. ",
         {
           "c": 1,
           "v": 19
         },
-        "Because Joseph her husband was a righteous man and was unwilling to disgrace her publicly, he resolved to divorce her quietly."
+        "Because ",
+        {
+          "name": "Joseph2"
+        },
+        " her husband was a righteous man and was unwilling to disgrace her publicly, he resolved to divorce her quietly."
       ],
       "classes": [
         "m"
@@ -649,7 +959,15 @@
           "c": 1,
           "v": 20
         },
-        "But after he had pondered these things, a messenger of the Lord appeared to him in a dream and said, “Joseph, son of David, do not be afraid to embrace ",
+        "But after he had pondered these things, a messenger of the Lord appeared to him in a dream and said, “",
+        {
+          "name": "Joseph2"
+        },
+        ", son of ",
+        {
+          "name": "David"
+        },
+        ", do not be afraid to embrace ",
         {
           "name": "miriam"
         },
@@ -715,7 +1033,11 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "and they will call him Immanuel”",
+        "and they will call him ",
+        {
+          "name": "Immanuel"
+        },
+        "”",
         {
           "fn": "1-23"
         }
@@ -745,7 +1067,11 @@
           "c": 1,
           "v": 24
         },
-        "When Joseph woke up, he did as the messenger of the Lord had commanded him and embraced ",
+        "When ",
+        {
+          "name": "Joseph2"
+        },
+        " woke up, he did as the messenger of the Lord had commanded him and embraced ",
         {
           "name": "miriam"
         },
@@ -800,7 +1126,11 @@
         {
           "name": "jesus"
         },
-        " was born in Bethlehem in Judea, during the time of King Herod, Magi from the east arrived in Jerusalem, ",
+        " was born in Bethlehem in Judea, during the time of King ",
+        {
+          "name": "Herod"
+        },
+        ", Magi from the east arrived in Jerusalem, ",
         {
           "c": 2,
           "v": 2
@@ -828,7 +1158,11 @@
           "c": 2,
           "v": 3
         },
-        "When King Herod heard this, he was disturbed, and all Jerusalem with him. ",
+        "When King ",
+        {
+          "name": "Herod"
+        },
+        " heard this, he was disturbed, and all Jerusalem with him. ",
         {
           "c": 2,
           "v": 4
@@ -866,7 +1200,11 @@
           "c": 2,
           "v": 6
         },
-        "‘But you, Bethlehem, in the land of Judah,"
+        "‘But you, Bethlehem, in the land of ",
+        {
+          "name": "Judah"
+        },
+        ","
       ],
       "classes": [
         "q1",
@@ -877,7 +1215,11 @@
       "type": "p",
       "c": 2,
       "parts": [
-        "are by no means least among the rulers of Judah,"
+        "are by no means least among the rulers of ",
+        {
+          "name": "Judah"
+        },
+        ","
       ],
       "classes": [
         "q2"
@@ -897,7 +1239,11 @@
       "type": "p",
       "c": 2,
       "parts": [
-        "who will be the shepherd of my people Israel.’”",
+        "who will be the shepherd of my people ",
+        {
+          "name": "Israel"
+        },
+        ".’”",
         {
           "fn": "2-6"
         }
@@ -914,7 +1260,11 @@
           "c": 2,
           "v": 7
         },
-        "Then Herod called the Magi secretly and learned from them the exact time the star had appeared. ",
+        "Then ",
+        {
+          "name": "Herod"
+        },
+        " called the Magi secretly and learned from them the exact time the star had appeared. ",
         {
           "c": 2,
           "v": 8
@@ -964,7 +1314,11 @@
           "c": 2,
           "v": 12
         },
-        "And having been warned in a dream not to return to Herod, they withdrew to their country by another route."
+        "And having been warned in a dream not to return to ",
+        {
+          "name": "Herod"
+        },
+        ", they withdrew to their country by another route."
       ],
       "classes": [
         "m"
@@ -993,7 +1347,15 @@
           "c": 2,
           "v": 13
         },
-        "When the Magi had gone, a messenger of the Lord appeared to Joseph in a dream. “Get up!” he said. “Take the child and his mother and flee to Egypt. Stay there until I tell you, for Herod is going to search for the child to kill him.”"
+        "When the Magi had gone, a messenger of the Lord appeared to ",
+        {
+          "name": "Joseph2"
+        },
+        " in a dream. “Get up!” he said. “Take the child and his mother and flee to Egypt. Stay there until I tell you, for ",
+        {
+          "name": "Herod"
+        },
+        " is going to search for the child to kill him.”"
       ],
       "classes": [
         "m"
@@ -1012,7 +1374,11 @@
           "c": 2,
           "v": 15
         },
-        "where he stayed until the death of Herod. This fulfilled what the Lord had spoken through the prophet: “Out of Egypt I called my Son.”",
+        "where he stayed until the death of ",
+        {
+          "name": "Herod"
+        },
+        ". This fulfilled what the Lord had spoken through the prophet: “Out of Egypt I called my Son.”",
         {
           "fn": "2-15"
         }
@@ -1044,12 +1410,20 @@
           "c": 2,
           "v": 16
         },
-        "When Herod saw that he had been outwitted by the Magi, he was filled with rage. Sending orders, he put to death all the boys in Bethlehem and its vicinity who were two years old and under, according to the time he had learned from the Magi. ",
+        "When ",
+        {
+          "name": "Herod"
+        },
+        " saw that he had been outwitted by the Magi, he was filled with rage. Sending orders, he put to death all the boys in Bethlehem and its vicinity who were two years old and under, according to the time he had learned from the Magi. ",
         {
           "c": 2,
           "v": 17
         },
-        "Then what was spoken through the prophet Jeremiah was fulfilled:"
+        "Then what was spoken through the prophet ",
+        {
+          "name": "Jeremiah"
+        },
+        " was fulfilled:"
       ],
       "classes": [
         "m"
@@ -1084,7 +1458,10 @@
       "type": "p",
       "c": 2,
       "parts": [
-        "Rachel weeping for her children"
+        {
+          "name": "Rachel"
+        },
+        " weeping for her children"
       ],
       "classes": [
         "q1"
@@ -1136,12 +1513,24 @@
           "c": 2,
           "v": 19
         },
-        "After Herod died, a messenger of the Lord appeared in a dream to Joseph in Egypt. ",
+        "After ",
+        {
+          "name": "Herod"
+        },
+        " died, a messenger of the Lord appeared in a dream to ",
+        {
+          "name": "Joseph2"
+        },
+        " in Egypt. ",
         {
           "c": 2,
           "v": 20
         },
-        "“Get up!” he said. “Take the child and his mother and go to the land of Israel, for those seeking the child’s life are now dead.”"
+        "“Get up!” he said. “Take the child and his mother and go to the land of ",
+        {
+          "name": "Israel"
+        },
+        ", for those seeking the child’s life are now dead.”"
       ],
       "classes": [
         "m"
@@ -1155,12 +1544,28 @@
           "c": 2,
           "v": 21
         },
-        "So Joseph got up, took the child and his mother, and went to the land of Israel. ",
+        "So ",
+        {
+          "name": "Joseph2"
+        },
+        " got up, took the child and his mother, and went to the land of ",
+        {
+          "name": "Israel"
+        },
+        ". ",
         {
           "c": 2,
           "v": 22
         },
-        "But when he learned that Archelaus was reigning in Judea in place of his father Herod, he was afraid to go there. And having been warned in a dream, he withdrew to the district of Galilee, ",
+        "But when he learned that ",
+        {
+          "name": "Archelaus"
+        },
+        " was reigning in Judea in place of his father ",
+        {
+          "name": "Herod"
+        },
+        ", he was afraid to go there. And having been warned in a dream, he withdrew to the district of Galilee, ",
         {
           "c": 2,
           "v": 23
@@ -1199,7 +1604,11 @@
           "c": 3,
           "v": 1
         },
-        "In those days John the Purifier",
+        "In those days ",
+        {
+          "name": "John"
+        },
+        " the Purifier",
         {
           "fn": "3-1"
         },
@@ -1213,7 +1622,11 @@
           "c": 3,
           "v": 3
         },
-        "This is he who was spoken of through the prophet Isaiah:"
+        "This is he who was spoken of through the prophet ",
+        {
+          "name": "Isaiah"
+        },
+        ":"
       ],
       "classes": [
         "m",
@@ -1262,7 +1675,10 @@
           "c": 3,
           "v": 4
         },
-        "John wore a garment of camel’s hair, with a leather belt around his waist. His food was locusts and wild honey. ",
+        {
+          "name": "John"
+        },
+        " wore a garment of camel’s hair, with a leather belt around his waist. His food was locusts and wild honey. ",
         {
           "c": 3,
           "v": 5
@@ -1290,7 +1706,11 @@
           "c": 3,
           "v": 7
         },
-        "But when John saw many of the Pharisees and Sadducees coming to where he was cleansing, he said to them, “You brood of vipers, who warned you to flee from the coming wrath? ",
+        "But when ",
+        {
+          "name": "John"
+        },
+        " saw many of the Pharisees and Sadducees coming to where he was cleansing, he said to them, “You brood of vipers, who warned you to flee from the coming wrath? ",
         {
           "c": 3,
           "v": 8
@@ -1300,7 +1720,15 @@
           "c": 3,
           "v": 9
         },
-        "And do not presume to say to yourselves, ‘We have Abraham as our father.’ For I tell you that out of these stones God can raise up children for Abraham. ",
+        "And do not presume to say to yourselves, ‘We have ",
+        {
+          "name": "Abraham"
+        },
+        " as our father.’ For I tell you that out of these stones God can raise up children for ",
+        {
+          "name": "Abraham"
+        },
+        ". ",
         {
           "c": 3,
           "v": 10
@@ -1379,12 +1807,20 @@
         {
           "name": "jesus"
         },
-        " came from Galilee to the Jordan to be cleansed by John. ",
+        " came from Galilee to the Jordan to be cleansed by ",
+        {
+          "name": "John"
+        },
+        ". ",
         {
           "c": 3,
           "v": 14
         },
-        "But John tried to prevent him, saying, “I need to be cleansed by you, and you’re come to me?”"
+        "But ",
+        {
+          "name": "John"
+        },
+        " tried to prevent him, saying, “I need to be cleansed by you, and you’re come to me?”"
       ],
       "classes": [
         "m"
@@ -1402,7 +1838,11 @@
         {
           "name": "jesus"
         },
-        " replied. “It is fitting for us to fulfill all righteousness in this way.” Then John permitted him."
+        " replied. “It is fitting for us to fulfill all righteousness in this way.” Then ",
+        {
+          "name": "John"
+        },
+        " permitted him."
       ],
       "classes": [
         "m"
@@ -1720,17 +2160,33 @@
         {
           "name": "jesus"
         },
-        " heard that John had been imprisoned, he withdrew to Galilee. ",
+        " heard that ",
+        {
+          "name": "John"
+        },
+        " had been imprisoned, he withdrew to Galilee. ",
         {
           "c": 4,
           "v": 13
         },
-        "Leaving Nazareth, he went and lived in Capernaum, which is by the sea in the region of Zebulun and Naphtali, ",
+        "Leaving Nazareth, he went and lived in Capernaum, which is by the sea in the region of ",
+        {
+          "name": "Zebulun"
+        },
+        " and ",
+        {
+          "name": "Naphtali"
+        },
+        ", ",
         {
           "c": 4,
           "v": 14
         },
-        "to fulfill what was spoken through the prophet Isaiah:"
+        "to fulfill what was spoken through the prophet ",
+        {
+          "name": "Isaiah"
+        },
+        ":"
       ],
       "classes": [
         "m"
@@ -1744,7 +2200,10 @@
           "c": 4,
           "v": 15
         },
-        "“Land of Zebulun"
+        "“Land of ",
+        {
+          "name": "Zebulun"
+        }
       ],
       "classes": [
         "q1",
@@ -1755,7 +2214,11 @@
       "type": "p",
       "c": 4,
       "parts": [
-        "and land of Naphtali,"
+        "and land of ",
+        {
+          "name": "Naphtali"
+        },
+        ","
       ],
       "classes": [
         "q2"
@@ -1873,11 +2336,19 @@
         {
           "name": "jesus"
         },
-        " was walking beside the Sea of Galilee, he saw two brothers, Simon (called “Rock”),",
+        " was walking beside the Sea of Galilee, he saw two brothers, ",
+        {
+          "name": "Simon"
+        },
+        " (called “Rock”),",
         {
           "fn": "4-18"
         },
-        " and his brother Andrew. They were casting a net into the sea, for they were fishermen. ",
+        " and his brother ",
+        {
+          "name": "Andrew"
+        },
+        ". They were casting a net into the sea, for they were fishermen. ",
         {
           "c": 4,
           "v": 19
@@ -1905,11 +2376,26 @@
           "c": 4,
           "v": 21
         },
-        "Going on from there, he saw two other brothers, Jacob",
+        "Going on from there, he saw two other brothers, ",
+        {
+          "name": "Jacob"
+        },
         {
           "fn": "4-21"
         },
-        " son of Zebedee and his brother John. They were in a boat with their father Zebedee, mending their nets. ",
+        " son of ",
+        {
+          "name": "Zebedee"
+        },
+        " and his brother ",
+        {
+          "name": "John"
+        },
+        ". They were in a boat with their father ",
+        {
+          "name": "Zebedee"
+        },
+        ", mending their nets. ",
         {
           "name": "jesus"
         },
@@ -3159,7 +3645,11 @@
           "c": 6,
           "v": 29
         },
-        "Yet I tell you that not even Solomon in all his glory was adorned like one of these. ",
+        "Yet I tell you that not even ",
+        {
+          "name": "Solomon"
+        },
+        " in all his glory was adorned like one of these. ",
         {
           "c": 6,
           "v": 30
@@ -3746,12 +4236,28 @@
         {
           "name": "jesus"
         },
-        " heard this, he marveled and said to those following him, “Truly I tell you, I have not found anyone in Israel with such great faith. ",
+        " heard this, he marveled and said to those following him, “Truly I tell you, I have not found anyone in ",
+        {
+          "name": "Israel"
+        },
+        " with such great faith. ",
         {
           "c": 8,
           "v": 11
         },
-        "I say to you that many will come from the east and the west to share the banquet with Abraham, Isaac, and Jacob in the kingdom of heaven. ",
+        "I say to you that many will come from the east and the west to share the banquet with ",
+        {
+          "name": "Abraham"
+        },
+        ", ",
+        {
+          "name": "Isaac"
+        },
+        ", and ",
+        {
+          "name": "Jacob"
+        },
+        " in the kingdom of heaven. ",
         {
           "c": 8,
           "v": 12
@@ -3844,7 +4350,11 @@
           "c": 8,
           "v": 17
         },
-        "This was to fulfill what was spoken through the prophet Isaiah:"
+        "This was to fulfill what was spoken through the prophet ",
+        {
+          "name": "Isaiah"
+        },
+        ":"
       ],
       "classes": [
         "m"
@@ -4295,7 +4805,15 @@
         {
           "name": "jesus"
         },
-        " went on from there, he saw a man named Matthew sitting at the tax booth. “Follow me,” he told him, and Matthew got up and followed him."
+        " went on from there, he saw a man named ",
+        {
+          "name": "Matthew"
+        },
+        " sitting at the tax booth. “Follow me,” he told him, and ",
+        {
+          "name": "Matthew"
+        },
+        " got up and followed him."
       ],
       "classes": [
         "m"
@@ -4313,7 +4831,11 @@
         {
           "name": "jesus"
         },
-        " was dining at Matthew’s house, many tax collectors and sinners came and ate with him and his disciples. ",
+        " was dining at ",
+        {
+          "name": "Matthew"
+        },
+        "’s house, many tax collectors and sinners came and ate with him and his disciples. ",
         {
           "c": 9,
           "v": 11
@@ -4377,7 +4899,11 @@
           "c": 9,
           "v": 14
         },
-        "Then John’s disciples came to ",
+        "Then ",
+        {
+          "name": "John"
+        },
+        "’s disciples came to ",
         {
           "name": "jesus"
         },
@@ -4602,7 +5128,11 @@
         {
           "name": "jesus"
         },
-        " went on from there, two blind men followed him, crying out, “Have mercy on us, Son of David!”"
+        " went on from there, two blind men followed him, crying out, “Have mercy on us, Son of ",
+        {
+          "name": "David"
+        },
+        "!”"
       ],
       "classes": [
         "m"
@@ -4681,7 +5211,11 @@
           "c": 9,
           "v": 33
         },
-        "And when the demon had been driven out, the man began to speak. The crowds were amazed and said, “Nothing like this has ever been seen in Israel!”"
+        "And when the demon had been driven out, the man began to speak. The crowds were amazed and said, “Nothing like this has ever been seen in ",
+        {
+          "name": "Israel"
+        },
+        "!”"
       ],
       "classes": [
         "m"
@@ -4804,33 +5338,89 @@
           "c": 10,
           "v": 2
         },
-        "These are the names of the twelve emissaries: first Simon (called “",
+        "These are the names of the twelve emissaries: first ",
+        {
+          "name": "Simon"
+        },
+        " (called “",
         {
           "note": "Rock"
         },
-        "Rock”) and his brother Andrew; ",
+        "Rock”) and his brother ",
+        {
+          "name": "Andrew"
+        },
+        "; ",
         {
           "note": "Jacob"
         },
-        "Jacob son of Zebedee, and his brother John; ",
+        {
+          "name": "Jacob"
+        },
+        " son of ",
+        {
+          "name": "Zebedee"
+        },
+        ", and his brother ",
+        {
+          "name": "John"
+        },
+        "; ",
         {
           "c": 10,
           "v": 3
         },
-        "Philip and Bartholomew; Thomas and Matthew the tax collector; ",
+        {
+          "name": "Philip"
+        },
+        " and ",
+        {
+          "name": "Bartholomew"
+        },
+        "; ",
+        {
+          "name": "Thomas"
+        },
+        " and ",
+        {
+          "name": "Matthew"
+        },
+        " the tax collector; ",
         {
           "note": "Jacob"
         },
-        "Jacob son of Alphaeus, and Thaddaeus; ",
+        {
+          "name": "Jacob"
+        },
+        " son of ",
+        {
+          "name": "Alphaeus"
+        },
+        ", and ",
+        {
+          "name": "Thaddaeus"
+        },
+        "; ",
         {
           "c": 10,
           "v": 4
         },
-        "Simon the Zealot,",
+        {
+          "name": "Simon"
+        },
+        " the Zealot,",
         {
           "fn": "10-4"
         },
-        " and Judah Iscariot, who betrayed ",
+        " and ",
+        {
+          "name": "Judah"
+        },
+        " ",
+        {
+          "name": "Iscariot"
+        },
+        ", who betrayed ",
         {
           "name": "jesus"
         },
@@ -4875,7 +5465,11 @@
           "c": 10,
           "v": 6
         },
-        "Go rather to the lost sheep of Israel. ",
+        "Go rather to the lost sheep of ",
+        {
+          "name": "Israel"
+        },
+        ". ",
         {
           "c": 10,
           "v": 7
@@ -5037,7 +5631,11 @@
           "c": 10,
           "v": 23
         },
-        "When they persecute you in one town, flee to the next. Truly I tell you, you will not reach all the towns of Israel before the Son of Man comes."
+        "When they persecute you in one town, flee to the next. Truly I tell you, you will not reach all the towns of ",
+        {
+          "name": "Israel"
+        },
+        " before the Son of Man comes."
       ],
       "classes": [
         "m"
@@ -5381,7 +5979,11 @@
           "c": 11,
           "v": 2
         },
-        "Meanwhile John heard in prison about the works of ",
+        "Meanwhile ",
+        {
+          "name": "John"
+        },
+        " heard in prison about the works of ",
         {
           "slot": "mashiach",
           "form": "with_one"
@@ -5412,7 +6014,11 @@
         {
           "name": "jesus"
         },
-        " replied, “Go back and report to John what you hear and see: ",
+        " replied, “Go back and report to ",
+        {
+          "name": "John"
+        },
+        " what you hear and see: ",
         {
           "c": 11,
           "v": 5
@@ -5458,11 +6064,19 @@
           "c": 11,
           "v": 7
         },
-        "As John’s disciples were leaving, ",
+        "As ",
+        {
+          "name": "John"
+        },
+        "’s disciples were leaving, ",
         {
           "name": "jesus"
         },
-        " began to speak to the crowds about John: “What did you go out into the wilderness to see? A reed swaying in the wind? ",
+        " began to speak to the crowds about ",
+        {
+          "name": "John"
+        },
+        ": “What did you go out into the wilderness to see? A reed swaying in the wind? ",
         {
           "c": 11,
           "v": 8
@@ -5515,7 +6129,11 @@
           "c": 11,
           "v": 11
         },
-        "Truly I tell you, among those born of women there has risen no one greater than John the Purifier.",
+        "Truly I tell you, among those born of women there has risen no one greater than ",
+        {
+          "name": "John"
+        },
+        " the Purifier.",
         {
           "fn": "11-11"
         },
@@ -5524,7 +6142,11 @@
           "c": 11,
           "v": 12
         },
-        "From the days of John the Purifier until now, the kingdom of heaven has been subject to violence,",
+        "From the days of ",
+        {
+          "name": "John"
+        },
+        " the Purifier until now, the kingdom of heaven has been subject to violence,",
         {
           "fn": "11-12"
         },
@@ -5533,12 +6155,20 @@
           "c": 11,
           "v": 13
         },
-        "For all the Prophets and the Law prophesied until John. ",
+        "For all the Prophets and the Law prophesied until ",
+        {
+          "name": "John"
+        },
+        ". ",
         {
           "c": 11,
           "v": 14
         },
-        "And if you are willing to accept it, he is the Elijah who was to come.",
+        "And if you are willing to accept it, he is the ",
+        {
+          "name": "Elijah"
+        },
+        " who was to come.",
         {
           "fn": "11-14"
         }
@@ -5632,7 +6262,11 @@
           "c": 11,
           "v": 18
         },
-        "For John came neither eating nor drinking, and they say, ‘He has a demon!’ ",
+        "For ",
+        {
+          "name": "John"
+        },
+        " came neither eating nor drinking, and they say, ‘He has a demon!’ ",
         {
           "c": 11,
           "v": 19
@@ -5845,7 +6479,11 @@
         {
           "name": "jesus"
         },
-        " replied, “Have you not read what David did when he and his companions were hungry? ",
+        " replied, “Have you not read what ",
+        {
+          "name": "David"
+        },
+        " did when he and his companions were hungry? ",
         {
           "c": 12,
           "v": 4
@@ -6027,7 +6665,11 @@
           "c": 12,
           "v": 17
         },
-        "This was to fulfill what was spoken through the prophet Isaiah:"
+        "This was to fulfill what was spoken through the prophet ",
+        {
+          "name": "Isaiah"
+        },
+        ":"
       ],
       "classes": [
         "m"
@@ -6205,7 +6847,11 @@
           "c": 12,
           "v": 23
         },
-        "The crowds were astounded and asked, “Could this be the Son of David?”"
+        "The crowds were astounded and asked, “Could this be the Son of ",
+        {
+          "name": "David"
+        },
+        "?”"
       ],
       "classes": [
         "m"
@@ -6417,12 +7063,20 @@
         {
           "name": "jesus"
         },
-        " replied, “A wicked and adulterous generation demands a sign, but none will be given it except the sign of the prophet Jonah. ",
+        " replied, “A wicked and adulterous generation demands a sign, but none will be given it except the sign of the prophet ",
+        {
+          "name": "Jonah"
+        },
+        ". ",
         {
           "c": 12,
           "v": 40
         },
-        "For as Jonah was three days and three nights in the belly of the great fish, so the Son of Man will be three days and three nights in the heart of the earth."
+        "For as ",
+        {
+          "name": "Jonah"
+        },
+        " was three days and three nights in the belly of the great fish, so the Son of Man will be three days and three nights in the heart of the earth."
       ],
       "classes": [
         "m"
@@ -6436,12 +7090,28 @@
           "c": 12,
           "v": 41
         },
-        "The men of Nineveh will stand at the judgment with this generation and condemn it; for they repented at Jonah’s proclamation, and now One greater than Jonah is here. ",
+        "The men of Nineveh will stand at the judgment with this generation and condemn it; for they repented at ",
+        {
+          "name": "Jonah"
+        },
+        "’s proclamation, and now One greater than ",
+        {
+          "name": "Jonah"
+        },
+        " is here. ",
         {
           "c": 12,
           "v": 42
         },
-        "The Queen of the South will rise at the judgment with this generation and condemn it; for she came from the ends of the earth to hear the wisdom of Solomon, and now One greater than Solomon is here."
+        "The Queen of the South will rise at the judgment with this generation and condemn it; for she came from the ends of the earth to hear the wisdom of ",
+        {
+          "name": "Solomon"
+        },
+        ", and now One greater than ",
+        {
+          "name": "Solomon"
+        },
+        " is here."
       ],
       "classes": [
         "m"
@@ -6798,7 +7468,11 @@
           "c": 13,
           "v": 14
         },
-        "In them the prophecy of Isaiah is fulfilled:"
+        "In them the prophecy of ",
+        {
+          "name": "Isaiah"
+        },
+        " is fulfilled:"
       ],
       "classes": [
         "m"
@@ -7514,11 +8188,26 @@
         {
           "note": "Jacob"
         },
-        "Jacob, Joseph,",
+        {
+          "name": "Jacob"
+        },
+        ", ",
+        {
+          "name": "Joseph2"
+        },
+        ",",
         {
           "fn": "13-55"
         },
-        " Simon, and Judah? ",
+        " ",
+        {
+          "name": "Simon"
+        },
+        ", and ",
+        {
+          "name": "Judah"
+        },
+        "? ",
         {
           "c": 13,
           "v": 56
@@ -7581,7 +8270,11 @@
           "c": 14,
           "v": 1
         },
-        "At that time Herod the tetrarch heard the reports about ",
+        "At that time ",
+        {
+          "name": "Herod"
+        },
+        " the tetrarch heard the reports about ",
         {
           "name": "jesus"
         },
@@ -7590,7 +8283,11 @@
           "c": 14,
           "v": 2
         },
-        "and said to his servants, “This is John the Purifier;",
+        "and said to his servants, “This is ",
+        {
+          "name": "John"
+        },
+        " the Purifier;",
         {
           "fn": "14-2"
         },
@@ -7609,17 +8306,45 @@
           "c": 14,
           "v": 3
         },
-        "Now Herod had arrested John and bound him and put him in prison on account of Herodias, his brother Philip’s wife, ",
+        "Now ",
+        {
+          "name": "Herod"
+        },
+        " had arrested ",
+        {
+          "name": "John"
+        },
+        " and bound him and put him in prison on account of ",
+        {
+          "name": "Herodias"
+        },
+        ", his brother ",
+        {
+          "name": "Philip"
+        },
+        "’s wife, ",
         {
           "c": 14,
           "v": 4
         },
-        "because John had been telling him, “It is not lawful for you to have her.” ",
+        "because ",
+        {
+          "name": "John"
+        },
+        " had been telling him, “It is not lawful for you to have her.” ",
         {
           "c": 14,
           "v": 5
         },
-        "Although he rod wanted to kill John, he was afraid of the people, because they regarded John as a prophet."
+        "Although he rod wanted to kill ",
+        {
+          "name": "John"
+        },
+        ", he was afraid of the people, because they regarded ",
+        {
+          "name": "John"
+        },
+        " as a prophet."
       ],
       "classes": [
         "m"
@@ -7633,7 +8358,19 @@
           "c": 14,
           "v": 6
         },
-        "On Herod’s birthday, however, the daughter of Herodias danced before them and pleased Herod ",
+        "On ",
+        {
+          "name": "Herod"
+        },
+        "’s birthday, however, the daughter of ",
+        {
+          "name": "Herodias"
+        },
+        " danced before them and pleased ",
+        {
+          "name": "Herod"
+        },
+        " ",
         {
           "c": 14,
           "v": 7
@@ -7652,7 +8389,11 @@
           "c": 14,
           "v": 8
         },
-        "Prompted by her mother, she said, “Give me here on a platter the head of John the Purifier.”"
+        "Prompted by her mother, she said, “Give me here on a platter the head of ",
+        {
+          "name": "John"
+        },
+        " the Purifier.”"
       ],
       "classes": [
         "m"
@@ -7671,7 +8412,11 @@
           "c": 14,
           "v": 10
         },
-        "and sent to have John beheaded in the prison."
+        "and sent to have ",
+        {
+          "name": "John"
+        },
+        " beheaded in the prison."
       ],
       "classes": [
         "m"
@@ -7685,7 +8430,10 @@
           "c": 14,
           "v": 11
         },
-        "John’s head was brought in on a platter and presented to the girl, who carried it to her mother."
+        {
+          "name": "John"
+        },
+        "’s head was brought in on a platter and presented to the girl, who carried it to her mother."
       ],
       "classes": [
         "m"
@@ -7699,7 +8447,11 @@
           "c": 14,
           "v": 12
         },
-        "Then John’s disciples came and took his body and buried it. And they went and informed ",
+        "Then ",
+        {
+          "name": "John"
+        },
+        "’s disciples came and took his body and buried it. And they went and informed ",
         {
           "name": "jesus"
         },
@@ -7736,7 +8488,11 @@
         {
           "name": "jesus"
         },
-        " heard about John, he withdrew by boat privately to a solitary place. But the crowds found out about it and followed him on foot from the towns. ",
+        " heard about ",
+        {
+          "name": "John"
+        },
+        ", he withdrew by boat privately to a solitary place. But the crowds found out about it and followed him on foot from the towns. ",
         {
           "c": 14,
           "v": 14
@@ -8153,7 +8909,11 @@
           "c": 15,
           "v": 7
         },
-        "You hypocrites! Isaiah prophesied correctly about you:"
+        "You hypocrites! ",
+        {
+          "name": "Isaiah"
+        },
+        " prophesied correctly about you:"
       ],
       "classes": [
         "m"
@@ -8380,7 +9140,11 @@
           "c": 15,
           "v": 22
         },
-        "And a Canaanite woman from that region came to him, crying out, “Lord, Son of David, have mercy on me! My daughter is miserably possessed by a demon.”"
+        "And a Canaanite woman from that region came to him, crying out, “Lord, Son of ",
+        {
+          "name": "David"
+        },
+        ", have mercy on me! My daughter is miserably possessed by a demon.”"
       ],
       "classes": [
         "m"
@@ -8412,7 +9176,11 @@
           "c": 15,
           "v": 24
         },
-        "He answered, “I was sent only to the lost sheep of the house of Israel.”"
+        "He answered, “I was sent only to the lost sheep of the house of ",
+        {
+          "name": "Israel"
+        },
+        ".”"
       ],
       "classes": [
         "m"
@@ -8523,7 +9291,11 @@
           "c": 15,
           "v": 31
         },
-        "The crowd was amazed when they saw the mute speaking, the crippled restored, the lame walking, and the blind seeing. And they glorified the God of Israel."
+        "The crowd was amazed when they saw the mute speaking, the crippled restored, the lame walking, and the blind seeing. And they glorified the God of ",
+        {
+          "name": "Israel"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -8706,7 +9478,11 @@
           "c": 16,
           "v": 4
         },
-        "A wicked and adulterous generation demands a sign, but none will be given it except the sign of Jonah.” Then he left them and went away."
+        "A wicked and adulterous generation demands a sign, but none will be given it except the sign of ",
+        {
+          "name": "Jonah"
+        },
+        ".” Then he left them and went away."
       ],
       "classes": [
         "m"
@@ -8852,11 +9628,23 @@
           "c": 16,
           "v": 14
         },
-        "They replied, “Some say John the Purifier;",
+        "They replied, “Some say ",
+        {
+          "name": "John"
+        },
+        " the Purifier;",
         {
           "fn": "16-14"
         },
-        " others say Elijah; and still others, Jeremiah or one of the prophets.”"
+        " others say ",
+        {
+          "name": "Elijah"
+        },
+        "; and still others, ",
+        {
+          "name": "Jeremiah"
+        },
+        " or one of the prophets.”"
       ],
       "classes": [
         "m"
@@ -8888,7 +9676,10 @@
           "c": 16,
           "v": 16
         },
-        "Simon the ",
+        {
+          "name": "Simon"
+        },
+        " the ",
         {
           "note": "Rock"
         },
@@ -8914,7 +9705,15 @@
         {
           "name": "jesus"
         },
-        " replied, “Blessed are you, Simon son of Jonah!",
+        " replied, “Blessed are you, ",
+        {
+          "name": "Simon"
+        },
+        " son of ",
+        {
+          "name": "Jonah"
+        },
+        "!",
         {
           "fn": "16-17"
         },
@@ -9140,7 +9939,14 @@
         {
           "note": "Jacob"
         },
-        "Jacob, and John the brother of James, and led them up a high mountain by themselves. ",
+        {
+          "name": "Jacob"
+        },
+        ", and ",
+        {
+          "name": "John"
+        },
+        " the brother of James, and led them up a high mountain by themselves. ",
         {
           "c": 17,
           "v": 2
@@ -9160,7 +9966,11 @@
           "c": 17,
           "v": 3
         },
-        "Suddenly Moses and Elijah appeared before them, talking with ",
+        "Suddenly Moses and ",
+        {
+          "name": "Elijah"
+        },
+        " appeared before them, talking with ",
         {
           "name": "jesus"
         },
@@ -9177,7 +9987,11 @@
         {
           "fn": "17-4"
         },
-        "—one for you, one for Moses, and one for Elijah.”"
+        "—one for you, one for Moses, and one for ",
+        {
+          "name": "Elijah"
+        },
+        ".”"
       ],
       "classes": [
         "m"
@@ -9259,7 +10073,11 @@
           "c": 17,
           "v": 10
         },
-        "The disciples asked him, “Why then do the scribes say that Elijah must come first?”"
+        "The disciples asked him, “Why then do the scribes say that ",
+        {
+          "name": "Elijah"
+        },
+        " must come first?”"
       ],
       "classes": [
         "m"
@@ -9276,12 +10094,20 @@
         {
           "name": "jesus"
         },
-        " replied, “Elijah does indeed come, and he will restore all things. ",
+        " replied, “",
+        {
+          "name": "Elijah"
+        },
+        " does indeed come, and he will restore all things. ",
         {
           "c": 17,
           "v": 12
         },
-        "But I tell you that Elijah has already come, and they did not recognize him, but have done to him whatever they wished. In the same way, the Son of Man will suffer at their hands.”"
+        "But I tell you that ",
+        {
+          "name": "Elijah"
+        },
+        " has already come, and they did not recognize him, but have done to him whatever they wished. In the same way, the Son of Man will suffer at their hands.”"
       ],
       "classes": [
         "m"
@@ -9295,7 +10121,11 @@
           "c": 17,
           "v": 13
         },
-        "Then the disciples understood that he was speaking to them about John the Purifier.",
+        "Then the disciples understood that he was speaking to them about ",
+        {
+          "name": "John"
+        },
+        " the Purifier.",
         {
           "fn": "17-13"
         }
@@ -9512,7 +10342,11 @@
         {
           "name": "jesus"
         },
-        " preempted him. “What do you think, Simon?” he asked. “From whom do the kings of the earth collect customs and taxes: from their own sons, or from others?”"
+        " preempted him. “What do you think, ",
+        {
+          "name": "Simon"
+        },
+        "?” he asked. “From whom do the kings of the earth collect customs and taxes: from their own sons, or from others?”"
       ],
       "classes": [
         "m"
@@ -10498,7 +11332,11 @@
         {
           "fn": "19-28"
         },
-        " when the Son of Man sits on his glorious throne, you who have followed me will also sit on twelve thrones, judging the twelve tribes of Israel. ",
+        " when the Son of Man sits on his glorious throne, you who have followed me will also sit on twelve thrones, judging the twelve tribes of ",
+        {
+          "name": "Israel"
+        },
+        ". ",
         {
           "c": 19,
           "v": 29
@@ -10803,7 +11641,11 @@
           "c": 20,
           "v": 20
         },
-        "Then the mother of Zebedee’s sons came to ",
+        "Then the mother of ",
+        {
+          "name": "Zebedee"
+        },
+        "’s sons came to ",
         {
           "name": "jesus"
         },
@@ -10960,7 +11802,11 @@
         {
           "name": "jesus"
         },
-        " was passing by, they cried out, “Lord, Son of David, have mercy on us!”"
+        " was passing by, they cried out, “Lord, Son of ",
+        {
+          "name": "David"
+        },
+        ", have mercy on us!”"
       ],
       "classes": [
         "m"
@@ -10974,7 +11820,11 @@
           "c": 20,
           "v": 31
         },
-        "The crowd admonished them to be silent, but they cried out all the louder, “Lord, Son of David, have mercy on us!”"
+        "The crowd admonished them to be silent, but they cried out all the louder, “Lord, Son of ",
+        {
+          "name": "David"
+        },
+        ", have mercy on us!”"
       ],
       "classes": [
         "m"
@@ -11199,7 +12049,11 @@
       "type": "p",
       "c": 21,
       "parts": [
-        "“Hosanna to the Son of David!”",
+        "“Hosanna to the Son of ",
+        {
+          "name": "David"
+        },
+        "!”",
         {
           "fn": "21-9"
         }
@@ -11335,7 +12189,11 @@
           "c": 21,
           "v": 15
         },
-        "But the chief priests and scribes were indignant when they saw the wonders he performed and the children shouting in the temple courts, “Hosanna to the Son of David!”"
+        "But the chief priests and scribes were indignant when they saw the wonders he performed and the children shouting in the temple courts, “Hosanna to the Son of ",
+        {
+          "name": "David"
+        },
+        "!”"
       ],
       "classes": [
         "m"
@@ -11532,7 +12390,11 @@
           "c": 21,
           "v": 25
         },
-        "What was the source of John’s ",
+        "What was the source of ",
+        {
+          "name": "John"
+        },
+        "’s ",
         {
           "note": "cleanse"
         },
@@ -11551,7 +12413,11 @@
           "c": 21,
           "v": 26
         },
-        "But if we say, ‘From men,’ we are afraid of the people, for they all regard John as a prophet.” ",
+        "But if we say, ‘From men,’ we are afraid of the people, for they all regard ",
+        {
+          "name": "John"
+        },
+        " as a prophet.” ",
         {
           "c": 21,
           "v": 27
@@ -11681,7 +12547,11 @@
           "c": 21,
           "v": 32
         },
-        "For John came to you in the way of righteousness, and you did not believe him, but the tax collectors and prostitutes did. And even after you saw this, you did not repent and believe him."
+        "For ",
+        {
+          "name": "John"
+        },
+        " came to you in the way of righteousness, and you did not believe him, but the tax collectors and prostitutes did. And even after you saw this, you did not repent and believe him."
       ],
       "classes": [
         "m"
@@ -12138,7 +13008,11 @@
           "c": 22,
           "v": 17
         },
-        "So tell us what you think: Is it lawful to pay taxes to Caesar or not?”"
+        "So tell us what you think: Is it lawful to pay taxes to ",
+        {
+          "name": "Caesar"
+        },
+        " or not?”"
       ],
       "classes": [
         "m"
@@ -12202,7 +13076,11 @@
           "c": 22,
           "v": 21
         },
-        "“Caesar’s,” they answered."
+        "“",
+        {
+          "name": "Caesar"
+        },
+        "’s,” they answered."
       ],
       "classes": [
         "m"
@@ -12216,7 +13094,15 @@
         {
           "name": "jesus"
         },
-        " told them, “Give to Caesar what is Caesar’s, and to God what is God’s.”"
+        " told them, “Give to ",
+        {
+          "name": "Caesar"
+        },
+        " what is ",
+        {
+          "name": "Caesar"
+        },
+        "’s, and to God what is God’s.”"
       ],
       "classes": [
         "m"
@@ -12328,7 +13214,19 @@
           "c": 22,
           "v": 32
         },
-        "‘I am the God of Abraham, the God of Isaac, and the God of Jacob’?",
+        "‘I am the God of ",
+        {
+          "name": "Abraham"
+        },
+        ", the God of ",
+        {
+          "name": "Isaac"
+        },
+        ", and the God of ",
+        {
+          "name": "Jacob"
+        },
+        "’?",
         {
           "fn": "22-32"
         },
@@ -12482,7 +13380,11 @@
       "type": "p",
       "c": 22,
       "parts": [
-        "“David’s,” they answered."
+        "“",
+        {
+          "name": "David"
+        },
+        "’s,” they answered."
       ],
       "classes": [
         "m"
@@ -12499,7 +13401,11 @@
         {
           "name": "jesus"
         },
-        " said to them, “How then does David in the Spirit call him ‘Lord’? For he says:"
+        " said to them, “How then does ",
+        {
+          "name": "David"
+        },
+        " in the Spirit call him ‘Lord’? For he says:"
       ],
       "classes": [
         "m"
@@ -12561,7 +13467,15 @@
           "c": 22,
           "v": 45
         },
-        "So if David calls him ‘Lord,’ how can he be David’s son?”"
+        "So if ",
+        {
+          "name": "David"
+        },
+        " calls him ‘Lord,’ how can he be ",
+        {
+          "name": "David"
+        },
+        "’s son?”"
       ],
       "classes": [
         "m"
@@ -12905,7 +13819,19 @@
           "c": 23,
           "v": 35
         },
-        "And so upon you will come all the righteous blood shed on earth, from the blood of righteous Abel to the blood of Zechariah son of Berechiah, whom you murdered between the temple and the altar. ",
+        "And so upon you will come all the righteous blood shed on earth, from the blood of righteous ",
+        {
+          "name": "Abel"
+        },
+        " to the blood of ",
+        {
+          "name": "Zechariah"
+        },
+        " son of ",
+        {
+          "name": "Berechiah"
+        },
+        ", whom you murdered between the temple and the altar. ",
         {
           "c": 23,
           "v": 36
@@ -13461,12 +14387,20 @@
           "c": 24,
           "v": 37
         },
-        "As it was in the days of Noah, so will it be at the coming of the Son of Man. ",
+        "As it was in the days of ",
+        {
+          "name": "Noah"
+        },
+        ", so will it be at the coming of the Son of Man. ",
         {
           "c": 24,
           "v": 38
         },
-        "For in the days before the flood, people were eating and drinking, marrying and giving in marriage, up to the day Noah entered the ",
+        "For in the days before the flood, people were eating and drinking, marrying and giving in marriage, up to the day ",
+        {
+          "name": "Noah"
+        },
+        " entered the ",
         {
           "fmt": "add",
           "text": "shrine"
@@ -14132,7 +15066,11 @@
           "c": 26,
           "v": 3
         },
-        "At that time the chief priests and elders of the people assembled in the courtyard of the high priest, whose name was Caiaphas, ",
+        "At that time the chief priests and elders of the people assembled in the courtyard of the high priest, whose name was ",
+        {
+          "name": "Caiaphas"
+        },
+        ", ",
         {
           "c": 26,
           "v": 4
@@ -14179,7 +15117,11 @@
         {
           "name": "jesus"
         },
-        " was in Bethany in the home of Simon the Leper, ",
+        " was in Bethany in the home of ",
+        {
+          "name": "Simon"
+        },
+        " the Leper, ",
         {
           "c": 26,
           "v": 7
@@ -14269,7 +15211,15 @@
           "c": 26,
           "v": 14
         },
-        "Then one of the Twelve, the one called Judah Iscariot, went to the chief priests ",
+        "Then one of the Twelve, the one called ",
+        {
+          "name": "Judah"
+        },
+        " ",
+        {
+          "name": "Iscariot"
+        },
+        ", went to the chief priests ",
         {
           "c": 26,
           "v": 15
@@ -14279,7 +15229,11 @@
           "c": 26,
           "v": 16
         },
-        "So from then on Judah looked for an opportunity to betray ",
+        "So from then on ",
+        {
+          "name": "Judah"
+        },
+        " looked for an opportunity to betray ",
         {
           "name": "jesus"
         },
@@ -14445,7 +15399,11 @@
           "c": 26,
           "v": 25
         },
-        "Then Judah, who would betray him, said, “Surely not I, Rabbi?”"
+        "Then ",
+        {
+          "name": "Judah"
+        },
+        ", who would betray him, said, “Surely not I, Rabbi?”"
       ],
       "classes": [
         "m"
@@ -14685,7 +15643,11 @@
           "c": 26,
           "v": 37
         },
-        "He took with him Rock and the two sons of Zebedee and began to be sorrowful and deeply distressed. ",
+        "He took with him Rock and the two sons of ",
+        {
+          "name": "Zebedee"
+        },
+        " and began to be sorrowful and deeply distressed. ",
         {
           "c": 26,
           "v": 38
@@ -14807,7 +15769,11 @@
         {
           "name": "jesus"
         },
-        " was still speaking, Judah, one of the Twelve, arrived, accompanied by a large crowd armed with swords and clubs, sent from the chief priests and elders of the people."
+        " was still speaking, ",
+        {
+          "name": "Judah"
+        },
+        ", one of the Twelve, arrived, accompanied by a large crowd armed with swords and clubs, sent from the chief priests and elders of the people."
       ],
       "classes": [
         "m"
@@ -14973,7 +15939,11 @@
         {
           "name": "jesus"
         },
-        " led him away to the house of Caiaphas the high priest, where the scribes and elders had gathered. ",
+        " led him away to the house of ",
+        {
+          "name": "Caiaphas"
+        },
+        " the high priest, where the scribes and elders had gathered. ",
         {
           "c": 26,
           "v": 58
@@ -15314,7 +16284,11 @@
           "c": 27,
           "v": 2
         },
-        "They bound him, led him away, and handed him over to Pilate the governor."
+        "They bound him, led him away, and handed him over to ",
+        {
+          "name": "Pilate"
+        },
+        " the governor."
       ],
       "classes": [
         "m",
@@ -15344,7 +16318,11 @@
           "c": 27,
           "v": 3
         },
-        "When Judah, who had betrayed him, saw that ",
+        "When ",
+        {
+          "name": "Judah"
+        },
+        ", who had betrayed him, saw that ",
         {
           "name": "jesus"
         },
@@ -15377,7 +16355,11 @@
           "c": 27,
           "v": 5
         },
-        "So Judah threw the silver into the temple and left. Then he went away and hanged himself."
+        "So ",
+        {
+          "name": "Judah"
+        },
+        " threw the silver into the temple and left. Then he went away and hanged himself."
       ],
       "classes": [
         "m"
@@ -15406,7 +16388,11 @@
           "c": 27,
           "v": 9
         },
-        "Then what was spoken through Jeremiah the prophet was fulfilled:"
+        "Then what was spoken through ",
+        {
+          "name": "Jeremiah"
+        },
+        " the prophet was fulfilled:"
       ],
       "classes": [
         "m"
@@ -15427,7 +16413,11 @@
       "type": "p",
       "c": 27,
       "parts": [
-        "the price set on him by the people of Israel,"
+        "the price set on him by the people of ",
+        {
+          "name": "Israel"
+        },
+        ","
       ],
       "classes": [
         "q2"
@@ -15532,7 +16522,11 @@
           "c": 27,
           "v": 13
         },
-        "Then Pilate asked him, “Do you not hear how many charges they are bringing against you?”"
+        "Then ",
+        {
+          "name": "Pilate"
+        },
+        " asked him, “Do you not hear how many charges they are bringing against you?”"
       ],
       "classes": [
         "m"
@@ -15593,7 +16587,11 @@
           "c": 27,
           "v": 17
         },
-        "So when the crowd had assembled, Pilate asked them, “Which one do you want me to release to you: Barabbas, or ",
+        "So when the crowd had assembled, ",
+        {
+          "name": "Pilate"
+        },
+        " asked them, “Which one do you want me to release to you: Barabbas, or ",
         {
           "name": "jesus"
         },
@@ -15625,7 +16623,11 @@
           "c": 27,
           "v": 19
         },
-        "While Pilate was sitting on the judgment seat, his wife sent him this message: “Have nothing to do with that innocent man, for I have suffered terribly in a dream today because of him.”"
+        "While ",
+        {
+          "name": "Pilate"
+        },
+        " was sitting on the judgment seat, his wife sent him this message: “Have nothing to do with that innocent man, for I have suffered terribly in a dream today because of him.”"
       ],
       "classes": [
         "m"
@@ -15690,7 +16692,11 @@
           "slot": "mashiach",
           "form": "with_one"
         },
-        "’?” Pilate asked."
+        "’?” ",
+        {
+          "name": "Pilate"
+        },
+        " asked."
       ],
       "classes": [
         "m"
@@ -15714,7 +16720,11 @@
           "c": 27,
           "v": 23
         },
-        "“Why?” asked Pilate. “What evil has he done?”"
+        "“Why?” asked ",
+        {
+          "name": "Pilate"
+        },
+        ". “What evil has he done?”"
       ],
       "classes": [
         "m"
@@ -15753,7 +16763,11 @@
           "c": 27,
           "v": 24
         },
-        "When Pilate saw that he was accomplishing nothing, but that instead a riot was breaking out, he took water and washed his hands before the crowd. “I am innocent of this man’s blood,”",
+        "When ",
+        {
+          "name": "Pilate"
+        },
+        " saw that he was accomplishing nothing, but that instead a riot was breaking out, he took water and washed his hands before the crowd. “I am innocent of this man’s blood,”",
         {
           "fn": "27-24"
         },
@@ -15785,7 +16799,11 @@
           "c": 27,
           "v": 26
         },
-        "So Pilate released Barabbas to them. But he had ",
+        "So ",
+        {
+          "name": "Pilate"
+        },
+        " released Barabbas to them. But he had ",
         {
           "name": "jesus"
         },
@@ -15884,7 +16902,11 @@
           "c": 27,
           "v": 32
         },
-        "Along the way they found a man from Cyrene, named Simon, and they forced him to carry the cross of ",
+        "Along the way they found a man from Cyrene, named ",
+        {
+          "name": "Simon"
+        },
+        ", and they forced him to carry the cross of ",
         {
           "name": "jesus"
         },
@@ -16020,7 +17042,11 @@
           "c": 27,
           "v": 42
         },
-        "“He saved others, but he cannot save himself. He is the King of Israel! Let him come down now from the cross, and we will believe in him. ",
+        "“He saved others, but he cannot save himself. He is the King of ",
+        {
+          "name": "Israel"
+        },
+        "! Let him come down now from the cross, and we will believe in him. ",
         {
           "c": 27,
           "v": 43
@@ -16085,7 +17111,15 @@
         {
           "name": "jesus"
         },
-        " cried out in a loud voice, “Eli, Eli,",
+        " cried out in a loud voice, “",
+        {
+          "name": "Eli"
+        },
+        ", ",
+        {
+          "name": "Eli"
+        },
+        ",",
         {
           "fn": "27-46"
         },
@@ -16106,7 +17140,11 @@
           "c": 27,
           "v": 47
         },
-        "When some of those standing there heard this, they said, “He is calling Elijah.” ",
+        "When some of those standing there heard this, they said, “He is calling ",
+        {
+          "name": "Elijah"
+        },
+        ".” ",
         {
           "c": 27,
           "v": 48
@@ -16136,7 +17174,11 @@
           "c": 27,
           "v": 49
         },
-        "But the others said, “Leave him alone. Let us see if Elijah comes to save him.”",
+        "But the others said, “Leave him alone. Let us see if ",
+        {
+          "name": "Elijah"
+        },
+        " comes to save him.”",
         {
           "fn": "27-49"
         }
@@ -16237,7 +17279,18 @@
         {
           "note": "Jacob"
         },
-        "Jacob and Joseph, and the mother of Zebedee’s sons."
+        {
+          "name": "Jacob"
+        },
+        " and ",
+        {
+          "name": "Joseph2"
+        },
+        ", and the mother of ",
+        {
+          "name": "Zebedee"
+        },
+        "’s sons."
       ],
       "classes": [
         "m"
@@ -16266,7 +17319,11 @@
           "c": 27,
           "v": 57
         },
-        "When it was evening, there came a rich man from Arimathea named Joseph, who himself was a disciple of ",
+        "When it was evening, there came a rich man from Arimathea named ",
+        {
+          "name": "Joseph2"
+        },
+        ", who himself was a disciple of ",
         {
           "name": "jesus"
         },
@@ -16275,16 +17332,28 @@
           "c": 27,
           "v": 58
         },
-        "He went to Pilate to ask for the body of ",
+        "He went to ",
+        {
+          "name": "Pilate"
+        },
+        " to ask for the body of ",
         {
           "name": "jesus"
         },
-        ", and Pilate ordered that it be given to him. ",
+        ", and ",
+        {
+          "name": "Pilate"
+        },
+        " ordered that it be given to him. ",
         {
           "c": 27,
           "v": 59
         },
-        "So Joseph took the body, wrapped it in a clean linen cloth, ",
+        "So ",
+        {
+          "name": "Joseph2"
+        },
+        " took the body, wrapped it in a clean linen cloth, ",
         {
           "c": 27,
           "v": 60
@@ -16325,7 +17394,11 @@
           "c": 27,
           "v": 62
         },
-        "The next day, the one after Preparation Day, the chief priests and Pharisees assembled before Pilate. ",
+        "The next day, the one after Preparation Day, the chief priests and Pharisees assembled before ",
+        {
+          "name": "Pilate"
+        },
+        ". ",
         {
           "c": 27,
           "v": 63
@@ -16349,7 +17422,11 @@
           "c": 27,
           "v": 65
         },
-        "“You have a guard,” Pilate said. “Go, make the tomb as secure as you know how.” ",
+        "“You have a guard,” ",
+        {
+          "name": "Pilate"
+        },
+        " said. “Go, make the tomb as secure as you know how.” ",
         {
           "c": 27,
           "v": 66
