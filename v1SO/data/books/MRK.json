@@ -379,7 +379,7 @@
         },
         "Going on a little farther, he saw ",
         {
-          "name": "Jacob"
+          "name": "Jacob*2"
         },
         {
           "fn": "1-19"
@@ -551,7 +551,7 @@
         },
         " and his companions had left the synagogue, they went with ",
         {
-          "name": "Jacob"
+          "name": "Jacob*2"
         },
         " and ",
         {
@@ -1540,7 +1540,10 @@
           "c": 3,
           "v": 17
         },
-        "James son of ",
+        {
+          "name": "Jacob*2"
+        },
+        " son of ",
         {
           "name": "Zebedee"
         },
@@ -1572,12 +1575,9 @@
         {
           "name": "Thomas"
         },
-        ", ",
+        ", •",
         {
-          "note": "Jacob"
-        },
-        {
-          "name": "Jacob"
+          "name": "Jacob*2"
         },
         " son of ",
         {
@@ -2960,12 +2960,9 @@
         {
           "note": "Rock"
         },
-        "Rock, ",
+        "Rock, •",
         {
-          "note": "Jacob"
-        },
-        {
-          "name": "Jacob"
+          "name": "Jacob*2"
         },
         ", and ",
         {
@@ -2973,7 +2970,7 @@
         },
         " the brother of ",
         {
-          "name": "Jacob"
+          "name": "Jacob*2"
         },
         "."
       ],
@@ -3083,21 +3080,19 @@
           "c": 6,
           "v": 3
         },
-        "Isn’t this the carpenter, the son of ",
+        "Isn’t this the carpenter, the son of •",
         {
-          "note": "Miriam"
+          "name": "Miriam*2"
         },
+        " and the brother of •",
         {
-          "name": "Miriam"
+          "name": "Jacob*2"
         },
-        " and the brother of ",
+        ", ",
         {
-          "note": "Jacob"
+          "name": "Joey"
         },
-        {
-          "name": "Jacob"
-        },
-        ", Joses,",
+        ",",
         {
           "fn": "6-3"
         },
@@ -5155,12 +5150,9 @@
         {
           "note": "Rock"
         },
-        "Rock, ",
+        "Rock, •",
         {
-          "note": "Jacob"
-        },
-        {
-          "name": "Jacob"
+          "name": "Jacob*2"
         },
         ", and ",
         {
@@ -6375,12 +6367,9 @@
           "c": 10,
           "v": 35
         },
-        "Then ",
+        "Then •",
         {
-          "note": "Jacob"
-        },
-        {
-          "name": "Jacob"
+          "name": "Jacob*2"
         },
         " and ",
         {
@@ -6497,7 +6486,7 @@
         },
         "When the ten heard about this, they became indignant with ",
         {
-          "name": "Jacob"
+          "name": "Jacob*2"
         },
         " and ",
         {
@@ -8103,12 +8092,9 @@
         {
           "note": "Rock"
         },
-        "Rock, ",
+        "Rock, •",
         {
-          "note": "Jacob"
-        },
-        {
-          "name": "Jacob"
+          "name": "Jacob*2"
         },
         ", ",
         {
@@ -9150,12 +9136,9 @@
           "c": 14,
           "v": 33
         },
-        "He took with him Rock, ",
+        "He took with him Rock, •",
         {
-          "note": "Jacob"
-        },
-        {
-          "name": "Jacob"
+          "name": "Jacob*2"
         },
         ", and ",
         {
@@ -10470,25 +10453,23 @@
           "c": 15,
           "v": 40
         },
-        "And there were also women watching from a distance. Among them were ",
+        "And there were also women watching from a distance. Among them were •",
         {
-          "note": "Miriam"
-        },
-        {
-          "name": "Miriam"
+          "name": "Miriam*2"
         },
         " the Magdalene, ",
         {
-          "name": "Miriam"
+          "name": "Miriam*2"
         },
-        " the mother of ",
+        " the mother of •",
         {
-          "note": "Jacob"
+          "name": "Jacob*2"
         },
+        " the younger and of ",
         {
-          "name": "Jacob"
+          "name": "Joey"
         },
-        " the younger and of Joses,",
+        ",",
         {
           "fn": "15-40"
         },
@@ -10612,18 +10593,20 @@
           "v": 47
         },
         {
-          "name": "Miriam"
+          "name": "Miriam*2"
         },
         " the Magdalene and ",
         {
-          "name": "Miriam"
+          "name": "Miriam*2"
         },
-        " the mother of ",
+        " ",
         {
-          "name": "Joseph"
+          "name": "Joey"
         },
+        "’s ",
         {
-          "fn": "15-47"
+          "fmt": "add",
+          "text": "mother"
         },
         " saw where his body was placed."
       ],
@@ -10659,23 +10642,17 @@
           "c": 16,
           "v": 1
         },
-        "When the Sabbath was over, ",
+        "When the Sabbath was over, •",
         {
-          "note": "Miriam"
-        },
-        {
-          "name": "Miriam"
+          "name": "Miriam*2"
         },
         " the Magdalene, ",
         {
-          "name": "Miriam"
+          "name": "Miriam*2"
         },
-        " the mother of ",
+        " the mother of •",
         {
-          "note": "Jacob"
-        },
-        {
-          "name": "Jacob"
+          "name": "Jacob*2"
         },
         ", and ",
         {
@@ -10793,7 +10770,7 @@
         },
         " he appeared first to ",
         {
-          "name": "Miriam"
+          "name": "Miriam*2"
         },
         " the Magdalene, from whom he had driven out seven demons. ",
         {
@@ -11018,7 +10995,7 @@
     "5-1": "BYZ and TR <span class=\"fqa\">Gadarenes</span>; GOC <span class=\"fqa\">Gergesenes</span>",
     "5-20": "That is, the Ten Cities",
     "5-36": "Or <span class=\"fqa\">ignored</span>",
-    "6-3": "<span class=\"fq\">Joses</span> is a variant of <span class=\"fqa\">Joseph</span>; see <a href=\"Matthew.html#13-55\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 13:55</a>.",
+    "6-3": "Greek <span class=\"fq\">Ioses</span>, a diminutive of <span class=\"fqa\">Joseph</span>; see <a href=\"Matthew.html#13-55\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 13:55</a>.",
     "6-8": "Or <span class=\"fqa\">copper coins</span>",
     "6-11": "BYZ and TR include <span class=\"fqa\">Truly I tell you, it will be more tolerable for Sodom and Gomorrah on the day of judgment than for that town</span>; see <a href=\"Matthew.html#10-15\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 10:15</a>.",
     "6-14": "More literally <span class=\"fqa\">they were saying</span>; some manuscripts <span class=\"fqa\">he was saying</span>",
@@ -11104,8 +11081,7 @@
     "15-36": "Or <span class=\"fqa\">a sponge with wine vinegar</span>",
     "15-36b": "See <a href=\"Psalms.html#69-21\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 69:21</a>.",
     "15-39": "BYZ and TR <span class=\"fqa\">saw how, having cried out, he had breathed his last</span>",
-    "15-40": "<span class=\"fq\">Joses</span> is a variant of <span class=\"fqa\">Joseph</span>; see <a href=\"Matthew.html#27-56\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 27:56</a>.",
-    "15-47": "Or <span class=\"fqa\">Joses</span>",
+    "15-40": "Greek <span class=\"tl\">Ioses</span> , a diminutive of Joseph; also in verse 47. See <a href=\"Matthew.html#27-56\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 27:56</a>.",
     "16-2": "More literally <span class=\"fqa\">And very early on the first of the Sabbaths,</span>",
     "16-8": "Some early manuscripts end the Gospel of Mark after verse 8. Other manuscripts contain only a short ending, a version of the following: <span class=\"fqa\">⁹But they quickly reported all these instructions to Rock’s companions. Afterward, Jesus himself, through them, sent out from east to west the sacred and imperishable proclamation of eternal salvation. Amen.</span>",
     "16-9": "Or <span class=\"fqa\">After Jesus had risen early on the first day of the week</span>",

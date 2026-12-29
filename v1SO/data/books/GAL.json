@@ -267,12 +267,9 @@
           "c": 1,
           "v": 19
         },
-        "But I saw none of the other emissaries except ",
+        "But I saw none of the other emissaries except •",
         {
-          "note": "Jacob"
-        },
-        {
-          "name": "Jacob"
+          "name": "Jacob*2"
         },
         ", the Lord’s brother. ",
         {
@@ -428,12 +425,9 @@
           "c": 2,
           "v": 9
         },
-        "And recognizing the grace that I had been given, ",
+        "And recognizing the grace that I had been given, •",
         {
-          "note": "Jacob"
-        },
-        {
-          "name": "Jacob"
+          "name": "Jacob*2"
         },
         ", Kepha,",
         {
@@ -479,7 +473,7 @@
         },
         "For before certain men came from ",
         {
-          "name": "Jacob"
+          "name": "Jacob*2"
         },
         ", he used to eat with the Gentiles. But when they arrived, he began to draw back and separate himself, for fear of those in the circumcision group. ",
         {
@@ -2024,7 +2018,7 @@
     "3-8": "See <a href=\"Genesis.html#12-3\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 12:3</a>, <a href=\"Genesis.html#18-18\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 18:18</a>, and <a href=\"Genesis.html#22-18\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 22:18</a>.",
     "3-10": "<a href=\"Deuteronomy.html#27-26\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 27:26</a> (see also Septuagint Greek)",
     "3-11": "<a href=\"Habakkuk.html#2-4\" rel=\"noopener noreferrer\" target=\"_blank\">Habakkuk 2:4</a>",
-    "3-12": "<a href=\"Leviticus.html#18-5\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:5</a>; see also <a href=\"Ezekiel.html#20-11\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 20:11</a>, 13, and 21.",
+    "3-12": "<a href=\"Leviticus.html#18-5\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:5</a>; see also <a href=\"Ezekiel.html#20-11\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 20:11</a>,~13,~and~21.",
     "3-13": "<a href=\"Deuteronomy.html#21-23\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 21:23</a> (see also Septuagint Greek)",
     "3-14": "More literally <span class=\"fqa\">the blessing of Abraham</span>",
     "3-16": "<a href=\"Genesis.html#12-7\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 12:7</a>; <a href=\"Genesis.html#13-15\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 13:15</a>",
