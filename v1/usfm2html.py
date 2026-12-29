@@ -4,139 +4,59 @@ import re
 from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString, Tag
 
+# =====================================================================
+# Constants & Configuration
+# =====================================================================
+
+SFM_EXTENSIONS = {".usfm", ".sfm", ".txt"}
 SUPERSCRIPT_DIGITS = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
 
-# Paragraph/line USFM markers mapped directly to <p class="<marker>">
-# Ordered longest-first within prefixes so markers like pmo, pi1, li1, q1 match cleanly.
+VERSE_ID_RE = re.compile(r"^(\d+)-(\d+)$")
+CHAPTER_ID_RE = re.compile(r"^chapter(\d+)$")
+HEADING_TAGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
+# Exclude h2 so the book title isn't duplicated as both title_parts and a heading block.
+BLOCK_TAGS = ["h1", "h3", "h4", "h5", "h6", "p", "ul", "ol", "blockquote"]
+ALLOWED_NOTE_TAGS = {"a", "b", "strong", "i", "em", "span", "u", "sub", "sup", "br"}
+
+INLINE_FORMAT_CLASSES = {
+    "add", "addpn", "bd", "bdit", "bk", "dc", "em", "fk", "fl", "fp", "fq",
+    "fqa", "fr", "ft", "fv", "it", "k", "lik", "lit", "litl", "nd", "ndx",
+    "no", "ord", "pn", "png", "pro", "qt", "rb", "rq", "sc", "sig", "sls",
+    "sup", "tl", "wj", "youpl",
+}
+TAG_TO_FORMAT_CLASS = {
+    "i": "it",
+    "em": "it",
+    "b": "bd",
+    "strong": "bd",
+    "u": "u",
+    "sup": "sup",
+    "sub": "sub",
+}
+
 PARAGRAPH_MARKERS = (
-    "pmo",
-    "pmc",
-    "pmr",
-    "pm",
-    "pi4",
-    "pi3",
-    "pi2",
-    "pi1",
-    "pi",
-    "ph3",
-    "ph2",
-    "ph1",
-    "ph",
-    "qm3",
-    "qm2",
-    "qm1",
-    "qm",
-    "q5",
-    "q4",
-    "q3",
-    "q2",
-    "q1",
-    "qr",
-    "qc",
-    "qd",
-    "qs",
-    "qa",
-    "q",
-    "lim4",
-    "lim3",
-    "lim2",
-    "lim1",
-    "lim",
-    "li5",
-    "li4",
-    "li3",
-    "li2",
-    "li1",
-    "li",
-    "lh",
-    "lf",
-    "ili2",
-    "ili1",
-    "ili",
-    "io4",
-    "io3",
-    "io2",
-    "io1",
-    "iot",
-    "io",
-    "is2",
-    "is1",
-    "is",
-    "ipi",
-    "ipq",
-    "imq",
-    "ip",
-    "im",
-    "iq3",
-    "iq2",
-    "iq1",
-    "iq",
-    "ib",
-    "po",
-    "pr",
-    "cls",
-    "mi",
-    "nb",
-    "pc",
-    "m",
-    "p",
+    "pmo", "pmc", "pmr", "pm",
+    "pi4", "pi3", "pi2", "pi1", "pi",
+    "ph3", "ph2", "ph1", "ph",
+    "qm3", "qm2", "qm1", "qm",
+    "q5", "q4", "q3", "q2", "q1", "qr", "qc", "qd", "qs", "qa", "q",
+    "lim4", "lim3", "lim2", "lim1", "lim",
+    "li5", "li4", "li3", "li2", "li1", "li", "lh", "lf",
+    "ili2", "ili1", "ili",
+    "io4", "io3", "io2", "io1", "iot", "io",
+    "is2", "is1", "is",
+    "ipi", "ipq", "imq", "ip", "im",
+    "iq3", "iq2", "iq1", "iq", "ib",
+    "po", "pr", "cls", "mi", "nb", "pc", "m", "p",
 )
 PARAGRAPH_MARKER_ALT = "|".join(PARAGRAPH_MARKERS)
 
-# Inline character USFM markers mapped to <span class="<marker>">...</span>
 CHAR_MARKERS = (
-    "addpn",
-    "bdit",
-    "fqa",
-    "litl",
-    "liv3",
-    "liv2",
-    "liv1",
-    "liv",
-    "add",
-    "bk",
-    "dc",
-    "k",
-    "lit",
-    "nd",
-    "ord",
-    "pn",
-    "png",
-    "qt",
-    "rq",
-    "sig",
-    "sls",
-    "tl",
-    "wj",
-    "em",
-    "bd",
-    "it",
-    "no",
-    "sc",
-    "sup",
-    "ndx",
-    "rb",
-    "pro",
-    "va",
-    "vp",
-    "ca",
-    "cp",
-    "w",
-    "wg",
-    "wh",
-    "wa",
-    "lik",
-    "fq",
-    "fk",
-    "fl",
-    "fw",
-    "fp",
-    "fv",
-    "ft",
-    "xo",
-    "xt",
-    "xk",
-    "xq",
+    "addpn", "bdit", "fqa", "litl", "liv3", "liv2", "liv1", "liv",
+    "add", "bk", "dc", "k", "lit", "nd", "ord", "pn", "png", "qt", "rq",
+    "sig", "sls", "tl", "wj", "em", "bd", "it", "no", "sc", "sup", "ndx",
+    "rb", "pro", "va", "vp", "ca", "cp", "w", "wg", "wh", "wa",
+    "lik", "fq", "fk", "fl", "fw", "fp", "fv", "ft", "xo", "xt", "xk", "xq",
 )
 CHAR_MARKER_ALT = "|".join(CHAR_MARKERS)
 
@@ -145,7 +65,6 @@ NUMBERED_NAME_PATTERN = re.compile(
     r"\b(Jacob)\d+\b|\b(Judah)\d+\b|\b(Joseph)\d+\b|\b(Rahhab)\d+\b|\b(Hebrew)\d+\b|\b(Nazareth)\d+\b|\b(Nazarene)\d+\b|\b(Egypt)\d+\b|\b(Jew)\d+\b|\b(Thomas)\d+\b|\b(Immanuel)\d+\b|\b(Cainite)\d+\b|\b(Shiloah)\d+\b"
 )
 
-# Loaded from bulletnotes.json at startup (or via --bullet-notes-file).
 BULLET_WORD_TO_ANCHOR: dict[str, str] = {}
 _BULLET_TERMS_SORTED: list[str] = []
 _BULLET_TERMS_ALT = ""
@@ -153,58 +72,9 @@ _BULLET_TERMS_ALT = ""
 BULLET_CHARS = "•∙◦▪"
 _BULLET_ANY = f"[{BULLET_CHARS}]"
 
-# Strip ALL double bullets unconditionally before any other bullet-note logic.
-DOUBLE_BULLET_PATTERN = re.compile(
-    rf"{_BULLET_ANY}{{2}}[ \t]*"
-)
-
-# Single bullet immediately before a target word/phrase -> replace bullet with <a href="BulletNotes.html#<anchor>">•</a>
+DOUBLE_BULLET_PATTERN = re.compile(rf"{_BULLET_ANY}{{2}}[ \t]*")
 SINGLE_BULLET_WORD_PATTERN: re.Pattern | None = None
 
-
-def set_bullet_word_map(mapping: dict[str, str]) -> None:
-    global BULLET_WORD_TO_ANCHOR, _BULLET_TERMS_SORTED, _BULLET_TERMS_ALT, SINGLE_BULLET_WORD_PATTERN
-    BULLET_WORD_TO_ANCHOR = {
-        re.sub(r"\s+", " ", str(k).strip().lower()).replace("'", "’"): str(v).strip()
-        for k, v in mapping.items()
-        if str(k).strip() and str(v).strip()
-    }
-    _BULLET_TERMS_SORTED = sorted(BULLET_WORD_TO_ANCHOR.keys(), key=len, reverse=True)
-    if _BULLET_TERMS_SORTED:
-        _BULLET_TERMS_ALT = "|".join(
-            re.escape(term).replace(r"’", r"[’']").replace(r"\ ", r"\s+")
-            for term in _BULLET_TERMS_SORTED
-        )
-        SINGLE_BULLET_WORD_PATTERN = re.compile(
-            rf"({_BULLET_ANY})({_BULLET_TERMS_ALT})\b",
-            re.IGNORECASE,
-        )
-    else:
-        _BULLET_TERMS_ALT = ""
-        SINGLE_BULLET_WORD_PATTERN = None
-
-
-def load_bullet_notes(path: Path | None) -> dict[str, str]:
-    if not path or not path.exists():
-        return {}
-    data = json.loads(path.read_text(encoding="utf-8"))
-    return data if isinstance(data, dict) else {}
-
-
-def _find_default_json(explicit_path: Path | None, filename: str) -> Path | None:
-    if explicit_path is not None:
-        return explicit_path
-    cwd_candidate = Path(filename)
-    if cwd_candidate.exists():
-        return cwd_candidate
-    script_candidate = Path(__file__).resolve().parent / filename
-    if script_candidate.exists():
-        return script_candidate
-    return None
-
-
-# Closing quotes, closing parentheses, and sentence-ending punctuation that
-# footnote markers should appear after when at the end of a quote/sentence.
 TRAILING_AFTER_FN = ("”", '"', "’", "'", ")", ".", "!", "?")
 
 FOOTNOTE_COUNTER_SCRIPT = """<script>
@@ -232,7 +102,6 @@ FOOTNOTE_COUNTER_SCRIPT = """<script>
 </body>
 </html>"""
 
-# Update filenames to match your repository's generated HTML files
 BIBLE_BOOKS: list[tuple[str, str]] = [
     ("Genesis", "Genesis.html"),
     ("Exodus", "Exodus.html"),
@@ -302,36 +171,97 @@ BIBLE_BOOKS: list[tuple[str, str]] = [
     ("Revelation", "Revelation.html"),
 ]
 
-# Build lookup from normalized book names and aliases to target HTML filename
+# Keyed by NNXXX prefix so edition suffixes like OSB3 can change freely.
+# Value tuple: (book_code, html_filename, display_title)
+BOOK_PREFIX_MAP: dict[str, tuple[str, str, str]] = {
+    "01GEN": ("GEN", "Genesis.html", "Genesis"),
+    "02EXO": ("EXO", "Exodus.html", "Exodus"),
+    "03LEV": ("LEV", "Leviticus.html", "Leviticus"),
+    "04NUM": ("NUM", "Numbers.html", "Numbers"),
+    "05DEU": ("DEU", "Deuteronomy.html", "Deuteronomy"),
+    "06JOS": ("JOS", "Joshua.html", "Joshua"),
+    "07JDG": ("JDG", "Judges.html", "Judges"),
+    "08RUT": ("RUT", "Ruth.html", "Ruth"),
+    "091SA": ("1SA", "1_Samuel.html", "1 Samuel"),
+    "102SA": ("2SA", "2_Samuel.html", "2 Samuel"),
+    "111KI": ("1KI", "1_Kings.html", "1 Kings"),
+    "122KI": ("2KI", "2_Kings.html", "2 Kings"),
+    "131CH": ("1CH", "1_Chronicles.html", "1 Chronicles"),
+    "142CH": ("2CH", "2_Chronicles.html", "2 Chronicles"),
+    "15EZR": ("EZR", "Ezra.html", "Ezra"),
+    "16NEH": ("NEH", "Nehemiah.html", "Nehemiah"),
+    "17EST": ("EST", "Esther.html", "Esther"),
+    "18JOB": ("JOB", "Job.html", "Job"),
+    "19PSA": ("PSA", "Psalms.html", "Psalms"),
+    "20PRO": ("PRO", "Proverbs.html", "Proverbs"),
+    "21ECC": ("ECC", "Ecclesiastes.html", "Ecclesiastes"),
+    "22SNG": ("SNG", "Song_of_Solomon.html", "Song of Solomon"),
+    "23ISA": ("ISA", "Isaiah.html", "Isaiah"),
+    "24JER": ("JER", "Jeremiah.html", "Jeremiah"),
+    "25LAM": ("LAM", "Lamentations.html", "Lamentations"),
+    "26EZK": ("EZK", "Ezekiel.html", "Ezekiel"),
+    "27DAN": ("DAN", "Daniel.html", "Daniel"),
+    "28HOS": ("HOS", "Hosea.html", "Hosea"),
+    "29JOL": ("JOL", "Joel.html", "Joel"),
+    "30AMO": ("AMO", "Amos.html", "Amos"),
+    "31OBA": ("OBA", "Obadiah.html", "Obadiah"),
+    "32JON": ("JON", "Jonah.html", "Jonah"),
+    "33MIC": ("MIC", "Micah.html", "Micah"),
+    "34NAM": ("NAM", "Nahum.html", "Nahum"),
+    "35HAB": ("HAB", "Habakkuk.html", "Habakkuk"),
+    "36ZEP": ("ZEP", "Zephaniah.html", "Zephaniah"),
+    "37HAG": ("HAG", "Haggai.html", "Haggai"),
+    "38ZEC": ("ZEC", "Zechariah.html", "Zechariah"),
+    "39MAL": ("MAL", "Malachi.html", "Malachi"),
+    "41MAT": ("MAT", "Matthew.html", "Matthew"),
+    "42MRK": ("MRK", "Mark.html", "Mark"),
+    "43LUK": ("LUK", "Luke.html", "Luke"),
+    "44JHN": ("JHN", "John.html", "John"),
+    "45ACT": ("ACT", "Acts.html", "Acts"),
+    "46ROM": ("ROM", "Romans.html", "Romans"),
+    "471CO": ("1CO", "1_Corinthians.html", "1 Corinthians"),
+    "482CO": ("2CO", "2_Corinthians.html", "2 Corinthians"),
+    "49GAL": ("GAL", "Galatians.html", "Galatians"),
+    "50EPH": ("EPH", "Ephesians.html", "Ephesians"),
+    "51PHP": ("PHP", "Philippians.html", "Philippians"),
+    "52COL": ("COL", "Colossians.html", "Colossians"),
+    "531TH": ("1TH", "1_Thessalonians.html", "1 Thessalonians"),
+    "542TH": ("2TH", "2_Thessalonians.html", "2 Thessalonians"),
+    "551TI": ("1TI", "1_Timothy.html", "1 Timothy"),
+    "562TI": ("2TI", "2_Timothy.html", "2 Timothy"),
+    "57TIT": ("TIT", "Titus.html", "Titus"),
+    "58PHM": ("PHM", "Philemon.html", "Philemon"),
+    "59HEB": ("HEB", "Hebrews.html", "Hebrews"),
+    "60JAS": ("JAS", "James.html", "James"),
+    "611PE": ("1PE", "1_Peter.html", "1 Peter"),
+    "622PE": ("2PE", "2_Peter.html", "2 Peter"),
+    "631JN": ("1JN", "1_John.html", "1 John"),
+    "642JN": ("2JN", "2_John.html", "2 John"),
+    "653JN": ("3JN", "3_John.html", "3 John"),
+    "66JUD": ("JUD", "Jude.html", "Jude"),
+    "67REV": ("REV", "Revelation.html", "Revelation"),
+}
+
+BOOK_CODE_TO_FILE = {code: fname for code, fname, _ in BOOK_PREFIX_MAP.values()}
+FILE_TO_BOOK_CODE = {fname.lower(): code for code, fname, _ in BOOK_PREFIX_MAP.values()}
+
 BOOK_NAME_TO_FILE: dict[str, str] = {}
 for _title, _fname in BIBLE_BOOKS:
     BOOK_NAME_TO_FILE[_title.lower()] = _fname
     BOOK_NAME_TO_FILE[_title.lower().replace(" ", "")] = _fname
 
 BOOK_ALIASES: dict[str, str] = {
-    "ecclesiastes": "Ecclesiastes.html",
-    "ecc": "Ecclesiastes.html",
-    "song of songs": "Song_of_Solomon.html",
-    "song": "Song_of_Solomon.html",
-    "sng": "Song_of_Solomon.html",
+    "ecclesiastes": "Ecclesiastes.html", "ecc": "Ecclesiastes.html",
+    "song of songs": "Song_of_Solomon.html", "song": "Song_of_Solomon.html", "sng": "Song_of_Solomon.html",
     "psalm": "Psalms.html",
-    "1 sam": "1_Samuel.html",
-    "2 sam": "2_Samuel.html",
-    "1 kgs": "1_Kings.html",
-    "2 kgs": "2_Kings.html",
-    "1 chr": "1_Chronicles.html",
-    "2 chr": "2_Chronicles.html",
-    "1 cor": "1_Corinthians.html",
-    "2 cor": "2_Corinthians.html",
-    "1 thess": "1_Thessalonians.html",
-    "2 thess": "2_Thessalonians.html",
-    "1 tim": "1_Timothy.html",
-    "2 tim": "2_Timothy.html",
-    "1 pet": "1_Peter.html",
-    "2 pet": "2_Peter.html",
-    "1 jn": "1_John.html",
-    "2 jn": "2_John.html",
-    "3 jn": "3_John.html",
+    "1 sam": "1_Samuel.html", "2 sam": "2_Samuel.html",
+    "1 kgs": "1_Kings.html", "2 kgs": "2_Kings.html",
+    "1 chr": "1_Chronicles.html", "2 chr": "2_Chronicles.html",
+    "1 cor": "1_Corinthians.html", "2 cor": "2_Corinthians.html",
+    "1 thess": "1_Thessalonians.html", "2 thess": "2_Thessalonians.html",
+    "1 tim": "1_Timothy.html", "2 tim": "2_Timothy.html",
+    "1 pet": "1_Peter.html", "2 pet": "2_Peter.html",
+    "1 jn": "1_John.html", "2 jn": "2_John.html", "3 jn": "3_John.html",
     "rev": "Revelation.html",
 }
 BOOK_NAME_TO_FILE.update(BOOK_ALIASES)
@@ -339,36 +269,29 @@ BOOK_NAME_TO_FILE.update(BOOK_ALIASES)
 _BOOK_NAMES_SORTED = sorted(BOOK_NAME_TO_FILE.keys(), key=len, reverse=True)
 _BOOK_REGEX_ALT = "|".join(re.escape(name) for name in _BOOK_NAMES_SORTED)
 
-# Matches e.g. "2 Peter 3:3", "Leviticus 25:25–55", "Jude 1:9"
-VERSE_REF_PATTERN = re.compile(
-    rf"\b({_BOOK_REGEX_ALT})\s+(\d+):(\d+)(?:\s*[–—-]\s*\d+)?",
-    re.IGNORECASE,
-)
-
-# Matches e.g. "(2 Peter 3:1–7)" or "(2 Peter 3:1-7)" or "(Romans 16:25–27)"
-SECTION_VERSE_RANGE_PATTERN = re.compile(
-    rf"\b({_BOOK_REGEX_ALT})\s+(\d+):(\d+)(?:\s*[–—-]\s*\d+)?",
-    re.IGNORECASE,
-)
-
-# Matches e.g. "(2 Peter 3)" or "(2 Peter 3:1–7)" when no verse is given
-SECTION_CHAPTER_ONLY_PATTERN = re.compile(
-    rf"\b({_BOOK_REGEX_ALT})\s+(\d+)\b",
-    re.IGNORECASE,
-)
+VERSE_REF_PATTERN = re.compile(rf"\b({_BOOK_REGEX_ALT})\s+(\d+):(\d+)(?:\s*[–—-]\s*\d+)?", re.IGNORECASE)
+SECTION_VERSE_RANGE_PATTERN = re.compile(rf"\b({_BOOK_REGEX_ALT})\s+(\d+):(\d+)(?:\s*[–—-]\s*\d+)?", re.IGNORECASE)
+SECTION_CHAPTER_ONLY_PATTERN = re.compile(rf"\b({_BOOK_REGEX_ALT})\s+(\d+)\b", re.IGNORECASE)
 
 ORDINAL_UNICODE_MAP = {
-    "1ˢᵗ": "1<sup>st</sup>",
-    "2ⁿᵈ": "2<sup>nd</sup>",
-    "3ʳᵈ": "3<sup>rd</sup>",
-    "1st": "1<sup>st</sup>",
-    "2nd": "2<sup>nd</sup>",
-    "3rd": "3<sup>rd</sup>",
+    "1ˢᵗ": "1<sup>st</sup>", "2ⁿᵈ": "2<sup>nd</sup>", "3ʳᵈ": "3<sup>rd</sup>",
+    "1st": "1<sup>st</sup>", "2nd": "2<sup>nd</sup>", "3rd": "3<sup>rd</sup>",
 }
-ORDINAL_UNICODE_PATTERN = re.compile(
-    r"(?<!\w)(?:1ˢᵗ|2ⁿᵈ|3ʳᵈ|1st|2nd|3rd)(?!\w)",
-    re.IGNORECASE,
-)
+ORDINAL_UNICODE_PATTERN = re.compile(r"(?<!\w)(?:1ˢᵗ|2ⁿᵈ|3ʳᵈ|1st|2nd|3rd)(?!\w)", re.IGNORECASE)
+
+# =====================================================================
+# USFM / Bullet Notes / HTML Rendering Functions
+# =====================================================================
+
+def match_book_prefix(path: Path) -> tuple[str, str, str] | None:
+    stem = path.stem.upper()
+    prefix = stem[:5]
+    if prefix in BOOK_PREFIX_MAP:
+        return BOOK_PREFIX_MAP[prefix]
+    for key, entry in BOOK_PREFIX_MAP.items():
+        if stem.startswith(key):
+            return entry
+    return None
 
 
 def to_superscript(num_str: str) -> str:
@@ -376,17 +299,14 @@ def to_superscript(num_str: str) -> str:
 
 
 def strip_all_double_bullets(text: str) -> str:
-    # Remove any double bullet pairs regardless of casing or surrounding words.
     return DOUBLE_BULLET_PATTERN.sub("", text)
 
 
 def clean_text(text: str) -> str:
-    # Normalize internal spaces/tabs without altering wording or punctuation.
     return re.sub(r"[ \t]+", " ", text).strip()
 
 
 def _replace_outside_tags(html_or_text: str, pattern: re.Pattern, repl_fn) -> str:
-    # Apply regex replacement only to text segments outside existing HTML tags.
     tokens = re.split(r"(<[^>]+>)", html_or_text)
     for i, tok in enumerate(tokens):
         if tok and not tok.startswith("<"):
@@ -397,41 +317,72 @@ def _replace_outside_tags(html_or_text: str, pattern: re.Pattern, repl_fn) -> st
 def format_ordinal_book_title(text: str) -> str:
     def _repl(m: re.Match) -> str:
         token = m.group(0)
-        return ORDINAL_UNICODE_MAP.get(
-            token.lower(), ORDINAL_UNICODE_MAP.get(token, token)
-        )
-
+        return ORDINAL_UNICODE_MAP.get(token.lower(), ORDINAL_UNICODE_MAP.get(token, token))
     return _replace_outside_tags(text, ORDINAL_UNICODE_PATTERN, _repl)
 
 
 def strip_numbered_names(text: str) -> str:
-    # Strip trailing disambiguation digits from Jacob2, Judah*, Nazareth1/2, and Nazarene1.
     def _repl_name(m: re.Match) -> str:
-        return (
-            m.group(1)
-            or m.group(2)
-            or m.group(3)
-            or m.group(4)
-            or m.group(0)
-        )
-
+        return next((g for g in m.groups() if g is not None), m.group(0))
     return _replace_outside_tags(text, NUMBERED_NAME_PATTERN, _repl_name)
 
 
+def strip_numbered_names_in_json(obj):
+    if isinstance(obj, str):
+        return strip_numbered_names(obj)
+    if isinstance(obj, list):
+        return [strip_numbered_names_in_json(item) for item in obj]
+    if isinstance(obj, dict):
+        return {k: strip_numbered_names_in_json(v) for k, v in obj.items()}
+    return obj
+
+
+def set_bullet_word_map(mapping: dict[str, str]) -> None:
+    global BULLET_WORD_TO_ANCHOR, _BULLET_TERMS_SORTED, _BULLET_TERMS_ALT, SINGLE_BULLET_WORD_PATTERN
+    BULLET_WORD_TO_ANCHOR = {
+        re.sub(r"\s+", " ", str(k).strip().lower()).replace("'", "’"): str(v).strip()
+        for k, v in mapping.items()
+        if str(k).strip() and str(v).strip()
+    }
+    _BULLET_TERMS_SORTED = sorted(BULLET_WORD_TO_ANCHOR.keys(), key=len, reverse=True)
+    if _BULLET_TERMS_SORTED:
+        _BULLET_TERMS_ALT = "|".join(
+            re.escape(term).replace(r"’", r"[’']").replace(r"\ ", r"\s+")
+            for term in _BULLET_TERMS_SORTED
+        )
+        SINGLE_BULLET_WORD_PATTERN = re.compile(rf"({_BULLET_ANY})({_BULLET_TERMS_ALT})\b", re.IGNORECASE)
+    else:
+        _BULLET_TERMS_ALT = ""
+        SINGLE_BULLET_WORD_PATTERN = None
+
+
+def load_bullet_notes(path: Path | None) -> dict[str, str]:
+    if not path or not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return data if isinstance(data, dict) else {}
+
+
+def _find_default_json(explicit_path: Path | None, filename: str) -> Path | None:
+    if explicit_path is not None:
+        return explicit_path
+    cwd_candidate = Path(filename)
+    if cwd_candidate.exists():
+        return cwd_candidate
+    script_candidate = Path(__file__).resolve().parent / filename
+    if script_candidate.exists():
+        return script_candidate
+    return None
+
+
 def linkify_bullet_notes(text: str) -> str:
-    # 1. Strip ALL double bullets first, before normalizing or linking single bullets.
     without_double = _replace_outside_tags(
         strip_all_double_bullets(text), DOUBLE_BULLET_PATTERN, lambda _m: ""
     )
-
-    # Normalize remaining single bullet variants to • for consistent output.
     normalized_bullets = re.sub(_BULLET_ANY, "•", without_double)
-
     if SINGLE_BULLET_WORD_PATTERN is None or not BULLET_WORD_TO_ANCHOR:
         return normalized_bullets
 
-    # 2. Wrap only the single bullet (•) in <a href="BulletNotes.html#<anchor>">•</a>
-    #    before any mapped word/phrase, keeping the text right after it untouched.
     def _repl_single(m: re.Match) -> str:
         matched_text = m.group(2)
         lookup_key = re.sub(r"\s+", " ", matched_text.strip().lower()).replace("'", "’")
@@ -444,8 +395,6 @@ def linkify_bullet_notes(text: str) -> str:
 
 
 def move_footnotes_outside_closing_quotes(soup: BeautifulSoup) -> None:
-    # Move <a class="fn" ...></a> past any immediately following closing quotes,
-    # closing parentheses, and sentence-ending punctuation (e.g., ”).
     for fn_link in list(soup.find_all("a", class_="fn")):
         nxt = fn_link.next_sibling
         if not isinstance(nxt, NavigableString) or isinstance(nxt, Tag):
@@ -534,38 +483,21 @@ def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
                 book_file = resolve_book_file(m.group(1))
                 if not book_file:
                     return m.group(0)
-                chap = m.group(2)
-                verse = m.group(3)
-                return (
-                    f'<a href="{book_file}#{chap}-{verse}" '
-                    f'target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
-                )
-
+                return f'<a href="{book_file}#{m.group(2)}-{m.group(3)}" target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
             return SECTION_VERSE_RANGE_PATTERN.sub(repl_sec_verse, text)
 
         def repl_sec_chap(m: re.Match) -> str:
             book_file = resolve_book_file(m.group(1))
             if not book_file:
                 return m.group(0)
-            chap = m.group(2)
-            return (
-                f'<a href="{book_file}#chapter{chap}" '
-                f'target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
-            )
-
+            return f'<a href="{book_file}#chapter{m.group(2)}" target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
         return SECTION_CHAPTER_ONLY_PATTERN.sub(repl_sec_chap, text)
 
     def repl_fn_verse(m: re.Match) -> str:
         book_file = resolve_book_file(m.group(1))
         if not book_file:
             return m.group(0)
-        chap = m.group(2)
-        verse = m.group(3)
-        return (
-            f'<a href="{book_file}#{chap}-{verse}" '
-            f'target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
-        )
-
+        return f'<a href="{book_file}#{m.group(2)}-{m.group(3)}" target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
     return VERSE_REF_PATTERN.sub(repl_fn_verse, text)
 
 
@@ -587,8 +519,7 @@ def tokenize_inline_parts(line: str, chap_num: str, current_verse: str, parts: l
             continue
         v_match = re.match(r"^\\v\s+(\d+)$", tok)
         if v_match:
-            v_num = v_match.group(1)
-            parts.append(("verse", (chap_num, v_num)))
+            parts.append(("verse", (chap_num, v_match.group(1))))
             continue
         fn_match = re.match(r"^\\f\s+(.*?)\\f\*$", tok)
         if fn_match:
@@ -626,10 +557,7 @@ def parse_usfm(usfm_text: str) -> dict:
                 current_block = None
                 pending_stanza_break = False
                 return current_chapter
-        current_chapter = {
-            "num": c_num,
-            "items": [],
-        }
+        current_chapter = {"num": c_num, "items": []}
         chapters.append(current_chapter)
         current_verse = ""
         current_block = None
@@ -638,12 +566,7 @@ def parse_usfm(usfm_text: str) -> dict:
 
     def start_block(marker: str, stanza_break: bool = False) -> dict:
         nonlocal current_block
-        blk = {
-            "type": "para",
-            "marker": marker,
-            "stanza_break": stanza_break,
-            "parts": [],
-        }
+        blk = {"type": "para", "marker": marker, "stanza_break": stanza_break, "parts": []}
         if current_chapter is not None:
             current_chapter["items"].append(blk)
         current_block = blk
@@ -654,7 +577,6 @@ def parse_usfm(usfm_text: str) -> dict:
         if not line:
             continue
 
-        # Book title & header metadata (preserving \add ... \add* as <span class="add">)
         if line.startswith("\\h "):
             picker_book_name = strip_numbered_names(normalize_inline_char_markers(line[3:]))
             continue
@@ -666,7 +588,6 @@ def parse_usfm(usfm_text: str) -> dict:
         if line.startswith("\\id ") or re.match(r"^\\toc\d*\b", line):
             continue
 
-        # New chapter
         if line.startswith("\\c "):
             c_num = clean_text(line[3:]).split()[0]
             ensure_chapter(c_num)
@@ -676,7 +597,6 @@ def parse_usfm(usfm_text: str) -> dict:
         if current_chapter is None:
             continue
 
-        # Major section heading (\ms ...), optionally followed by \mr ... on the same line
         if re.match(r"^\\ms\d*\b", line):
             current_block = None
             pending_stanza_break = False
@@ -684,17 +604,12 @@ def parse_usfm(usfm_text: str) -> dict:
             mr_split = re.split(r"\s*(?=\\mr\b)", ms_body, maxsplit=1)
             ms_text = normalize_inline_char_markers(mr_split[0])
             if ms_text:
-                current_chapter["items"].append({
-                    "type": "heading",
-                    "level": 0,
-                    "text": ms_text,
-                })
+                current_chapter["items"].append({"type": "heading", "level": 0, "text": ms_text})
             if len(mr_split) == 2 and mr_split[1]:
                 line = mr_split[1].strip()
             else:
                 continue
 
-        # Major section reference range (\mr ...)
         if re.match(r"^\\mr\b", line):
             current_block = None
             pending_stanza_break = False
@@ -705,7 +620,6 @@ def parse_usfm(usfm_text: str) -> dict:
                 current_block = None
             continue
 
-        # Descriptive title / Psalm superscription (\d ...)
         if re.match(r"^\\d\b", line):
             current_block = None
             pending_stanza_break = False
@@ -716,7 +630,6 @@ def parse_usfm(usfm_text: str) -> dict:
                 current_block = None
             continue
 
-        # Section heading (\s, \s1, \s2, ...)
         s_match = re.match(r"^\\s(\d*)\s+(.*)$", line)
         if s_match:
             current_block = None
@@ -729,7 +642,6 @@ def parse_usfm(usfm_text: str) -> dict:
             })
             continue
 
-        # Section reference (\r ...)
         if line.startswith("\\r "):
             current_block = None
             current_chapter["items"].append({
@@ -738,13 +650,11 @@ def parse_usfm(usfm_text: str) -> dict:
             })
             continue
 
-        # Blank line / stanza break (\b)
         if line == "\\b":
             pending_stanza_break = True
             current_block = None
             continue
 
-        # Paragraph / line USFM markers
         para_match = re.match(rf"^\\({PARAGRAPH_MARKER_ALT})\b\s*(.*)$", line)
         if para_match:
             marker = para_match.group(1)
@@ -757,7 +667,6 @@ def parse_usfm(usfm_text: str) -> dict:
                 continue
             line = rest
 
-        # Tokenize inline \v and \f ... \f*
         tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", line)
         for tok in tokens:
             if not tok:
@@ -767,10 +676,7 @@ def parse_usfm(usfm_text: str) -> dict:
             if v_match:
                 current_verse = v_match.group(1)
                 if current_block is None:
-                    current_block = start_block(
-                        marker=current_marker,
-                        stanza_break=pending_stanza_break,
-                    )
+                    current_block = start_block(marker=current_marker, stanza_break=pending_stanza_break)
                     pending_stanza_break = False
                 current_block["parts"].append(("verse", (current_chapter["num"], current_verse)))
                 continue
@@ -785,10 +691,7 @@ def parse_usfm(usfm_text: str) -> dict:
                 raw_note = normalize_inline_char_markers(raw_note)
                 note_body = format_footnote_text(raw_note)
                 if current_block is None:
-                    current_block = start_block(
-                        marker=current_marker,
-                        stanza_break=False,
-                    )
+                    current_block = start_block(marker=current_marker, stanza_break=False)
                 current_block["parts"].append(("fn", (current_chapter["num"], current_verse or ref_label, ref_label, note_body)))
                 continue
 
@@ -796,20 +699,13 @@ def parse_usfm(usfm_text: str) -> dict:
             if txt:
                 txt = linkify_bullet_notes(txt)
                 if current_block is None:
-                    current_block = start_block(
-                        marker=current_marker,
-                        stanza_break=pending_stanza_break,
-                    )
+                    current_block = start_block(marker=current_marker, stanza_break=pending_stanza_break)
                     pending_stanza_break = False
                 current_block["parts"].append(("text", txt))
 
     final_display = strip_numbered_names(display_book_name or picker_book_name or "Haggai")
     final_picker = strip_numbered_names(picker_book_name or final_display)
-    return {
-        "book_name": final_display,
-        "picker_book_name": final_picker,
-        "chapters": chapters,
-    }
+    return {"book_name": final_display, "picker_book_name": final_picker, "chapters": chapters}
 
 
 def append_spaced_text(parent: Tag, text: str, after_fn: bool = False) -> None:
@@ -853,31 +749,18 @@ def append_spaced_text(parent: Tag, text: str, after_fn: bool = False) -> None:
         parent.append(text)
 
 
-def build_nav_pickers(
-    soup: BeautifulSoup,
-    picker_book_name: str,
-    output_filename: str,
-    chap_nums: list[str],
-) -> Tag:
+def build_nav_pickers(soup: BeautifulSoup, picker_book_name: str, output_filename: str, chap_nums: list[str]) -> Tag:
     p_picker = soup.new_tag("p", **{"class": "center no-indent"})
 
     book_label = soup.new_tag("label", **{"for": "book-select"})
     book_label.string = "Book: "
     p_picker.append(book_label)
 
-    book_select = soup.new_tag(
-        "select",
-        id="book-select",
-        onchange="if (this.value) window.location.href = this.value;",
-    )
-
+    book_select = soup.new_tag("select", id="book-select", onchange="if (this.value) window.location.href = this.value;")
     plain_picker = re.sub(r"<[^>]+>", "", picker_book_name).strip()
 
     book_placeholder = soup.new_tag("option", value="", disabled="disabled")
-    if not any(
-        fname == output_filename or title.lower() == plain_picker.lower()
-        for title, fname in BIBLE_BOOKS
-    ):
+    if not any(fname == output_filename or title.lower() == plain_picker.lower() for title, fname in BIBLE_BOOKS):
         book_placeholder["selected"] = "selected"
     book_placeholder.string = "Select a book..."
     book_select.append(book_placeholder)
@@ -896,12 +779,7 @@ def build_nav_pickers(
     chap_label.string = "Chapter: "
     p_picker.append(chap_label)
 
-    chap_select = soup.new_tag(
-        "select",
-        id="chapter-select",
-        onchange="if (this.value) window.location.hash = this.value;",
-    )
-
+    chap_select = soup.new_tag("select", id="chapter-select", onchange="if (this.value) window.location.hash = this.value;")
     chap_placeholder = soup.new_tag("option", value="", disabled="disabled", selected="selected")
     chap_placeholder.string = "Select a chapter..."
     chap_select.append(chap_placeholder)
@@ -915,16 +793,13 @@ def build_nav_pickers(
     return p_picker
 
 
-def render_html(parsed: dict, output_filename: str = "") -> str:
+def render_html(parsed: dict, output_filename: str = "", strip_numbers: bool = True) -> str:
     book_name = parsed["book_name"]
     picker_book_name = parsed.get("picker_book_name", book_name)
     chapters = parsed["chapters"]
     chap_nums = list(dict.fromkeys(c["num"] for c in chapters))
 
-    soup = BeautifulSoup(
-        "<!DOCTYPE html>\n<html>\n<head></head>\n<body></body>\n</html>",
-        "html.parser",
-    )
+    soup = BeautifulSoup("<!DOCTYPE html>\n<html>\n<head></head>\n<body></body>\n</html>", "html.parser")
     head = soup.head
     body = soup.body
     body["lang"] = "en-US"
@@ -933,9 +808,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     body["vlink"] = "#800000"
     body["dir"] = "ltr"
 
-    meta_ct = soup.new_tag(
-        "meta", **{"http-equiv": "content-type", "content": "text/html; charset=utf-8"}
-    )
+    meta_ct = soup.new_tag("meta", **{"http-equiv": "content-type", "content": "text/html; charset=utf-8"})
     plain_picker = re.sub(r"<[^>]+>", "", picker_book_name).strip()
     selector_title = plain_picker
     if output_filename:
@@ -950,10 +823,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     plain_selector_title = re.sub(r"<[^>]+>", "", format_ordinal_book_title(selector_title))
     title_tag.string = f"{plain_selector_title} — Open Roots Bible v1.0"
     css_link = soup.new_tag("link", rel="stylesheet", href="../style.css")
-    meta_vp = soup.new_tag(
-        "meta",
-        attrs={"name": "viewport", "content": "width=device-width, initial-scale=1.0"},
-    )
+    meta_vp = soup.new_tag("meta", attrs={"name": "viewport", "content": "width=device-width, initial-scale=1.0"})
     for tag in [meta_ct, title_tag, css_link, meta_vp]:
         head.append("\n    ")
         head.append(tag)
@@ -966,16 +836,12 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
     p_cc0.string = "CC0 - Public domain"
 
     p_exp1 = soup.new_tag("p", **{"class": "center"})
-    a_exp1 = soup.new_tag(
-        "a", href="../Introduction.html", target="_blank", rel="noopener noreferrer"
-    )
+    a_exp1 = soup.new_tag("a", href="../Introduction.html", target="_blank", rel="noopener noreferrer")
     a_exp1.string = "About This Translation"
     p_exp1.append(a_exp1)
 
     p_exp2 = soup.new_tag("p", **{"class": "center"})
-    a_exp2 = soup.new_tag(
-        "a", href="../Introduction.html#symbols", target="_blank", rel="noopener noreferrer"
-    )
+    a_exp2 = soup.new_tag("a", href="../Introduction.html#symbols", target="_blank", rel="noopener noreferrer")
     a_exp2.string = "Symbols and Usage"
     p_exp2.append(a_exp2)
 
@@ -1028,9 +894,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                 body.append("\n")
 
             elif kind == "para":
-                has_content = any(
-                    seg_type in ("verse", "text", "fn") for seg_type, _ in item["parts"]
-                )
+                has_content = any(seg_type in ("verse", "text", "fn") for seg_type, _ in item["parts"])
                 if not has_content:
                     continue
 
@@ -1065,9 +929,7 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
                             and not str(p_tag.contents[-1]).endswith((" ", "\n"))
                         ):
                             p_tag.append(" ")
-                        v_span = soup.new_tag(
-                            "span", id=f"{cv_c}-{cv_v}", **{"class": "versemarker"}
-                        )
+                        v_span = soup.new_tag("span", id=f"{cv_c}-{cv_v}", **{"class": "versemarker"})
                         v_span.append(f"{to_superscript(cv_v)}\u2060")
                         p_tag.append(v_span)
                         just_inserted_fn = False
@@ -1144,7 +1006,8 @@ def render_html(parsed: dict, output_filename: str = "") -> str:
 
     html_out = str(soup)
     html_out = re.sub(r"</body>\s*</html>\s*$", FOOTNOTE_COUNTER_SCRIPT, html_out)
-    html_out = strip_numbered_names(html_out)
+    if strip_numbers:
+        html_out = strip_numbered_names(html_out)
     return html_out
 
 
@@ -1161,48 +1024,503 @@ def get_output_filename(parsed: dict) -> str:
     return f"{base_name}.html"
 
 
-def process_file(input_path: Path, output_dir: Path | None = None) -> Path:
+# =====================================================================
+# HTML -> JSON Conversion & Tagging Functions
+# =====================================================================
+
+def clean_parts(parts: list) -> list:
+    cleaned = []
+    for p in parts:
+        if isinstance(p, str):
+            if not p.strip() and not cleaned:
+                continue
+            if cleaned and isinstance(cleaned[-1], str):
+                cleaned[-1] += p
+            else:
+                cleaned.append(p)
+        elif (
+            isinstance(p, dict)
+            and "fmt" in p
+            and "text" in p
+            and cleaned
+            and isinstance(cleaned[-1], dict)
+            and cleaned[-1].get("fmt") == p["fmt"]
+            and set(cleaned[-1].keys()) == {"fmt", "text"}
+            and set(p.keys()) == {"fmt", "text"}
+        ):
+            cleaned[-1]["text"] += p["text"]
+        else:
+            cleaned.append(p)
+    return cleaned
+
+
+def is_header_chrome(el: Tag) -> bool:
+    if el.name == "p" and (el.find(id="book-select") is not None or el.find(id="chapter-select") is not None):
+        return True
+    classes = set(el.get("class", []))
+    if el.name == "p" and "center" in classes:
+        text = el.get_text(" ", strip=True)
+        if text in {
+            "CC0 - Public domain",
+            "About This Translation",
+            "Symbols and Usage",
+            "About This Translation Symbols and Usage",
+        }:
+            return True
+    return False
+
+
+def sanitize_note_html(li: Tag) -> str:
+    clone = BeautifulSoup(str(li), "html.parser").find("li")
+    if not clone:
+        return ""
+
+    for back in clone.select("a.fn-back"):
+        back.decompose()
+
+    first_child = next(
+        (c for c in clone.contents if not (isinstance(c, NavigableString) and not c.strip())),
+        None,
+    )
+    if (
+        isinstance(first_child, Tag)
+        and first_child.name == "b"
+        and re.fullmatch(r"\d+:\d+[a-z]?", first_child.get_text(strip=True))
+    ):
+        first_child.decompose()
+
+    for tag in clone.find_all(True):
+        if tag.name not in ALLOWED_NOTE_TAGS:
+            tag.unwrap()
+            continue
+        for attr in list(tag.attrs):
+            val = tag.attrs[attr]
+            val_str = " ".join(val).strip().lower() if isinstance(val, list) else str(val).strip().lower()
+            if attr.lower().startswith("on") or (attr.lower() == "href" and val_str.startswith("javascript:")):
+                del tag.attrs[attr]
+
+    html_out = "".join(str(c) for c in clone.contents).replace("\u2060", "").strip()
+    html_out = re.sub(r"\s*↩\s*$", "", html_out).strip()
+    return html_out
+
+
+def extract_footnotes(soup: BeautifulSoup) -> dict[str, str]:
+    footnotes: dict[str, str] = {}
+    notes_sec = soup.find("section", class_="notes-section")
+    if not notes_sec:
+        return footnotes
+
+    for li in notes_sec.select("ol.footnotes > li[id]"):
+        raw_id = (li.get("id") or "").strip()
+        fn_id = raw_id.removeprefix("fn-")
+        if not fn_id:
+            continue
+        body_html = sanitize_note_html(li)
+        if body_html:
+            footnotes[fn_id] = body_html
+
+    return footnotes
+
+
+def detect_inline_format(node: Tag) -> str | None:
+    for cls in (node.get("class") or []):
+        if cls in INLINE_FORMAT_CLASSES:
+            return cls
+    return TAG_TO_FORMAT_CLASS.get(node.name)
+
+
+def extract_formatted_text_parts(el: Tag) -> list:
+    parts = []
+
+    def walk(node, active_fmt: str | None = None):
+        if isinstance(node, NavigableString):
+            text = str(node).replace("\u2060", "")
+            if text:
+                parts.append({"fmt": active_fmt, "text": text} if active_fmt else text)
+            return
+        if not isinstance(node, Tag):
+            return
+        next_fmt = detect_inline_format(node) or active_fmt
+        for child in node.children:
+            walk(child, next_fmt)
+
+    for child in el.children:
+        walk(child)
+    return clean_parts(parts)
+
+
+def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = None) -> dict:
+    soup = BeautifulSoup(html_text, "html.parser")
+    body = soup.body or soup
+
+    h2_title = body.find("h2", class_="center")
+    title_parts = extract_formatted_text_parts(h2_title) if h2_title else []
+    h2_plain = re.sub(r"\s+", " ", h2_title.get_text(" ", strip=True)).strip() if h2_title else ""
+
+    current_c = 1
+    blocks = []
+    past_chrome = False
+    skipped_top_h1 = False
+
+    def make_walker():
+        parts = []
+
+        def walk(node, active_fmt: str | None = None):
+            nonlocal current_c
+            if isinstance(node, NavigableString):
+                text = str(node).replace("\u2060", "")
+                if text:
+                    parts.append({"fmt": active_fmt, "text": text} if active_fmt else text)
+                return
+
+            if not isinstance(node, Tag):
+                return
+
+            if active_fmt is None and node.name == "b" and node.get_text(strip=True).isdigit():
+                current_c = int(node.get_text(strip=True))
+                parts.append({"c_marker": current_c})
+                return
+
+            classes = node.get("class") or []
+            if "versemarker" in classes:
+                m = VERSE_ID_RE.match(node.get("id", ""))
+                if m:
+                    current_c = int(m.group(1))
+                    parts.append({"c": current_c, "v": int(m.group(2))})
+                return
+
+            href = node.get("href", "")
+            if node.name == "a" and "BulletNotes.html#" in href:
+                parts.append({"note": href.split("#", 1)[1]})
+                return
+
+            if node.name == "a" and "fn" in classes:
+                fn_id = node.get("id", "").removeprefix("ref-")
+                if fn_id:
+                    parts.append({"fn": fn_id})
+                return
+
+            next_fmt = detect_inline_format(node) or active_fmt
+            for child in node.children:
+                walk(child, next_fmt)
+
+        return walk, parts
+
+    for el in body.find_all(BLOCK_TAGS, recursive=True):
+        if el.find_parent(BLOCK_TAGS) is not None or el.find_parent("section", class_="notes-section") is not None:
+            continue
+
+        if not past_chrome:
+            if el.name == "h1" and not skipped_top_h1:
+                skipped_top_h1 = True
+                continue
+            if is_header_chrome(el):
+                if el.find(id="chapter-select") is not None or el.find(id="book-select") is not None:
+                    past_chrome = True
+                continue
+            past_chrome = True
+
+        if el.name in HEADING_TAGS:
+            el_id = el.get("id", "")
+            m = CHAPTER_ID_RE.match(el_id)
+            if m:
+                current_c = int(m.group(1))
+            block = {
+                "type": "heading",
+                "tag": el.name,
+                "c": current_c,
+                "text": el.get_text(" ", strip=True).replace("\u2060", ""),
+            }
+            if el_id:
+                block["id"] = el_id
+            if el.get("class"):
+                block["classes"] = el.get("class")
+            blocks.append(block)
+            continue
+
+        if el.name in ("ul", "ol"):
+            items = []
+            for li in el.find_all("li", recursive=False):
+                walk, parts = make_walker()
+                for child in li.children:
+                    walk(child)
+                cleaned = clean_parts(parts)
+                if cleaned:
+                    items.append(cleaned)
+            if items:
+                block = {"type": "list", "ordered": el.name == "ol", "c": current_c, "items": items}
+                if el.get("class"):
+                    block["classes"] = el.get("class")
+                blocks.append(block)
+            continue
+
+        classes = el.get("class", [])
+        if "section-reference" in classes:
+            blocks.append({
+                "type": "ref",
+                "c": current_c,
+                "html": "".join(str(x) for x in el.contents).replace("\u2060", ""),
+            })
+            continue
+
+        walk, parts = make_walker()
+        for child in el.children:
+            walk(child)
+        cleaned = clean_parts(parts)
+        if cleaned:
+            block = {
+                "type": "blockquote" if el.name == "blockquote" else "p",
+                "c": current_c,
+                "parts": cleaned,
+            }
+            if classes:
+                block["classes"] = classes
+            blocks.append(block)
+
+    resolved_title = title or h2_plain
+    if not resolved_title:
+        first_heading = next((b["text"] for b in blocks if b.get("type") == "heading" and b.get("text")), None)
+        resolved_title = first_heading or book_code
+
+    payload = {
+        "book": book_code,
+        "title": resolved_title,
+        "blocks": blocks,
+        "footnotes": extract_footnotes(soup),
+    }
+    if title_parts:
+        payload["title_parts"] = title_parts
+    return payload
+
+
+# =====================================================================
+# Tagging & Unpacking Orchestration
+# =====================================================================
+
+def _is_usable_variant(value: str) -> bool:
+    cleaned = value.strip()
+    if not cleaned:
+        return False
+    return cleaned.lower() not in {"(blank)", "blank", "n/a", "none", "-"}
+
+
+def build_tag_rules(names_path: Path | None, lexicon_path: Path | None) -> list:
+    name_rules = []
+    slot_rules = []
+
+    if names_path and names_path.exists():
+        names_data = json.loads(names_path.read_text(encoding="utf-8"))
+        names_map = names_data.get("names") or {}
+        all_keys_lower = {k.lower() for k in names_map}
+
+        for key, entry in names_map.items():
+            entry_variants = set()
+            if isinstance(entry, dict):
+                for v in entry.values():
+                    if isinstance(v, str) and _is_usable_variant(v):
+                        entry_variants.add(v.strip())
+
+            # Numbered keys like "Joseph2" get higher priority so "Joseph" doesn't hijack them.
+            key_prio = 3 if re.search(r"\d+$", key) else 2
+            candidates = [(key, key_prio)]
+            for variant in entry_variants:
+                if (
+                    re.search(r"\d+$", key)
+                    and variant.lower() in all_keys_lower
+                    and variant.lower() != key.lower()
+                ):
+                    continue
+                candidates.append((variant, 1 if variant.lower() == key.lower() else 0))
+
+            for variant, priority in candidates:
+                if not _is_usable_variant(variant):
+                    continue
+                pattern = re.compile(rf"\b{re.escape(variant)}\b", re.IGNORECASE)
+                name_rules.append((len(variant), priority, pattern, {"name": key}))
+
+    if lexicon_path and lexicon_path.exists():
+        lexicon_data = json.loads(lexicon_path.read_text(encoding="utf-8"))
+        for slot_key, slot_def in (lexicon_data.get("slots") or {}).items():
+            for opt_val in (slot_def.get("options") or {}).values():
+                forms = (
+                    [("base", opt_val)]
+                    if isinstance(opt_val, str)
+                    else list(opt_val.items()) if isinstance(opt_val, dict) else []
+                )
+                for form_name, phrase in forms:
+                    if isinstance(phrase, str) and _is_usable_variant(phrase):
+                        p = phrase.strip()
+                        pattern = re.compile(rf"\b{re.escape(p)}\b", re.IGNORECASE)
+                        slot_rules.append((len(p), 0, pattern, {"slot": slot_key, "form": form_name}))
+
+    name_rules.sort(key=lambda r: (r[0], r[1]), reverse=True)
+    slot_rules.sort(key=lambda r: (r[0], r[1]), reverse=True)
+    return [(r[2], r[3]) for r in slot_rules] + [(r[2], r[3]) for r in name_rules]
+
+
+def _tag_string_with_rules(text: str, rules: list) -> list:
+    segments = [text]
+    for pattern, token in rules:
+        next_segments = []
+        for seg in segments:
+            if not isinstance(seg, str):
+                next_segments.append(seg)
+                continue
+            pos = 0
+            for match in pattern.finditer(seg):
+                if match.start() > pos:
+                    next_segments.append(seg[pos:match.start()])
+                next_segments.append(dict(token))
+                pos = match.end()
+            if pos < len(seg):
+                next_segments.append(seg[pos:])
+        segments = next_segments
+    return segments
+
+
+def tag_parts(parts: list, rules: list) -> list:
+    if not rules:
+        return parts
+    out = []
+    for part in parts or []:
+        if isinstance(part, str):
+            out.extend(_tag_string_with_rules(part, rules))
+            continue
+        if isinstance(part, dict) and "fmt" in part and isinstance(part.get("text"), str):
+            tagged_inner = _tag_string_with_rules(part["text"], rules)
+            if any(isinstance(x, dict) for x in tagged_inner):
+                for item in tagged_inner:
+                    if isinstance(item, str):
+                        out.append({"fmt": part["fmt"], "text": item})
+                    else:
+                        out.append(item)
+                continue
+        out.append(part)
+    return clean_parts(out)
+
+
+def tag_book_data(data: dict, rules: list) -> dict:
+    for block in data.get("blocks", []):
+        if "parts" in block:
+            block["parts"] = tag_parts(block["parts"], rules)
+        if block.get("type") == "list":
+            block["items"] = [tag_parts(item, rules) for item in block.get("items", [])]
+    return data
+
+
+def infer_book_code(usfm_text: str, input_path: Path, html_filename: str) -> str:
+    mapped = match_book_prefix(input_path)
+    if mapped:
+        return mapped[0]
+    m = re.search(r"^\\id\s+([A-Za-z0-9]{3})\b", usfm_text, flags=re.MULTILINE)
+    if m:
+        code = m.group(1).upper()
+        if code in BOOK_CODE_TO_FILE:
+            return code
+    if html_filename.lower() in FILE_TO_BOOK_CODE:
+        return FILE_TO_BOOK_CODE[html_filename.lower()]
+    stem_m = re.search(r"([A-Za-z0-9]{3})", input_path.stem)
+    if stem_m and stem_m.group(1).upper() in BOOK_CODE_TO_FILE:
+        return stem_m.group(1).upper()
+    return input_path.stem[:3].upper()
+
+
+def process_sfm_file(
+    input_path: Path,
+    html_dir: Path,
+    data_dir: Path,
+    rules: list,
+    bullet_notes_path: Path | None = None,
+    no_tag: bool = False,
+) -> tuple[Path, Path]:
+    if bullet_notes_path:
+        set_bullet_word_map(load_bullet_notes(bullet_notes_path))
+
     usfm_text = input_path.read_text(encoding="utf-8")
     parsed = parse_usfm(usfm_text)
-    out_name = get_output_filename(parsed)
-    html_str = render_html(parsed, output_filename=out_name)
-    target_dir = output_dir or input_path.parent
-    target_dir.mkdir(parents=True, exist_ok=True)
-    out_path = target_dir / out_name
-    out_path.write_text(html_str, encoding="utf-8")
-    return out_path
+
+    mapped = match_book_prefix(input_path)
+    if mapped:
+        book_code, html_name, display_title = mapped
+        if not parsed.get("book_name"):
+            parsed["book_name"] = display_title
+        if not parsed.get("picker_book_name"):
+            parsed["picker_book_name"] = display_title
+    else:
+        html_name = get_output_filename(parsed)
+        book_code = infer_book_code(usfm_text, input_path, html_name)
+
+    # 1) v1 HTML (numbered names stripped)
+    html_dir.mkdir(parents=True, exist_ok=True)
+    html_out_path = html_dir / html_name
+    html_out_path.write_text(render_html(parsed, output_filename=html_name, strip_numbers=True), encoding="utf-8")
+
+    # 2) v1SO JSON (keep digits for tagging, then strip from final JSON text/titles/footnotes)
+    numbered_html = render_html(parsed, output_filename=html_name, strip_numbers=False)
+    book_json = parse_html_to_book_json(numbered_html, book_code)
+    final_json = book_json if no_tag else tag_book_data(book_json, rules)
+    final_json = strip_numbered_names_in_json(final_json)
+
+    books_dir = data_dir / "books"
+    books_dir.mkdir(parents=True, exist_ok=True)
+    json_out_path = books_dir / f"{book_code}.json"
+    json_out_path.write_text(json.dumps(final_json, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    return html_out_path, json_out_path
+
+
+def discover_sfm_inputs(root: Path) -> list[Path]:
+    if root.is_file():
+        return [root]
+
+    candidates = [root / "v1" / "SFM", root / "SFM", root]
+    for sfm_dir in candidates:
+        if sfm_dir.is_dir():
+            files = sorted(
+                f for f in sfm_dir.iterdir()
+                if f.is_file() and f.suffix.lower() in SFM_EXTENSIONS
+            )
+            if files:
+                return files
+    return []
+
+
+def resolve_layout_dirs(root: Path, html_dir: Path | None, data_dir: Path | None) -> tuple[Path, Path]:
+    base = root if root.is_dir() else root.parent
+    return html_dir or (base / "v1"), data_dir or (base / "v1SO" / "data")
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Convert USFM Bible files to ORB v1.0 HTML.")
-    parser.add_argument("inputs", nargs="+", type=Path, help="Input USFM file(s) or directory")
-    parser.add_argument("-o", "--output-dir", type=Path, default=None, help="Output directory")
+    parser = argparse.ArgumentParser(description="Standalone SFM/USFM unpacker for v1 HTML and v1SO JSON.")
     parser.add_argument(
-        "--bullet-notes-file",
+        "inputs",
+        nargs="*",
         type=Path,
-        default=None,
-        help="Path to bulletnotes.json mapping bulleted words/phrases to BulletNotes.html anchors",
+        default=[Path(".")],
+        help="Project root (default: .), SFM directory, or SFM file(s)",
     )
+    parser.add_argument("--html-dir", type=Path, default=None, help="Override HTML output directory (default: <root>/v1)")
+    parser.add_argument("--data-dir", type=Path, default=None, help="Override data directory (default: <root>/v1SO/data)")
+    parser.add_argument("--bullet-notes-file", type=Path, default=None, help="Optional bulletnotes.json path")
+    parser.add_argument("--no-tag", action="store_true", help="Skip tagging JSON with names.json and lexicon.json")
     args = parser.parse_args()
 
     bullet_path = _find_default_json(args.bullet_notes_file, "bulletnotes.json")
-    set_bullet_word_map(load_bullet_notes(bullet_path))
+    if bullet_path:
+        set_bullet_word_map(load_bullet_notes(bullet_path))
 
-    files: list[Path] = []
-    for p in args.inputs:
-        if p.is_dir():
-            files.extend(
-                sorted(
-                    f for f in p.iterdir()
-                    if f.is_file() and f.suffix.lower() in {".usfm", ".sfm", ".txt"}
-                )
-            )
-        else:
-            files.append(p)
+    for target in args.inputs:
+        html_dir, data_dir = resolve_layout_dirs(target, args.html_dir, args.data_dir)
+        rules = [] if args.no_tag else build_tag_rules(data_dir / "names.json", data_dir / "lexicon.json")
 
-    for f in files:
-        out_p = process_file(f, args.output_dir)
-        print(f"Wrote {out_p}")
+        files = discover_sfm_inputs(target)
+        if not files:
+            print(f"No SFM/USFM files found for {target}")
+            continue
+
+        for sfm_path in files:
+            html_p, json_p = process_sfm_file(sfm_path, html_dir, data_dir, rules, bullet_path, no_tag=args.no_tag)
+            print(f"Wrote {html_p} and {json_p}")
 
 
 if __name__ == "__main__":
