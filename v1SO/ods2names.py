@@ -45,6 +45,11 @@ def build_names_from_ods(
     if missing:
         raise ValueError(f"Missing expected ODS columns: {', '.join(missing)}")
 
+    optional = {
+        "transliterated_yahu_cons": "transliterated yahu cons",
+        "hypertransliterated_yahu_cons": "hypertransliterated yahu cons",
+    }
+
     names: dict[str, dict[str, str]] = {}
 
     for _, row in df.iterrows():
@@ -56,9 +61,22 @@ def build_names_from_ods(
         if not coded or coded.upper() in excluded:
             continue
 
+        translit_yahu_cons = (
+            clean_cell(row[col_map[optional["transliterated_yahu_cons"]]])
+            if optional["transliterated_yahu_cons"] in col_map
+            else "(blank)"
+        )
+        hyper_yahu_cons = (
+            clean_cell(row[col_map[optional["hypertransliterated_yahu_cons"]]])
+            if optional["hypertransliterated_yahu_cons"] in col_map
+            else "(blank)"
+        )
+
         names[coded] = {
             "transliterated": clean_cell(row[col_map["transliterated"]]),
             "hyper": clean_cell(row[col_map["hypertransliterated"]]),
+            "transliterated_yahu_cons": translit_yahu_cons,
+            "hyper_yahu_cons": hyper_yahu_cons,
             "traditional": clean_cell(row[col_map["traditional"]]),
             "ot_aligned": clean_cell(row[col_map["ot/nt consistent"]]),
         }
