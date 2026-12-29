@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "defaultStyle": "transliterated",
+  "defaultStyle": "ot_aligned",
   "styles": [
     { "key": "transliterated", "label": "More closely transliterated" },
     { "key": "hyper", "label": "Hyper-transliterated" },
