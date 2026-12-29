@@ -69,6 +69,8 @@ const BOOKS = [
   { code: "REV", title: "Revelation", chapters: 22 }
 ];
 
+const TRANSLIT_STYLES = new Set(["transliterated", "hyper"]);
+
 let lexicon = null;
 let namesData = null;
 let namesByLower = null;
@@ -89,6 +91,12 @@ function toSuperscript(value) {
 function getBookCode() {
   const params = new URLSearchParams(window.location.search);
   return (params.get("book") || "MAT").toUpperCase();
+}
+
+function isUsableVariant(val) {
+  if (typeof val !== "string") return false;
+  const trimmed = val.trim();
+  return trimmed !== "" && trimmed.toLowerCase() !== "(blank)";
 }
 
 async function init() {
@@ -241,6 +249,8 @@ function defaultPrefs() {
   }
   return {
     nameStyle: namesData.defaultStyle || "transliterated",
+    spellingConsistency: "consistent",
+    yahuPrefix: "yeho",
     overrides
   };
 }
@@ -252,6 +262,10 @@ function loadPrefs() {
     if (saved) {
       return {
         nameStyle: saved.nameStyle || defaults.nameStyle,
+        spellingConsistency:
+          saved.spellingConsistency === "varying" ? "varying" : defaults.spellingConsistency,
+        yahuPrefix:
+          saved.yahuPrefix === "yahu" ? "yahu" : defaults.yahuPrefix,
         overrides: { ...defaults.overrides, ...(saved.overrides || {}) }
       };
     }
@@ -261,6 +275,80 @@ function loadPrefs() {
 
 function savePrefs() {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(prefs));
+}
+
+function ensureTranslitSuboptionsUI(nameSelect) {
+  let container = document.getElementById("translitOptions");
+  if (container) return container;
+
+  const modal = document.getElementById("settingsModal");
+  const anchor = nameSelect?.closest(".slot-row, .setting-row, p, div") || nameSelect?.parentElement;
+  if (!modal && !anchor) return null;
+
+  container = document.createElement("div");
+  container.id = "translitOptions";
+  container.className = "translit-suboptions";
+
+  const consistencyRow = document.createElement("div");
+  consistencyRow.className = "slot-row";
+  const consistencyLabel = document.createElement("label");
+  consistencyLabel.htmlFor = "spellingConsistencySelect";
+  consistencyLabel.textContent = "Spelling variation";
+  const consistencySelect = document.createElement("select");
+  consistencySelect.id = "spellingConsistencySelect";
+  for (const [val, text] of [
+    ["consistent", "Keep spelling consistent"],
+    ["varying", "Show when spelling varies in the text"]
+  ]) {
+    const opt = document.createElement("option");
+    opt.value = val;
+    opt.textContent = text;
+    consistencySelect.appendChild(opt);
+  }
+  consistencyRow.append(consistencyLabel, consistencySelect);
+
+  const yahuRow = document.createElement("div");
+  yahuRow.className = "slot-row";
+  const yahuLabel = document.createElement("label");
+  yahuLabel.htmlFor = "yahuPrefixSelect";
+  yahuLabel.textContent = "Yahu- prefix";
+  const yahuSelect = document.createElement("select");
+  yahuSelect.id = "yahuPrefixSelect";
+  for (const [val, text] of [
+    ["consistent", "Keep words starting with Yahu- consistent"],
+    ["yeho", "Follow Hebrew spelling (usually Yeho-)"]
+  ]) {
+    const opt = document.createElement("option");
+    opt.value = val;
+    opt.textContent = text;
+    yahuSelect.appendChild(opt);
+  }
+  yahuRow.append(yahuLabel, yahuSelect);
+
+  container.append(consistencyRow, yahuRow);
+
+  if (anchor?.parentElement) {
+    anchor.insertAdjacentElement("afterend", container);
+  } else {
+    modal.appendChild(container);
+  }
+
+  return container;
+}
+
+function syncTranslitSuboptionsUI() {
+  const show = TRANSLIT_STYLES.has(prefs.nameStyle);
+  const container = document.getElementById("translitOptions");
+  if (container) {
+    container.hidden = !show;
+    container.style.display = show ? "" : "none";
+  }
+
+  const consistencySelect = document.getElementById("spellingConsistencySelect");
+  if (consistencySelect) consistencySelect.value = prefs.spellingConsistency;
+
+  const yahuSelect = document.getElementById("yahuPrefixSelect");
+  if (yahuSelect) yahuSelect.value = prefs.yahuPrefix;
 }
 
 function wireControls() {
@@ -290,6 +378,8 @@ function wireControls() {
   }
 
   const nameSelect = document.getElementById("nameStyleSelect");
+  ensureTranslitSuboptionsUI(nameSelect);
+
   if (nameSelect) {
     nameSelect.innerHTML = "";
     for (const style of namesData.styles || []) {
@@ -302,10 +392,35 @@ function wireControls() {
     nameSelect.addEventListener("change", (e) => {
       prefs.nameStyle = e.target.value;
       savePrefs();
+      syncTranslitSuboptionsUI();
       renderBook();
       scrollToHashTarget();
     });
   }
+
+  const consistencySelect = document.getElementById("spellingConsistencySelect");
+  if (consistencySelect) {
+    consistencySelect.value = prefs.spellingConsistency;
+    consistencySelect.addEventListener("change", (e) => {
+      prefs.spellingConsistency = e.target.value;
+      savePrefs();
+      renderBook();
+      scrollToHashTarget();
+    });
+  }
+
+  const yahuSelect = document.getElementById("yahuPrefixSelect");
+  if (yahuSelect) {
+    yahuSelect.value = prefs.yahuPrefix;
+    yahuSelect.addEventListener("change", (e) => {
+      prefs.yahuPrefix = e.target.value;
+      savePrefs();
+      renderBook();
+      scrollToHashTarget();
+    });
+  }
+
+  syncTranslitSuboptionsUI();
 
   const slotControls = document.getElementById("slotControls");
   if (slotControls) {
@@ -353,6 +468,7 @@ function wireControls() {
   };
 
   openBtn?.addEventListener("click", () => {
+    syncTranslitSuboptionsUI();
     if (modal && typeof modal.showModal === "function") {
       modal.showModal();
     }
@@ -371,6 +487,7 @@ function wireControls() {
       localStorage.removeItem(STORAGE_KEY);
       prefs = defaultPrefs();
       if (nameSelect) nameSelect.value = prefs.nameStyle;
+      syncTranslitSuboptionsUI();
       document.querySelectorAll("#slotControls select").forEach((select) => {
         select.value = prefs.overrides[select.dataset.slot];
       });
@@ -397,8 +514,31 @@ function resolveName(key) {
   const entry = getNameEntry(key);
   if (!entry) return key;
 
+  const isTranslitOrHyper = TRANSLIT_STYLES.has(prefs.nameStyle);
+
+  if (isTranslitOrHyper && prefs.yahuPrefix === "yahu") {
+    const yahuVal = prefs.nameStyle === "hyper"
+      ? entry.hyper_yahu_cons
+      : entry.transliterated_yahu_cons;
+    if (isUsableVariant(yahuVal)) return yahuVal;
+  }
+
+  if (isTranslitOrHyper && prefs.spellingConsistency === "varying") {
+    const varyingObj = entry.varying;
+    if (varyingObj && typeof varyingObj === "object") {
+      const vList = varyingObj[prefs.nameStyle === "hyper" ? "hypertransliterated" : "transliterated"];
+      if (Array.isArray(vList) && vList.length && isUsableVariant(vList[0])) {
+        return vList[0];
+      }
+    }
+    const varyingField = prefs.nameStyle === "hyper"
+      ? entry.hyper_varying
+      : entry.transliterated_varying;
+    if (isUsableVariant(varyingField)) return varyingField;
+  }
+
   const val = entry[prefs.nameStyle];
-  if (val !== undefined) return val;
+  if (isUsableVariant(val)) return val;
   return entry.traditional || entry.transliterated || key;
 }
 
@@ -654,3 +794,7 @@ function renderBook() {
 }
 
 init();
+```[cite: 1]
+
+### One small thing to watch for
+In `ods2names.py`, there isn't a separate "varying spelling" column yet—only `transliterated_yahu_cons` and `hyper_yahu_cons`—so `"Show when spelling varies in the text"` will currently fall back to the base `transliterated`/`hyper` value unless you add a varying column/field to `names.json` (or store per-occurrence text on the book JSON tokens).
