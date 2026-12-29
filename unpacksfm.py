@@ -60,6 +60,7 @@ CHAR_MARKERS = (
 )
 CHAR_MARKER_ALT = "|".join(CHAR_MARKERS)
 
+# Strip trailing disambiguation numbers from specific names while preserving the name.
 NUMBERED_NAME_PATTERN = re.compile(
     r"\b(Jacob)\d+\b|\b(Judah)\d+\b|\b(Joseph)\d+\b|\b(Rahhab)\d+\b|\b(Hebrew)\d+\b|\b(Nazareth)\d+\b|\b(Nazarene)\d+\b|\b(Egypt)\d+\b|\b(Jew)\d+\b|\b(Thomas)\d+\b|\b(Immanuel)\d+\b|\b(Cainite)\d+\b|\b(Shiloah)\d+\b"
 )
@@ -326,6 +327,16 @@ def strip_numbered_names(text: str) -> str:
     return _replace_outside_tags(text, NUMBERED_NAME_PATTERN, _repl_name)
 
 
+def strip_numbered_names_in_json(obj):
+    if isinstance(obj, str):
+        return strip_numbered_names(obj)
+    if isinstance(obj, list):
+        return [strip_numbered_names_in_json(item) for item in obj]
+    if isinstance(obj, dict):
+        return {k: strip_numbered_names_in_json(v) for k, v in obj.items()}
+    return obj
+
+
 def set_bullet_word_map(mapping: dict[str, str]) -> None:
     global BULLET_WORD_TO_ANCHOR, _BULLET_TERMS_SORTED, _BULLET_TERMS_ALT, SINGLE_BULLET_WORD_PATTERN
     BULLET_WORD_TO_ANCHOR = {
@@ -339,7 +350,10 @@ def set_bullet_word_map(mapping: dict[str, str]) -> None:
             re.escape(term).replace(r"’", r"[’']").replace(r"\ ", r"\s+")
             for term in _BULLET_TERMS_SORTED
         )
-        SINGLE_BULLET_WORD_PATTERN = re.compile(rf"({_BULLET_ANY})({_BULLET_TERMS_ALT})\b", re.IGNORECASE)
+        SINGLE_BULLET_WORD_PATTERN = re.compile(
+            rf"({_BULLET_ANY})({_BULLET_TERMS_ALT})(?=$|[\s,.;:!?\"'”’\)\]<&])",
+            re.IGNORECASE,
+        )
     else:
         _BULLET_TERMS_ALT = ""
         SINGLE_BULLET_WORD_PATTERN = None
@@ -352,15 +366,17 @@ def load_bullet_notes(path: Path | None) -> dict[str, str]:
     return data if isinstance(data, dict) else {}
 
 
-def _find_default_json(explicit_path: Path | None, filename: str) -> Path | None:
+def resolve_bullet_notes_path(explicit_path: Path | None, html_dir: Path) -> Path | None:
+    """Resolve bulletnotes.json strictly for the active edition (no cross-version fallback)."""
     if explicit_path is not None:
         return explicit_path
-    cwd_candidate = Path(filename)
-    if cwd_candidate.exists():
-        return cwd_candidate
-    script_candidate = Path(__file__).resolve().parent / filename
-    if script_candidate.exists():
-        return script_candidate
+    candidate = html_dir / "bulletnotes.json"
+    if candidate.exists():
+        return candidate
+    if html_dir.name == "v1":
+        v1_candidate = Path("v1/bulletnotes.json")
+        if v1_candidate.exists():
+            return v1_candidate
     return None
 
 
@@ -1422,8 +1438,8 @@ def process_sfm_file(
     bullet_notes_path: Path | None = None,
     no_tag: bool = False,
 ) -> tuple[Path, Path]:
-    if bullet_notes_path:
-        set_bullet_word_map(load_bullet_notes(bullet_notes_path))
+    resolved_bullet_path = resolve_bullet_notes_path(bullet_notes_path, html_dir)
+    set_bullet_word_map(load_bullet_notes(resolved_bullet_path))
 
     usfm_text = input_path.read_text(encoding="utf-8")
     parsed = parse_usfm(usfm_text)
@@ -1444,10 +1460,11 @@ def process_sfm_file(
     html_out_path = html_dir / html_name
     html_out_path.write_text(render_html(parsed, output_filename=html_name, strip_numbers=True), encoding="utf-8")
 
-    # 2) v1SO JSON (built from numbered intermediate so Joseph2 stays distinct for tagging)
+    # 2) v1SO JSON (keep digits for tagging, then strip from final JSON text/titles/footnotes)
     numbered_html = render_html(parsed, output_filename=html_name, strip_numbers=False)
     book_json = parse_html_to_book_json(numbered_html, book_code)
     final_json = book_json if no_tag else tag_book_data(book_json, rules)
+    final_json = strip_numbered_names_in_json(final_json)
 
     books_dir = data_dir / "books"
     books_dir.mkdir(parents=True, exist_ok=True)
@@ -1493,12 +1510,11 @@ def main() -> None:
     parser.add_argument("--no-tag", action="store_true", help="Skip tagging JSON with names.json and lexicon.json")
     args = parser.parse_args()
 
-    bullet_path = _find_default_json(args.bullet_notes_file, "bulletnotes.json")
-    if bullet_path:
-        set_bullet_word_map(load_bullet_notes(bullet_path))
-
     for target in args.inputs:
         html_dir, data_dir = resolve_layout_dirs(target, args.html_dir, args.data_dir)
+        bullet_path = resolve_bullet_notes_path(args.bullet_notes_file, html_dir)
+        set_bullet_word_map(load_bullet_notes(bullet_path))
+
         rules = [] if args.no_tag else build_tag_rules(data_dir / "names.json", data_dir / "lexicon.json")
 
         files = discover_sfm_inputs(target)
