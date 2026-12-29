@@ -9,7 +9,8 @@ from tag_books import tag_book_file
 VERSE_ID_RE = re.compile(r"^(\d+)-(\d+)$")
 CHAPTER_ID_RE = re.compile(r"^chapter(\d+)$")
 HEADING_TAGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
-BLOCK_TAGS = ["h1", "h2", "h3", "h4", "h5", "h6", "p", "ul", "ol", "blockquote"]
+# Exclude h2 so the book title isn't duplicated as both title_parts and a heading block.
+BLOCK_TAGS = ["h1", "h3", "h4", "h5", "h6", "p", "ul", "ol", "blockquote"]
 ALLOWED_NOTE_TAGS = {"a", "b", "strong", "i", "em", "span", "u", "sub", "sup", "br"}
 
 INLINE_FORMAT_CLASSES = {
