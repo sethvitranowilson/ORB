@@ -115,11 +115,7 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "Grace and peace to you from God our Father and ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "Grace and peace to you from God our Father and the Lord ",
         {
           "name": "Jesus"
         },
@@ -1323,11 +1319,7 @@
       "type": "p",
       "c": 4,
       "parts": [
-        "whose sin ",
-        {
-          "name": "HWHI"
-        },
-        " will never count against him.”",
+        "whose sin the Lord will never count against him.”",
         {
           "fn": "4-8"
         }
@@ -3334,11 +3326,7 @@
           "c": 9,
           "v": 28
         },
-        "For ",
-        {
-          "name": "HWHI"
-        },
-        " will carry out his sentence on the earth"
+        "For the Lord will carry out his sentence on the earth"
       ],
       "classes": [
         "q1"
@@ -3379,11 +3367,7 @@
       "type": "p",
       "c": 9,
       "parts": [
-        "“Unless ",
-        {
-          "name": "HWHI"
-        },
-        " of Hosts had left us descendants,"
+        "“Unless the Lord of Hosts had left us descendants,"
       ],
       "classes": [
         "q1",
@@ -3658,11 +3642,7 @@
           "c": 10,
           "v": 13
         },
-        "for, “Everyone who calls on the name of ",
-        {
-          "name": "HWHI"
-        },
-        " will be saved.”",
+        "for, “Everyone who calls on the name of the Lord will be saved.”",
         {
           "fn": "10-13"
         }
@@ -4466,11 +4446,7 @@
           "c": 11,
           "v": 34
         },
-        "“Who has known the mind of ",
-        {
-          "name": "HWHI"
-        },
-        "?"
+        "“Who has known the mind of the Lord?"
       ],
       "classes": [
         "q1"
@@ -4679,11 +4655,7 @@
           "c": 12,
           "v": 11
         },
-        "Do not let your zeal subside; keep your spiritual fervor, serving ",
-        {
-          "name": "HWHI"
-        },
-        "."
+        "Do not let your zeal subside; keep your spiritual fervor, serving the Lord."
       ],
       "classes": [
         "m"
@@ -4788,11 +4760,7 @@
           "c": 12,
           "v": 19
         },
-        "Do not avenge yourselves, beloved, but leave room for God’s wrath. For it is written: “Vengeance is mine; I will repay, says ",
-        {
-          "name": "HWHI"
-        },
-        ".”",
+        "Do not avenge yourselves, beloved, but leave room for God’s wrath. For it is written: “Vengeance is mine; I will repay, says the Lord.”",
         {
           "fn": "12-19"
         }
@@ -5040,11 +5008,7 @@
         {
           "fn": "13-14"
         },
-        " ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        " the Lord ",
         {
           "name": "Jesus"
         },
@@ -5106,11 +5070,7 @@
           "c": 14,
           "v": 4
         },
-        "Who are you to judge someone else’s servant? To his own master he stands or falls. And he will stand, for ",
-        {
-          "name": "HWHI"
-        },
-        " is able to make him stand."
+        "Who are you to judge someone else’s servant? To his own master he stands or falls. And he will stand, for the Lord is able to make him stand."
       ],
       "classes": [
         "m",
@@ -5130,23 +5090,11 @@
           "c": 14,
           "v": 6
         },
-        "He who observes a special day does so to ",
-        {
-          "name": "HWHI"
-        },
-        ";",
+        "He who observes a special day does so to the Lord;",
         {
           "fn": "14-6"
         },
-        " he who eats does so to ",
-        {
-          "name": "HWHI"
-        },
-        ", for he gives thanks to God; and he who abstains does so to ",
-        {
-          "name": "HWHI"
-        },
-        " and gives thanks to God."
+        " he who eats does so to the Lord, for he gives thanks to God; and he who abstains does so to the Lord and gives thanks to God."
       ],
       "classes": [
         "m"
@@ -5165,19 +5113,7 @@
           "c": 14,
           "v": 8
         },
-        "If we live, we live to ",
-        {
-          "name": "HWHI"
-        },
-        ", and if we die, we die to ",
-        {
-          "name": "HWHI"
-        },
-        ". So whether we live or die, we belong to ",
-        {
-          "name": "HWHI"
-        },
-        ". ",
+        "If we live, we live to the Lord, and if we die, we die to the Lord. So whether we live or die, we belong to the Lord. ",
         {
           "c": 14,
           "v": 9
@@ -5187,11 +5123,7 @@
           "slot": "mashiach",
           "form": "with_one"
         },
-        " died and returned to life, that he might be ",
-        {
-          "name": "HWHI"
-        },
-        " of both the dead and the living."
+        " died and returned to life, that he might be the Lord of both the dead and the living."
       ],
       "classes": [
         "m"
@@ -5231,11 +5163,7 @@
       "type": "p",
       "c": 14,
       "parts": [
-        "says ",
-        {
-          "name": "HWHI"
-        },
-        ","
+        "says the Lord,"
       ],
       "classes": [
         "q2"
@@ -5315,11 +5243,7 @@
           "c": 14,
           "v": 14
         },
-        "I am convinced and fully persuaded in ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "I am convinced and fully persuaded in the Lord ",
         {
           "name": "Jesus"
         },
@@ -5631,11 +5555,7 @@
       "type": "p",
       "c": 15,
       "parts": [
-        "“Praise ",
-        {
-          "name": "HWHI"
-        },
-        ", all you Gentiles,"
+        "“Praise the Lord, all you Gentiles,"
       ],
       "classes": [
         "q1",
@@ -6065,11 +5985,7 @@
           "c": 16,
           "v": 2
         },
-        "Welcome her in ",
-        {
-          "name": "HWHI"
-        },
-        " in a manner worthy of his holy ",
+        "Welcome her in the Lord in a manner worthy of his holy ",
         {
           "fmt": "add",
           "text": "people"
@@ -6195,11 +6111,7 @@
           "c": 16,
           "v": 8
         },
-        "Greet Ampliatus, my beloved in ",
-        {
-          "name": "HWHI"
-        },
-        "."
+        "Greet Ampliatus, my beloved in the Lord."
       ],
       "classes": [
         "m"
@@ -6271,11 +6183,7 @@
       "type": "p",
       "c": 16,
       "parts": [
-        "Greet those from the household of Narcissus who are in ",
-        {
-          "name": "HWHI"
-        },
-        "."
+        "Greet those from the household of Narcissus who are in the Lord."
       ],
       "classes": [
         "m"
@@ -6289,11 +6197,7 @@
           "c": 16,
           "v": 12
         },
-        "Greet Tryphena and Tryphosa, women who have worked hard in ",
-        {
-          "name": "HWHI"
-        },
-        "."
+        "Greet Tryphena and Tryphosa, women who have worked hard in the Lord."
       ],
       "classes": [
         "m"
@@ -6303,11 +6207,7 @@
       "type": "p",
       "c": 16,
       "parts": [
-        "Greet my beloved Persis, who has worked very hard in ",
-        {
-          "name": "HWHI"
-        },
-        "."
+        "Greet my beloved Persis, who has worked very hard in the Lord."
       ],
       "classes": [
         "m"
@@ -6325,11 +6225,7 @@
         {
           "name": "Rufus"
         },
-        ", chosen in ",
-        {
-          "name": "HWHI"
-        },
-        ", and his mother, who has been a mother to me as well."
+        ", chosen in the Lord, and his mother, who has been a mother to me as well."
       ],
       "classes": [
         "m"
@@ -6518,11 +6414,7 @@
           "c": 16,
           "v": 22
         },
-        "I, Tertius, who wrote down this letter, greet you in ",
-        {
-          "name": "HWHI"
-        },
-        "."
+        "I, Tertius, who wrote down this letter, greet you in the Lord."
       ],
       "classes": [
         "m"

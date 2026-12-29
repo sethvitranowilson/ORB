@@ -41,11 +41,7 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "This is what ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "This is what the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -63,7 +59,8 @@
       "parts": [
         "We have heard a message from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -224,7 +221,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -412,7 +410,8 @@
         },
         "In that day, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -792,7 +791,8 @@
         },
         "For the Day of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is near"
       ],
@@ -1011,7 +1011,8 @@
       "parts": [
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has spoken."
       ],
@@ -1161,7 +1162,8 @@
       "parts": [
         "And the kingdom will belong to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],

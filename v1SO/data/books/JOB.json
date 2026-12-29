@@ -100,7 +100,8 @@
         },
         "One day the sons of God came to present themselves before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and the Accuser",
         {
@@ -122,7 +123,8 @@
         },
         "“Where have you come from?” said ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to the •Accuser."
       ],
@@ -150,7 +152,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to the Accuser, “Have you considered my servant Job? For there is no one on earth like him, a man who is blameless and upright, who fears God and shuns evil.”"
       ],
@@ -168,7 +171,8 @@
         },
         "the Accuser answered ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “Does Job fear God for nothing? ",
         {
@@ -196,7 +200,8 @@
         },
         "“Very well,” said ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to the Accuser. “Everything he has is in your hands, but you must not lay a hand on the man himself.”"
       ],
@@ -210,7 +215,8 @@
       "parts": [
         "Then the Accuser went out from the presence of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -344,11 +350,13 @@
       "c": 1,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " gave, and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has taken away."
       ],
@@ -362,7 +370,8 @@
       "parts": [
         "Blessed be the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -409,7 +418,8 @@
         },
         "On another day the sons of God came to present themselves before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and the •Accuser also came with them to present himself before him."
       ],
@@ -428,7 +438,8 @@
         },
         "“Where have you come from?” said ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to the Accuser."
       ],
@@ -456,7 +467,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to the Accuser, “Have you considered my servant Job? For there is no one on earth like him, a man who is blameless and upright, who fears God and shuns evil. He still retains his integrity, even though you incited me against him to ruin him without cause.”"
       ],
@@ -493,7 +505,8 @@
         },
         "“Very well,” said ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to the Accuser. “He is in your hands, but you must spare his life.”"
       ],
@@ -511,7 +524,8 @@
         },
         "So the Accuser went out from the presence of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and infected Job with terrible boils from the soles of his feet to the crown of his head. ",
         {
@@ -6774,7 +6788,8 @@
       "parts": [
         "that the hand of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has done this?"
       ],
@@ -17001,11 +17016,7 @@
       "type": "p",
       "c": 28,
       "parts": [
-        "the fear of ",
-        {
-          "name": "HWHI"
-        },
-        ", that is wisdom,"
+        "the fear of the Lord, that is wisdom,"
       ],
       "classes": [
         "q2"
@@ -23961,7 +23972,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " answered Job out of the whirlwind and said:"
       ],
@@ -25763,7 +25775,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Job:"
       ],
@@ -25807,7 +25820,8 @@
         },
         "Then Job answered ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ":"
       ],
@@ -25884,7 +25898,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " answered Job out of the whirlwind and said:"
       ],
@@ -27217,7 +27232,8 @@
         },
         "Then Job replied to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ":"
       ],
@@ -27393,7 +27409,8 @@
         },
         "After ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had spoken these words to Job, he said to Eliphaz the Temanite, “My wrath is kindled against you and your two friends. For you have not spoken about me accurately, as my servant Job has. ",
         {
@@ -27416,11 +27433,13 @@
         },
         "So Eliphaz the Temanite, Bildad the Shuhite, and Zophar the Naamathite went and did as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had told them; and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " accepted Job’s prayer."
       ],
@@ -27448,7 +27467,8 @@
         },
         "After Job had prayed for his friends, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " restored his prosperity and doubled his former possessions. ",
         {
@@ -27457,7 +27477,8 @@
         },
         "All his brothers and sisters and prior acquaintances came and dined with him in his house. They consoled him and comforted him over all the adversity that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had brought upon him. And each one gave him a piece of silver",
         {
@@ -27479,7 +27500,8 @@
         },
         "So ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " blessed Job’s latter days more than his first. He owned 14,000 sheep, 6,000 camels, 1,000 yoke of oxen, and 1,000 female donkeys. ",
         {

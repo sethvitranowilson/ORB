@@ -32,7 +32,8 @@
         },
         "This is the burden of the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to ",
         {
@@ -58,7 +59,8 @@
         },
         "“I have loved you,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -90,7 +92,8 @@
         },
         "’s brother?” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". “Yet ",
         {
@@ -128,11 +131,13 @@
         },
         "Though Edom may say, “We have been devastated, but we will rebuild the ruins,” this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says: “They may build, but I will demolish. They will be called the Land of Wickedness, and a people with whom ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is indignant forever. ",
         {
@@ -141,7 +146,8 @@
         },
         "You will see this with your own eyes, and you yourselves will say, ‘",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is great—even beyond the borders of ",
         {
@@ -173,7 +179,8 @@
         },
         "“A son honors his father, and a servant his master. But if I am a father, where is my honor? And if I am a master, where is your fear of me?” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts to you priests who despise my name."
       ],
@@ -224,7 +231,8 @@
       "parts": [
         "By saying that the table of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is contemptible."
       ],
@@ -242,7 +250,8 @@
         },
         "When you offer blind animals for sacrifice, is it not wrong? And when you present the lame and sick ones, is it not wrong? Try offering them to your governor! Would he be pleased with you or show you favor?” asks ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -260,7 +269,8 @@
         },
         "“But ask now for God’s favor. Will he be gracious? Since this has come from your hands, will he show you favor?” asks ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -278,7 +288,8 @@
         },
         "“Oh, that one of you would shut the temple doors, so that you would no longer kindle useless fires on my altar! I take no pleasure in you,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, “and I will accept no offering from your hands."
       ],
@@ -296,18 +307,15 @@
         },
         "For my name will be great among the nations, from where the sun rises to where it sets. In every place, incense and pure offerings will be presented in my name, because my name will be great among the nations,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts. ",
         {
           "c": 1,
           "v": 12
         },
-        "“But you profane it when you say, ‘The table of ",
-        {
-          "name": "HWHI"
-        },
-        " is defiled, and as for its fruit, its food is contemptible.’"
+        "“But you profane it when you say, ‘The table of the Lord is defiled, and as for its fruit, its food is contemptible.’"
       ],
       "classes": [
         "m"
@@ -323,7 +331,8 @@
         },
         "You also say: ‘Oh, what a nuisance!’ And you turn up your nose at it,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -337,7 +346,8 @@
       "parts": [
         "“You bring offerings that are stolen, lame, or sick! Should I accept these from your hands?” asks ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -353,13 +363,10 @@
           "c": 1,
           "v": 14
         },
-        "“But cursed is the deceiver who has an acceptable male in his flock and vows to give it, but sacrifices a defective animal to ",
+        "“But cursed is the deceiver who has an acceptable male in his flock and vows to give it, but sacrifices a defective animal to the Lord. For I am a great King,” says ",
         {
-          "name": "HWHI"
-        },
-        ". For I am a great King,” says ",
-        {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, “and my name is to be feared among the nations."
       ],
@@ -407,7 +414,8 @@
         },
         "If you do not listen, and if you do not take it to heart to honor my name,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, “I will send a curse among you, and I will curse your blessings. Yes, I have already begun to curse them, because you are not taking it to heart."
       ],
@@ -447,7 +455,8 @@
         },
         " may continue,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts. ",
         {
@@ -475,7 +484,8 @@
         },
         "For the lips of a priest should preserve knowledge, and people should seek instruction from his mouth, because he is the messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -497,7 +507,8 @@
         },
         ",” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts. ",
         {
@@ -555,7 +566,8 @@
         },
         " has profaned ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s beloved sanctuary by marrying the daughter of a foreign god. ",
         {
@@ -564,7 +576,8 @@
         },
         "As for the man who does this, may ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " cut off from the tents of ",
         {
@@ -572,7 +585,8 @@
         },
         " everyone who is awake and aware—even if he brings an offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -590,7 +604,8 @@
         },
         "And this is another thing you do: You cover the altar of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " with tears, with weeping and groaning, because he no longer regards your offerings or receives them gladly from your hands."
       ],
@@ -618,7 +633,8 @@
       "parts": [
         "It is because ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has been a witness between you and the wife of your youth, against whom you have broken faith, though she is your companion and your wife by covenant."
       ],
@@ -636,7 +652,8 @@
         },
         "Has not ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " made them one, having a portion of the Spirit? And why one? Because he seeks godly offspring. So guard yourselves in your spirit and do not break faith with the wife of your youth."
       ],
@@ -654,7 +671,8 @@
         },
         "“For I hate divorce,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -666,7 +684,8 @@
         },
         " says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts. So guard yourselves in your spirit and do not break faith."
       ],
@@ -684,7 +703,8 @@
         },
         "You have wearied ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " with your words; yet you ask, “How have we wearied him?”"
       ],
@@ -698,7 +718,8 @@
       "parts": [
         "By saying, “All who do evil are good in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and in them he delights,” or, “Where is the God of justice?”"
       ],
@@ -738,13 +759,10 @@
         {
           "fn": "3-1"
         },
-        " Then ",
+        " Then the Lord whom you seek will suddenly come to his temple—the Messenger of the covenant, in whom you delight—see, he is coming,” says ",
         {
-          "name": "HWHI"
-        },
-        " whom you seek will suddenly come to his temple—the Messenger of the covenant, in whom you delight—see, he is coming,” says ",
-        {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -786,7 +804,8 @@
         },
         " and refine them like gold and silver. Then they will present offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in righteousness."
       ],
@@ -808,7 +827,8 @@
         },
         " and Jerusalem will please ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", as in days of old and years gone by."
       ],
@@ -826,7 +846,8 @@
         },
         "“Then I will draw near to you for judgment. And I will be a swift witness against sorcerers and adulterers and perjurers, against oppressors of the widowed and fatherless, and against those who defraud laborers of their wages and deny justice to the foreigner but do not fear me,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -854,7 +875,8 @@
         },
         "“Because I, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", do not change, you descendants of ",
         {
@@ -867,7 +889,8 @@
         },
         "Yet from the days of your fathers, you have turned away from my statutes and have not kept them. Return to me, and I will return to you,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -925,7 +948,8 @@
         },
         "Bring the full tithe into the storehouse, so that there may be food in my house. Test me in this,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts. “See if I will not open the windows of heaven and pour out for you blessing without measure.",
         {
@@ -942,7 +966,8 @@
         },
         " for you, so that it will not destroy the fruits of your land, and the vine in your field will not fail to produce fruit,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -960,7 +985,8 @@
         },
         "“Then all the nations will call you blessed, for you will be a land of delight,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -988,7 +1014,8 @@
         },
         "“Your words against me have been harsh,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". “Yet you ask, ‘What have we spoken against you?’"
       ],
@@ -1006,7 +1033,8 @@
         },
         "You have said, ‘It is futile to serve God. What have we gained by keeping his requirements and walking mournfully before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts? ",
         {
@@ -1029,15 +1057,18 @@
         },
         "At that time those who feared ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoke with one another, and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " listened and heard them. So a scroll of remembrance was written before him regarding those who feared ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and honored his name."
       ],
@@ -1055,7 +1086,8 @@
         },
         "“They will be mine,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, “on the day when I prepare my treasured possession. And I will spare them as a man spares his own son who serves him. ",
         {
@@ -1098,7 +1130,8 @@
         },
         "“For behold, the day is coming, burning like a furnace, when all the arrogant and every evildoer will be stubble; the day is coming when I will set them ablaze,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts. “Not a root or branch will be left to them.”"
       ],
@@ -1126,7 +1159,8 @@
         },
         "Then you will trample the wicked, for they will be ashes under the soles of your feet on the day I am preparing,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -1173,7 +1207,8 @@
         },
         " Day of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {

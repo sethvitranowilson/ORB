@@ -32,7 +32,8 @@
         },
         "In the second year of the reign of Darius, on the first day of the sixth month, the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came through Haggai the prophet to ",
         {
@@ -61,7 +62,8 @@
         },
         "that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -87,7 +89,8 @@
       "parts": [
         "to rebuild the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".’”"
       ],
@@ -105,7 +108,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came through Haggai the prophet, saying:"
       ],
@@ -158,7 +162,8 @@
         },
         "Now this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -252,7 +257,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -312,7 +318,8 @@
       "parts": [
         "says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -360,7 +367,8 @@
       "parts": [
         "Why? declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -529,15 +537,18 @@
         },
         " son of Jehozadak, the high priest, as well as all the remnant of the people, obeyed the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " their God and the words of the prophet Haggai, because ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " their God had sent him. So the people feared ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -555,11 +566,13 @@
         },
         "Haggai, the messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", delivered the message of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to the people:"
       ],
@@ -584,7 +597,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -602,7 +616,8 @@
         },
         "So ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " stirred the spirit of ",
         {
@@ -622,7 +637,8 @@
         },
         " son of Jehozadak, the high priest, as well as the spirit of all the remnant of the people. And they came and began the work on the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, their God, ",
         {
@@ -660,7 +676,8 @@
         },
         "On the twenty-first day of the seventh month, the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came through Haggai the prophet, saying: ",
         {
@@ -724,7 +741,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -772,7 +790,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -796,7 +815,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -858,7 +878,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -940,7 +961,8 @@
       "parts": [
         "says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -968,7 +990,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -1006,7 +1029,8 @@
       "parts": [
         "says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -1030,7 +1054,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts.”"
       ],
@@ -1058,7 +1083,8 @@
         },
         "On the twenty-fourth day of the ninth month, in the second year of Darius, the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to Haggai the prophet, saying, ",
         {
@@ -1067,7 +1093,8 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says: ‘Ask the priests for a ruling. ",
         {
@@ -1124,7 +1151,8 @@
         },
         "Then Haggai replied, “So it is with this people and this nation before me, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and so it is with every work of their hands; whatever they offer there is defiled."
       ],
@@ -1146,7 +1174,8 @@
         },
         " Before one stone was placed on another in the temple of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ",
         {
@@ -1174,7 +1203,8 @@
         },
         "I struck you—all the work of your hands—with blight, mildew, and hail, but you did not turn to me, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -1192,7 +1222,8 @@
         },
         "Consider carefully from this day forward—from the twenty-fourth day of the ninth month, the day the foundation of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s temple was laid—consider carefully: ",
         {
@@ -1225,7 +1256,8 @@
         },
         "For the second time that day, the twenty-fourth day of the month, the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to Haggai, saying, ",
         {
@@ -1331,7 +1363,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts,"
       ],
@@ -1372,7 +1405,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -1406,7 +1440,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts.”"
       ],

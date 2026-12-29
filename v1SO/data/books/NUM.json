@@ -32,7 +32,8 @@
         },
         "On the first day of the second month of the second year after the Israelites had come out of the land of Egypt, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoke to Moses in the meeting tent in the Wilderness of Sinai. He said: ",
         {
@@ -388,7 +389,8 @@
         },
         "just as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses."
       ],
@@ -806,7 +808,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had said to Moses: ",
         {
@@ -890,7 +893,8 @@
         },
         "Thus the Israelites did everything just as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses."
       ],
@@ -923,7 +927,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses and ",
         {
@@ -1378,7 +1383,8 @@
         },
         "But the Levites were not counted among the other Israelites, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses."
       ],
@@ -1396,7 +1402,8 @@
         },
         "So the Israelites did everything ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " commanded Moses; they camped under their standards in this way and set out in the same way, each man with his clan and his family."
       ],
@@ -1438,7 +1445,8 @@
         },
         " and Moses at the time ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoke with Moses on Mount Sinai."
       ],
@@ -1493,7 +1501,8 @@
         },
         "Nadab and Abihu, however, died in the presence of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " when they offered unauthorized",
         {
@@ -1501,7 +1510,8 @@
         },
         " fire before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in the Wilderness of Sinai. And since they had no sons, only ",
         {
@@ -1537,7 +1547,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -1609,7 +1620,8 @@
         },
         "Again ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoke to Moses, saying, ",
         {
@@ -1631,7 +1643,8 @@
         },
         ", both man and beast. They are mine; I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -1659,7 +1672,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoke to Moses in the Wilderness of Sinai, saying, ",
         {
@@ -1682,7 +1696,8 @@
         },
         "So Moses numbered them according to the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", as he had been commanded."
       ],
@@ -2009,7 +2024,8 @@
         },
         " counted by their clans at ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s command, including all the males a month old or more, was 22,000."
       ],
@@ -2037,7 +2053,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, “Number every firstborn male of the Israelites a month old or more, and list their names. ",
         {
@@ -2046,7 +2063,8 @@
         },
         "You are to take the Levites for me—I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "—in place of all the firstborn of ",
         {
@@ -2068,7 +2086,8 @@
         },
         "So Moses numbered all the firstborn of the Israelites, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded him. ",
         {
@@ -2091,7 +2110,8 @@
         },
         "Again ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoke to Moses, saying, ",
         {
@@ -2104,7 +2124,8 @@
         },
         ", and the livestock of the Levites in place of their livestock. The Levites belong to me; I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -2167,11 +2188,13 @@
         },
         " and his sons in obedience to the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", just as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded him."
       ],
@@ -2209,7 +2232,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses and ",
         {
@@ -2398,7 +2422,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses and ",
         {
@@ -2454,7 +2479,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -2637,7 +2663,8 @@
         },
         " numbered them according to the command of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " through Moses."
       ],
@@ -2674,7 +2701,8 @@
         },
         " counted at ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s command."
       ],
@@ -2711,7 +2739,8 @@
         },
         " numbered at ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s command through Moses."
       ],
@@ -2752,11 +2781,13 @@
         },
         "At ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s command through Moses they were numbered, and each one was assigned his work and burden, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses."
       ],
@@ -2794,7 +2825,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -2827,7 +2859,8 @@
         },
         "So the Israelites did this, sending such people outside the camp. They did just as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had instructed Moses."
       ],
@@ -2860,7 +2893,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -2869,7 +2903,8 @@
         },
         "“Tell the Israelites that when a man or woman acts unfaithfully against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " by committing any sin against another, that person is guilty ",
         {
@@ -2892,7 +2927,8 @@
         },
         "But if the man has no relative to whom restitution can be made for the wrong, the restitution belongs to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and must be given to the priest along with the ",
         {
@@ -2943,7 +2979,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -2995,7 +3032,8 @@
         },
         "The priest is to bring the wife forward and have her stand before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -3018,7 +3056,8 @@
         },
         "After the priest has the woman stand before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", he is to let down her hair and place in her hands the grain offering of memorial, which is the grain offering for jealousy. The priest is to hold the bitter water that brings a curse. ",
         {
@@ -3037,7 +3076,8 @@
         },
         "and the priest shall have the woman swear under the oath of the curse—‘then may ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " make you an attested curse among your people by making your thigh shrivel and your belly swell. ",
         {
@@ -3080,7 +3120,8 @@
         },
         "The priest shall take from her hand the grain offering for jealousy, wave it before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and bring it to the altar. ",
         {
@@ -3127,7 +3168,8 @@
         },
         "or when a feeling of jealousy comes over a husband and he suspects his wife. He is to have the woman stand before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and the priest is to apply to her this entire law. ",
         {
@@ -3170,7 +3212,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -3183,7 +3226,8 @@
         },
         " to separate himself to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ",
         {
@@ -3212,7 +3256,8 @@
         },
         "For the entire period of his vow of separation, no razor shall touch his head. He must be holy until the time of his separation to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is complete; he must let the hair of his head grow long."
       ],
@@ -3230,7 +3275,8 @@
         },
         "Throughout the days of his separation to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", he must not go near a dead body. ",
         {
@@ -3244,7 +3290,8 @@
         },
         "Throughout the time of his separation, he is holy to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -3281,7 +3328,8 @@
         },
         "He must rededicate his time of separation to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and bring a year-old male lamb as a guilt offering. But the preceding days shall not be counted, because his separation was defiled."
       ],
@@ -3304,7 +3352,8 @@
         },
         "and he is to present an offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of an unblemished year-old male lamb as a burnt offering, an unblemished year-old female lamb as a sin offering, and an unblemished ",
         {
@@ -3331,7 +3380,8 @@
         },
         "The priest is to present all these before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and make the sin offering and the burnt offering. ",
         {
@@ -3344,7 +3394,8 @@
         },
         " as a peace offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", along with the basket of unleavened bread. And the priest is to offer the accompanying grain offering and drink offering."
       ],
@@ -3376,7 +3427,8 @@
         },
         "The priest shall then wave them as a wave offering before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". This is a holy portion for the priest, in addition to the breast of the wave offering and the thigh that was presented. After that, the Nazirite may drink wine."
       ],
@@ -3394,7 +3446,8 @@
         },
         "This is the law of the Nazirite who vows his offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for his separation, in addition to whatever else he can afford; he must fulfill whatever vow he makes, according to the law of his separation.”"
       ],
@@ -3422,7 +3475,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -3449,7 +3503,8 @@
         },
         "‘May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " bless you"
       ],
@@ -3478,7 +3533,8 @@
         },
         "may ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " cause his face to shine upon you"
       ],
@@ -3506,7 +3562,8 @@
         },
         "may ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lift up his countenance toward you"
       ],
@@ -3577,7 +3634,8 @@
         },
         "They brought as their offering before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " six covered carts and twelve oxen—an ox from each leader and a cart from every two leaders—and presented them before the home."
       ],
@@ -3596,7 +3654,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -3657,7 +3716,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, “Each day one leader is to present his offering for the dedication of the altar.”"
       ],
@@ -4304,7 +4364,8 @@
         },
         "When Moses entered the meeting tent to speak with ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", he heard the voice speaking to him from between the two •kerubs above the mercy seat",
         {
@@ -4321,7 +4382,8 @@
         },
         " Thus ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoke to him."
       ],
@@ -4359,7 +4421,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -4391,7 +4454,8 @@
         },
         " did so; he set up the lamps facing toward the front of the lampstand, just as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses."
       ],
@@ -4409,7 +4473,8 @@
         },
         "This is how the lampstand was constructed: it was made of hammered gold from its base to its blossoms, fashioned according to the pattern ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had shown Moses."
       ],
@@ -4437,7 +4502,8 @@
         },
         "Again ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoke to Moses, saying, ",
         {
@@ -4494,7 +4560,8 @@
         },
         "You are to present the Levites before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and have the Israelites lay their hands upon them. ",
         {
@@ -4506,7 +4573,8 @@
         },
         " is to present the Levites before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " as a wave offering from the sons of ",
         {
@@ -4514,7 +4582,8 @@
         },
         ", so that they may perform the service of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -4523,7 +4592,8 @@
         },
         "And the Levites are to lay their hands on the heads of the bulls, and offer to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " one as a sin offering and the other as a burnt offering, to make atonement for the Levites."
       ],
@@ -4545,7 +4615,8 @@
         },
         " and his sons and then present them before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " as a wave offering. ",
         {
@@ -4630,7 +4701,8 @@
         },
         " did with the Levites everything that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses they should do. ",
         {
@@ -4643,7 +4715,8 @@
         },
         " presented them as a wave offering before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -4665,7 +4738,8 @@
         },
         " and his sons. Thus they did with the Levites just as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses."
       ],
@@ -4693,7 +4767,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -4759,7 +4834,8 @@
         },
         " had come out of the land of Egypt, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoke to Moses in the Wilderness of Sinai: ",
         {
@@ -4797,7 +4873,8 @@
         },
         "and they did so in the Wilderness of Sinai, at twilight on the fourteenth day of the first month. The Israelites did everything just as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses."
       ],
@@ -4824,7 +4901,8 @@
         },
         "and said to Moses, “We are impure because of a dead body, but why should we be excluded from presenting ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s offering with the other Israelites at the appointed time?”"
       ],
@@ -4842,7 +4920,8 @@
         },
         "“Wait here until I find out what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " commands concerning you,” Moses replied."
       ],
@@ -4860,7 +4939,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -4869,7 +4949,8 @@
         },
         "“Tell the Israelites: ‘When any one of you or your descendants is impure because of a dead body, or is away on a journey, he may still observe the Passover to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -4902,7 +4983,8 @@
         },
         " pure and is not on a journey still fails to observe the Passover, he must be cut off from his people, because he did not present ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s offering at its appointed time. That man will bear the consequences of his sin."
       ],
@@ -4920,7 +5002,8 @@
         },
         "If a foreigner dwelling among you wants to observe the Passover to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", he is to do so according to the Passover statute and its ordinances. You are to apply the same statute to both the foreigner and the native of the land.’”"
       ],
@@ -4977,11 +5060,13 @@
         },
         "At ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s command the Israelites set out, and at ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s command they camped. As long as the cloud remained over the home, they remained encamped."
       ],
@@ -4999,7 +5084,8 @@
         },
         "Even when the cloud lingered over the home for many days, the Israelites kept ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s charge and did not set out. ",
         {
@@ -5008,11 +5094,13 @@
         },
         "Sometimes the cloud remained over the home for only a few days, and they would camp at ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s command and set out at ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s command. ",
         {
@@ -5040,15 +5128,18 @@
         },
         "They camped at ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s command, and they set out at ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s command; they carried out ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s charge according to his command through Moses."
       ],
@@ -5081,7 +5172,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -5152,7 +5244,8 @@
         },
         "When you enter into battle in your land against an adversary who attacks you, sound short blasts on the trumpets, and you will be remembered before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God and saved from your enemies. ",
         {
@@ -5161,7 +5254,8 @@
         },
         "And on your joyous occasions, your appointed feasts, and the beginning of each month, you are to blow the trumpets over your burnt offerings and peace offerings to serve as a reminder for you before your God. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God.”"
       ],
@@ -5204,7 +5298,8 @@
         },
         "They set out this first time according to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s command through Moses."
       ],
@@ -5390,11 +5485,13 @@
         },
         "Then Moses said to Hobab, the son of Reuel the Midianite, Moses’ in-law, “We are setting out for the place of which ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said: ‘I will give it to you.’ Come with us, and we will treat you well, for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has promised good things to ",
         {
@@ -5435,7 +5532,8 @@
         },
         "If you come with us, we will share with you whatever good things ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " gives us.”"
       ],
@@ -5453,11 +5551,13 @@
         },
         "So they set out on a three-day journey from the mountain of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", with ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s covenant box traveling ahead of them for those three days to seek a resting place for them. ",
         {
@@ -5466,7 +5566,8 @@
         },
         "And the cloud of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " was over them by day when they set out from the camp."
       ],
@@ -5593,11 +5694,13 @@
         },
         "Soon the people began to complain about their hardship in the hearing of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and when he heard them, his anger was kindled, and fire from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " blazed among them and consumed the outskirts of the camp. ",
         {
@@ -5606,7 +5709,8 @@
         },
         "And the people cried out to Moses, and he prayed to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and the fire died down. ",
         {
@@ -5619,7 +5723,8 @@
         },
         " because the fire of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had burned among them."
       ],
@@ -5696,7 +5801,8 @@
         },
         "Then Moses heard the people of family after family weeping at the entrances to their tents, and the anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " was kindled greatly, and Moses was also displeased."
       ],
@@ -5714,7 +5820,8 @@
         },
         "So Moses asked ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “Why have you brought this trouble on your servant? Why have I not found favor in your sight, that you have laid upon me the burden of all these people? ",
         {
@@ -5780,7 +5887,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, “Bring me seventy of the elders of ",
         {
@@ -5816,11 +5924,13 @@
         },
         "And say to the people: Consecrate yourselves for tomorrow, and you will eat meat, because you have cried out in the hearing of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", saying: ‘Who will feed us meat? For we were better off in Egypt!’ Therefore ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will give you meat, and you will eat. ",
         {
@@ -5834,7 +5944,8 @@
         },
         "but for a whole month—until it comes out of your nostrils and makes you nauseous—because you have rejected ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", who is among you, and have cried out before him, saying, ‘Why did we ever leave Egypt?’”"
       ],
@@ -5870,11 +5981,13 @@
           "v": 23
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " answered Moses, “Is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s arm too short? Now you will see whether or not my word will come to pass.”"
       ],
@@ -5892,7 +6005,8 @@
         },
         "So Moses went out and relayed to the people the words of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and he gathered seventy of the elders of the people and had them stand around the tent. ",
         {
@@ -5901,7 +6015,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came down in the cloud and spoke to him, and he took some of the Spirit that was on Moses and placed that Spirit on the seventy elders. As the Spirit rested on them, they prophesied—but they never did so again."
       ],
@@ -5955,11 +6070,13 @@
         },
         "But Moses replied, “Are you jealous on my account? I wish that all ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s people were prophets and that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " would place his Spirit on them!”"
       ],
@@ -6005,7 +6122,8 @@
         },
         "Now a wind sent by ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came up, drove in quail from the sea, and brought them near the camp, about two cubits above the surface of the ground,",
         {
@@ -6036,11 +6154,13 @@
         },
         "But while the meat was still between their teeth, before it was chewed, the anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " burned against the people, and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " struck them with a severe plague. ",
         {
@@ -6109,11 +6229,13 @@
         },
         "“Does ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " speak only through Moses?” they said. “Does he not also speak through us?” And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " heard this."
       ],
@@ -6146,7 +6268,8 @@
         },
         "And suddenly ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -6163,7 +6286,8 @@
         },
         "and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came down in a pillar of cloud, stood at the entrance to the Tent, and summoned ",
         {
@@ -6201,7 +6325,8 @@
       "parts": [
         "I, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", will reveal myself to him in a vision;"
       ],
@@ -6276,7 +6401,8 @@
       "parts": [
         "he sees the form of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -6295,7 +6421,8 @@
         },
         "So the anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " burned against them, and he departed."
       ],
@@ -6349,7 +6476,8 @@
         },
         "So Moses cried out to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “O God, please heal her!”"
       ],
@@ -6367,7 +6495,8 @@
         },
         "But ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " answered Moses, “If her father had but spit in her face, would she not have been in disgrace for seven days? Let her be confined outside the camp for seven days; after that she may be brought back in.”"
       ],
@@ -6428,7 +6557,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -6456,7 +6586,8 @@
         },
         " of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", Moses sent them out from the Wilderness of Paran. All the men were leaders of the Israelites, ",
         {
@@ -6942,7 +7073,8 @@
         },
         "Why is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " bringing us into this land to fall by the sword? Our wives and children will become plunder. Would it not be better for us to go back to Egypt?”"
       ],
@@ -7014,7 +7146,8 @@
         },
         "If ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " delights in us, he will bring us into this land, a land flowing with milk and honey, and he will give it to us. ",
         {
@@ -7023,11 +7156,13 @@
         },
         "Only do not rebel against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and do not be afraid of the people of the land, for they will be like bread for us. Their protection has been removed, and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is with us. Do not be afraid of them!”"
       ],
@@ -7059,7 +7194,8 @@
       "parts": [
         "Then the glory of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " appeared to all the Israelites at the meeting tent. ",
         {
@@ -7068,7 +7204,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, “How long will this people treat me with contempt? How long will they refuse to believe in me, despite all the signs I have performed among them? ",
         {
@@ -7101,7 +7238,8 @@
         },
         "But Moses said to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “The Egyptians will hear of it, for by your strength you brought this people from among them. ",
         {
@@ -7139,7 +7277,8 @@
         },
         "‘Because ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " was unable to bring this people into the land he swore to give them, he has slaughtered them in the wilderness.’"
       ],
@@ -7162,7 +7301,8 @@
         },
         "‘",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is slow to anger and abounding in loving devotion,",
         {
@@ -7213,7 +7353,8 @@
         },
         "“I have pardoned them as you requested,” ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " replied. ",
         {
@@ -7222,7 +7363,8 @@
         },
         "“Yet as surely as I live and as surely as the whole earth is filled with the glory of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ",
         {
@@ -7281,7 +7423,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses and ",
         {
@@ -7299,7 +7442,8 @@
         },
         "So tell them: As surely as I live, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", I will do to you exactly as I heard you say. ",
         {
@@ -7369,7 +7513,8 @@
         },
         "I, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", have spoken, and I will surely do these things to this entire wicked congregation, which has conspired against me. They will meet their end in the wilderness, and there they will die.”"
       ],
@@ -7402,7 +7547,8 @@
         },
         "those men who had brought out the bad report about the land—were struck down by a plague before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -7458,7 +7604,8 @@
         },
         "Early the next morning they got up and went up toward the ridge of the hill country. “We have indeed sinned,” they said, “but we will go to the place ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has promised.”"
       ],
@@ -7476,7 +7623,8 @@
         },
         "But Moses said, “Why are you transgressing the commandment of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "? This will not succeed! ",
         {
@@ -7485,7 +7633,8 @@
         },
         "Do not go up, lest you be struck down by your enemies, because ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is not among you. ",
         {
@@ -7494,7 +7643,8 @@
         },
         "For there the Amalekites and Canaanites will face you, and you will fall by the sword. Because you have turned away from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", he will not be with you.”"
       ],
@@ -7512,7 +7662,8 @@
         },
         "But they dared to go up to the ridge of the hill country, though neither Moses nor ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s covenant box moved from the camp. ",
         {
@@ -7550,7 +7701,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -7564,11 +7716,13 @@
         },
         "and you present a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from the herd or flock to produce a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "—either a burnt offering or a sacrifice, for a special vow or freewill offering or appointed feast— ",
         {
@@ -7577,7 +7731,8 @@
         },
         "then the one presenting his offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " shall also present a grain offering of a tenth of an ephah of fine flour",
         {
@@ -7626,7 +7781,8 @@
         },
         "and a third of a hin of wine as a drink offering, a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -7644,7 +7800,8 @@
         },
         "When you prepare a young bull as a burnt offering or sacrifice to fulfill a vow or as a peace offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ",
         {
@@ -7666,7 +7823,8 @@
         },
         "Also present half a hin of wine as a drink offering. It is a food offering, a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -7698,7 +7856,8 @@
         },
         "Everyone who is native-born shall prepare these things in this way when he presents a food offering as a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -7707,7 +7866,8 @@
         },
         "And for the generations to come, if a foreigner residing with you or someone else among you wants to prepare a food offering as a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", he is to do exactly as you do. ",
         {
@@ -7716,7 +7876,8 @@
         },
         "The •community is to have the same statute both for you and for the foreign resident; it is a permanent statute for the generations to come. You and the foreigner shall be the same before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -7739,7 +7900,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -7753,7 +7915,8 @@
         },
         "and you eat the food of the land, you shall lift up an offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -7767,7 +7930,8 @@
         },
         "Throughout your generations, you are to give ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " an offering from the first of your dough."
       ],
@@ -7795,7 +7959,8 @@
         },
         "Now if you stray unintentionally and do not obey all these commandments that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has spoken to Moses— ",
         {
@@ -7804,11 +7969,13 @@
         },
         "all that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has commanded you through Moses from the day ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " gave them and continuing through the generations to come— ",
         {
@@ -7817,7 +7984,8 @@
         },
         "and if it was done unintentionally without the knowledge of the congregation, then the whole congregation is to prepare one young bull as a burnt offering, a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", with its grain offering and drink offering according to the regulation, and one male goat as a sin offering."
       ],
@@ -7839,11 +8007,13 @@
         },
         ", so that they may be forgiven; for the sin was unintentional and they have brought to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " a food offering and a sin offering, presented before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for their unintentional sin. ",
         {
@@ -7875,7 +8045,8 @@
         },
         "And the priest shall make atonement before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " on behalf of the person who erred by sinning unintentionally; and when atonement has been made for him, he will be forgiven. ",
         {
@@ -7898,7 +8069,8 @@
         },
         "But the person who sins defiantly, whether a native or foreigner, blasphemes ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". That person shall be cut off from among his people. ",
         {
@@ -7907,7 +8079,8 @@
         },
         "He shall certainly be cut off, because he has despised the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and broken his commandment; his guilt remains on him.”"
       ],
@@ -7968,7 +8141,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, “The man must surely be put to death. The whole congregation is to stone him outside the camp.”"
       ],
@@ -7986,7 +8160,8 @@
         },
         "So the whole congregation took the man outside the camp and stoned him to death, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses."
       ],
@@ -8014,7 +8189,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -8028,7 +8204,8 @@
         },
         "These will serve as tassels for you to look at, so that you may remember all the commandments of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", that you may obey them and not prostitute yourselves by following your own heart and your own eyes."
       ],
@@ -8051,11 +8228,13 @@
         },
         "I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God who brought you out of the land of Egypt to be your God. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God.”"
       ],
@@ -8114,11 +8293,13 @@
         },
         " For everyone in the entire 3edat is holy, and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is in their midst. Why then do you exalt yourselves above ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s •community?”"
       ],
@@ -8142,7 +8323,8 @@
         },
         "Then he said to Korah and all his followers, “Tomorrow morning ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will reveal who belongs to him",
         {
@@ -8160,11 +8342,13 @@
         },
         "and tomorrow you are to place fire and incense in them in the presence of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". Then the man ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " chooses will be the one who is holy. It is you sons of ",
         {
@@ -8203,7 +8387,8 @@
         },
         " and brought you near to himself to perform the work at ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s •home, and to stand before the congregation to minister to them? ",
         {
@@ -8217,7 +8402,8 @@
         },
         "Therefore, it is you and all your followers who have conspired against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "! As for ",
         {
@@ -8263,7 +8449,8 @@
         },
         "Then Moses became very angry and said to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “Do not regard their offering. I have not taken one donkey from them or mistreated a single one of them.”"
       ],
@@ -8281,7 +8468,8 @@
         },
         "And Moses said to Korah, “You and all your followers are to appear before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " tomorrow—you and they and ",
         {
@@ -8294,7 +8482,8 @@
         },
         "Each man is to take his censer, place incense in it, and present it before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "—250 censers. You and ",
         {
@@ -8325,7 +8514,8 @@
         },
         "When Korah had gathered his whole assembly against them at the entrance to the meeting tent, the glory of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " appeared to the whole congregation."
       ],
@@ -8343,7 +8533,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses and ",
         {
@@ -8398,7 +8589,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -8468,7 +8660,8 @@
         },
         "Then Moses said, “This is how you will know that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has sent me to do all these things, for it was not my own doing: ",
         {
@@ -8477,7 +8670,8 @@
         },
         "If these men die a natural death, or if they suffer the fate of all men, then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has not sent me. ",
         {
@@ -8486,7 +8680,8 @@
         },
         "But if ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " brings about something unprecedented, and the earth opens its mouth and swallows them and all that belongs to them so that they go down alive into ",
         {
@@ -8495,7 +8690,8 @@
         },
         " •Underworld, then you will know that these men have treated ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " with contempt.”"
       ],
@@ -8551,7 +8747,8 @@
         },
         "And fire came forth from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and consumed the 250 men who were offering the incense."
       ],
@@ -8579,7 +8776,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -8601,7 +8799,8 @@
         },
         "As for the censers of those who sinned at the cost of their own lives, hammer them into sheets to overlay the altar, for these were presented before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and so have become holy. They will serve as a sign to the Israelites.”"
       ],
@@ -8628,7 +8827,8 @@
         },
         "just as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " commanded him through Moses. This was to be a reminder to the Israelites that no outsider who is not a descendant of ",
         {
@@ -8636,7 +8836,8 @@
         },
         " should approach to offer incense before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", lest he become like Korah and his followers."
       ],
@@ -8677,7 +8878,8 @@
         },
         ", saying, “You have killed ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s people!” ",
         {
@@ -8690,7 +8892,8 @@
         },
         " turned toward the meeting tent, and suddenly the cloud covered it and the glory of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " appeared."
       ],
@@ -8717,7 +8920,8 @@
         },
         "and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -8748,7 +8952,8 @@
         },
         ", “Take your censer, place fire from the altar in it, and add incense. Go quickly to the congregation and make atonement for them, because wrath has come out from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "; the plague has begun.”"
       ],
@@ -8827,7 +9032,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -8892,7 +9098,8 @@
         },
         "Then Moses placed the staffs before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in the tent of the witness ",
         {
@@ -8933,7 +9140,8 @@
         },
         "Then Moses brought out all the staffs from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s presence to all the Israelites. They saw them, and each man took his own staff."
       ],
@@ -8950,7 +9158,8 @@
           "v": 10
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " said to Moses, “Put ",
         {
@@ -8968,7 +9177,8 @@
         },
         "So Moses did as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded him."
       ],
@@ -8991,7 +9201,8 @@
         },
         "Anyone who comes near the •home of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will die. Are we all going to perish?”"
       ],
@@ -9024,7 +9235,8 @@
         },
         "So ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to ",
         {
@@ -9076,7 +9288,8 @@
         },
         "Behold, I myself have selected your fellow Levites from the Israelites as a gift to you, dedicated to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to perform the service for the meeting tent. ",
         {
@@ -9109,7 +9322,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to ",
         {
@@ -9155,7 +9369,8 @@
         },
         "I give you all the freshest olive oil and all the finest new wine and grain that the Israelites give to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " as their firstfruits. ",
         {
@@ -9164,7 +9379,8 @@
         },
         "The firstfruits of everything in their land that they bring to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will belong to you. Every ",
         {
@@ -9196,7 +9412,8 @@
         },
         "The firstborn of every womb, whether man or beast, that is offered to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " belongs to you. But you must surely redeem every firstborn son and every firstborn male of impure animals. ",
         {
@@ -9226,7 +9443,8 @@
         },
         "But you must not redeem the firstborn of an ox, a sheep, or a goat; they are holy. You are to splatter their blood on the altar and burn their fat as a food offering, a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -9249,7 +9467,8 @@
         },
         "All the holy offerings that the Israelites present to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " I give to you and to your sons and daughters as a permanent statute. It is a permanent covenant of salt",
         {
@@ -9257,7 +9476,8 @@
         },
         " before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for you and your offspring.”"
       ],
@@ -9275,7 +9495,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to ",
         {
@@ -9325,7 +9546,8 @@
         },
         "For I have given to the Levites as their inheritance the tithe that the Israelites present to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " as a contribution. That is why I told them that they would not receive an inheritance among the Israelites.”"
       ],
@@ -9343,7 +9565,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " instructed Moses, ",
         {
@@ -9352,7 +9575,8 @@
         },
         "“Speak to the Levites and tell them: ‘When you receive from the Israelites the tithe that I have given you as your inheritance, you must present part of it as an offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "—a tithe of the tithe. ",
         {
@@ -9366,11 +9590,13 @@
         },
         "So you are to present an offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from all the tithes you receive from the Israelites, and from these you are to give ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s offering to ",
         {
@@ -9383,7 +9609,8 @@
         },
         "You must present the offering due ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from all the best of every gift, the holiest part of it.’"
       ],
@@ -9440,7 +9667,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses and ",
         {
@@ -9453,7 +9681,8 @@
         },
         "“This is the statute of the law that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has commanded: Instruct the Israelites to bring you an unblemished red heifer that has no defect and has never been placed under a yoke. ",
         {
@@ -9610,7 +9839,8 @@
         },
         " himself defiles the •home of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". That person must be cut off from ",
         {
@@ -9708,7 +9938,8 @@
         },
         " himself, he will be cut off from the •community, because he has defiled the sanctuary of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". The water of purification has not been sprinkled on him; he is impure."
       ],
@@ -9797,7 +10028,8 @@
         },
         "The people quarreled with Moses and said, “If only we had perished with our brothers before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "! ",
         {
@@ -9806,7 +10038,8 @@
         },
         "Why have you brought ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s •community into this wilderness for us and our livestock to die here? ",
         {
@@ -9833,7 +10066,8 @@
         },
         " went from the presence of the community to the entrance to the meeting tent. They fell facedown, and the glory of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " appeared to them. ",
         {
@@ -9842,7 +10076,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -9869,7 +10104,8 @@
         },
         "So Moses took the staff from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s presence, just as he had been commanded. ",
         {
@@ -9901,7 +10137,8 @@
         },
         "But ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses and ",
         {
@@ -9927,7 +10164,8 @@
         },
         " where the Israelites quarreled with ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and he showed his holiness among them."
       ],
@@ -9969,7 +10207,8 @@
         },
         "and when we cried out to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", he heard our voice, sent a messenger, and brought us out of Egypt."
       ],
@@ -10076,7 +10315,8 @@
         },
         "And at Mount Hor, near the border of the land of Edom, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses and ",
         {
@@ -10137,7 +10377,8 @@
         },
         "So Moses did as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded, and they climbed Mount Hor in the sight of the whole congregation. ",
         {
@@ -10221,7 +10462,8 @@
         },
         " made a vow to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": “If you will deliver this people into our hands, we will devote their cities to destruction.”",
         {
@@ -10243,7 +10485,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " heard ",
         {
@@ -10305,7 +10548,8 @@
         },
         "So ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " sent venomous snakes among the people, and many of the Israelites were bitten and died."
       ],
@@ -10323,11 +10567,13 @@
         },
         "Then the people came to Moses and said, “We have sinned by speaking against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and against you. Intercede with ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " so he will take the snakes away from us.” So Moses interceded for the people."
       ],
@@ -10345,7 +10591,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, “Make a fiery serpent and mount it on a pole. When anyone who is bitten looks at it, he will live.” ",
         {
@@ -10408,7 +10655,8 @@
         },
         "Therefore it is stated in the Book of the Wars of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ":"
       ],
@@ -10485,7 +10733,8 @@
         },
         " the well where ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, “Gather the people so that I may give them water.” ",
         {
@@ -10929,7 +11178,8 @@
         },
         "But ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, “Do not fear him, for I have delivered him into your hand, along with all his people and his land. Do to him as you did to Sihon king of the Amorites, who lived in Heshbon.”"
       ],
@@ -11067,7 +11317,8 @@
         },
         "“Spend the night here,” Balaam replied, “and I will give you the answer that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " speaks to me.” So the princes of Moab stayed with Balaam."
       ],
@@ -11132,7 +11383,8 @@
         },
         "So Balaam got up the next morning and said to Balak’s princes, “Go back to your homeland, because ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has refused to let me go with you.”"
       ],
@@ -11188,7 +11440,8 @@
         },
         "But Balaam replied to the servants of Balak, “If Balak were to give me his house full of silver and gold, I could not do anything small or great to go beyond the command of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " my God. ",
         {
@@ -11197,7 +11450,8 @@
         },
         "So now, please stay here overnight as the others did, that I may find out what else ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has to tell me.”"
       ],
@@ -11248,7 +11502,8 @@
         },
         " of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " stood in the road to oppose him. Balaam was riding his donkey, and his two servants were with him."
       ],
@@ -11266,7 +11521,8 @@
         },
         "When the donkey saw the messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " standing in the road with a drawn sword in his hand, she turned off the path and went into a field. So Balaam beat her to return her to the path."
       ],
@@ -11284,7 +11540,8 @@
         },
         "Then the messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " stood in a narrow passage between two vineyards, with walls on either side. ",
         {
@@ -11293,7 +11550,8 @@
         },
         "And the donkey saw the messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and pressed herself against the wall, crushing Balaam’s foot against it. So he beat her once again."
       ],
@@ -11311,7 +11569,8 @@
         },
         "And the messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " moved on ahead and stood in a narrow place where there was no room to turn to the right or left. ",
         {
@@ -11320,7 +11579,8 @@
         },
         "When the donkey saw the messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", she lay down under Balaam, and he became furious and beat her with his staff."
       ],
@@ -11338,7 +11598,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " opened the donkey’s mouth, and she said to Balaam, “What have I done to you that you have beaten me these three times?”"
       ],
@@ -11394,11 +11655,13 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " opened Balaam’s eyes, and he saw the messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " standing in the road with a drawn sword in his hand. And Balaam bowed low and fell facedown."
       ],
@@ -11416,7 +11679,8 @@
         },
         "The messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " asked him, “Why have you beaten your donkey these three times? Behold, I have come out to oppose you, because your way is perverse",
         {
@@ -11443,7 +11707,8 @@
         },
         "“I have sinned,” Balaam said to the messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “for I did not realize that you were standing in the road to confront me. And now, if this is displeasing in your sight, I will go back home.”"
       ],
@@ -11461,7 +11726,8 @@
         },
         "But the messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Balaam, “Go with the men, but you are to speak only what I tell you.” So Balaam went with the princes of Balak."
       ],
@@ -11593,7 +11859,8 @@
         },
         "“Stay here by your burnt offering while I am gone,” Balaam said to Balak. “Perhaps ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will meet with me. And whatever he reveals to me, I will tell you.”"
       ],
@@ -11630,7 +11897,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " put a message in Balaam’s mouth, saying, “Return to Balak and give him this message.”"
       ],
@@ -11739,7 +12007,8 @@
       "parts": [
         "How can I denounce those whom ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has not denounced?"
       ],
@@ -11866,7 +12135,8 @@
         },
         "But Balaam replied, “Should I not speak exactly what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " puts in my mouth?”"
       ],
@@ -11926,7 +12196,8 @@
         },
         "Balaam said to Balak, “Stay here beside your burnt offering while I meet ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " over there.”"
       ],
@@ -11944,7 +12215,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " met with Balaam and put a message in his mouth, saying, “Return to Balak and speak what I tell you.”"
       ],
@@ -11972,7 +12244,8 @@
       "parts": [
         "“What did ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " say?” Balak asked."
       ],
@@ -12120,7 +12393,8 @@
       "c": 23,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " their God is with them,"
       ],
@@ -12289,7 +12563,8 @@
         },
         "But Balaam replied, “Did I not tell you that whatever ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says, I must do?”"
       ],
@@ -12385,7 +12660,8 @@
         },
         "And when Balaam saw that it pleased ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to bless ",
         {
@@ -12539,7 +12815,8 @@
       "parts": [
         "like aloes ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has planted,"
       ],
@@ -12714,7 +12991,8 @@
         },
         "Therefore, flee at once to your home! I said I would reward you richly, but instead ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has denied your reward.”"
       ],
@@ -12737,11 +13015,13 @@
         },
         "that even if Balak were to give me his house full of silver and gold, I could not do anything of my own accord, good or bad, to go beyond the command of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "? I must speak whatever ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says. ",
         {
@@ -13246,7 +13526,8 @@
         },
         " joined in worshiping Baal of Peor, and the anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " burned against them."
       ],
@@ -13265,11 +13546,13 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, “Take all the leaders of the people and execute them in broad daylight before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", so that his fierce anger may turn away from ",
         {
@@ -13370,7 +13653,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -13430,7 +13714,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -13478,7 +13763,8 @@
         },
         "After the plague had ended, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses and ",
         {
@@ -13531,7 +13817,8 @@
         },
         " as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has commanded Moses.”"
       ],
@@ -13683,7 +13970,8 @@
         },
         " with the followers of Korah who rebelled against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -15030,7 +15318,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -15250,7 +15539,8 @@
         },
         " fire before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -15319,7 +15609,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had told them that they would surely die in the wilderness. Not one was left except Caleb son of Jephunneh and ",
         {
@@ -15395,7 +15686,8 @@
         },
         "“Our father died in the wilderness, but he was not among the followers of Korah who gathered together against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". Instead, he died because of his own sin, and he had no sons. ",
         {
@@ -15419,7 +15711,8 @@
         },
         "So Moses brought their case before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ",
         {
@@ -15428,7 +15721,8 @@
         },
         "and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " answered him, ",
         {
@@ -15466,7 +15760,8 @@
         },
         "And if his father has no brothers, give his inheritance to the next of kin from his clan, that he may take possession of it. This is to be a statutory ordinance for the Israelites, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has commanded Moses.’”"
       ],
@@ -15499,7 +15794,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, “Go up this mountain of the Abarim range",
         {
@@ -15539,7 +15835,8 @@
         },
         "So Moses appealed to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ",
         {
@@ -15548,7 +15845,8 @@
         },
         "“May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of the spirits of all flesh, appoint a man over the congregation ",
         {
@@ -15557,7 +15855,8 @@
         },
         "who will go out and come in before them, and who will lead them out and bring them in, so that the congregation of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will not be like sheep without a shepherd.”"
       ],
@@ -15590,7 +15889,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " replied to Moses, “Take ",
         {
@@ -15625,7 +15925,8 @@
         },
         " the priest, who will seek counsel for him before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " by the judgment of the Urim.",
         {
@@ -15647,7 +15948,8 @@
         },
         "Moses did as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded him. He took ",
         {
@@ -15664,7 +15966,8 @@
         },
         "and laid his hands on him and commissioned him, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had instructed through Moses."
       ],
@@ -15702,7 +16005,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -15726,7 +16030,8 @@
         },
         "And tell them that this is the food offering you are to present to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " as a regular burnt offering each day: two unblemished year-old male lambs. ",
         {
@@ -15765,7 +16070,8 @@
         },
         "This is a regular burnt offering established at Mount Sinai as a pleasing aroma, a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -15774,7 +16080,8 @@
         },
         "The drink offering accompanying each lamb shall be a quarter hin. Pour out the offering of fermented drink to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in the sanctuary area. ",
         {
@@ -15783,7 +16090,8 @@
         },
         "And offer the second lamb at twilight, with the same grain offering and drink offering as in the morning. It is a food offering, a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -15853,7 +16161,8 @@
         },
         "At the beginning of every month, you are to present to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " a burnt offering of two young bulls, one ",
         {
@@ -15879,7 +16188,8 @@
         },
         "and a tenth of an ephah of fine flour mixed with oil as a grain offering with each lamb. This is a burnt offering, a pleasing aroma, a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -15923,7 +16233,8 @@
         },
         "In addition to the regular burnt offering with its drink offering, one male goat is to be presented to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " as a sin offering."
       ],
@@ -15956,7 +16267,8 @@
         },
         "The fourteenth day of the first month is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s Passover. ",
         {
@@ -15984,7 +16296,8 @@
         },
         "Present to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " a food offering, a burnt offering of two young bulls, one ",
         {
@@ -16030,7 +16343,8 @@
         },
         "Offer the same food each day for seven days as a food offering, a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". It is to be offered with its drink offering and the regular burnt offering."
       ],
@@ -16077,7 +16391,8 @@
         },
         "On the day of firstfruits, when you present an offering of new grain to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " during the Feast of Weeks,",
         {
@@ -16103,7 +16418,8 @@
         },
         ", and seven male lambs a year old as a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ",
         {
@@ -16189,7 +16505,8 @@
         },
         "As a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", you are to present a burnt offering of one young bull, one ",
         {
@@ -16242,7 +16559,8 @@
         },
         "These are in addition to the monthly and daily burnt offerings with their prescribed grain offerings and drink offerings. They are a pleasing aroma, a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -16293,7 +16611,8 @@
         },
         "Present as a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " a burnt offering of one young bull, one ",
         {
@@ -16358,7 +16677,8 @@
         },
         "On the fifteenth day of the seventh month, you are to hold a sacred assembly; you must not do any regular work, and you shall observe a feast to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for seven days."
       ],
@@ -16376,7 +16696,8 @@
         },
         "As a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", you are to present a food offering, a burnt offering of thirteen young bulls, two rams, and fourteen male lambs a year old, all unblemished, ",
         {
@@ -16558,7 +16879,8 @@
         },
         "As a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", you are to present a food offering, a burnt offering of one bull, one ",
         {
@@ -16590,7 +16912,8 @@
         },
         "You are to present these offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " at your appointed times, in addition to your vow and freewill offerings, whether burnt offerings, grain offerings, drink offerings, or peace offerings.”"
       ],
@@ -16608,7 +16931,8 @@
         },
         "So Moses spoke all this to the Israelites just as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded him."
       ],
@@ -16650,7 +16974,8 @@
         },
         ", “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has commanded: ",
         {
@@ -16659,7 +16984,8 @@
         },
         "If a man makes a vow to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " or swears an oath to obligate himself by a pledge, he must not break his word; he must do everything he has promised.",
         {
@@ -16681,7 +17007,8 @@
         },
         "And if a woman in her father’s house during her youth makes a vow to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " or obligates herself by a pledge, ",
         {
@@ -16695,7 +17022,8 @@
         },
         "But if her father prohibits her on the day he hears about it, then none of the vows or pledges by which she has bound herself shall stand. ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " will absolve her because her father has prohibited her."
       ],
@@ -16723,7 +17051,8 @@
         },
         "But if her husband prohibits her when he hears of it, he nullifies the vow that binds her or the rash promise she has made, and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will absolve her."
       ],
@@ -16765,7 +17094,8 @@
         },
         "But if her husband nullifies them on the day he hears of them, then nothing that came from her lips, whether her vows or pledges, shall stand. Her husband has nullified them, and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will absolve her."
       ],
@@ -16811,7 +17141,8 @@
         },
         "These are the statutes that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " commanded Moses concerning the relationship between a man and his wife, and between a father and a young daughter still in his home."
       ],
@@ -16844,7 +17175,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -16868,7 +17200,8 @@
         },
         "So Moses told the people, “Arm some of your men for war, that they may go against the Midianites and execute ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s vengeance on them. ",
         {
@@ -16922,7 +17255,8 @@
         },
         "Then they waged war against Midian, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses, and they killed every male. ",
         {
@@ -17014,11 +17348,13 @@
         },
         ", through the counsel of Balaam, to turn unfaithfully against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " at Peor, so that the plague struck the congregation of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -17079,7 +17415,8 @@
         },
         " the priest said to the soldiers who had gone into battle, “This is the statute of the law which ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has commanded Moses: ",
         {
@@ -17121,7 +17458,8 @@
           "v": 25
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " said to Moses, ",
         {
@@ -17153,7 +17491,8 @@
         },
         "Set aside a tribute for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from what belongs to the soldiers who went into battle: one out of every five hundred, whether persons, cattle, donkeys, or sheep. ",
         {
@@ -17166,7 +17505,8 @@
         },
         " the priest as an offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -17184,7 +17524,8 @@
         },
         "From the Israelites’ half, take one out of every fifty, whether persons, cattle, donkeys, sheep, or other animals, and give them to the Levites who keep charge of the •home of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -17206,7 +17547,8 @@
         },
         " the priest did as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses, ",
         {
@@ -17300,7 +17642,8 @@
         },
         "including a tribute to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of 675,"
       ],
@@ -17319,7 +17662,8 @@
         },
         "36,000 cattle, including a tribute to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of 72,"
       ],
@@ -17338,7 +17682,8 @@
         },
         "30,500 donkeys, including a tribute to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of 61,"
       ],
@@ -17357,7 +17702,8 @@
         },
         "and 16,000 people, including a tribute to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of 32."
       ],
@@ -17380,11 +17726,13 @@
         },
         " the priest as an offering for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses."
       ],
@@ -17477,11 +17825,13 @@
         },
         "From the Israelites’ half, Moses took one out of every fifty persons and animals and gave them to the Levites who kept charge of the home of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded him."
       ],
@@ -17519,11 +17869,13 @@
         },
         "So we have brought to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " an offering of the gold articles each man acquired—armlets, bracelets, rings, earrings, and necklaces—to make atonement for ourselves before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -17550,7 +17902,8 @@
         },
         "All the gold that the commanders of thousands and of hundreds presented as an offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " weighed 16,750 shekels.",
         {
@@ -17572,7 +17925,8 @@
         },
         " the priest received the gold from the commanders of thousands and of hundreds and brought it into the meeting tent as a memorial for the Israelites before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -17633,7 +17987,8 @@
         },
         "which ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " conquered before the congregation of ",
         {
@@ -17675,7 +18030,8 @@
         },
         "Why are you discouraging the Israelites from crossing into the land that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has given them? ",
         {
@@ -17698,7 +18054,8 @@
         },
         "For when your fathers went up to the Valley of Eshcol and saw the land, they discouraged the Israelites from entering the land that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had given them. ",
         {
@@ -17707,7 +18064,8 @@
         },
         "So the anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " was kindled that day, and he swore an oath, saying, ",
         {
@@ -17737,7 +18095,8 @@
         },
         " son of Nun—because they did follow ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " wholeheartedly.’ ",
         {
@@ -17746,7 +18105,8 @@
         },
         "The anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " burned against ",
         {
@@ -17768,7 +18128,8 @@
         },
         "Now behold, you, a brood of sinners, have risen up in place of your fathers to further stoke the burning anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " against ",
         {
@@ -17828,7 +18189,8 @@
         },
         "Moses replied, “If you will do this—if you will arm yourselves before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for battle, ",
         {
@@ -17837,7 +18199,8 @@
         },
         "and if every one of your armed men crosses the Jordan before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", until he has driven his enemies out before him, ",
         {
@@ -17846,11 +18209,13 @@
         },
         "then when the land is subdued before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", you may return and be free of obligation to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and to ",
         {
@@ -17858,7 +18223,8 @@
         },
         ". And this land will belong to you as a possession before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -17867,7 +18233,8 @@
         },
         "But if you do not do this, you will certainly sin against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "—and be assured that your sin will find you out. ",
         {
@@ -17900,7 +18267,8 @@
         },
         "But your servants are equipped for war, and every man will cross over to the battle before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", just as our lord says.”"
       ],
@@ -17935,7 +18303,8 @@
         },
         "And Moses said to them, “If the Gadites and Reubenites cross the Jordan with you, with every man armed for battle before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and the land is subdued before you, then you are to give them the land of Gilead as a possession. ",
         {
@@ -17958,7 +18327,8 @@
         },
         "The Gadites and Reubenites replied, “As ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has spoken to your servants, so we will do. ",
         {
@@ -17967,7 +18337,8 @@
         },
         "We will cross over into the land of Canaan armed before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", that we may have our inheritance on this side of the Jordan.”"
       ],
@@ -18126,7 +18497,8 @@
         },
         "At ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s command, Moses recorded the stages of their journey. These are the stages listed by their starting points:"
       ],
@@ -18154,11 +18526,13 @@
         },
         "who were burying all their firstborn, whom ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had struck down among them; for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had executed judgment against their gods. ",
         {
@@ -18678,7 +19052,8 @@
         },
         "At ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s command, ",
         {
@@ -18874,7 +19249,8 @@
         },
         "On the plains of Moab by the Jordan across from Jericho, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -18968,7 +19344,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -19111,7 +19488,8 @@
         },
         " as an inheritance. ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has commanded that it be given to the nine and a half tribes. ",
         {
@@ -19153,7 +19531,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -19383,7 +19762,8 @@
         },
         "These are the ones whom ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " commanded to apportion the inheritance to the Israelites in the land of Canaan."
       ],
@@ -19421,7 +19801,8 @@
         },
         "Again ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoke to Moses on the plains of Moab by the Jordan across from Jericho: ",
         {
@@ -19516,7 +19897,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -19726,7 +20108,8 @@
         },
         "Do not defile the land where you live and where I dwell. For I, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", dwell among the Israelites.”"
       ],
@@ -19777,7 +20160,8 @@
         },
         "saying, “When ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " commanded my lord to give the land as an inheritance to the Israelites by ",
         {
@@ -19814,7 +20198,8 @@
         },
         "So at the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", Moses commanded the Israelites: “The tribe of the sons of ",
         {
@@ -19827,7 +20212,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has commanded concerning the daughters of Zelophehad: They may marry anyone they please, provided they marry within a clan of the tribe of their father. ",
         {
@@ -19868,7 +20254,8 @@
         },
         "So the daughters of Zelophehad did as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses. ",
         {
@@ -19912,7 +20299,8 @@
         },
         "These are the commandments and ordinances that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " gave the Israelites through Moses on the plains of Moab by the Jordan across from Jericho."
       ],

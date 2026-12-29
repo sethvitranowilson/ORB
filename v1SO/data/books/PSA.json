@@ -97,7 +97,8 @@
         },
         "But his delight is in the Law of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -218,7 +219,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " guards the path of the righteous,"
       ],
@@ -315,7 +317,8 @@
       "parts": [
         "against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -378,10 +381,7 @@
       "type": "p",
       "c": 2,
       "parts": [
-        {
-          "name": "HWHI"
-        },
-        " taunts them."
+        "the Lord taunts them."
       ],
       "classes": [
         "q2"
@@ -456,7 +456,8 @@
       "parts": [
         "spoken to me by ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ":"
       ],
@@ -577,7 +578,8 @@
         },
         "Serve ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " with fear,"
       ],
@@ -781,7 +783,8 @@
         },
         "To ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " I cry aloud,"
       ],
@@ -829,7 +832,8 @@
       "parts": [
         "I wake again, for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " sustains me."
       ],
@@ -921,7 +925,8 @@
         },
         "Salvation belongs to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -1072,7 +1077,8 @@
         },
         "Know that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has set apart the godly for himself;"
       ],
@@ -1085,7 +1091,8 @@
       "c": 4,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " hears when I call to him."
       ],
@@ -1151,7 +1158,8 @@
       "parts": [
         "and trust in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -1444,7 +1452,8 @@
       "c": 5,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " abhors the man of bloodshed and deceit."
       ],
@@ -1977,7 +1986,8 @@
       "parts": [
         "for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has heard my weeping."
       ],
@@ -1994,7 +2004,8 @@
           "v": 9
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has heard my cry for mercy;"
       ],
@@ -2007,7 +2018,8 @@
       "c": 6,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " accepts my prayer."
       ],
@@ -2064,7 +2076,8 @@
         },
         ", which he sang to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " concerning the words of Cush, a Benjamite."
       ],
@@ -2305,7 +2318,8 @@
           "v": 8
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " judges the peoples;"
       ],
@@ -2565,7 +2579,8 @@
         },
         "I will thank ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for his righteousness"
       ],
@@ -2580,7 +2595,8 @@
       "parts": [
         "and sing praise to the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " Most High."
       ],
@@ -2965,7 +2981,8 @@
         },
         "I will give thanks to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " with all my heart;"
       ],
@@ -3135,7 +3152,8 @@
         },
         "But ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " abides forever;"
       ],
@@ -3187,7 +3205,8 @@
           "v": 9
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is a refuge for the oppressed,"
       ],
@@ -3244,7 +3263,8 @@
         },
         "Sing praises to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", who dwells in Zion;"
       ],
@@ -3395,7 +3415,8 @@
           "v": 16
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is known by the justice he brings;"
       ],
@@ -3638,7 +3659,8 @@
       "parts": [
         "he blesses the greedy and reviles ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -4017,7 +4039,8 @@
           "v": 16
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is King forever and ever;"
       ],
@@ -4154,7 +4177,8 @@
         },
         "In ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " I take refuge."
       ],
@@ -4251,7 +4275,8 @@
           "v": 4
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is in his holy temple;"
       ],
@@ -4265,7 +4290,8 @@
       "c": 11,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is on his heavenly throne."
       ],
@@ -4302,7 +4328,8 @@
           "v": 5
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " tests the righteous and the wicked;"
       ],
@@ -4354,7 +4381,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is righteous; he loves justice."
       ],
@@ -4471,7 +4499,8 @@
         },
         "May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " cut off all flattering lips"
       ],
@@ -4544,7 +4573,8 @@
       "parts": [
         "I will now arise,” says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -4572,7 +4602,8 @@
         },
         "The words of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " are flawless,"
       ],
@@ -4850,7 +4881,8 @@
         },
         "I will sing to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -4962,7 +4994,8 @@
           "v": 2
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " looks down from heaven"
       ],
@@ -5083,7 +5116,8 @@
       "parts": [
         "they refuse to call upon ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -5135,7 +5169,8 @@
       "parts": [
         "yet ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is their shelter."
       ],
@@ -5168,7 +5203,8 @@
       "parts": [
         "When ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " restores his captive people,"
       ],
@@ -5344,7 +5380,8 @@
       "parts": [
         "but honors those who fear ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -5481,7 +5518,8 @@
         },
         "I said to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “You are my Lord;"
       ],
@@ -5592,7 +5630,8 @@
           "v": 5
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is my chosen portion and my cup;"
       ],
@@ -5649,7 +5688,8 @@
         },
         "I will bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " who counsels me;"
       ],
@@ -5684,7 +5724,8 @@
         },
         " ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " always before me."
       ],
@@ -6364,15 +6405,18 @@
         },
         " the servant of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", who sang this song to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " on the day ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had delivered him from the hand of all his enemies and from the hand of Saul. He said:"
       ],
@@ -6414,7 +6458,8 @@
           "v": 2
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is my rock, my fortress, and my deliverer."
       ],
@@ -6463,7 +6508,8 @@
         },
         "I will call upon ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", who is worthy to be praised;"
       ],
@@ -6545,7 +6591,8 @@
         },
         "In my distress I called upon ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -6770,7 +6817,8 @@
           "v": 13
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " thundered from heaven;"
       ],
@@ -6944,7 +6992,8 @@
       "parts": [
         "but ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " was my support."
       ],
@@ -6985,7 +7034,8 @@
           "v": 20
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has rewarded me according to my righteousness;"
       ],
@@ -7014,7 +7064,8 @@
         },
         "For I have kept the ways of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -7089,7 +7140,8 @@
         },
         "So ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has repaid me according to my righteousness,"
       ],
@@ -7254,7 +7306,8 @@
       "parts": [
         "the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is flawless."
       ],
@@ -7282,7 +7335,8 @@
         },
         "For who is God besides ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "?"
       ],
@@ -7552,7 +7606,8 @@
       "parts": [
         "to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", but he did not answer."
       ],
@@ -7680,7 +7735,8 @@
           "v": 46
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " lives, and blessed be my Rock!"
       ],
@@ -8054,7 +8110,8 @@
         },
         "The Law of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is perfect,"
       ],
@@ -8079,7 +8136,8 @@
       "parts": [
         "the testimony of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is trustworthy,"
       ],
@@ -8107,7 +8165,8 @@
         },
         "The precepts of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " are right,"
       ],
@@ -8131,7 +8190,8 @@
       "parts": [
         "the commandments of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " are radiant,"
       ],
@@ -8159,7 +8219,8 @@
         },
         "The fear of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is pure,"
       ],
@@ -8183,7 +8244,8 @@
       "parts": [
         "the judgments of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " are true,"
       ],
@@ -8427,7 +8489,8 @@
         },
         "May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " answer you in the day of trouble;"
       ],
@@ -8562,7 +8625,8 @@
       "parts": [
         "May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " grant all your petitions."
       ],
@@ -8580,7 +8644,8 @@
         },
         "Now I know that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " saves his anointed;"
       ],
@@ -8629,7 +8694,8 @@
       "parts": [
         "but we trust in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God."
       ],
@@ -8900,7 +8966,8 @@
         },
         "For the king trusts in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -8983,7 +9050,8 @@
       "parts": [
         "In his wrath ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will engulf them,"
       ],
@@ -9368,7 +9436,8 @@
         },
         "“He trusts in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -9382,7 +9451,8 @@
       "parts": [
         "let ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " deliver him;"
       ],
@@ -9396,7 +9466,8 @@
       "parts": [
         "let ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " rescue him,"
       ],
@@ -9836,7 +9907,8 @@
         },
         "You who fear ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", praise him!"
       ],
@@ -9961,7 +10033,8 @@
       "parts": [
         "those who seek ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will praise him."
       ],
@@ -10000,7 +10073,8 @@
       "parts": [
         "will remember and turn to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -10038,7 +10112,8 @@
         },
         "For dominion belongs to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -10107,11 +10182,7 @@
       "type": "p",
       "c": 22,
       "parts": [
-        "they will declare ",
-        {
-          "name": "HWHI"
-        },
-        " to a new generation."
+        "they will declare the Lord to a new generation."
       ],
       "classes": [
         "q2"
@@ -10195,7 +10266,8 @@
           "v": 1
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is my shepherd;",
         {
@@ -10396,7 +10468,8 @@
       "parts": [
         "and I will dwell in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -10456,7 +10529,8 @@
         },
         "The earth is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s, and the fullness thereof,",
         {
@@ -10512,7 +10586,8 @@
         },
         "Who may ascend the hill of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "?"
       ],
@@ -10578,7 +10653,8 @@
         },
         "He will receive blessing from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -10689,7 +10765,8 @@
       "c": 24,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " strong and mighty,"
       ],
@@ -10702,7 +10779,8 @@
       "c": 24,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " mighty in battle."
       ],
@@ -10763,7 +10841,8 @@
       "c": 24,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " of Hosts—"
       ],
@@ -11054,7 +11133,8 @@
         },
         "Good and upright is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -11107,7 +11187,8 @@
         },
         "All ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s ways are loving and faithful"
       ],
@@ -11164,7 +11245,8 @@
         },
         "Who is the man who fears ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "?"
       ],
@@ -11216,7 +11298,8 @@
           "v": 14
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " confides in those who fear him,"
       ],
@@ -11244,7 +11327,8 @@
         },
         "My eyes are always on ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -11517,7 +11601,8 @@
       "parts": [
         "I have trusted in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " without wavering."
       ],
@@ -11811,7 +11896,8 @@
       "parts": [
         "in the congregations I will bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -11858,7 +11944,8 @@
           "v": 1
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is my light and my salvation—"
       ],
@@ -11881,7 +11968,8 @@
       "c": 27,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is the stronghold of my life—"
       ],
@@ -11977,7 +12065,8 @@
         },
         "One thing I have asked of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -12002,7 +12091,8 @@
       "parts": [
         "to dwell in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -12025,7 +12115,8 @@
       "parts": [
         "to gaze on the beauty of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -12126,7 +12217,8 @@
       "parts": [
         "I will sing and make music to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -12267,7 +12359,8 @@
       "c": 27,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will receive me."
       ],
@@ -12369,7 +12462,8 @@
       "parts": [
         "the goodness of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -12396,7 +12490,8 @@
         },
         "Wait patiently for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -12420,7 +12515,8 @@
       "parts": [
         "Wait patiently for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "!"
       ],
@@ -12654,7 +12750,8 @@
         },
         "Since they show no regard for the works of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -12701,7 +12798,8 @@
         },
         "Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -12729,7 +12827,8 @@
           "v": 7
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is my strength and my shield;"
       ],
@@ -12776,7 +12875,8 @@
           "v": 8
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is the strength of his people,"
       ],
@@ -12859,7 +12959,8 @@
         },
         "Ascribe to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O heavenly beings,",
         {
@@ -12877,7 +12978,8 @@
       "parts": [
         "ascribe to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " glory and strength."
       ],
@@ -12895,7 +12997,8 @@
         },
         "Ascribe to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " the glory due his name;"
       ],
@@ -12909,7 +13012,8 @@
       "parts": [
         "worship ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in the splendor of his holiness.",
         {
@@ -12930,7 +13034,8 @@
         },
         "The voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is over the waters;"
       ],
@@ -12954,7 +13059,8 @@
       "c": 29,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is heard over many waters."
       ],
@@ -12972,7 +13078,8 @@
         },
         "The voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is powerful;"
       ],
@@ -12986,7 +13093,8 @@
       "parts": [
         "the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is majestic."
       ],
@@ -13004,7 +13112,8 @@
         },
         "The voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " breaks the cedars;"
       ],
@@ -13017,7 +13126,8 @@
       "c": 29,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " shatters the cedars of Lebanon."
       ],
@@ -13063,7 +13173,8 @@
         },
         "The voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -13091,7 +13202,8 @@
         },
         "The voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " shakes the wilderness;"
       ],
@@ -13104,7 +13216,8 @@
       "c": 29,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " shakes the Wilderness of Kadesh."
       ],
@@ -13122,7 +13235,8 @@
         },
         "The voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " twists the oaks",
         {
@@ -13162,7 +13276,8 @@
           "v": 10
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " sits enthroned over the flood;"
       ],
@@ -13176,7 +13291,8 @@
       "c": 29,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is enthroned as King forever."
       ],
@@ -13193,7 +13309,8 @@
           "v": 11
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " gives his people strength;"
       ],
@@ -13206,7 +13323,8 @@
       "c": 29,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " blesses his people with peace."
       ],
@@ -13367,7 +13485,8 @@
         },
         "Sing to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O you his the devoted people,"
       ],
@@ -13900,7 +14019,8 @@
       "parts": [
         "but in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " I trust."
       ],
@@ -14448,7 +14568,8 @@
         },
         "Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -14531,7 +14652,8 @@
         },
         "Love ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", all his devoted people."
       ],
@@ -14545,7 +14667,8 @@
       "c": 31,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " preserves the faithful,"
       ],
@@ -14583,7 +14706,8 @@
       "parts": [
         "all you who hope in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -14677,7 +14801,8 @@
       "parts": [
         "whose iniquity ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " does not count against him,",
         {
@@ -14810,7 +14935,8 @@
       "parts": [
         "I said, “I will confess my transgressions to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ",”"
       ],
@@ -15014,7 +15140,8 @@
       "parts": [
         "but loving devotion surrounds him who trusts in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -15032,7 +15159,8 @@
         },
         "Be glad in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and rejoice, O righteous ones;"
       ],
@@ -15081,7 +15209,8 @@
         },
         "Rejoice in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O righteous ones;"
       ],
@@ -15110,7 +15239,8 @@
         },
         "Praise ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " with the harp;"
       ],
@@ -15162,7 +15292,8 @@
         },
         "For the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is upright,"
       ],
@@ -15190,7 +15321,8 @@
           "v": 5
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " loves righteousness and justice;"
       ],
@@ -15218,7 +15350,8 @@
         },
         "By the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " the heavens were made,"
       ],
@@ -15271,7 +15404,8 @@
         },
         "Let all the earth fear ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -15322,7 +15456,8 @@
           "v": 10
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " frustrates the plans of the nations;"
       ],
@@ -15351,7 +15486,8 @@
         },
         "The counsel of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " stands forever,"
       ],
@@ -15379,7 +15515,8 @@
         },
         "Blessed is the nation whose God is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -15406,7 +15543,8 @@
           "v": 13
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " looks down from heaven;"
       ],
@@ -15531,7 +15669,8 @@
         },
         "Surely the eyes of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " are on those who fear him,"
       ],
@@ -15584,7 +15723,8 @@
         },
         "Our soul waits for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -15708,7 +15848,8 @@
         },
         "I will bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " at all times;"
       ],
@@ -15737,7 +15878,8 @@
         },
         "My soul boasts in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -15765,7 +15907,8 @@
         },
         "Magnify ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " with me;"
       ],
@@ -15793,7 +15936,8 @@
         },
         "I sought ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and he answered me;"
       ],
@@ -15846,7 +15990,8 @@
         },
         "This poor man called out, and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " heard him;"
       ],
@@ -15874,7 +16019,8 @@
         },
         "The messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " encamps around those who fear him,"
       ],
@@ -15902,7 +16048,8 @@
         },
         "Taste and see that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is good;"
       ],
@@ -15931,7 +16078,8 @@
         },
         "Fear ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", you his holy ",
         {
@@ -15974,7 +16122,8 @@
       "parts": [
         "but those who seek ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lack no good thing."
       ],
@@ -16002,7 +16151,8 @@
       "parts": [
         "I will teach you the fear of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -16093,7 +16243,8 @@
         },
         "The eyes of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " are on the righteous,"
       ],
@@ -16124,7 +16275,8 @@
         },
         "But the face of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is against those who do evil,",
         {
@@ -16155,7 +16307,8 @@
         },
         "The righteous cry out, and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " hears;"
       ],
@@ -16183,7 +16336,8 @@
           "v": 18
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is near to the brokenhearted;"
       ],
@@ -16222,7 +16376,8 @@
       "parts": [
         "but ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " delivers him from them all."
       ],
@@ -16291,7 +16446,8 @@
           "v": 22
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " redeems his servants,"
       ],
@@ -16486,7 +16642,8 @@
       "parts": [
         "as the messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " drives them away."
       ],
@@ -16514,7 +16671,8 @@
       "parts": [
         "as the messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " pursues."
       ],
@@ -16590,7 +16748,8 @@
         },
         "Then my soul will rejoice in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -17214,7 +17373,8 @@
       "parts": [
         "may they always say, “Exalted be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -17277,7 +17437,8 @@
         },
         ", the servant of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -17740,7 +17901,8 @@
         },
         "Trust in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and do good;"
       ],
@@ -17769,7 +17931,8 @@
         },
         "Delight yourself in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -17797,7 +17960,8 @@
         },
         "Commit your way to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -17850,7 +18014,8 @@
         },
         "Be still before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -17933,7 +18098,8 @@
       "parts": [
         "but those who hope in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will inherit the land."
       ],
@@ -18026,11 +18192,7 @@
           "c": 37,
           "v": 13
         },
-        "but ",
-        {
-          "name": "HWHI"
-        },
-        " laughs,"
+        "but the Lord laughs,"
       ],
       "classes": [
         "q1"
@@ -18160,7 +18322,8 @@
       "parts": [
         "but ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " upholds the righteous."
       ],
@@ -18177,7 +18340,8 @@
           "v": 18
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " knows the days of the blameless,"
       ],
@@ -18230,7 +18394,8 @@
         },
         "But the wicked and enemies of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -18327,7 +18492,8 @@
         },
         "The steps of a man are ordered by ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -18365,7 +18531,8 @@
       "parts": [
         "for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is holding his hand.",
         {
@@ -18470,7 +18637,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " loves justice"
       ],
@@ -18615,7 +18783,8 @@
           "v": 33
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will not leave them in their power"
       ],
@@ -18643,7 +18812,8 @@
         },
         "Wait for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and keep his way,"
       ],
@@ -18793,7 +18963,8 @@
         },
         "The salvation of the righteous is from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -18821,7 +18992,8 @@
           "v": 40
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " helps and delivers them;"
       ],
@@ -20040,7 +20212,8 @@
         },
         "I waited patiently for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -20143,7 +20316,8 @@
       "parts": [
         "and put their trust in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -20172,7 +20346,8 @@
       "parts": [
         "who has made ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " his trust,"
       ],
@@ -20672,7 +20847,8 @@
       "parts": [
         "always say, “",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " be magnified!”"
       ],
@@ -20699,11 +20875,7 @@
       "type": "p",
       "c": 40,
       "parts": [
-        "may ",
-        {
-          "name": "HWHI"
-        },
-        " think of me."
+        "may the Lord think of me."
       ],
       "classes": [
         "q2"
@@ -20784,7 +20956,8 @@
       "c": 41,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will deliver him in the day of trouble."
       ],
@@ -20801,7 +20974,8 @@
           "v": 2
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " will protect and preserve him;"
       ],
@@ -20848,7 +21022,8 @@
           "v": 3
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " will sustain him on his bed of illness"
       ],
@@ -21127,7 +21302,8 @@
         },
         "Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -21492,7 +21668,8 @@
           "v": 8
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " decrees his loving devotion by day,"
       ],
@@ -23402,7 +23579,8 @@
           "v": 7
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " of Hosts is with us;"
       ],
@@ -23444,7 +23622,8 @@
         },
         "Come, see the works of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -23544,7 +23723,8 @@
           "v": 11
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " of Hosts is with us;"
       ],
@@ -23638,7 +23818,8 @@
         },
         "How awesome is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " Most High,"
       ],
@@ -23738,7 +23919,8 @@
       "c": 47,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " with the sound of the horn."
       ],
@@ -23906,7 +24088,8 @@
         },
         "Great is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -24138,7 +24321,8 @@
       "parts": [
         "in the city of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts,"
       ],
@@ -25002,7 +25186,8 @@
         },
         "The Mighty One, God ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -27105,10 +27290,7 @@
       "type": "p",
       "c": 54,
       "parts": [
-        {
-          "name": "HWHI"
-        },
-        " is the sustainer of my soul."
+        "the Lord is the sustainer of my soul."
       ],
       "classes": [
         "q2"
@@ -27681,7 +27863,8 @@
       "parts": [
         "and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " saves me."
       ],
@@ -27880,7 +28063,8 @@
         },
         "Cast your burden upon ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -28309,7 +28493,8 @@
       "parts": [
         "in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", whose word I praise,"
       ],
@@ -31676,7 +31861,8 @@
         },
         "Let the righteous rejoice in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -32711,10 +32897,7 @@
       "type": "p",
       "c": 66,
       "parts": [
-        {
-          "name": "HWHI"
-        },
-        " would not have listened."
+        "the Lord would not have listened."
       ],
       "classes": [
         "q2"
@@ -33174,7 +33357,8 @@
       "parts": [
         "his name is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "—"
       ],
@@ -33389,10 +33573,7 @@
           "c": 68,
           "v": 11
         },
-        {
-          "name": "HWHI"
-        },
-        " gives the command;"
+        "The Lord gives the command;"
       ],
       "classes": [
         "q1",
@@ -33550,7 +33731,8 @@
       "parts": [
         "where ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will surely dwell forever."
       ],
@@ -33587,10 +33769,7 @@
       "type": "p",
       "c": 68,
       "parts": [
-        {
-          "name": "HWHI"
-        },
-        " is in his sanctuary"
+        "the Lord is in his sanctuary"
       ],
       "classes": [
         "q1"
@@ -33662,7 +33841,8 @@
       "parts": [
         "that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " God may dwell there."
       ],
@@ -33678,11 +33858,7 @@
           "c": 68,
           "v": 19
         },
-        "Blessed be ",
-        {
-          "name": "HWHI"
-        },
-        ","
+        "Blessed be the Lord,"
       ],
       "classes": [
         "q1"
@@ -33736,10 +33912,7 @@
       "type": "p",
       "c": 68,
       "parts": [
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -33782,10 +33955,7 @@
           "c": 68,
           "v": 22
         },
-        {
-          "name": "HWHI"
-        },
-        " said, “I will retrieve them from Bashan,"
+        "The Lord said, “I will retrieve them from Bashan,"
       ],
       "classes": [
         "q1"
@@ -33914,7 +34084,8 @@
       "parts": [
         "bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from the fountain of ",
         {
@@ -34129,11 +34300,7 @@
       "type": "p",
       "c": 68,
       "parts": [
-        "sing praises to ",
-        {
-          "name": "HWHI"
-        },
-        "—"
+        "sing praises to the Lord—"
       ],
       "classes": [
         "q2"
@@ -35257,7 +35424,8 @@
         },
         "And this will please ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " more than an ox,"
       ],
@@ -35309,7 +35477,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " listens to the needy"
       ],
@@ -36109,11 +36278,7 @@
           "c": 71,
           "v": 16
         },
-        "I will come in the strength of ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "I will come in the strength of the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -37003,7 +37168,8 @@
         },
         "Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " God, the God of ",
         {
@@ -37832,11 +37998,7 @@
       "type": "p",
       "c": 73,
       "parts": [
-        "I have made ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "I have made the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -38742,7 +38904,8 @@
         },
         "For a cup is in the hand of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -39168,7 +39331,8 @@
         },
         "Make and fulfill your vows to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God;"
       ],
@@ -39284,11 +39448,7 @@
           "c": 77,
           "v": 2
         },
-        "In the day of trouble I sought ",
-        {
-          "name": "HWHI"
-        },
-        ";"
+        "In the day of trouble I sought the Lord;"
       ],
       "classes": [
         "q1"
@@ -39428,11 +39588,7 @@
           "c": 77,
           "v": 7
         },
-        "“Will ",
-        {
-          "name": "HWHI"
-        },
-        " spurn us forever"
+        "“Will the Lord spurn us forever"
       ],
       "classes": [
         "q1",
@@ -39544,7 +39700,8 @@
         },
         "I will remember the works of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -39991,7 +40148,8 @@
       "parts": [
         "the praises of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and his might"
       ],
@@ -40496,7 +40654,8 @@
         },
         "Therefore ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " heard"
       ],
@@ -41691,11 +41850,7 @@
           "c": 78,
           "v": 65
         },
-        "Then ",
-        {
-          "name": "HWHI"
-        },
-        " awoke as from sleep,"
+        "Then the Lord awoke as from sleep,"
       ],
       "classes": [
         "q1",
@@ -43326,7 +43481,8 @@
         },
         "I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God,"
       ],
@@ -43479,7 +43635,8 @@
         },
         "Those who hate ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " would feign obedience,"
       ],
@@ -44264,7 +44421,8 @@
       "parts": [
         "whose name is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -44367,7 +44525,8 @@
       "parts": [
         "for the courts of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -44689,7 +44848,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " God is a sun and a shield;"
       ],
@@ -44702,7 +44862,8 @@
       "c": 84,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " gives grace and glory;"
       ],
@@ -44993,7 +45154,8 @@
         },
         "I will listen to what God ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will say;"
       ],
@@ -45104,7 +45266,8 @@
           "v": 12
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " will indeed provide what is good,"
       ],
@@ -45738,7 +45901,8 @@
           "v": 2
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " loves the gates of Zion"
       ],
@@ -45893,7 +46057,8 @@
           "v": 6
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " will record in the register of the peoples:"
       ],
@@ -46545,7 +46710,8 @@
         },
         "I will sing of the loving devotion of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " forever;"
       ],
@@ -46700,7 +46866,8 @@
         },
         "For who in the skies can compare with ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "?"
       ],
@@ -46718,7 +46885,8 @@
         },
         " is like ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "?"
       ],
@@ -47022,7 +47190,8 @@
         },
         "Surely our shield belongs to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -47939,7 +48108,8 @@
         },
         "Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " forever!"
       ],
@@ -48464,11 +48634,7 @@
         {
           "fn": "90-17"
         },
-        " of ",
-        {
-          "name": "HWHI"
-        },
-        " our God rest upon us;"
+        " of the Lord our God rest upon us;"
       ],
       "classes": [
         "q1"
@@ -48547,7 +48713,8 @@
         },
         "I will say to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “You are my refuge and my fortress,"
       ],
@@ -48750,7 +48917,8 @@
         },
         "Because you have made ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your dwelling—"
       ],
@@ -49002,7 +49170,8 @@
         },
         "It is good to praise ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -49332,7 +49501,8 @@
         },
         "Planted in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -49384,7 +49554,8 @@
         },
         "to proclaim, “",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is upright; he is my Rock,"
       ],
@@ -49431,7 +49602,8 @@
           "v": 1
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " reigns! He is robed in majesty;"
       ],
@@ -49445,7 +49617,8 @@
       "c": 93,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has clothed and armed himself with strength."
       ],
@@ -49566,7 +49739,8 @@
       "c": 93,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " on high is majestic."
       ],
@@ -49800,7 +49974,8 @@
         },
         "They say, “",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " does not see;"
       ],
@@ -49904,7 +50079,8 @@
           "v": 11
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " knows the thoughts of man,"
       ],
@@ -49989,7 +50165,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will not forsake his people;"
       ],
@@ -50066,7 +50243,8 @@
         },
         "Unless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had been my helper,"
       ],
@@ -50199,7 +50377,8 @@
         },
         "But ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has been my stronghold,"
       ],
@@ -50246,7 +50425,8 @@
       "c": 94,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " our God will destroy them."
       ],
@@ -50284,7 +50464,8 @@
         },
         "Come, let us sing for joy to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -50337,7 +50518,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is a great God,"
       ],
@@ -50425,7 +50607,8 @@
       "parts": [
         "let us kneel before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our Maker."
       ],
@@ -50636,7 +50819,8 @@
         },
         "Sing to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " a new song;"
       ],
@@ -50651,7 +50835,8 @@
       "parts": [
         "sing to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", all the earth."
       ],
@@ -50669,7 +50854,8 @@
         },
         "Sing to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", bless his name;"
       ],
@@ -50721,7 +50907,8 @@
         },
         "For great is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and greatly to be praised;"
       ],
@@ -50760,7 +50947,8 @@
       "parts": [
         "but it is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " who made the heavens."
       ],
@@ -50802,7 +50990,8 @@
         },
         "Ascribe to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O families of the nations,"
       ],
@@ -50817,7 +51006,8 @@
       "parts": [
         "ascribe to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " glory and strength."
       ],
@@ -50835,7 +51025,8 @@
         },
         "Ascribe to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " the glory due his name;"
       ],
@@ -50863,7 +51054,8 @@
         },
         "Worship ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in the splendor of his holiness;"
       ],
@@ -50891,7 +51083,8 @@
         },
         "Declare among the nations: “",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " reigns!”"
       ],
@@ -51010,7 +51203,8 @@
         },
         "before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -51082,7 +51276,8 @@
           "v": 1
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " reigns, let the earth rejoice;"
       ],
@@ -51194,7 +51389,8 @@
       "parts": [
         "at the presence of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -51206,11 +51402,7 @@
       "type": "p",
       "c": 97,
       "parts": [
-        "before ",
-        {
-          "name": "HWHI"
-        },
-        " of all the earth."
+        "before the Lord of all the earth."
       ],
       "classes": [
         "q2"
@@ -51357,7 +51549,8 @@
         },
         "Hate evil, O you who love ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "!"
       ],
@@ -51424,7 +51617,8 @@
         },
         "Rejoice in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", you righteous ones,"
       ],
@@ -51483,7 +51677,8 @@
         },
         "Sing to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " a new song,"
       ],
@@ -51531,7 +51726,8 @@
           "v": 2
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has proclaimed his salvation"
       ],
@@ -51607,7 +51803,8 @@
         },
         "Make a joyful noise to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", all the earth;"
       ],
@@ -51636,7 +51833,8 @@
         },
         "Sing praises to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " with the lyre,"
       ],
@@ -51678,7 +51876,8 @@
       "parts": [
         "shout for joy before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the King."
       ],
@@ -51745,7 +51944,8 @@
         },
         "before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -51812,7 +52012,8 @@
           "v": 1
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " reigns;"
       ],
@@ -51861,7 +52062,8 @@
         },
         "Great is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in Zion;"
       ],
@@ -51968,7 +52170,8 @@
         },
         "Exalt ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God,"
       ],
@@ -52031,7 +52234,8 @@
       "parts": [
         "They called to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and he answered."
       ],
@@ -52112,7 +52316,8 @@
         },
         "Exalt ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God"
       ],
@@ -52137,7 +52342,8 @@
       "parts": [
         "for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God is holy."
       ],
@@ -52186,7 +52392,8 @@
         },
         "Make a joyful noise to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -52215,7 +52422,8 @@
         },
         "Serve ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " with gladness;"
       ],
@@ -52244,7 +52452,8 @@
         },
         "Know that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is God."
       ],
@@ -52319,7 +52528,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is good,"
       ],
@@ -52674,7 +52884,8 @@
       "parts": [
         "that I may cut off every evildoer from the city of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -52699,7 +52910,8 @@
       "parts": [
         "A prayer of one who is afflicted, when he grows faint and pours out his lament before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -53102,7 +53314,8 @@
         },
         "So the nations will fear the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -53131,7 +53344,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will rebuild Zion;"
       ],
@@ -53194,7 +53408,8 @@
       "parts": [
         "so that a people not yet created may praise ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -53221,7 +53436,8 @@
       "c": 102,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " gazed out from heaven to earth"
       ],
@@ -53263,7 +53479,8 @@
         },
         "that they may proclaim the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in Zion"
       ],
@@ -53301,7 +53518,8 @@
       "parts": [
         "to serve ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -53517,7 +53735,8 @@
         },
         "Bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O my soul;"
       ],
@@ -53546,7 +53765,8 @@
         },
         "Bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O my soul,"
       ],
@@ -53645,7 +53865,8 @@
           "v": 6
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " executes righteousness"
       ],
@@ -53701,7 +53922,8 @@
           "v": 8
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is compassionate and gracious,"
       ],
@@ -53836,7 +54058,8 @@
       "parts": [
         "so ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has compassion on those who fear him."
       ],
@@ -53937,7 +54160,8 @@
       "parts": [
         "the loving devotion of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -53997,7 +54221,8 @@
           "v": 19
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has established his throne in heaven,"
       ],
@@ -54025,7 +54250,8 @@
         },
         "Bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", all his messengers mighty in strength"
       ],
@@ -54064,7 +54290,8 @@
         },
         "Bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", all his hosts,"
       ],
@@ -54092,7 +54319,8 @@
         },
         "Bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", all his works"
       ],
@@ -54116,7 +54344,8 @@
       "parts": [
         "Bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O my soul!"
       ],
@@ -54150,7 +54379,8 @@
         },
         "Bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O my soul!"
       ],
@@ -54577,7 +54807,8 @@
         },
         "The trees of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " have their fill,"
       ],
@@ -55038,7 +55269,8 @@
         },
         "May the glory of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " endure forever;"
       ],
@@ -55053,7 +55285,8 @@
       "parts": [
         "may ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " rejoice in his works."
       ],
@@ -55115,7 +55348,8 @@
         },
         "I will sing to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " all my life;"
       ],
@@ -55153,7 +55387,8 @@
       "parts": [
         "for I rejoice in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -55191,7 +55426,8 @@
       "parts": [
         "Bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O my soul."
       ],
@@ -55244,7 +55480,8 @@
         },
         "Give thanks to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", call upon his name;"
       ],
@@ -55307,7 +55544,8 @@
       "parts": [
         "let the hearts of those who seek ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " rejoice."
       ],
@@ -55325,7 +55563,8 @@
         },
         "Seek out ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and his strength;"
       ],
@@ -55409,7 +55648,8 @@
         },
         "He is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God;"
       ],
@@ -55737,7 +55977,8 @@
       "parts": [
         "and the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " proved him right."
       ],
@@ -55867,7 +56108,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " made his people very fruitful,"
       ],
@@ -56467,7 +56709,8 @@
       "parts": [
         "Give thanks to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", for he is good;"
       ],
@@ -56496,7 +56739,8 @@
         },
         "Who can describe the mighty acts of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -56891,7 +57135,8 @@
         },
         ", the holy one of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -57144,7 +57389,8 @@
       "parts": [
         "and did not listen to the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -57239,7 +57485,8 @@
         },
         "So they provoked ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to anger with their deeds,"
       ],
@@ -57319,7 +57566,8 @@
         },
         " they angered ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -57386,7 +57634,8 @@
       "parts": [
         "as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded them,"
       ],
@@ -57544,7 +57793,8 @@
         },
         "So the anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " burned against his people,"
       ],
@@ -57778,7 +58028,8 @@
         },
         "Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -57873,7 +58124,8 @@
         },
         "Give thanks to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", for he is good;"
       ],
@@ -57901,7 +58153,8 @@
         },
         "Let the redeemed of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " say so,"
       ],
@@ -58005,7 +58258,8 @@
         },
         "Then they cried out to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in their trouble,"
       ],
@@ -58057,7 +58311,8 @@
         },
         "Let them give thanks to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for his loving devotion"
       ],
@@ -58182,7 +58437,8 @@
         },
         "Then they cried out to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in their trouble,"
       ],
@@ -58234,7 +58490,8 @@
         },
         "Let them give thanks to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for his loving devotion"
       ],
@@ -58335,7 +58592,8 @@
         },
         "Then they cried out to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in their trouble,"
       ],
@@ -58387,7 +58645,8 @@
         },
         "Let them give thanks to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for his loving devotion"
       ],
@@ -58464,7 +58723,8 @@
         },
         "They saw the works of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -58567,7 +58827,8 @@
         },
         "Then they cried out to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in their trouble,"
       ],
@@ -58648,7 +58909,8 @@
         },
         "Let them give thanks to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for his loving devotion"
       ],
@@ -58953,7 +59215,8 @@
       "parts": [
         "and consider the loving devotion of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -59724,7 +59987,8 @@
         },
         "May the iniquity of his fathers be remembered before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -59752,7 +60016,8 @@
         },
         "May their sins always remain before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -59917,7 +60182,8 @@
         },
         "May this be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s reward to my accusers,"
       ],
@@ -59948,11 +60214,7 @@
           "fmt": "nd",
           "text": "GOD"
         },
-        ", ",
-        {
-          "name": "HWHI"
-        },
-        ","
+        ", the Lord,"
       ],
       "classes": [
         "q1",
@@ -60202,7 +60464,8 @@
         },
         "With my mouth I will thank ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " profusely;"
       ],
@@ -60288,7 +60551,8 @@
           "v": 1
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " said to my Lord:"
       ],
@@ -60339,7 +60603,8 @@
           "v": 2
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " extends your mighty scepter from Zion:"
       ],
@@ -60411,7 +60676,8 @@
           "v": 4
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has sworn"
       ],
@@ -60465,10 +60731,7 @@
           "c": 110,
           "v": 5
         },
-        {
-          "name": "HWHI"
-        },
-        " is at your right hand;"
+        "The Lord is at your right hand;"
       ],
       "classes": [
         "q1",
@@ -60572,7 +60835,8 @@
       "parts": [
         "I will give thanks to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " with all my heart"
       ],
@@ -60601,7 +60865,8 @@
         },
         "Great are the works of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -60663,7 +60928,8 @@
       "c": 111,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is gracious and compassionate."
       ],
@@ -60812,7 +61078,8 @@
         },
         "The fear of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is the beginning of wisdom;"
       ],
@@ -60886,7 +61153,8 @@
       "parts": [
         "Blessed is the man who fears ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -61046,7 +61314,8 @@
       "parts": [
         "his heart is steadfast, trusting in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -61194,7 +61463,8 @@
       "parts": [
         "Give praise, O servants of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -61209,7 +61479,8 @@
       "parts": [
         "praise the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -61227,7 +61498,8 @@
         },
         "Blessed be the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -61264,7 +61536,8 @@
       "parts": [
         "the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is praised."
       ],
@@ -61281,7 +61554,8 @@
           "v": 4
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is exalted over all the nations,"
       ],
@@ -61310,7 +61584,8 @@
         },
         "Who is like ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God,"
       ],
@@ -61619,11 +61894,7 @@
           "c": 114,
           "v": 7
         },
-        "Tremble, O earth, at the presence of ",
-        {
-          "name": "HWHI"
-        },
-        ","
+        "Tremble, O earth, at the presence of the Lord,"
       ],
       "classes": [
         "q1",
@@ -61940,7 +62211,8 @@
         },
         " trust in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "!"
       ],
@@ -61973,7 +62245,8 @@
         },
         ", trust in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "!"
       ],
@@ -62001,11 +62274,13 @@
         },
         "You who fear ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", trust in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "!"
       ],
@@ -62032,7 +62307,8 @@
           "v": 12
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is mindful of us;"
       ],
@@ -62088,7 +62364,8 @@
         },
         "he will bless those who fear ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "—"
       ],
@@ -62116,7 +62393,8 @@
         },
         "May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " give you increase,"
       ],
@@ -62145,7 +62423,8 @@
         },
         "May you be blessed by ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -62173,7 +62452,8 @@
         },
         "The highest heavens belong to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -62202,7 +62482,8 @@
         },
         "It is not the dead who praise ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -62230,7 +62511,8 @@
         },
         "But it is we who will bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -62287,7 +62569,8 @@
         },
         "I love ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", for he has heard my voice—"
       ],
@@ -62380,7 +62663,8 @@
         },
         "Then I called on the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ":"
       ],
@@ -62412,7 +62696,8 @@
           "v": 5
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is gracious and righteous;"
       ],
@@ -62440,7 +62725,8 @@
           "v": 6
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " preserves the simplehearted;"
       ],
@@ -62478,7 +62764,8 @@
       "parts": [
         "for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has been good to you."
       ],
@@ -62520,7 +62807,8 @@
         },
         "I will walk before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -62599,7 +62887,8 @@
         },
         "How can I repay ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -62637,7 +62926,8 @@
       "parts": [
         "and call on the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -62655,7 +62945,8 @@
         },
         "I will fulfill my vows to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -62682,7 +62973,8 @@
         },
         "Precious in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -62760,7 +63052,8 @@
       "parts": [
         "and call on the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -62778,7 +63071,8 @@
         },
         "I will fulfill my vows to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -62805,7 +63099,8 @@
         },
         "in the courts of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s house,"
       ],
@@ -62862,7 +63157,8 @@
         },
         "Praise ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", all you nations!"
       ],
@@ -62904,7 +63200,8 @@
       "parts": [
         "and the faithfulness of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " endures forever."
       ],
@@ -62951,7 +63248,8 @@
         },
         "Give thanks to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", for he is good;"
       ],
@@ -63039,7 +63337,8 @@
         },
         "Let those who fear ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " say,"
       ],
@@ -63067,7 +63366,8 @@
         },
         "In my distress I called to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -63095,7 +63395,8 @@
           "v": 6
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is on my side;",
         {
@@ -63129,7 +63430,8 @@
           "v": 7
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is on my side; he is my helper."
       ],
@@ -63157,7 +63459,8 @@
         },
         "It is better to take refuge in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -63184,7 +63487,8 @@
         },
         "It is better to take refuge in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -63222,7 +63526,8 @@
       "parts": [
         "but in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " I cut them off."
       ],
@@ -63250,7 +63555,8 @@
       "parts": [
         "but in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " I cut them off."
       ],
@@ -63288,7 +63594,8 @@
       "parts": [
         "in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " I cut them off."
       ],
@@ -63316,7 +63623,8 @@
       "parts": [
         "but ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " helped me."
       ],
@@ -63333,7 +63641,8 @@
           "v": 14
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is my strength and my song,"
       ],
@@ -63372,7 +63681,8 @@
       "parts": [
         "“The right hand of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " performs with valor!"
       ],
@@ -63390,7 +63700,8 @@
         },
         "The right hand of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is exalted!"
       ],
@@ -63404,7 +63715,8 @@
       "parts": [
         "The right hand of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " performs with valor!”"
       ],
@@ -63432,7 +63744,8 @@
       "parts": [
         "and proclaim what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has done."
       ],
@@ -63449,7 +63762,8 @@
           "v": 18
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " disciplined me severely,"
       ],
@@ -63488,7 +63802,8 @@
       "parts": [
         "that I may enter and give thanks to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -63506,7 +63821,8 @@
         },
         "This is the gate of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -63585,7 +63901,8 @@
         },
         "This is from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -63616,7 +63933,8 @@
         },
         "This is the day that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has made;"
       ],
@@ -63682,7 +64000,8 @@
         },
         "Blessed is he who comes in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".",
         {
@@ -63700,7 +64019,8 @@
       "parts": [
         "From the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " we bless you."
       ],
@@ -63717,7 +64037,8 @@
           "v": 27
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is God;"
       ],
@@ -63792,7 +64113,8 @@
         },
         "Give thanks to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", for he is good;"
       ],
@@ -63860,7 +64182,8 @@
       "parts": [
         "who walk in the Law of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -65318,7 +65641,8 @@
           "v": 57
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is my portion;"
       ],
@@ -67114,7 +67438,8 @@
         },
         "It is time for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to act,"
       ],
@@ -68485,7 +68810,8 @@
         },
         "In my distress I cried to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -68726,7 +69052,8 @@
         },
         "My help comes from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -68805,7 +69132,8 @@
           "v": 5
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is your keeper;"
       ],
@@ -68819,7 +69147,8 @@
       "c": 121,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is the shade on your right hand."
       ],
@@ -68860,7 +69189,8 @@
           "v": 7
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " will guard you from all evil;"
       ],
@@ -68888,7 +69218,8 @@
           "v": 8
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " will watch over your coming and going,"
       ],
@@ -68957,7 +69288,8 @@
       "parts": [
         "“Let us go to the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -69034,7 +69366,8 @@
       "parts": [
         "the tribes of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -69062,7 +69395,8 @@
       "parts": [
         "to give thanks to the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -69188,7 +69522,8 @@
         },
         "For the sake of the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God,"
       ],
@@ -69307,7 +69642,8 @@
       "parts": [
         "so our eyes are on ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God"
       ],
@@ -69419,7 +69755,8 @@
         },
         "If ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had not been on our side—"
       ],
@@ -69452,7 +69789,8 @@
         },
         "if ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had not been on our side"
       ],
@@ -69552,7 +69890,8 @@
         },
         "Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -69605,7 +69944,8 @@
         },
         "Our help is in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -69659,7 +69999,8 @@
         },
         "Those who trust in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " are like Mount Zion."
       ],
@@ -69698,7 +70039,8 @@
       "parts": [
         "so ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " surrounds his people,"
       ],
@@ -69810,7 +70152,8 @@
       "c": 125,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will banish with the evildoers."
       ],
@@ -69869,7 +70212,8 @@
         },
         "When ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " restored the captives of Zion,",
         {
@@ -69934,7 +70278,8 @@
       "parts": [
         "“",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has done great things for them.”"
       ],
@@ -69951,7 +70296,8 @@
           "v": 3
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has done great things for us;"
       ],
@@ -70111,7 +70457,8 @@
         },
         "Unless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " builds the house,"
       ],
@@ -70136,7 +70483,8 @@
       "parts": [
         "unless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " protects the city,"
       ],
@@ -70208,7 +70556,8 @@
         },
         "Children are indeed a heritage from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -70336,7 +70685,8 @@
         },
         "Blessed are all who fear ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -70443,7 +70793,8 @@
       "parts": [
         "to the man who fears ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -70461,7 +70812,8 @@
         },
         "May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " bless you from Zion,"
       ],
@@ -70641,7 +70993,8 @@
           "v": 4
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is righteous;"
       ],
@@ -70752,7 +71105,8 @@
       "parts": [
         "“The blessing of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " be on you;"
       ],
@@ -70766,7 +71120,8 @@
       "parts": [
         "we bless you in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -70918,7 +71273,8 @@
         },
         "I wait for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "; my soul does wait,"
       ],
@@ -70945,10 +71301,7 @@
           "c": 130,
           "v": 6
         },
-        "My soul waits for ",
-        {
-          "name": "HWHI"
-        }
+        "My soul waits for the Lord"
       ],
       "classes": [
         "q1"
@@ -70988,7 +71341,8 @@
         },
         ", put your hope in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -71003,7 +71357,8 @@
       "parts": [
         "for with ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is loving devotion,"
       ],
@@ -71176,7 +71531,8 @@
         },
         ", put your hope in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -71264,7 +71620,8 @@
         },
         "how he swore an oath to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -71344,7 +71701,8 @@
         },
         "until I find a place for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -71516,7 +71874,8 @@
           "v": 11
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " swore an oath to ",
         {
@@ -71616,7 +71975,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has chosen Zion;"
       ],
@@ -71897,7 +72257,8 @@
       "parts": [
         "For there ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has bestowed the blessing"
       ],
@@ -71951,7 +72312,8 @@
         },
         "Come, bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -71966,7 +72328,8 @@
       "parts": [
         "all you servants of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -71989,7 +72352,8 @@
       "parts": [
         "in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "!"
       ],
@@ -72017,7 +72381,8 @@
       "parts": [
         "and bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "!"
       ],
@@ -72035,7 +72400,8 @@
         },
         "May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the Maker of heaven and earth,"
       ],
@@ -72098,7 +72464,8 @@
       "parts": [
         "Praise the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -72113,7 +72480,8 @@
       "parts": [
         "Give praise, O servants of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -72131,7 +72499,8 @@
         },
         "who stand in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -72159,7 +72528,8 @@
         },
         "Hallelujah, for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is good;"
       ],
@@ -72187,7 +72557,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has chosen ",
         {
@@ -72222,7 +72593,8 @@
         },
         "For I know that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is great;"
       ],
@@ -72250,7 +72622,8 @@
           "v": 6
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " does all that pleases him"
       ],
@@ -72502,7 +72875,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will vindicate his people",
         {
@@ -72634,7 +73008,8 @@
         },
         ", bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -72653,7 +73028,8 @@
         },
         ", bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -72675,7 +73051,8 @@
         },
         ", bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -72689,11 +73066,13 @@
       "parts": [
         "you who fear ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "!"
       ],
@@ -72711,7 +73090,8 @@
         },
         "Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from Zion—"
       ],
@@ -72770,7 +73150,8 @@
         },
         "Give thanks to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", for he is good."
       ],
@@ -72821,11 +73202,7 @@
           "c": 136,
           "v": 3
         },
-        "Give thanks to ",
-        {
-          "name": "HWHI"
-        },
-        " of lords."
+        "Give thanks to the Lord of lords."
       ],
       "classes": [
         "q1"
@@ -73530,7 +73907,8 @@
         },
         "How can we sing a song of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -73911,7 +74289,8 @@
         },
         "They will sing of the ways of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -73925,7 +74304,8 @@
       "parts": [
         "for the glory of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is great."
       ],
@@ -73943,7 +74323,8 @@
         },
         "Though ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is on high,"
       ],
@@ -74025,7 +74406,8 @@
           "v": 8
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " will fulfill"
       ],
@@ -75025,7 +75407,8 @@
         },
         "I say to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “You are my God.”"
       ],
@@ -75061,11 +75444,7 @@
           "fmt": "nd",
           "text": "GOD"
         },
-        " ",
-        {
-          "name": "HWHI"
-        },
-        ", the strength of my salvation,"
+        " the Lord, the strength of my salvation,"
       ],
       "classes": [
         "q1"
@@ -75222,7 +75601,8 @@
         },
         "I know that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " upholds justice for the poor"
       ],
@@ -75560,11 +75940,7 @@
           "fmt": "nd",
           "text": "GOD"
         },
-        " ",
-        {
-          "name": "HWHI"
-        },
-        "."
+        " the Lord."
       ],
       "classes": [
         "q2"
@@ -75690,7 +76066,8 @@
         },
         "I cry aloud to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -75705,7 +76082,8 @@
       "parts": [
         "I lift my voice to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for mercy."
       ],
@@ -76480,7 +76858,8 @@
         },
         "Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", my Rock,"
       ],
@@ -76987,7 +77366,8 @@
       "parts": [
         "blessed are the people whose God is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -77087,7 +77467,8 @@
         },
         "Great is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and greatly to be praised;"
       ],
@@ -77211,7 +77592,8 @@
           "v": 8
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is gracious and compassionate,"
       ],
@@ -77239,7 +77621,8 @@
           "v": 9
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is good to all;"
       ],
@@ -77363,7 +77746,8 @@
       "c": 145,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is faithful in all his words"
       ],
@@ -77393,7 +77777,8 @@
           "v": 14
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " upholds all who fall"
       ],
@@ -77469,7 +77854,8 @@
           "v": 17
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is righteous in all his ways"
       ],
@@ -77497,7 +77883,8 @@
           "v": 18
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is near to all who call on him,"
       ],
@@ -77548,7 +77935,8 @@
           "v": 20
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " preserves all who love him,"
       ],
@@ -77576,7 +77964,8 @@
         },
         "My mouth will declare the praise of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -77643,7 +78032,8 @@
       "parts": [
         "Praise ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O my soul."
       ],
@@ -77662,7 +78052,8 @@
         },
         "I will praise ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " all my life;"
       ],
@@ -77755,7 +78146,8 @@
       "parts": [
         "whose hope is in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " his God,"
       ],
@@ -77826,7 +78218,8 @@
       "c": 146,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " sets the prisoners free,"
       ],
@@ -77843,7 +78236,8 @@
           "v": 8
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " opens the eyes of the blind,"
       ],
@@ -77856,7 +78250,8 @@
       "c": 146,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lifts those who are weighed down,"
       ],
@@ -77869,7 +78264,8 @@
       "c": 146,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " loves the righteous."
       ],
@@ -77886,7 +78282,8 @@
           "v": 9
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " protects foreigners;"
       ],
@@ -77923,7 +78320,8 @@
           "v": 10
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " reigns forever,"
       ],
@@ -78016,7 +78414,8 @@
           "v": 2
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " builds up Jerusalem;"
       ],
@@ -78120,7 +78519,8 @@
           "v": 6
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " sustains the humble,"
       ],
@@ -78148,7 +78548,8 @@
         },
         "Sing to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " with thanksgiving;"
       ],
@@ -78259,7 +78660,8 @@
           "v": 11
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is pleased with those who fear him,"
       ],
@@ -78287,7 +78689,8 @@
         },
         "Exalt ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O Jerusalem;"
       ],
@@ -78569,7 +78972,8 @@
       "parts": [
         "Praise ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from the heavens;"
       ],
@@ -78673,7 +79077,8 @@
         },
         "Let them praise the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -78725,7 +79130,8 @@
         },
         "Praise ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from the earth,"
       ],
@@ -78879,7 +79285,8 @@
         },
         "Let them praise the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -79001,7 +79408,8 @@
       "parts": [
         "Sing to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " a new song—"
       ],
@@ -79082,7 +79490,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " takes pleasure in his people;"
       ],
@@ -79396,7 +79805,8 @@
         },
         "Let everything that has breath praise ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "!"
       ],

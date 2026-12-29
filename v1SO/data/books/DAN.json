@@ -34,11 +34,7 @@
           "c": 1,
           "v": 2
         },
-        "And ",
-        {
-          "name": "HWHI"
-        },
-        " delivered into his hand Jehoiakim king of ",
+        "And the Lord delivered into his hand Jehoiakim king of ",
         {
           "name": "Judah"
         },
@@ -2600,11 +2596,7 @@
           "c": 5,
           "v": 23
         },
-        "Instead, you have exalted yourself against ",
-        {
-          "name": "HWHI"
-        },
-        " of heaven. The vessels from his house were brought to you, and as you drank wine from them with your nobles, wives, and concubines, you praised your gods of silver and gold, bronze and iron, wood and stone, which cannot see or hear or understand. But you have failed to glorify the God who holds in his hand your very breath and all your ways. ",
+        "Instead, you have exalted yourself against the Lord of heaven. The vessels from his house were brought to you, and as you drank wine from them with your nobles, wives, and concubines, you praised your gods of silver and gold, bronze and iron, wood and stone, which cannot see or hear or understand. But you have failed to glorify the God who holds in his hand your very breath and all your ways. ",
         {
           "c": 5,
           "v": 24
@@ -4160,7 +4152,8 @@
         },
         "in the first year of his reign, I, Daniel, understood from the sacred books, according to the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to ",
         {
@@ -4175,11 +4168,7 @@
           "c": 9,
           "v": 3
         },
-        "So I turned my attention to ",
-        {
-          "name": "HWHI"
-        },
-        " God to seek him by prayer and petition, with fasting, sackcloth, and ashes."
+        "So I turned my attention to the Lord God to seek him by prayer and petition, with fasting, sackcloth, and ashes."
       ],
       "classes": [
         "m",
@@ -4196,7 +4185,8 @@
         },
         "And I prayed to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " my God and confessed, “O, Lord, the great and awesome God, who keeps his covenant of loving devotion",
         {
@@ -4258,18 +4248,15 @@
           "c": 9,
           "v": 9
         },
-        "To ",
-        {
-          "name": "HWHI"
-        },
-        " our God belong compassion and forgiveness, even though we have rebelled against him ",
+        "To the Lord our God belong compassion and forgiveness, even though we have rebelled against him ",
         {
           "c": 9,
           "v": 10
         },
         "and have not obeyed the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God to walk in his laws, which he set before us through his servants the prophets."
       ],
@@ -4310,7 +4297,8 @@
         },
         "Just as it is written in the Law of Moses, all this disaster has come upon us, yet we have not sought the favor of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God by turning from our iniquities and giving attention to your truth. ",
         {
@@ -4319,11 +4307,13 @@
         },
         "Therefore ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has kept the calamity in store and brought it upon us. For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God is righteous in all he does; yet we have not obeyed his voice."
       ],
@@ -4407,7 +4397,8 @@
         },
         ", and presenting my petition before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " my God concerning his holy mountain— ",
         {

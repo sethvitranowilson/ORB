@@ -32,7 +32,8 @@
         },
         "This is the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " that came to Zephaniah son of Cushi, the son of Gedaliah, the son of Amariah, the son of ",
         {
@@ -88,7 +89,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -169,7 +171,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -254,7 +257,8 @@
       "parts": [
         "those who bow down and swear by ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -294,7 +298,8 @@
       "parts": [
         "from following ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -308,7 +313,8 @@
       "parts": [
         "neither seeking ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -348,11 +354,7 @@
           "c": 1,
           "v": 7
         },
-        "Be silent in the presence of ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "Be silent in the presence of the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -370,7 +372,8 @@
       "parts": [
         "for the Day of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is near."
       ],
@@ -384,7 +387,8 @@
       "parts": [
         "Indeed, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has prepared a sacrifice;"
       ],
@@ -412,7 +416,8 @@
         },
         "“On the Day of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s sacrifice"
       ],
@@ -511,7 +516,8 @@
         },
         "On that day,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -637,7 +643,8 @@
       "parts": [
         "‘",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " will do nothing,"
       ],
@@ -709,7 +716,8 @@
         },
         "The great Day of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is near—"
       ],
@@ -734,7 +742,8 @@
       "parts": [
         "Listen, the Day of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "!"
       ],
@@ -880,7 +889,8 @@
       "parts": [
         "because they have sinned against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -938,7 +948,8 @@
       "parts": [
         "on the Day of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s wrath."
       ],
@@ -1068,7 +1079,8 @@
       "parts": [
         "before the burning anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " comes upon you,"
       ],
@@ -1082,7 +1094,8 @@
       "parts": [
         "before the Day of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s anger comes upon you."
       ],
@@ -1100,7 +1113,8 @@
         },
         "Seek ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", all you humble of the earth"
       ],
@@ -1144,7 +1158,8 @@
       "parts": [
         "on the day of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s anger."
       ],
@@ -1242,7 +1257,8 @@
       "parts": [
         "The word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is against you,"
       ],
@@ -1362,7 +1378,8 @@
       "parts": [
         "for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " their God will attend to them"
       ],
@@ -1463,7 +1480,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts,"
       ],
@@ -1576,7 +1594,8 @@
       "parts": [
         "of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -1593,7 +1612,8 @@
           "v": 11
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " will be terrifying to them"
       ],
@@ -1959,7 +1979,8 @@
       "parts": [
         "She does not trust in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -2064,7 +2085,8 @@
           "v": 5
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " within her is righteous;"
       ],
@@ -2271,7 +2293,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -2403,7 +2426,8 @@
       "parts": [
         "that all may call upon the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -2551,7 +2575,8 @@
       "parts": [
         "and they will trust in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -2694,7 +2719,8 @@
           "v": 15
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has taken away your punishment;"
       ],
@@ -2721,7 +2747,8 @@
         },
         "’s King, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", is among you;"
       ],
@@ -2782,7 +2809,8 @@
           "v": 17
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " your God is among you;"
       ],
@@ -3005,7 +3033,8 @@
       "parts": [
         "says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],

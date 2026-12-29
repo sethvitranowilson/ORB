@@ -320,7 +320,8 @@
       "parts": [
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has brought her grief"
       ],
@@ -812,7 +813,8 @@
       "parts": [
         "which ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " made me suffer"
       ],
@@ -937,11 +939,7 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "and ",
-        {
-          "name": "HWHI"
-        },
-        " has broken my strength."
+        "and the Lord has broken my strength."
       ],
       "classes": [
         "q2"
@@ -975,10 +973,7 @@
           "c": 1,
           "v": 15
         },
-        {
-          "name": "HWHI"
-        },
-        " has rejected"
+        "The Lord has rejected"
       ],
       "classes": [
         "q1",
@@ -1032,10 +1027,7 @@
       "type": "p",
       "c": 1,
       "parts": [
-        {
-          "name": "HWHI"
-        },
-        " has trampled the Virgin Daughter of ",
+        "the Lord has trampled the Virgin Daughter of ",
         {
           "name": "Judah"
         },
@@ -1140,7 +1132,8 @@
       "c": 1,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has decreed against ",
         {
@@ -1190,7 +1183,8 @@
           "v": 18
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is righteous,"
       ],
@@ -1541,11 +1535,7 @@
         {
           "fn": "2-1"
         },
-        " ",
-        {
-          "name": "HWHI"
-        },
-        " has covered the Daughter of Zion"
+        " the Lord has covered the Daughter of Zion"
       ],
       "classes": [
         "q1",
@@ -1613,11 +1603,7 @@
           "c": 2,
           "v": 2
         },
-        "Without pity ",
-        {
-          "name": "HWHI"
-        },
-        " has swallowed up"
+        "Without pity the Lord has swallowed up"
       ],
       "classes": [
         "q1",
@@ -1831,10 +1817,7 @@
           "c": 2,
           "v": 5
         },
-        {
-          "name": "HWHI"
-        },
-        " is like an enemy;"
+        "The Lord is like an enemy;"
       ],
       "classes": [
         "q1",
@@ -1929,7 +1912,8 @@
       "c": 2,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has made Zion forget"
       ],
@@ -1975,10 +1959,7 @@
           "c": 2,
           "v": 7
         },
-        {
-          "name": "HWHI"
-        },
-        " has rejected his altar;"
+        "The Lord has rejected his altar;"
       ],
       "classes": [
         "q1",
@@ -2021,7 +2002,8 @@
       "parts": [
         "They have raised a shout in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -2047,7 +2029,8 @@
           "v": 8
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " determined to destroy"
       ],
@@ -2167,7 +2150,8 @@
       "parts": [
         "find no vision from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -2669,7 +2653,8 @@
           "v": 17
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has done what he planned;"
       ],
@@ -2755,11 +2740,7 @@
       "type": "p",
       "c": 2,
       "parts": [
-        "cry out to ",
-        {
-          "name": "HWHI"
-        },
-        ".",
+        "cry out to the Lord.",
         {
           "fn": "2-18"
         }
@@ -2860,11 +2841,7 @@
       "type": "p",
       "c": 2,
       "parts": [
-        "in the presence of ",
-        {
-          "name": "HWHI"
-        },
-        "."
+        "in the presence of the Lord."
       ],
       "classes": [
         "q2"
@@ -2974,11 +2951,7 @@
       "type": "p",
       "c": 2,
       "parts": [
-        "in the sanctuary of ",
-        {
-          "name": "HWHI"
-        },
-        "?"
+        "in the sanctuary of the Lord?"
       ],
       "classes": [
         "q2"
@@ -3080,7 +3053,8 @@
       "parts": [
         "In the day of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s anger"
       ],
@@ -3571,7 +3545,8 @@
       "parts": [
         "along with my hope from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -3676,7 +3651,8 @@
         },
         " of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " we are not consumed,"
       ],
@@ -3729,7 +3705,8 @@
         },
         "“",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is my portion,” says my soul,"
       ],
@@ -3756,7 +3733,8 @@
           "v": 25
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is good to those who wait for him,"
       ],
@@ -3795,7 +3773,8 @@
       "parts": [
         "for the salvation of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -3848,7 +3827,8 @@
       "parts": [
         "for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has laid it upon him."
       ],
@@ -3912,11 +3892,7 @@
           "c": 3,
           "v": 31
         },
-        "For ",
-        {
-          "name": "HWHI"
-        },
-        " will not"
+        "For the Lord will not"
       ],
       "classes": [
         "q1",
@@ -4048,11 +4024,7 @@
       "type": "p",
       "c": 3,
       "parts": [
-        "of these ",
-        {
-          "name": "HWHI"
-        },
-        " does not approve."
+        "of these the Lord does not approve."
       ],
       "classes": [
         "q2"
@@ -4087,11 +4059,7 @@
       "type": "p",
       "c": 3,
       "parts": [
-        "unless ",
-        {
-          "name": "HWHI"
-        },
-        " has ordained it?"
+        "unless the Lord has ordained it?"
       ],
       "classes": [
         "q2"
@@ -4166,7 +4134,8 @@
       "parts": [
         "and turn back to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -4403,7 +4372,8 @@
         },
         "until ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -5327,7 +5297,8 @@
           "v": 11
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has exhausted his wrath;"
       ],
@@ -5576,7 +5547,8 @@
         },
         "The presence of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has scattered them;"
       ],
@@ -5759,7 +5731,8 @@
           "v": 20
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         "’s anointed, the breath of our life,"
       ],

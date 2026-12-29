@@ -873,7 +873,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " answered me:"
       ],
@@ -1363,7 +1364,8 @@
         },
         "Is it not indeed from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts"
       ],
@@ -1411,7 +1413,8 @@
       "parts": [
         "with the knowledge of the glory of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -1506,7 +1509,8 @@
       "parts": [
         "The cup in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s right hand"
       ],
@@ -1717,7 +1721,8 @@
         },
         "But ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is in his holy temple;"
       ],
@@ -2516,7 +2521,8 @@
         },
         "yet I will exult in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -2546,11 +2552,7 @@
           "fmt": "nd",
           "text": "GOD"
         },
-        " ",
-        {
-          "name": "HWHI"
-        },
-        " is my strength;"
+        " the Lord is my strength;"
       ],
       "classes": [
         "q1"

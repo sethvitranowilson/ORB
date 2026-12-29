@@ -1127,11 +1127,7 @@
           "c": 4,
           "v": 14
         },
-        "After I had made an inspection, I stood up and said to the nobles, the officials, and the rest of the people, “Do not be afraid of them. Remember ",
-        {
-          "name": "HWHI"
-        },
-        ", who is great and awesome, and fight for your brothers, your sons and your daughters, your wives and your homes.”"
+        "After I had made an inspection, I stood up and said to the nobles, the officials, and the rest of the people, “Do not be afraid of them. Remember the Lord, who is great and awesome, and fight for your brothers, your sons and your daughters, your wives and your homes.”"
       ],
       "classes": [
         "m"
@@ -1415,7 +1411,8 @@
       "parts": [
         "The whole •community said, “Amen,” and they praised ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". And the people did as they had promised."
       ],
@@ -3563,7 +3560,8 @@
         },
         "At that time all the people gathered together in the square before the Water Gate, and they asked Ezra the scribe to bring out the Book of the Law of Moses, which ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded for ",
         {
@@ -3646,11 +3644,13 @@
         },
         "Then Ezra blessed ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the great God, and with their hands uplifted, all the people said, “Amen, Amen!” Then they bowed down and worshiped ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " with their faces to the ground."
       ],
@@ -3695,7 +3695,8 @@
         },
         "Nehemiah the governor, Ezra the priest and scribe, and the Levites who were instructing the people said to all of them, “This day is holy to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God. Do not mourn or weep.”"
       ],
@@ -3723,7 +3724,8 @@
         },
         "Then Nehemiah told them, “Go and eat what is rich, drink what is sweet, and send out portions to those who have nothing prepared, since today is holy to our Lord. Do not grieve, for the joy of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is your strength.”"
       ],
@@ -3789,7 +3791,8 @@
         },
         "And they found written in the Law, which ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded through Moses, that the Israelites were to dwell in booths",
         {
@@ -3911,11 +3914,13 @@
         },
         "While they stood in their places, they read from the Book of the Law of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " their God for a quarter of the day, and they spent another quarter of the day in confession and worship of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " their God."
       ],
@@ -3937,7 +3942,8 @@
         },
         ", Bani, Kadmiel, Shebaniah, Bunni, Sherebiah, Bani, and Chenani—stood on the raised platform and cried out in a loud voice to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " their God. ",
         {
@@ -3950,7 +3956,8 @@
         },
         ", Kadmiel, Bani, Hashabneiah, Sherebiah, Hodiah, Shebaniah, and Pethahiah—said, “Stand up and bless ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God from everlasting to everlasting:"
       ],
@@ -3999,7 +4006,8 @@
         },
         "You alone are ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -4077,7 +4085,8 @@
         },
         "You are ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -6248,7 +6257,8 @@
         },
         "hereby join with their noble brothers and commit themselves with a sworn oath to follow the Law of God given through his servant Moses and to obey carefully all the commandments, ordinances, and statutes of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our Lord."
       ],
@@ -6321,7 +6331,8 @@
         },
         "We have cast lots among the priests, Levites, and people for the donation of wood by our families at the appointed times each year. They are to bring it to the house of our God to burn on the altar of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God, as it is written in the Law."
       ],
@@ -6339,7 +6350,8 @@
         },
         "We will also bring the firstfruits of our land and of every fruit tree to the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " year by year. ",
         {

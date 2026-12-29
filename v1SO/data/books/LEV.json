@@ -32,7 +32,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " called to Moses and spoke to him from the meeting tent, saying, ",
         {
@@ -41,7 +42,8 @@
         },
         "“Speak to the Israelites and tell them: When any of you brings an offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", you may bring as your offering an animal from the herd or the flock."
       ],
@@ -60,7 +62,8 @@
         },
         "If his offering is a burnt offering from the herd, he is to present an unblemished male. He must bring it to the entrance to the meeting tent for its acceptance before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -83,7 +86,8 @@
         },
         "And he shall slaughter the young bull before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and ",
         {
@@ -128,7 +132,8 @@
         },
         "The entrails and legs must be washed with water, and the priest shall burn all of it on the altar as a burnt offering, a food offering, a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -151,7 +156,8 @@
         },
         "He shall slaughter it on the north side of the altar before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and ",
         {
@@ -169,7 +175,8 @@
         },
         "The entrails and legs must be washed with water, and the priest shall present all of it and burn it on the altar; it is a burnt offering, a food offering, a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -187,7 +194,8 @@
         },
         "If, instead, one’s offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is a burnt offering of birds, he is to present a turtledove or a young pigeon. ",
         {
@@ -210,7 +218,8 @@
         },
         "He shall tear it open by its wings, without dividing the bird completely. And the priest is to burn it on the altar atop the burning wood. It is a burnt offering, a food offering, a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -248,7 +257,8 @@
         },
         "“When anyone brings a grain offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", his offering must consist of fine flour. He is to pour olive oil on it, put frankincense on it, ",
         {
@@ -261,7 +271,8 @@
         },
         "’s sons the priests. The priest shall take a handful of the flour and oil, together with all the frankincense, and burn this as a memorial portion on the altar, a food offering, a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -274,7 +285,8 @@
         },
         " and his sons; it is a most holy part of the food offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -348,7 +360,8 @@
         },
         "When you bring to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " the grain offering made in any of these ways, it is to be presented to the priest, and he shall take it to the altar. ",
         {
@@ -357,7 +370,8 @@
         },
         "The priest is to remove the memorial portion from the grain offering and burn it on the altar as a food offering, a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -370,7 +384,8 @@
         },
         " and his sons; it is a most holy part of the food offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -388,11 +403,13 @@
         },
         "No grain offering that you present to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " may be made with leaven, for you are not to burn any leaven or honey as a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -401,7 +418,8 @@
         },
         "You may bring them to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " as an offering of firstfruits, but they must not go up on the altar as a pleasing aroma. ",
         {
@@ -424,7 +442,8 @@
         },
         "If you bring a grain offering of firstfruits to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", you shall offer crushed heads of new grain roasted on the fire. ",
         {
@@ -438,7 +457,8 @@
         },
         "The priest shall then burn the memorial portion of the crushed grain and the oil, together with all its frankincense, as a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -476,7 +496,8 @@
         },
         "“If one’s offering is a peace offering and he offers an animal from the herd, whether male or female, he must present it without blemish before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -504,7 +525,8 @@
         },
         "From the peace offering he is to bring a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": the fat that covers the entrails, all the fat that is on them, ",
         {
@@ -522,7 +544,8 @@
         },
         "’s sons are to burn it on the altar atop the burnt offering that is on the burning wood, as a food offering, a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -540,7 +563,8 @@
         },
         "If, however, one’s peace offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is from the flock, he must present a male or female without blemish."
       ],
@@ -558,7 +582,8 @@
         },
         "If he is presenting a lamb for his offering, he must present it before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -585,7 +610,8 @@
         },
         "And from the peace offering he shall bring a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " consisting of its fat: the entire fat tail cut off close to the backbone, the fat that covers the entrails, all the fat that is on them, ",
         {
@@ -599,7 +625,8 @@
         },
         "Then the priest is to burn them on the altar as food, a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -617,7 +644,8 @@
         },
         "If one’s offering is a goat, he is to present it before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -644,7 +672,8 @@
         },
         "And from his offering he shall present a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": the fat that covers the entrails, all the fat that is on them, ",
         {
@@ -658,7 +687,8 @@
         },
         "Then the priest is to burn the food on the altar as a food offering, a pleasing aroma. All the fat is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s."
       ],
@@ -710,7 +740,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -719,7 +750,8 @@
         },
         "“Tell the Israelites to do as follows with one who sins unintentionally against any of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s commandments and does what is forbidden by them:"
       ],
@@ -743,7 +775,8 @@
         },
         " priest sins, bringing guilt on the people, he must bring to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " a young bull without blemish as a sin offering",
         {
@@ -756,11 +789,13 @@
         },
         "He must bring the bull to the entrance to the meeting tent before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", lay his hand on the bull’s head, and slaughter it before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -779,7 +814,8 @@
         },
         "The priest is to dip his finger in the blood and sprinkle some of it seven times before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", in front of the veil of the sanctuary. ",
         {
@@ -788,7 +824,8 @@
         },
         "The priest must then put some of the blood on the horns of the altar of fragrant incense that is before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in the meeting tent. And he is to pour out the rest of the bull’s blood at the base of the altar of burnt offering at the entrance to the meeting tent. ",
         {
@@ -840,7 +877,8 @@
         },
         " strays unintentionally and the matter escapes the notice of the •community so that they violate any of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s commandments and incur guilt by doing what is forbidden, ",
         {
@@ -854,11 +892,13 @@
         },
         "The elders of the congregation are to lay their hands on the bull’s head before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and it shall be slaughtered before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -877,7 +917,8 @@
         },
         "and he is to dip his finger in the blood and sprinkle it seven times before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in front of the veil. ",
         {
@@ -886,7 +927,8 @@
         },
         "He is also to put some of the blood on the horns of the altar that is before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in the meeting tent, and he must pour out the rest of the blood at the base of the altar of burnt offering at the entrance to the meeting tent. ",
         {
@@ -919,7 +961,8 @@
         },
         "When a leader sins unintentionally and does what is prohibited by any of the commandments of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " his God, he incurs guilt. ",
         {
@@ -933,7 +976,8 @@
         },
         "He is to lay his hand on the head of the goat and slaughter it at the place where the burnt offering is slaughtered before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". It is a sin offering. ",
         {
@@ -961,7 +1005,8 @@
         },
         "And if one of the common people sins unintentionally and does what is prohibited by any of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s commandments, he incurs guilt. ",
         {
@@ -985,7 +1030,8 @@
         },
         "Then he is to remove all the fat, just as it is removed from the peace offering, and the priest is to burn it on the altar as a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". In this way the priest will make atonement for him, and he will be forgiven."
       ],
@@ -1018,7 +1064,8 @@
         },
         "And he shall remove all the fat, just as the fat of the lamb is removed from the peace offerings, and he shall burn it on the altar along with the food offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". In this way the priest will make atonement for him for the sin he has committed, and he will be forgiven."
       ],
@@ -1118,7 +1165,8 @@
         },
         "and he must bring his guilt offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for the sin he has committed: a female lamb or goat from the flock as a sin offering. And the priest will make atonement for him concerning his sin."
       ],
@@ -1136,7 +1184,8 @@
         },
         "If, however, he cannot afford a lamb, he may bring to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " as restitution for his sin two turtledoves or two young pigeons—one as a sin offering and the other as a burnt offering. ",
         {
@@ -1178,7 +1227,8 @@
         },
         "He is to bring it to the priest, who shall take a handful from it as a memorial portion and burn it on the altar atop the food offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "; it is a sin offering. ",
         {
@@ -1216,7 +1266,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -1225,11 +1276,13 @@
         },
         "“If someone acts unfaithfully and sins unintentionally against any of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s holy things, he must bring his guilt offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": an unblemished ",
         {
@@ -1268,7 +1321,8 @@
         },
         "If someone sins and violates any of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s commandments even though he was unaware, he is guilty and shall bear his punishment. ",
         {
@@ -1290,7 +1344,8 @@
         },
         " before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -1328,7 +1383,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -1337,7 +1393,8 @@
         },
         "“If someone sins and acts unfaithfully against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " by deceiving his neighbor in regard to a deposit or security entrusted to him or stolen, or if he extorts his neighbor ",
         {
@@ -1372,7 +1429,8 @@
         },
         "Then he must bring to the priest his guilt offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": an unblemished ",
         {
@@ -1385,7 +1443,8 @@
         },
         "In this way the priest will make atonement for him before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and he will be forgiven for anything he may have done to incur guilt.”"
       ],
@@ -1418,7 +1477,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -1507,7 +1567,8 @@
         },
         "’s sons shall present it before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in front of the altar. ",
         {
@@ -1516,7 +1577,8 @@
         },
         "The priest is to remove a handful of fine flour and olive oil, together with all the frankincense from the grain offering, and burn the memorial portion on the altar as a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -1551,7 +1613,8 @@
         },
         " may eat it. This is a permanent portion from the food offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for the generations to come. Anything that touches them will become holy.”"
       ],
@@ -1569,7 +1632,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -1582,7 +1646,8 @@
         },
         " and his sons must present to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " on the day he is anointed: a tenth of an ephah of fine flour",
         {
@@ -1603,7 +1668,8 @@
         },
         " in pieces, a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -1616,7 +1682,8 @@
         },
         "’s sons and will be anointed to take his place, is to prepare it. As a permanent portion for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", it must be burned completely. ",
         {
@@ -1654,7 +1721,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -1667,7 +1735,8 @@
         },
         " and his sons that this is the law of the sin offering: In the place where the burnt offering is slaughtered, the sin offering shall be slaughtered before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "; it is most holy. ",
         {
@@ -1759,7 +1828,8 @@
         },
         "The priest shall burn them on the altar as a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "; it is a guilt offering. ",
         {
@@ -1839,7 +1909,8 @@
         },
         "Now this is the law of the peace offering that one may present to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": ",
         {
@@ -1867,7 +1938,8 @@
         },
         "From the cakes he must present one portion of each offering as a contribution to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". It belongs to the priest who sprinkles the blood of the peace offering. ",
         {
@@ -1924,7 +1996,8 @@
         },
         "But if anyone who is impure eats meat from the peace offering that belongs to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", that person must be cut off from his people. ",
         {
@@ -1933,7 +2006,8 @@
         },
         "If one touches anything impure, whether human impurity, an impure animal, or any impure, detestable thing, and then eats any of the meat of the peace offering that belongs to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", that person must be cut off from his people.”"
       ],
@@ -1961,7 +2035,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -1989,7 +2064,8 @@
         },
         "If anyone eats the fat of an animal from which a food offering may be presented to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the one who eats it must be cut off from his people. ",
         {
@@ -2027,7 +2103,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -2036,11 +2113,13 @@
         },
         "“Speak to the Israelites and say, ‘Anyone who presents a peace offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " must bring it as his sacrifice to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -2049,11 +2128,13 @@
         },
         "With his own hands he is to bring the food offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "; he shall bring the fat, together with the breast, and wave the breast as a wave offering before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -2129,7 +2210,8 @@
         },
         "This is the portion of the food offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for ",
         {
@@ -2137,7 +2219,8 @@
         },
         " and his sons since the day they were presented to serve ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " as priests. ",
         {
@@ -2146,7 +2229,8 @@
         },
         "On the day they were anointed, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " commanded that this be given them by the sons of ",
         {
@@ -2173,11 +2257,13 @@
         },
         "which ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " gave Moses on Mount Sinai on the day he commanded the Israelites to present their offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in the Wilderness of Sinai."
       ],
@@ -2215,7 +2301,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -2248,7 +2335,8 @@
         },
         "So Moses did as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded him, and the assembly gathered at the entrance to the meeting tent. ",
         {
@@ -2257,7 +2345,8 @@
         },
         "And Moses said to them, “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has commanded to be done.”"
       ],
@@ -2306,7 +2395,8 @@
         },
         "’s head and set the gold plate, the holy diadem, on the front of the turban, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded him."
       ],
@@ -2356,7 +2446,8 @@
         },
         "’s sons, put tunics on them, wrapped sashes around them, and tied headbands on them, just as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded him."
       ],
@@ -2412,7 +2503,8 @@
         },
         "But the bull with its hide, flesh, and dung he burned outside the camp, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded him."
       ],
@@ -2475,11 +2567,13 @@
         },
         " on the altar as a burnt offering, a pleasing aroma, a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", just as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses."
       ],
@@ -2565,7 +2659,8 @@
         },
         "And from the basket of unleavened bread that was before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", he took one cake of unleavened bread, one cake of bread made with oil, and one wafer, and he placed them on the fat portions and on the right thigh. ",
         {
@@ -2578,7 +2673,8 @@
         },
         " and his sons and waved them before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " as a wave offering."
       ],
@@ -2596,7 +2692,8 @@
         },
         "Then Moses took these from their hands and burned them on the altar with the burnt offering. This was an ordination offering, a pleasing aroma, a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -2609,11 +2706,13 @@
         },
         " of ordination—and waved it before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " as a wave offering, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded him."
       ],
@@ -2689,7 +2788,8 @@
         },
         "What has been done today has been commanded by ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in order to make atonement on your behalf. ",
         {
@@ -2698,7 +2798,8 @@
         },
         "You must remain at the entrance to the meeting tent day and night for seven days and keep ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s charge so that you will not die, for this is what I have been commanded.”"
       ],
@@ -2720,7 +2821,8 @@
         },
         " and his sons did everything ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded through Moses."
       ],
@@ -2774,7 +2876,8 @@
         },
         " for a burnt offering, both without blemish, and present them before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -2796,11 +2899,13 @@
         },
         " for a peace offering to sacrifice before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and a grain offering mixed with oil. For today ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will appear to you.’”"
       ],
@@ -2819,7 +2924,8 @@
         },
         "So they took what Moses had commanded to the front of the meeting tent, and the whole congregation drew near and stood before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -2828,11 +2934,13 @@
         },
         "And Moses said, “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has commanded you to do, so that the glory of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " may appear to you.”"
       ],
@@ -2854,7 +2962,8 @@
         },
         ", “Approach the altar and sacrifice your sin offering and your burnt offering to make atonement for yourself and for the people. And sacrifice the people’s offering to make atonement for them, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has commanded.”"
       ],
@@ -2890,7 +2999,8 @@
         },
         "On the altar he burned the fat, the kidneys, and the lobe of the liver from the sin offering, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses. ",
         {
@@ -3022,7 +3132,8 @@
         },
         "but he waved the breasts and the right thigh as a wave offering before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", as Moses had commanded."
       ],
@@ -3061,7 +3172,8 @@
         },
         " then entered the meeting tent. When they came out, they blessed the people, and the glory of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " appeared to all the people. ",
         {
@@ -3070,7 +3182,8 @@
         },
         "Fire came out from the presence of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and consumed the burnt offering and the fat portions on the altar. And when all the people saw it, they shouted for joy and fell facedown."
       ],
@@ -3116,7 +3229,8 @@
         },
         " fire before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", contrary to his command. ",
         {
@@ -3125,11 +3239,13 @@
         },
         "So fire came out from the presence of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and consumed them, and they died in the presence of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -3152,7 +3268,8 @@
         },
         ", “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " meant when he said:"
       ],
@@ -3264,7 +3381,8 @@
         },
         " and do not tear your garments, or else you will die, and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will be angry with the whole congregation. But your brothers, the whole house of ",
         {
@@ -3272,7 +3390,8 @@
         },
         ", may mourn on account of the fire that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has ignited. ",
         {
@@ -3281,7 +3400,8 @@
         },
         "You shall not go outside the entrance to the meeting tent, or you will die, for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s anointing oil is on you.”"
       ],
@@ -3319,7 +3439,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to ",
         {
@@ -3342,7 +3463,8 @@
         },
         "so that you may teach the Israelites all the statutes that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has given them through Moses.”"
       ],
@@ -3368,7 +3490,8 @@
         },
         " and Ithamar, “Take the grain offering that remains from the food offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and eat it without leaven beside the altar, because it is most holy. ",
         {
@@ -3377,7 +3500,8 @@
         },
         "You shall eat it in a holy place, because it is your share and your sons’ share of the food offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "; for this is what I have been commanded."
       ],
@@ -3409,11 +3533,13 @@
         },
         "They are to bring the thigh of the contribution and the breast of the wave offering, together with the fat portions of the food offerings, to wave as a wave offering before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". It will belong permanently to you and your children, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has commanded.”"
       ],
@@ -3444,7 +3570,8 @@
         },
         "“Why didn’t you eat the sin offering in the holy place? For it is most holy; it was given to you to take away the guilt of the congregation by making atonement for them before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -3471,11 +3598,13 @@
         },
         " replied to Moses, “Behold, this very day they presented their sin offering and their burnt offering before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". Since these things have happened to me, if I had eaten the sin offering today, would it have been acceptable in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "?”"
       ],
@@ -3526,7 +3655,8 @@
           "v": 1
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " spoke again to Moses and ",
         {
@@ -4023,7 +4153,8 @@
         },
         "For I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God; consecrate yourselves, therefore, and be holy, because I am holy.",
         {
@@ -4036,7 +4167,8 @@
         },
         "For I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", who brought you up out of the land of Egypt so that I would be your God; therefore be holy, because I am holy."
       ],
@@ -4088,7 +4220,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -4150,7 +4283,8 @@
         },
         "And the priest will present them before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and make atonement for her; and she shall be ",
         {
@@ -4211,7 +4345,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses and ",
         {
@@ -4777,7 +4912,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -4880,7 +5016,8 @@
         },
         "The priest who performs the purification shall present the one to be purified, together with these offerings, before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " at the entrance to the meeting tent."
       ],
@@ -4898,7 +5035,8 @@
         },
         "Then the priest is to take one of the male lambs and present it as a guilt offering, along with the log of olive oil; and he must wave them as a wave offering before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -4931,7 +5069,8 @@
         },
         "dip his right forefinger into the oil in his left palm, and sprinkle some of the oil with his finger seven times before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -4954,7 +5093,8 @@
         },
         "The rest of the oil in his palm, the priest is to put on the head of the one to be purified, to make atonement for him before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -5005,7 +5145,8 @@
         },
         "On the eighth day he is to bring them for his purification to the priest at the entrance to the meeting tent before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -5014,7 +5155,8 @@
         },
         "The priest shall take the lamb for the guilt offering, along with the log of olive oil, and wave them as a wave offering before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -5042,7 +5184,8 @@
         },
         "and sprinkle with his right forefinger some of the oil in his left palm seven times before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -5065,7 +5208,8 @@
         },
         "The rest of the oil in his palm, the priest is to put on the head of the one to be purified, to make atonement for him before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -5083,7 +5227,8 @@
         },
         " together with the grain offering. In this way the priest will make atonement before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for the one to be purified."
       ],
@@ -5125,7 +5270,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses and ",
         {
@@ -5414,7 +5560,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses and ",
         {
@@ -5547,7 +5694,8 @@
         },
         "On the eighth day he is to take two turtledoves or two young pigeons, come before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " at the entrance to the meeting tent, and give them to the priest. ",
         {
@@ -5556,7 +5704,8 @@
         },
         "The priest is to sacrifice them, one as a sin offering and the other as a burnt offering. In this way the priest will make atonement for the man before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " because of his discharge."
       ],
@@ -5714,7 +5863,8 @@
         },
         "The priest is to sacrifice one as a sin offering and the other as a burnt offering. In this way the priest will make atonement for her before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for her impure discharge."
       ],
@@ -5789,7 +5939,8 @@
         },
         "Now ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoke to Moses after the death of two of ",
         {
@@ -5797,7 +5948,8 @@
         },
         "’s sons when they approached the presence of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -5806,7 +5958,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses: “Tell your brother ",
         {
@@ -5885,7 +6038,8 @@
         },
         "Then he shall take the two goats and present them before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " at the entrance to the meeting tent."
       ],
@@ -5907,7 +6061,8 @@
         },
         " casts lots for the two goats, one for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and the other for the scapegoat,",
         {
@@ -5924,7 +6079,8 @@
         },
         " for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and sacrifice it as a sin offering. ",
         {
@@ -5937,7 +6093,8 @@
         },
         " as the scapegoat shall be presented alive before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to make atonement by sending it into the wilderness as the scapegoat."
       ],
@@ -5964,7 +6121,8 @@
         },
         "Then he must take a censer full of burning coals from the altar before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and two handfuls of finely ground fragrant incense, and take them inside the veil. ",
         {
@@ -5973,7 +6131,8 @@
         },
         "He is to put the incense on the fire before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and the cloud of incense will cover the mercy seat above the witness ",
         {
@@ -6049,7 +6208,8 @@
         },
         "Then he shall go out to the altar that is before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and make atonement for it. He is to take some of the bull’s blood and some of the goat’s blood and put it on all the horns of the altar. ",
         {
@@ -6180,7 +6340,8 @@
         },
         " you, and you will be purified from all your sins before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -6227,7 +6388,8 @@
       "parts": [
         "And all this was done as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses."
       ],
@@ -6260,7 +6422,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -6273,7 +6436,8 @@
         },
         ", his sons, and all the Israelites and tell them this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has commanded: ",
         {
@@ -6295,7 +6459,8 @@
         },
         "instead of bringing it to the entrance to the meeting tent to present it as an offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " before his •home—that man shall incur bloodguilt. He has shed blood and must be cut off from among his people."
       ],
@@ -6314,11 +6479,13 @@
         },
         "For this reason the Israelites will bring to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " the sacrifices they have been offering in the open fields. They are to bring them to the priest at the entrance to the meeting tent and offer them as sacrifices of peace offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -6327,11 +6494,13 @@
         },
         "The priest will then splatter the blood on the altar of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " at the entrance to the meeting tent and burn the fat as a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -6376,7 +6545,8 @@
         },
         "but does not bring it to the entrance to the meeting tent to sacrifice it to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", that man must be cut off from his people."
       ],
@@ -6494,7 +6664,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -6503,7 +6674,8 @@
         },
         "“Speak to the Israelites and tell them: I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God. ",
         {
@@ -6527,7 +6699,8 @@
         },
         "You are to practice my judgments and keep my statutes by walking in them. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God. ",
         {
@@ -6540,7 +6713,8 @@
         },
         " I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -6562,7 +6736,8 @@
         },
         " I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -6780,7 +6955,8 @@
         },
         " to Molech, for you must not profane the name of your God. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -6874,7 +7050,8 @@
         },
         "You must keep my charge not to practice any of the abominable customs that were practiced before you, so that you do not defile yourselves by them. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God.”"
       ],
@@ -6907,7 +7084,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -6920,7 +7098,8 @@
         },
         " and tell them: Be holy because I, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God, am holy.",
         {
@@ -6942,7 +7121,8 @@
         },
         "Each of you must respect his mother and father, and you must keep my Sabbaths. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God."
       ],
@@ -6960,7 +7140,8 @@
         },
         "Do not turn to idols or make for yourselves molten gods. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God."
       ],
@@ -6978,7 +7159,8 @@
         },
         "When you sacrifice a peace offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", you shall offer it for your acceptance. ",
         {
@@ -6997,7 +7179,8 @@
         },
         "Whoever eats it will bear his iniquity, for he has profaned what is holy to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". That person must be cut off from his people."
       ],
@@ -7035,7 +7218,8 @@
         },
         "You must not strip your vineyard bare or gather its fallen grapes. Leave them for the poor and the foreigner. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God."
       ],
@@ -7067,7 +7251,8 @@
         },
         "You must not swear falsely by my name and so profane the name of your God. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -7109,7 +7294,8 @@
         },
         "You must not curse the deaf or place a stumbling block before the blind, but you shall fear your God. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -7155,7 +7341,8 @@
         },
         " of your neighbor. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -7182,7 +7369,8 @@
         },
         " I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -7233,7 +7421,8 @@
         },
         " to the entrance to the meeting tent as his guilt offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -7242,7 +7431,8 @@
         },
         "The priest shall make atonement on his behalf before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " with the ",
         {
@@ -7273,7 +7463,8 @@
         },
         "In the fourth year all its fruit must be consecrated as a praise offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -7282,7 +7473,8 @@
         },
         "But in the fifth year you may eat its fruit; thus your harvest will be increased. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God."
       ],
@@ -7338,7 +7530,8 @@
         },
         "You must not make any cuts in your bodies for the dead or put tattoo marks on yourselves. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -7370,7 +7563,8 @@
         },
         "You must keep my Sabbaths and have reverence for my sanctuary. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -7388,7 +7582,8 @@
         },
         "You must not turn to mediums or spiritists; do not seek them out, or you will be defiled by them. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God."
       ],
@@ -7406,7 +7601,8 @@
         },
         "You are to rise in the presence of the elderly, honor the aged, and fear your God. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -7429,7 +7625,8 @@
         },
         "You must treat the foreigner living among you as native-born and love him as yourself, for you were foreigners in the land of Egypt. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God."
       ],
@@ -7460,7 +7657,8 @@
         },
         " I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God, who brought you out of the land of Egypt."
       ],
@@ -7478,7 +7676,8 @@
         },
         "You must keep all my statutes and all my ordinances and follow them. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -7516,7 +7715,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -7582,7 +7782,8 @@
         },
         "Consecrate yourselves, therefore, and be holy, because I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God. ",
         {
@@ -7591,7 +7792,8 @@
         },
         "And you shall keep my statutes and practice them. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " who sanctifies you."
       ],
@@ -7851,7 +8053,8 @@
         },
         "But I have told you that you will inherit their land, since I will give it to you as an inheritance—a land flowing with milk and honey. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God, who has set you apart from the peoples."
       ],
@@ -7874,7 +8077,8 @@
         },
         "You are to be holy to me because I, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", am holy, and I have set you apart from the nations to be my own."
       ],
@@ -7921,7 +8125,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, “Speak to ",
         {
@@ -7964,7 +8169,8 @@
         },
         "They must be holy to their God and not profane the name of their God. Because they present to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " the food offerings, the food of their God, they must be holy."
       ],
@@ -7987,7 +8193,8 @@
         },
         "You are to regard him as holy, since he presents the food of your God. He shall be holy to you, because I ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " am holy—I who set you apart. ",
         {
@@ -8024,7 +8231,8 @@
         },
         "He must not leave or desecrate the sanctuary of his God, for the consecration of the anointing oil of his God is on him. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8052,7 +8260,8 @@
         },
         "so that he does not defile his offspring among his people, for I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " who sanctifies him.”"
       ],
@@ -8080,7 +8289,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -8135,7 +8345,8 @@
         },
         " the priest who has a defect shall approach to present the food offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". Since he has a defect, he is not to come near to offer the food of his God. ",
         {
@@ -8149,7 +8360,8 @@
         },
         "but because he has a defect, he must not go near the veil or approach the altar, so as not to desecrate my sanctuaries. For I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " who sanctifies them.’”"
       ],
@@ -8200,7 +8412,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -8213,7 +8426,8 @@
         },
         " and his sons to treat with respect the sacred offerings that the Israelites have consecrated to me, so that they do not profane my holy name. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8232,11 +8446,13 @@
         },
         "Tell them that for the generations to come, if any of their descendants in a state of impurity approaches the sacred offerings that the Israelites consecrate to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", that person must be cut off from my presence. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8291,7 +8507,8 @@
         },
         "He must not eat anything found dead or torn by wild animals, which would make him impure. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -8300,7 +8517,8 @@
         },
         "The priests must keep my charge, lest they bear the guilt and die because they profane it. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " who sanctifies them."
       ],
@@ -8361,7 +8579,8 @@
         },
         "The priests must not profane the sacred offerings that the Israelites present to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         {
           "c": 22,
@@ -8369,7 +8588,8 @@
         },
         "by allowing the people to eat the sacred offerings and thus to bear the punishment for guilt. For I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " who sanctifies them.”"
       ],
@@ -8397,7 +8617,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -8414,7 +8635,8 @@
         },
         " or any foreign resident who presents a gift for a burnt offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", whether to fulfill a vow or as a freewill offering, ",
         {
@@ -8442,7 +8664,8 @@
         },
         "When a man presents a peace offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from the herd or flock to fulfill a vow or as a freewill offering, it must be without blemish or defect to be acceptable. ",
         {
@@ -8451,11 +8674,13 @@
         },
         "You are not to present to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " any animal that is blind, injured, or maimed, or anything with a running sore, a festering rash, or a scab; you must not put any of these on the altar as a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8482,7 +8707,8 @@
         },
         "You are not to present to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " an animal whose testicles are bruised, crushed, torn, or cut; you are not to sacrifice them in your land. ",
         {
@@ -8505,7 +8731,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -8518,7 +8745,8 @@
         },
         " a sheep, or a goat is born, it must remain with its mother for seven days. From the eighth day on, it will be acceptable as a food offering presented to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -8545,7 +8773,8 @@
         },
         "When you sacrifice a thank offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", offer it so that it may be acceptable on your behalf. ",
         {
@@ -8554,7 +8783,8 @@
         },
         "It must be eaten that same day. Do not leave any of it until morning. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8572,7 +8802,8 @@
         },
         "You are to keep my commandments and practice them. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -8581,7 +8812,8 @@
         },
         "You must not profane my holy name. I must be acknowledged as holy among the Israelites. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " who sanctifies you, ",
         {
@@ -8590,7 +8822,8 @@
         },
         "who brought you out of the land of Egypt to be your God. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -8628,7 +8861,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -8637,7 +8871,8 @@
         },
         "“Speak to the Israelites and say to them, ‘These are my appointed feasts, the feasts of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " that you are to proclaim as sacred assemblies."
       ],
@@ -8656,7 +8891,8 @@
         },
         "For six days work may be done, but the seventh day is a Sabbath of complete rest, a day of sacred assembly. You must not do any work; wherever you live, it is a Sabbath to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8689,7 +8925,8 @@
         },
         "These are ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s appointed feasts, the sacred assemblies you are to proclaim at their appointed times. ",
         {
@@ -8698,7 +8935,8 @@
         },
         "The Passover to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " begins at twilight on the fourteenth",
         {
@@ -8715,7 +8953,8 @@
         },
         " to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". For seven days you must eat unleavened bread. ",
         {
@@ -8729,7 +8968,8 @@
         },
         "For seven days you are to present a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". On the seventh day there shall be a sacred assembly; you must not do any regular work.’”"
       ],
@@ -8757,7 +8997,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -8771,7 +9012,8 @@
         },
         "And he shall wave the sheaf before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " so that it may be accepted on your behalf; the priest is to wave it on the day after the Sabbath."
       ],
@@ -8789,7 +9031,8 @@
         },
         "On the day you wave the sheaf, you shall offer a year-old lamb without blemish as a burnt offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ",
         {
@@ -8802,7 +9045,8 @@
         },
         " mixed with oil—a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", a pleasing aroma—and its drink offering of a quarter hin of wine.",
         {
@@ -8857,7 +9101,8 @@
         },
         "You shall count off fifty days until the day after the seventh Sabbath, and then present an offering of new grain to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8875,7 +9120,8 @@
         },
         "Bring two loaves of bread from your dwellings as a wave offering, each made from two-tenths of an ephah of fine flour, baked with leaven, as the firstfruits to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8893,11 +9139,13 @@
         },
         "Along with the bread you are to present seven unblemished male lambs a year old, one young bull, and two rams. They will be a burnt offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", together with their grain offerings and drink offerings—a food offering, a pleasing aroma to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8920,11 +9168,13 @@
         },
         "The priest is to wave the lambs as a wave offering before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", together with the bread of the firstfruits. The bread and the two lambs shall be holy to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for the priest."
       ],
@@ -8956,7 +9206,8 @@
         },
         "When you reap the harvest of your land, do not reap all the way to the edges of your field or gather the gleanings of your harvest. Leave them for the poor and the foreign resident. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God.’”"
       ],
@@ -8988,7 +9239,8 @@
           "v": 23
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " also said to Moses, ",
         {
@@ -9006,7 +9258,8 @@
         },
         "You must not do any regular work, but you are to present a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".’”"
       ],
@@ -9039,7 +9292,8 @@
         },
         "Again ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -9052,7 +9306,8 @@
         },
         " and present a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -9070,7 +9325,8 @@
         },
         "On this day you are not to do any work, for it is the Day of Atonement, when atonement is made for you before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God. ",
         {
@@ -9132,7 +9388,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -9145,7 +9402,8 @@
         },
         " to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " begins, and it continues for seven days. ",
         {
@@ -9159,11 +9417,13 @@
         },
         "For seven days you are to present a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". On the eighth day you are to hold a sacred assembly and present a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". It is a solemn assembly; you must not do any regular work."
       ],
@@ -9181,11 +9441,13 @@
         },
         "These are ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s appointed feasts, which you are to proclaim as sacred assemblies for presenting food offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "—burnt offerings and grain offerings, sacrifices and drink offerings, each on its designated day. ",
         {
@@ -9194,11 +9456,13 @@
         },
         "These offerings are in addition to the offerings for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s Sabbaths, and in addition to your gifts, to all your vow offerings, and to all the freewill offerings you give to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -9216,7 +9480,8 @@
         },
         "On the fifteenth day of the seventh month, after you have gathered the produce of the land, you are to celebrate a feast to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for seven days. There shall be complete rest on the first day and also on the eighth day."
       ],
@@ -9238,7 +9503,8 @@
         },
         " of the brook. And you are to rejoice before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God for seven days. ",
         {
@@ -9247,7 +9513,8 @@
         },
         "You are to celebrate this as a feast to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " for seven days each year. This is a permanent statute for the generations to come; you are to celebrate it in the seventh month."
       ],
@@ -9278,7 +9545,8 @@
         },
         "so that your descendants may know that I made the Israelites dwell in booths when I brought them out of the land of Egypt. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God.’”"
       ],
@@ -9296,7 +9564,8 @@
         },
         "So Moses announced to the Israelites the appointed feasts of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -9334,7 +9603,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -9370,7 +9640,8 @@
         },
         " is to tend the lamps continually before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from evening until morning. This is to be a permanent statute for the generations to come. ",
         {
@@ -9379,7 +9650,8 @@
         },
         "He shall tend the lamps on the pure gold lampstand before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " continually."
       ],
@@ -9421,7 +9693,8 @@
         },
         "and set them in two rows—six per row—on the table of pure gold before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -9430,7 +9703,8 @@
         },
         "And you are to place pure frankincense near each row, so that it may serve as a memorial portion for the bread, a food offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -9448,7 +9722,8 @@
         },
         "Every Sabbath day the bread is to be set out before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " on behalf of the Israelites as a permanent covenant. ",
         {
@@ -9461,7 +9736,8 @@
         },
         " and his sons, who are to eat it in a holy place; for it is to him a most holy part of the food offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "—his portion forever.”"
       ],
@@ -9512,7 +9788,8 @@
         },
         "They placed him in custody until the will of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " should be made clear to them."
       ],
@@ -9530,7 +9807,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -9562,7 +9840,8 @@
         },
         "Whoever blasphemes the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " must surely be put to death; the whole assembly must surely stone him, whether he is a foreign resident or native; if he blasphemes the Name, he must be put to death."
       ],
@@ -9633,7 +9912,8 @@
         },
         "You are to have the same standard of law for the foreign resident and the native; for I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God.’”"
       ],
@@ -9651,7 +9931,8 @@
         },
         "Then Moses spoke to the Israelites, and they took the blasphemer outside the camp and stoned him. So the Israelites did as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded Moses."
       ],
@@ -9689,7 +9970,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses on Mount Sinai, ",
         {
@@ -9698,7 +9980,8 @@
         },
         "“Speak to the Israelites and say to them: When you enter the land that I am giving you, the land itself must observe a Sabbath to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -9722,7 +10005,8 @@
         },
         "But in the seventh year there shall be a Sabbath of complete rest for the land—a Sabbath to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -9875,7 +10159,8 @@
         },
         "Do not take advantage of each other, but fear your God; for I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God."
       ],
@@ -10082,7 +10367,8 @@
         },
         "I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God, who brought you out of the land of Egypt to give you the land of Canaan and to be your God."
       ],
@@ -10245,7 +10531,8 @@
         },
         "For the Israelites are my servants. They are my servants, whom I brought out of the land of Egypt. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God."
       ],
@@ -10278,7 +10565,8 @@
         },
         "“You must not make idols for yourselves or set up a carved image or sacred pillar; you must not place a sculpted stone in your land to bow down to it. For I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God."
       ],
@@ -10297,7 +10585,8 @@
         },
         "You must keep my Sabbaths and have reverence for my sanctuary. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -10400,7 +10689,8 @@
         },
         "I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God, who brought you out of the land of Egypt so that you would no longer be slaves to the Egyptians. I broke the bars of your yoke and enabled you to walk in uprightness."
       ],
@@ -10708,7 +10998,8 @@
         },
         "Yet in spite of this, when they are in the land of their enemies, I will not reject or despise them so as to destroy them and break my covenant with them; for I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " their God. ",
         {
@@ -10717,7 +11008,8 @@
         },
         "But for their sake I will remember the covenant with their fathers, whom I brought out of the land of Egypt in the sight of the nations, that I might be their God. I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -10735,7 +11027,8 @@
         },
         "These are the statutes, ordinances, and laws that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " established between himself and the Israelites through Moses on Mount Sinai."
       ],
@@ -10768,7 +11061,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to Moses, ",
         {
@@ -10777,7 +11071,8 @@
         },
         "“Speak to the Israelites and say to them, ‘When someone makes a special vow to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " involving the value of persons, ",
         {
@@ -10870,11 +11165,13 @@
         },
         "If he vows an animal that may be brought as an offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", any such animal given to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " shall be holy. ",
         {
@@ -10897,7 +11194,8 @@
         },
         "But if the vow involves any of the impure animals that may not be brought as an offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the animal must be presented before the priest. ",
         {
@@ -10925,7 +11223,8 @@
         },
         "Now if a man consecrates his house as holy to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", then the priest shall value it either as good or bad. The price will stand just as the priest values it. ",
         {
@@ -10948,7 +11247,8 @@
         },
         "If a man consecrates to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " a parcel of his land, then your valuation shall be proportional to the seed required for it—fifty shekels of silver for every homer of barley seed.",
         {
@@ -10999,7 +11299,8 @@
         },
         "When the field is released in the Jubilee, it will become holy, like a field devoted to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "; it becomes the property of the priests."
       ],
@@ -11017,7 +11318,8 @@
         },
         "Now if a man consecrates to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " a field he has purchased, which is not a part of his own property, ",
         {
@@ -11026,7 +11328,8 @@
         },
         "then the priest shall calculate for him the value up to the Year of Jubilee, and the man shall pay the assessed value on that day as a sacred offering to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -11057,11 +11360,13 @@
         },
         "But no one may consecrate a firstborn of the livestock, because a firstborn belongs to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". Whether it is an ox or a sheep, it is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s. ",
         {
@@ -11088,11 +11393,13 @@
         },
         " to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from all he owns—whether a man, an animal, or his inherited land—can be sold or redeemed; everything so devoted is most holy to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -11139,11 +11446,13 @@
         },
         "Thus any tithe from the land, whether from the seed of the land or the fruit of the trees, belongs to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "; it is holy to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -11166,7 +11475,8 @@
         },
         "Every tenth animal from the herd or flock that passes under the shepherd’s rod will be holy to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -11189,7 +11499,8 @@
         },
         "These are the commandments that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " gave to Moses for the Israelites on Mount Sinai."
       ],

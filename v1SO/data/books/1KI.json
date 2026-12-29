@@ -272,7 +272,8 @@
         },
         "“My lord,” she replied, “you yourself swore to your maidservant by ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God: ‘Surely your son ",
         {
@@ -438,7 +439,8 @@
         },
         "And the king swore an oath, saying, “As surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lives, who has redeemed my life from all distress, ",
         {
@@ -447,7 +449,8 @@
         },
         "I will carry out this very day exactly what I swore to you by ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -588,7 +591,8 @@
         },
         "“Amen,” replied Benaiah son of Jehoiada. “May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of my lord the king, so declare it. ",
         {
@@ -597,7 +601,8 @@
         },
         "Just as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " was with my lord the king, so may he be with ",
         {
@@ -825,7 +830,8 @@
         },
         "saying, ‘Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -978,7 +984,8 @@
         },
         "And keep the charge of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God to walk in his ways and to keep his statutes, commandments, ordinances, and decrees, as written in the Law of Moses, so that you may prosper in all you do and wherever you turn, ",
         {
@@ -987,7 +994,8 @@
         },
         "and so that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " may fulfill his promise to me: ‘If your descendants take heed to walk faithfully before me with all their heart and soul, you will never fail to have a man on the throne of ",
         {
@@ -1068,7 +1076,8 @@
         },
         " the son of Gera, the Benjamite from Bahurim who is with you. He called down bitter curses against me on the day I went to Mahanaim, but when he came down to meet me at the Jordan, I swore to him by ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": ‘I will never put you to the sword.’ ",
         {
@@ -1225,7 +1234,8 @@
         },
         " expected that I should reign, but the kingship has turned to my brother, for it has come to him from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -1372,7 +1382,8 @@
         },
         " swore by ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": “May God punish me, and ever so severely, if Adonijah has not made this request at the expense of his life. ",
         {
@@ -1381,7 +1392,8 @@
         },
         "And now, as surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lives—the One who established me, who set me on the throne of my father ",
         {
@@ -1423,11 +1435,7 @@
         {
           "name": "Abiathar"
         },
-        " the priest, “Go back to your fields in Anathoth. Even though you deserve to die, I will not put you to death at this time, since you carried the box of ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        " the priest, “Go back to your fields in Anathoth. Even though you deserve to die, I will not put you to death at this time, since you carried the box of the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -1451,11 +1459,13 @@
         },
         " from the priesthood of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and thus fulfilled the word that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had spoken at Shiloh against the house of ",
         {
@@ -1487,7 +1497,8 @@
         },
         "When the news reached Joab, who had conspired with Adonijah but not with Absalom, he fled to the tent of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and took hold of the horns of the altar."
       ],
@@ -1509,7 +1520,8 @@
         },
         ": “Joab has fled to the tent of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and is now beside the altar.”"
       ],
@@ -1541,7 +1553,8 @@
         },
         "And Benaiah entered the tent of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and said to Joab, “The king says, ‘Come out!’”"
       ],
@@ -1583,7 +1596,8 @@
           "v": 32
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " will bring his bloodshed back upon his own head, for without the knowledge of my father ",
         {
@@ -1608,7 +1622,8 @@
         },
         ", his descendants, his house, and his throne, there shall be peace from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " forever.”"
       ],
@@ -1769,7 +1784,8 @@
         },
         " and said to him, “Did I not make you swear by ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and warn you, ‘On the day you leave and go elsewhere, know for sure that you will die’? And you told me, ‘The sentence is fair; I will comply.’ ",
         {
@@ -1778,7 +1794,8 @@
         },
         "So why have you not kept your oath to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and the command that I gave you?”"
       ],
@@ -1800,7 +1817,8 @@
         },
         ". Therefore ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will bring your evil back upon your head. ",
         {
@@ -1817,7 +1835,8 @@
         },
         "’s throne will remain secure before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " forever.”"
       ],
@@ -1889,7 +1908,8 @@
         },
         " until he had finished building his palace and the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", as well as the wall around Jerusalem."
       ],
@@ -1908,7 +1928,8 @@
         },
         "The people, however, were still sacrificing on the high places because a house for the Name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had not yet been built. ",
         {
@@ -1921,7 +1942,8 @@
         },
         " loved ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and walked in the statutes of his father ",
         {
@@ -1961,7 +1983,8 @@
         },
         "One night at Gibeon ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " appeared to ",
         {
@@ -2044,10 +2067,7 @@
           "c": 3,
           "v": 10
         },
-        "Now it pleased ",
-        {
-          "name": "HWHI"
-        },
+        "Now it pleased the Lord",
         {
           "fn": "3-10"
         },
@@ -2106,11 +2126,7 @@
         {
           "name": "Solomon"
         },
-        " awoke, and indeed it had been a dream. So he returned to Jerusalem, stood before ",
-        {
-          "name": "HWHI"
-        },
-        "’s covenant box, and offered burnt offerings and peace offerings. Then he held a feast for all his servants."
+        " awoke, and indeed it had been a dream. So he returned to Jerusalem, stood before the Lord’s covenant box, and offered burnt offerings and peace offerings. Then he held a feast for all his servants."
       ],
       "classes": [
         "m"
@@ -3066,11 +3082,13 @@
         },
         ", he could not build a house for the Name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " his God until ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had put his enemies under his feet. ",
         {
@@ -3079,7 +3097,8 @@
         },
         "But now ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " my God has given me rest on every side, and there is no adversary or crisis."
       ],
@@ -3098,11 +3117,13 @@
         },
         "So behold, I plan to build a house for the Name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " my God, according to what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to my father ",
         {
@@ -3159,7 +3180,8 @@
         },
         "’s message, he rejoiced greatly and said, “Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " this day! He has given ",
         {
@@ -3248,7 +3270,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " gave ",
         {
@@ -3399,7 +3422,8 @@
         },
         " the second month, he began to build the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -3422,7 +3446,8 @@
         },
         " built for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " was sixty cubits long, twenty cubits wide, and thirty cubits high.",
         {
@@ -3581,7 +3606,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -3706,7 +3732,8 @@
         },
         " also prepared the inner sanctuary within the temple to set ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s covenant box there. ",
         {
@@ -3925,7 +3952,8 @@
         },
         "The foundation of the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " was laid in the fourth year of ",
         {
@@ -4123,7 +4151,8 @@
         },
         "The great courtyard was surrounded by three rows of dressed stone and a row of trimmed cedar beams, as were the inner courtyard and portico of the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -4563,7 +4592,8 @@
         },
         " in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ":"
       ],
@@ -4700,7 +4730,8 @@
         },
         " in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " were made of burnished bronze. ",
         {
@@ -4753,7 +4784,8 @@
         },
         " also made all the furnishings for the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ":"
       ],
@@ -4853,7 +4885,8 @@
         },
         " had performed for the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " was completed."
       ],
@@ -4875,7 +4908,8 @@
         },
         " had dedicated—the silver, the gold, and the furnishings—and he placed them in the treasuries of the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -4921,7 +4955,8 @@
         },
         "—all the tribal heads and family leaders of the Israelites—to bring up ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s covenant box from Zion, the City of ",
         {
@@ -4973,7 +5008,8 @@
         },
         "and they brought up the ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s box and the meeting tent with all its sacred furnishings. So the priests and Levites carried them up."
       ],
@@ -5013,7 +5049,8 @@
         },
         "Then the priests brought ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s covenant box to its place in the inner sanctuary of the temple, the Most Holy Place,",
         {
@@ -5063,7 +5100,8 @@
         },
         " where ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had made a covenant with the Israelites after they had come out of the land of Egypt."
       ],
@@ -5081,7 +5119,8 @@
         },
         "And when the priests came out of the Holy Place, the cloud filled the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         {
           "c": 8,
@@ -5089,11 +5128,13 @@
         },
         "so that the priests could not stand there to minister because of the cloud. For the glory of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " filled the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -5140,7 +5181,8 @@
       "parts": [
         "“",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         {
           "fn": "8-12"
@@ -5215,7 +5257,8 @@
       "parts": [
         "“Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -5267,7 +5310,8 @@
         },
         " to build a house for the Name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -5280,7 +5324,8 @@
         },
         "But ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to my father ",
         {
@@ -5308,7 +5353,8 @@
         },
         "Now ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has fulfilled the word that he spoke. I have succeeded my father ",
         {
@@ -5320,11 +5366,13 @@
         },
         ", as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " promised. I have built the house for the Name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -5337,7 +5385,8 @@
         },
         "And there I have provided a place for the box, which contains the covenant of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " that he made with our fathers when he brought them out of the land of Egypt.”"
       ],
@@ -5375,7 +5424,8 @@
         },
         " stood before the altar of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in front of the whole community of ",
         {
@@ -5664,7 +5714,8 @@
         },
         "When your people go to war against their enemies, wherever you send them, and when they pray to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in the direction of the city you have chosen and the house I have built for your Name, ",
         {
@@ -5771,11 +5822,13 @@
         },
         " had finished praying this entire prayer and petition to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", he got up before the altar of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", where he had been kneeling with his hands spread out toward heaven. ",
         {
@@ -5802,7 +5855,8 @@
         },
         "“Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", who has given rest to his people ",
         {
@@ -5825,7 +5879,8 @@
         },
         "May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God be with us, as he was with our fathers. May he never leave us or forsake us. ",
         {
@@ -5849,11 +5904,13 @@
         },
         "And may these words with which I have made my petition before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " be near to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God day and night, so that he may uphold the cause of his servant and of his people ",
         {
@@ -5866,7 +5923,8 @@
         },
         "so that all the peoples of the earth may know that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is God. There is no other!"
       ],
@@ -5885,7 +5943,8 @@
         },
         "So let your heart be fully devoted to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God, as it is this day, to walk in his statutes and to keep his commandments.”"
       ],
@@ -5923,7 +5982,8 @@
         },
         " with him offered sacrifices before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -5936,11 +5996,13 @@
         },
         " offered as peace offerings to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " 22,000 oxen and 120,000 sheep. So the king and all the Israelites dedicated the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -5958,11 +6020,13 @@
         },
         "On that same day the king consecrated the middle of the courtyard in front of the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and there he offered the burnt offerings, the grain offerings, and the fat of the peace offerings, since the bronze altar before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " was too small to contain all these offerings."
       ],
@@ -5988,7 +6052,8 @@
         },
         " with him—a great •gathering of the community from Lebo-hamath to the Brook of Egypt—kept the feast before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God for seven days and seven more days—fourteen days in all."
       ],
@@ -6014,7 +6079,8 @@
         },
         " sent the people away. So they blessed the king and went home, joyful and glad in heart for all the good things that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had done for his servant ",
         {
@@ -6064,7 +6130,8 @@
         },
         " had finished building the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and the royal palace, and had achieved all that he had desired to do, ",
         {
@@ -6072,7 +6139,8 @@
           "v": 2
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " appeared to him a second time, as he had appeared to him at Gibeon. ",
         {
@@ -6081,7 +6149,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to him:"
       ],
@@ -6183,7 +6252,8 @@
         },
         " all who pass by it will be appalled and will hiss and say, ‘Why has ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " done such a thing to this land and to this temple?’ ",
         {
@@ -6192,11 +6262,13 @@
         },
         "And others will answer, ‘Because they have forsaken ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " their God who brought their fathers out of the land of Egypt, and have embraced other gods, worshiping and serving them—because of this, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has brought all this disaster upon them.’”"
       ],
@@ -6234,7 +6306,8 @@
         },
         " built these two houses, the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and the royal palace, ",
         {
@@ -6313,7 +6386,8 @@
         },
         " imposed to build the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", his own palace, the supporting terraces,",
         {
@@ -6475,11 +6549,13 @@
         },
         " offered burnt offerings and peace offerings on the altar he had built for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", burning incense with them before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". So he completed the temple."
       ],
@@ -6569,7 +6645,8 @@
         },
         " concerning the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", she came to test him with difficult questions. ",
         {
@@ -6625,7 +6702,8 @@
         },
         "the food at his table, the seating of his servants, the service and attire of his attendants, his cupbearers, and the burnt offerings he presented at the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", it took her breath away."
       ],
@@ -6662,7 +6740,8 @@
         },
         "Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God, who has delighted in you to set you on the throne of ",
         {
@@ -6670,7 +6749,8 @@
         },
         ". Because of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s eternal love for ",
         {
@@ -6723,7 +6803,8 @@
         },
         "The king made the almug wood into steps for the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and for the king’s palace, and into lyres and harps for the singers. Never before had such almug wood been brought in, nor has such been seen again to this day.)"
       ],
@@ -7013,7 +7094,8 @@
         },
         "These women were from the nations about which ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had told the Israelites, “You must not intermarry with them, for surely they will turn your hearts after their gods.” Yet ",
         {
@@ -7045,7 +7127,8 @@
         },
         " grew old, his wives turned his heart after other gods, and he was not wholeheartedly devoted to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " his God, as his father ",
         {
@@ -7074,7 +7157,8 @@
         },
         " did evil in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "; unlike his father ",
         {
@@ -7082,7 +7166,8 @@
         },
         ", he did not follow ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " completely."
       ],
@@ -7133,7 +7218,8 @@
         },
         "Now ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " grew angry with ",
         {
@@ -7141,7 +7227,8 @@
         },
         ", because his heart had turned away from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -7162,7 +7249,8 @@
         },
         " did not keep ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s command."
       ],
@@ -7180,7 +7268,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to ",
         {
@@ -7230,7 +7319,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " raised up against ",
         {
@@ -7508,7 +7598,8 @@
         },
         "and said to Jeroboam, “Take ten pieces for yourself, for this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -7947,7 +8038,8 @@
         },
         "So the king did not listen to the people, and indeed this turn of events was from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", to fulfill the word he had spoken to Jeroboam son of Nebat through Ahijah the Shilonite."
       ],
@@ -8234,7 +8326,8 @@
         },
         "that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘You are not to go up and fight against your brothers, the Israelites. Each of you must return home, for this is my doing.’”"
       ],
@@ -8248,11 +8341,13 @@
       "parts": [
         "So they listened to the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and turned back according to the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8314,7 +8409,8 @@
         },
         "If these people go up to offer sacrifices in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " at Jerusalem, their hearts will return to their lord, ",
         {
@@ -8466,7 +8562,8 @@
         },
         " to Bethel by the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -8475,11 +8572,13 @@
         },
         "And he cried out against the altar by the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “O altar, O altar, this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘A son named ",
         {
@@ -8509,7 +8608,8 @@
         },
         "That day the man of God gave a sign, saying, “",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has spoken this sign: ‘Surely the altar will be split apart, and the ashes upon it will be poured out.’”"
       ],
@@ -8532,7 +8632,8 @@
         },
         "And the altar was split apart, and the ashes poured out, according to the sign that the man of God had given by the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8550,7 +8651,8 @@
         },
         "Then the king responded to the man of God, “Intercede with ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God and pray for me that my hand may be restored.”"
       ],
@@ -8564,7 +8666,8 @@
       "parts": [
         "So the man of God interceded with ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and the king’s hand was restored to him as it was before."
       ],
@@ -8601,7 +8704,8 @@
         },
         "For this is what I was commanded by the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": ‘You must not eat bread or drink water or return by the way you came.’”"
       ],
@@ -8750,7 +8854,8 @@
         },
         "For I have been told by the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": ‘You must not eat bread or drink water there or return by the way you came.’”"
       ],
@@ -8768,7 +8873,8 @@
         },
         "Then the prophet replied, “I too am a prophet like you, and a messenger spoke to me by the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", saying, ‘Bring him back with you to your house, so that he may eat bread and drink water.’”"
       ],
@@ -8801,7 +8907,8 @@
         },
         "While they were sitting at the table, the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to the prophet who had brought him back, ",
         {
@@ -8814,15 +8921,18 @@
         },
         ", “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘Because you have defied the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and have not kept the commandment that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God gave you, ",
         {
@@ -8878,15 +8988,18 @@
         },
         "When the prophet who had brought him back from his journey heard this, he said, “It is the man of God who disobeyed the command of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". Therefore ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has delivered him to the lion, and it has mauled him and killed him, according to the word that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had spoken to him.”"
       ],
@@ -8938,7 +9051,8 @@
         },
         "for the message that he cried out by the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " against the altar in Bethel and against all the shrines on the high places in the cities of Samaria will surely come to pass.”"
       ],
@@ -9024,7 +9138,8 @@
         },
         "But ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had said to Ahijah, “Behold, the wife of Jeroboam is coming to ask you about her son, for he is ill. You are to say such and such to her, because when she arrives, she will be disguised.”"
       ],
@@ -9047,7 +9162,8 @@
         },
         "Go, tell Jeroboam that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -9203,7 +9319,8 @@
       "parts": [
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has spoken."
       ],
@@ -9234,7 +9351,8 @@
         },
         " because only in him has ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -9256,7 +9374,8 @@
         },
         "Moreover, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will raise up for himself a king over ",
         {
@@ -9269,7 +9388,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will strike ",
         {
@@ -9285,7 +9405,8 @@
         },
         " because they have made their Asherah poles, provoking ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to anger. ",
         {
@@ -9325,7 +9446,8 @@
         },
         " mourned for him, according to the word that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had spoken through his servant Ahijah the prophet."
       ],
@@ -9412,7 +9534,8 @@
         },
         ". He was forty-one years old when he became king, and he reigned seventeen years in Jerusalem, the city ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had chosen from all the tribes of ",
         {
@@ -9438,7 +9561,8 @@
         },
         " did evil in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and by the sins they committed they provoked him to jealous anger more than all their fathers had done. ",
         {
@@ -9452,7 +9576,8 @@
         },
         "There were even male shrine prostitutes in the land. They imitated all the abominations of the nations ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had driven out before the Israelites."
       ],
@@ -9494,7 +9619,8 @@
         },
         "He seized the treasures of the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and of the royal palace. He took everything, including all the gold shields that ",
         {
@@ -9525,7 +9651,8 @@
         },
         "And whenever the king entered the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the guards would bear the shields, and later they would return them to the guardroom."
       ],
@@ -9651,7 +9778,8 @@
         },
         "And Abijam walked in all the sins that his father before him had committed, and his heart was not as fully devoted to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " his God as the heart of ",
         {
@@ -9668,7 +9796,8 @@
         },
         ", ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " his God gave him a lamp in Jerusalem by raising up a son to succeed him and to make Jerusalem strong. ",
         {
@@ -9681,11 +9810,13 @@
         },
         " had done what was right in the eyes of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and had not turned aside from anything ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " commanded all the days of his life, except in the matter of ",
         {
@@ -9835,7 +9966,8 @@
         },
         " did what was right in the eyes of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", as his father ",
         {
@@ -9875,7 +10007,8 @@
         },
         "’s heart was fully devoted to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " all his days. ",
         {
@@ -9884,7 +10017,8 @@
         },
         "And he brought into the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " the silver and gold and the articles that he and his father had dedicated."
       ],
@@ -9964,7 +10098,8 @@
         },
         " withdrew all the silver and gold that remained in the treasuries of the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and the royal palace. He entrusted it to his servants and sent them with this message to Ben-hadad son of Tabrimmon, the son of Hezion, the king of Aram, who was ruling in Damascus: ",
         {
@@ -10158,7 +10293,8 @@
         },
         "And he did evil in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and walked in the way of his father and in his sin, which he had caused ",
         {
@@ -10211,7 +10347,8 @@
         },
         "As soon as Baasha became king, he struck down the entire household of Jeroboam. He did not leave to Jeroboam anyone who breathed, but destroyed them all according to the word that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had spoken through his servant Ahijah the Shilonite, ",
         {
@@ -10224,7 +10361,8 @@
         },
         " to commit, and because he had provoked ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -10313,7 +10451,8 @@
         },
         "And Baasha did evil in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and walked in the way of Jeroboam and in his sin, which he had caused ",
         {
@@ -10350,7 +10489,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to Jehu son of Hanani against Baasha, saying: ",
         {
@@ -10455,11 +10595,13 @@
         },
         "Moreover, the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came through the prophet Jehu son of Hanani against Baasha and his house, because of all the evil he had done in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", provoking him to anger with the work of his hands and becoming like the house of Jeroboam, and also because Baasha had struck down the house of Jeroboam."
       ],
@@ -10545,7 +10687,8 @@
         },
         "So Zimri destroyed the entire household of Baasha, according to the word that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had spoken against Baasha through Jehu the prophet. ",
         {
@@ -10558,7 +10701,8 @@
         },
         " to commit, provoking ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -10661,7 +10805,8 @@
         },
         "because of the sins he had committed, doing evil in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and following the example of Jeroboam and the sin he had committed and had caused ",
         {
@@ -10789,7 +10934,8 @@
         },
         " did evil in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and acted more wickedly than all who were before him. ",
         {
@@ -10802,7 +10948,8 @@
         },
         " to commit, provoking ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -10908,7 +11055,8 @@
         },
         " did evil in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", more than all who were before him. ",
         {
@@ -10936,7 +11084,8 @@
         },
         "Then he set up an Asherah pole. Thus Ahab did more to provoke ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -10962,7 +11111,8 @@
         },
         "In Ahab’s days, Hiel the Bethelite rebuilt Jericho. At the cost of Abiram his firstborn he laid its foundation, and at the cost of Segub his youngest he set up its gates, according to the word that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had spoken through ",
         {
@@ -11010,7 +11160,8 @@
         },
         " said to Ahab, “As surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -11033,7 +11184,8 @@
         },
         "Then a revelation from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -11073,7 +11225,8 @@
         },
         " did what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had told him, and he went and lived by the Brook of Cherith, east of the Jordan. ",
         {
@@ -11111,7 +11264,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -11165,7 +11319,8 @@
         },
         "But she replied, “As surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God lives, I have no bread—only a handful of flour in a jar and a little oil in a jug. Look, I am gathering a couple of sticks to take home and prepare a meal for myself and my son, so that we may eat it and die.”"
       ],
@@ -11192,7 +11347,8 @@
         },
         "for this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -11200,7 +11356,8 @@
         },
         ", says: ‘The jar of flour will not be exhausted and the jug of oil will not run dry until the day ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " sends rain upon the face of the earth.’”"
       ],
@@ -11231,7 +11388,8 @@
         },
         "The jar of flour was not exhausted and the jug of oil did not run dry, according to the word that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had spoken through ",
         {
@@ -11305,7 +11463,8 @@
         },
         "Then he cried out to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “O ",
         {
@@ -11319,7 +11478,8 @@
         },
         "Then he stretched himself out over the child three times and cried out to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “O ",
         {
@@ -11342,7 +11502,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " listened to the voice of ",
         {
@@ -11381,7 +11542,8 @@
         },
         ", “Now I know that you are a man of God and that the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from your mouth is truth.”"
       ],
@@ -11418,7 +11580,8 @@
         },
         " the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -11460,7 +11623,8 @@
       "parts": [
         "(Now Obadiah greatly feared ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ",
         {
@@ -11469,7 +11633,8 @@
         },
         "for when Jezebel had slaughtered the prophets of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", Obadiah had taken a hundred prophets and hidden them, fifty men per cave, providing them with food and water.)"
       ],
@@ -11560,7 +11725,8 @@
         },
         "As surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God lives, there is no nation or kingdom where my lord has not sent someone to search for you. When they said, ‘He is not here,’ he made that kingdom or nation swear that they had not found you. ",
         {
@@ -11587,11 +11753,13 @@
         },
         "I do not know where the Spirit of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " may carry you off when I leave you. Then when I go and tell Ahab and he does not find you, he will kill me. But I, your servant, have feared ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from my youth. ",
         {
@@ -11600,11 +11768,13 @@
         },
         "Was it not reported to my lord what I did when Jezebel slaughtered the prophets of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "? I hid a hundred prophets of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", fifty men per cave, and I provided them with food and water. ",
         {
@@ -11635,7 +11805,8 @@
         },
         " said, “As surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts lives, before whom I stand, I will present myself to Ahab today.”"
       ],
@@ -11702,7 +11873,8 @@
         },
         " replied, “but you and your father’s house have, for you have forsaken the commandments of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and have followed the Baals. ",
         {
@@ -11738,7 +11910,8 @@
         },
         " approached all the people and said, “How long will you waver between two opinions? If ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is God, follow him. But if Baal is God, follow him.”"
       ],
@@ -11770,7 +11943,8 @@
         },
         " said to the people, “I am the only remaining prophet of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", but Baal has four hundred and fifty prophets. ",
         {
@@ -11784,7 +11958,8 @@
         },
         "Then you may call on the name of your god, and I will call on the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". The God who answers by fire, he is God.”"
       ],
@@ -11904,7 +12079,8 @@
         },
         " said to all the people, “Come near to me.” So all the people approached him, and he repaired the altar of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " that had been torn down."
       ],
@@ -11930,7 +12106,8 @@
         },
         ", to whom the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had come and said, “",
         {
@@ -11947,7 +12124,8 @@
         },
         " built an altar in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". Then he dug a trench around the altar large enough to hold two seahs of seed.",
         {
@@ -12069,7 +12247,8 @@
         },
         "! Answer me, so that this people will know that you, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", are God, and that you have turned their hearts back again.”"
       ],
@@ -12087,7 +12266,8 @@
         },
         "Then the fire of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " fell and consumed the sacrifice, the wood, the stones, and the dust, and it licked up the water in the trench."
       ],
@@ -12105,11 +12285,13 @@
         },
         "When all the people saw this, they fell facedown and said, “",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         ", he is God! ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         ", he is God!”"
       ],
@@ -12266,7 +12448,8 @@
         },
         "And the hand of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came upon ",
         {
@@ -12405,7 +12588,8 @@
         },
         "A second time the messenger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " returned and touched him, saying, “Get up and eat, or the journey will be too much for you.”"
       ],
@@ -12455,7 +12639,8 @@
         },
         " entered a cave and spent the night. And the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to him, saying, “What are you doing here, ",
         {
@@ -12477,7 +12662,8 @@
         },
         "“I have been very zealous for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of Hosts,” he replied, “but the Israelites have forsaken your covenant, torn down your altars, and killed your prophets with the sword. I am the only one left, and they are seeking my life as well.”",
         {
@@ -12498,15 +12684,18 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said, “Go out and stand on the mountain before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". Behold, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is about to pass by.”"
       ],
@@ -12520,11 +12709,13 @@
       "parts": [
         "And a great and mighty wind tore into the mountains and shattered the rocks before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", but ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " was not in the wind."
       ],
@@ -12538,7 +12729,8 @@
       "parts": [
         "After the wind there was an earthquake, but ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " was not in the earthquake."
       ],
@@ -12556,7 +12748,8 @@
         },
         "After the earthquake there was a fire, but ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " was not in the fire."
       ],
@@ -12597,7 +12790,8 @@
         },
         "“I have been very zealous for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of Hosts,” he replied, “but the Israelites have forsaken your covenant, torn down your altars, and killed your prophets with the sword. I am the only one left, and they are seeking my life as well.”"
       ],
@@ -12615,7 +12809,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to him, “Go back by the way you came, and go to the Desert of Damascus. When you arrive, you are to anoint Hazael as king over Aram. ",
         {
@@ -12993,11 +13188,13 @@
         },
         " and declared, “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘Do you see this entire great army? Behold, I will deliver it into your hand this very day, and you will know that I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".’”"
       ],
@@ -13025,7 +13222,8 @@
       "parts": [
         "And the prophet replied, “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘By the young officers of the district governors.’”"
       ],
@@ -13260,15 +13458,18 @@
         },
         " and said, “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘Because the Arameans have said that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is a god of the hills and not of the valleys, I will deliver all this great army into your hand. Then you will know that I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".’”"
       ],
@@ -13446,7 +13647,8 @@
         },
         "Meanwhile, by the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", one of the sons of the prophets said to his companion, “Strike me, please!”"
       ],
@@ -13474,7 +13676,8 @@
         },
         "Then the prophet said to him, “Because you have not obeyed the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", as soon as you depart from me a lion will kill you.”"
       ],
@@ -13586,7 +13789,8 @@
         },
         "And the prophet said to the king, “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘Because you have let slip from your hand the man I had devoted to destruction,",
         {
@@ -13661,7 +13865,8 @@
         },
         "But Naboth replied, “",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " forbid that I should give you the inheritance of my fathers.”"
       ],
@@ -13870,7 +14075,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -13901,7 +14107,8 @@
         },
         "Tell him that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘Have you not murdered a man and seized his land?’"
       ],
@@ -13915,7 +14122,8 @@
       "parts": [
         "Then tell him that this is also what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘In the place where the dogs licked up the blood of Naboth, there also the dogs will lick up your blood—yes, yours!’”",
         {
@@ -13950,7 +14158,8 @@
       "parts": [
         "He replied, “I have found you out because you have sold yourself to do evil in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -13959,7 +14168,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:",
         {
@@ -14073,7 +14283,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " also speaks concerning Jezebel:"
       ],
@@ -14170,7 +14381,8 @@
         },
         "(Surely there was never one like Ahab, who sold himself to do evil in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", incited by his wife Jezebel. ",
         {
@@ -14179,7 +14391,8 @@
         },
         "He committed the most detestable acts by going after idols, just like the Amorites whom ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had driven out before the Israelites.)"
       ],
@@ -14211,7 +14424,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -14351,7 +14565,8 @@
         },
         ", “Please inquire first for the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -14381,11 +14596,7 @@
       "type": "p",
       "c": 22,
       "parts": [
-        "“Go up,” they replied, “and ",
-        {
-          "name": "HWHI"
-        },
-        " will deliver it into the hand of the king.”"
+        "“Go up,” they replied, “and the Lord will deliver it into the hand of the king.”"
       ],
       "classes": [
         "m"
@@ -14405,7 +14616,8 @@
         },
         " asked, “Is there not still a prophet of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " here of whom we can inquire?”"
       ],
@@ -14427,7 +14639,8 @@
         },
         " answered, “There is still one man through whom we can inquire of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", but I hate him because he never prophesies anything good for me, but only bad. He is Micaiah son of Imlah.”"
       ],
@@ -14503,7 +14716,8 @@
         },
         "Now Zedekiah son of Chenaanah had made for himself iron horns and declared, “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘With these you shall gore the Arameans until they are finished off.’”"
       ],
@@ -14521,7 +14735,8 @@
         },
         "And all the prophets were prophesying the same, saying, “Go up to Ramoth-gilead and triumph, for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will deliver it into the hand of the king.”"
       ],
@@ -14568,11 +14783,13 @@
         },
         "But Micaiah said, “As surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lives, I will speak whatever ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " tells me.”"
       ],
@@ -14600,7 +14817,8 @@
       "parts": [
         "“Go up and triumph,” Micaiah replied, “for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will deliver it into the hand of the king.”"
       ],
@@ -14618,7 +14836,8 @@
         },
         "But the king said to him, “How many times must I make you swear not to tell me anything but the truth in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "?”"
       ],
@@ -14671,7 +14890,8 @@
       "parts": [
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said, ‘These people have no master;"
       ],
@@ -14721,11 +14941,13 @@
         },
         "Micaiah continued, “Therefore hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": I saw ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " sitting on his throne, and all the host of heaven standing by him on his right and on his left."
       ],
@@ -14743,7 +14965,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said, ‘Who will entice Ahab to march up and fall at Ramoth-gilead?’"
       ],
@@ -14771,7 +14994,8 @@
         },
         "Then a spirit came forward, stood before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and said, ‘I will entice him.’",
         {
@@ -14788,7 +15012,8 @@
       "parts": [
         "‘By what means?’ asked ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -14816,7 +15041,8 @@
       "parts": [
         "‘You will surely entice him and prevail,’ said ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ‘Go and do it.’"
       ],
@@ -14834,11 +15060,13 @@
         },
         "So you see, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has put a lying spirit in the mouths of all these prophets of yours, and ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has pronounced disaster against you.”"
       ],
@@ -14856,7 +15084,8 @@
         },
         "Then Zedekiah son of Chenaanah went up, struck Micaiah in the face, and demanded, “Which way did the Spirit of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " go when he departed from me to speak with you?”"
       ],
@@ -14915,7 +15144,8 @@
         },
         "But Micaiah replied, “If you ever return safely, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has not spoken through me.” Then he added, “Take heed, all you people!”"
       ],
@@ -15115,7 +15345,8 @@
         },
         " and the dogs licked up Ahab’s blood, according to the word that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had spoken.",
         {
@@ -15229,7 +15460,8 @@
         },
         "; he did not turn away from them, but did what was right in the eyes of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -15397,7 +15629,8 @@
         },
         "And he did evil in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and walked in the ways of his father and mother and of Jeroboam son of Nebat, who had caused ",
         {
@@ -15419,7 +15652,8 @@
         },
         "Ahaziah served and worshiped Baal, provoking ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {

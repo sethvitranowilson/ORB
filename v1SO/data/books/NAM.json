@@ -50,7 +50,8 @@
           "v": 2
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is a jealous and avenging God;"
       ],
@@ -64,7 +65,8 @@
       "c": 1,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is avenging and full of wrath."
       ],
@@ -77,7 +79,8 @@
       "c": 1,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " takes vengeance on his foes"
       ],
@@ -104,7 +107,8 @@
           "v": 3
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is slow to anger"
       ],
@@ -127,7 +131,8 @@
       "c": 1,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will by no means"
       ],
@@ -306,7 +311,8 @@
           "v": 7
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is good,"
       ],
@@ -382,7 +388,8 @@
         },
         "Whatever you plot against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -475,7 +482,8 @@
       "parts": [
         "a plotter of evil against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -503,7 +511,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -589,7 +598,8 @@
           "v": 14
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has issued a command concerning you, O Nineveh:"
       ],
@@ -830,7 +840,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will restore the splendor of ",
         {
@@ -1353,7 +1364,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -1654,7 +1666,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],

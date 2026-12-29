@@ -124,7 +124,8 @@
         },
         " heard in Moab that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had attended to his people by providing them with food, she and her daughters-in-law prepared to leave the land of Moab. ",
         {
@@ -155,7 +156,8 @@
         },
         " said to her two daughters-in-law, “Go back, each of you to your mother’s home. May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " show you loving devotion,",
         {
@@ -168,7 +170,8 @@
         },
         "May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " enable each of you to find rest in the home of your new husband.”"
       ],
@@ -215,7 +218,8 @@
         },
         "would you wait for them to grow up? Would you refrain from having husbands? No, my daughters, it is much more bitter for me than for you, because the hand of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has gone out against me.”"
       ],
@@ -368,7 +372,8 @@
       "parts": [
         "May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " punish me,"
       ],
@@ -495,7 +500,8 @@
         },
         "I went away full, but ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has brought me back empty. Why call me ",
         {
@@ -503,7 +509,8 @@
         },
         "? After all, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has testified against me, and the Almighty has afflicted me.”"
       ],
@@ -643,7 +650,8 @@
         },
         " arrived from Bethlehem and said to the harvesters, “",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " be with you.”"
       ],
@@ -657,7 +665,8 @@
       "parts": [
         "“",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " bless you,” they replied."
       ],
@@ -765,11 +774,13 @@
         },
         "May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " repay your work, and may you receive a rich reward from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -913,7 +924,8 @@
         },
         " said to her daughter-in-law, “May he be blessed by ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", who has not withdrawn his kindness from the living or the dead.” ",
         {
@@ -1159,7 +1171,8 @@
         },
         " said, “May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " bless you, my daughter. You have shown more kindness now than before, because you have not run after the younger men, whether rich or poor. ",
         {
@@ -1182,7 +1195,8 @@
         },
         "Stay here tonight, and in the morning, if he wants to redeem you, good. Let him redeem you. But if he does not want to redeem you, as surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lives, I will. Now lie here until morning.”"
       ],
@@ -1503,7 +1517,8 @@
         },
         "“We are witnesses,” said the elders and all the people at the gate. “May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " make the woman entering your home like ",
         {
@@ -1532,7 +1547,8 @@
         },
         ", because of the offspring ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will give you by this young woman.”"
       ],
@@ -1568,7 +1584,8 @@
         },
         ", and she became his wife. And when he had relations with her, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " enabled her to conceive, and she gave birth to a son."
       ],
@@ -1590,7 +1607,8 @@
         },
         ", “Blessed be ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", who has not left you this day without a kinsman-redeemer. May his name become famous in ",
         {

@@ -80,7 +80,8 @@
       "parts": [
         "“",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " roars from Zion"
       ],
@@ -129,7 +130,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -262,7 +264,8 @@
       "parts": [
         "says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -280,7 +283,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -401,11 +405,7 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "says ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "says the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -426,7 +426,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -509,7 +510,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -612,7 +614,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -739,7 +742,8 @@
       "parts": [
         "says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -772,7 +776,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -902,7 +907,8 @@
       "parts": [
         "says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -920,7 +926,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -959,7 +966,8 @@
       "parts": [
         "because they reject the Law of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -1033,7 +1041,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -1363,7 +1372,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -1517,7 +1527,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -1550,7 +1561,8 @@
         },
         "Hear this word that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has spoken against you, O children of ",
         {
@@ -1771,7 +1783,8 @@
       "parts": [
         "has not ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " caused it?"
       ],
@@ -1787,11 +1800,7 @@
           "c": 3,
           "v": 7
         },
-        "Surely ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "Surely the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -1851,10 +1860,7 @@
       "type": "p",
       "c": 3,
       "parts": [
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "The Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -1951,7 +1957,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -1987,11 +1994,7 @@
           "c": 3,
           "v": 11
         },
-        "Therefore this is what ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "Therefore this is what the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -2047,7 +2050,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -2132,11 +2136,7 @@
       "type": "p",
       "c": 3,
       "parts": [
-        "declares ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "declares the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -2245,7 +2245,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -2341,10 +2342,7 @@
           "c": 4,
           "v": 2
         },
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "The Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -2429,7 +2427,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -2526,11 +2525,7 @@
       "type": "p",
       "c": 4,
       "parts": [
-        "declares ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "declares the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -2584,7 +2579,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -2706,7 +2702,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -2764,7 +2761,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -2842,7 +2840,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -2904,7 +2903,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -3023,7 +3023,8 @@
       "c": 4,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of Hosts, is his name.”"
       ],
@@ -3122,11 +3123,7 @@
           "c": 5,
           "v": 3
         },
-        "This is what ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "This is what the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -3207,7 +3204,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says to the house of ",
         {
@@ -3288,7 +3286,8 @@
         },
         "Seek ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and live,"
       ],
@@ -3415,7 +3414,8 @@
       "c": 5,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is his name—"
       ],
@@ -3636,7 +3636,8 @@
       "parts": [
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of Hosts,"
       ],
@@ -3684,7 +3685,8 @@
       "parts": [
         "Perhaps ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of Hosts,"
       ],
@@ -3731,13 +3733,10 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
-        ", the God of Hosts, ",
-        {
-          "name": "HWHI"
-        },
-        ", says:"
+        ", the God of Hosts, the Lord, says:"
       ],
       "classes": [
         "m"
@@ -3814,7 +3813,8 @@
       "parts": [
         "says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -3832,7 +3832,8 @@
         },
         "Woe to you who long for the Day of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "!"
       ],
@@ -3846,7 +3847,8 @@
       "parts": [
         "What will the Day of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " be for you?"
       ],
@@ -3918,7 +3920,8 @@
         },
         "Will not the Day of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -4151,7 +4154,8 @@
       "parts": [
         "says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", whose name is the God of Hosts."
       ],
@@ -4489,17 +4493,15 @@
           "c": 6,
           "v": 8
         },
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "The Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
         },
         " has sworn by himself—",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of Hosts, has declared:"
       ],
@@ -4591,7 +4593,8 @@
       "parts": [
         "“Silence,” the relative will retort, “for the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " must not be invoked.”"
       ],
@@ -4609,7 +4612,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " gives a command:"
       ],
@@ -4753,7 +4757,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of Hosts,"
       ],
@@ -4809,11 +4814,7 @@
           "c": 7,
           "v": 1
         },
-        "This is what ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "This is what the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -4853,7 +4854,8 @@
         },
         "So ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " relented from this plan. “It will not happen,” he said."
       ],
@@ -4869,20 +4871,12 @@
           "c": 7,
           "v": 4
         },
-        "This is what ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "This is what the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
         },
-        " showed me: ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        " showed me: The Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -4917,13 +4911,10 @@
         },
         "So ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
-        " relented from this plan. “It will not happen either,” said ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        " relented from this plan. “It will not happen either,” said the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -4942,11 +4933,7 @@
           "c": 7,
           "v": 7
         },
-        "This is what he showed me: Behold, ",
-        {
-          "name": "HWHI"
-        },
-        " was standing by a wall true to plumb, with a plumb line in his hand. ",
+        "This is what he showed me: Behold, the Lord was standing by a wall true to plumb, with a plumb line in his hand. ",
         {
           "c": 7,
           "v": 8
@@ -4957,7 +4944,8 @@
         },
         ", what do you see?” asked ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -4979,11 +4967,7 @@
       "type": "p",
       "c": 7,
       "parts": [
-        "“Behold,” said ",
-        {
-          "name": "HWHI"
-        },
-        ", “I am setting a plumb line among my people ",
+        "“Behold,” said the Lord, “I am setting a plumb line among my people ",
         {
           "name": "Israel"
         },
@@ -5180,7 +5164,8 @@
         },
         "But ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " took me from following the flock and said to me, ‘Go, prophesy to my people ",
         {
@@ -5202,7 +5187,8 @@
         },
         "Now, therefore, hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". You say:"
       ],
@@ -5249,7 +5235,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -5349,11 +5336,7 @@
           "c": 8,
           "v": 1
         },
-        "This is what ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "This is what the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -5402,7 +5385,8 @@
       "parts": [
         "So ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to me, “The end has come for my people ",
         {
@@ -5422,11 +5406,7 @@
           "c": 8,
           "v": 3
         },
-        "“In that day,” declares ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "“In that day,” declares the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -5580,7 +5560,8 @@
           "v": 7
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has sworn by the Pride of ",
         {
@@ -5677,11 +5658,7 @@
       "type": "p",
       "c": 8,
       "parts": [
-        "declares ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "declares the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -5795,11 +5772,7 @@
       "type": "p",
       "c": 8,
       "parts": [
-        "declares ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "declares the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -5836,7 +5809,8 @@
       "parts": [
         "but a famine of hearing the words of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -5874,7 +5848,8 @@
       "parts": [
         "seeking the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -6001,11 +5976,7 @@
           "c": 9,
           "v": 1
         },
-        "I saw ",
-        {
-          "name": "HWHI"
-        },
-        " standing beside the altar, and he said:"
+        "I saw the Lord standing beside the altar, and he said:"
       ],
       "classes": [
         "m",
@@ -6222,10 +6193,7 @@
           "c": 9,
           "v": 5
         },
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "The Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -6326,7 +6294,8 @@
       "c": 9,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " is his name."
       ],
@@ -6373,7 +6342,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -6435,11 +6405,7 @@
           "c": 9,
           "v": 8
         },
-        "Surely the eyes of ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "Surely the eyes of the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -6489,7 +6455,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -6695,7 +6662,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", who will do this."
       ],
@@ -6723,7 +6691,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -6862,7 +6831,8 @@
       "parts": [
         "says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God."
       ],

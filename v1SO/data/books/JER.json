@@ -50,7 +50,8 @@
         },
         "The word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -105,7 +106,8 @@
         },
         "The word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to me, saying:"
       ],
@@ -177,7 +179,8 @@
         },
         "But ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " told me:"
       ],
@@ -276,7 +279,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -294,7 +298,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " reached out his hand, touched my mouth, and said to me:"
       ],
@@ -387,7 +392,8 @@
         },
         "And the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to me, asking, “",
         {
@@ -419,7 +425,8 @@
         },
         "“You have observed correctly,” said ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “for I am watching",
         {
@@ -441,7 +448,8 @@
         },
         "Again the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to me, asking, “What do you see?”"
       ],
@@ -469,7 +477,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to me, “Disaster from the north will be poured out on all who live in the land. ",
         {
@@ -478,7 +487,8 @@
         },
         "For I am about to summon all the clans and kingdoms of the north,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -613,7 +623,8 @@
         },
         "They will fight against you but will never overcome you, since I am with you to deliver you,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -646,7 +657,8 @@
         },
         "Now the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to me, saying, ",
         {
@@ -655,7 +667,8 @@
         },
         "“Go and proclaim in the hearing of Jerusalem that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -718,7 +731,8 @@
         },
         " was holy to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -772,7 +786,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -790,7 +805,8 @@
         },
         "Hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O house of ",
         {
@@ -807,7 +823,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -866,7 +883,8 @@
         },
         "They did not ask, ‘Where is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -988,7 +1006,8 @@
       "parts": [
         "‘Where is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "?’"
       ],
@@ -1057,7 +1076,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -1209,7 +1229,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -1413,7 +1434,8 @@
       "parts": [
         "by forsaking ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God"
       ],
@@ -1532,7 +1554,8 @@
       "parts": [
         "for you to forsake ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God"
       ],
@@ -1554,11 +1577,7 @@
       "type": "p",
       "c": 2,
       "parts": [
-        "declares ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "declares the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -1725,11 +1744,7 @@
       "type": "p",
       "c": 2,
       "parts": [
-        "declares ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "declares the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -2130,7 +2145,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -2192,7 +2208,8 @@
         },
         "You people of this generation, consider the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ":"
       ],
@@ -2497,7 +2514,8 @@
       "parts": [
         "for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has rejected those you trust;"
       ],
@@ -2601,7 +2619,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -2810,7 +2829,8 @@
         },
         ", ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to me, “Have you seen what faithless ",
         {
@@ -2871,7 +2891,8 @@
         },
         " did not return to me with all her heart, but only in pretense,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -2904,7 +2925,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to me, “Faithless ",
         {
@@ -2935,7 +2957,8 @@
         },
         ",’ declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -2960,7 +2983,8 @@
       "parts": [
         "for I am merciful,’ declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -2998,7 +3022,8 @@
       "parts": [
         "that you have rebelled against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God."
       ],
@@ -3042,7 +3067,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -3060,7 +3086,8 @@
         },
         "“Return, O faithless children,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “for I am your master, and I will take you—one from a city and two from a family—and bring you to Zion. ",
         {
@@ -3083,11 +3110,13 @@
         },
         "“In those days, when you multiply and increase in the land,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “they will no longer discuss ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s covenant box. It will never come to mind, and no one will remember it or miss it, nor will another one be made."
       ],
@@ -3105,11 +3134,13 @@
         },
         "At that time they will call Jerusalem The Throne of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and all the nations will be gathered in Jerusalem to honor the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". They will no longer follow the stubbornness of their evil hearts. ",
         {
@@ -3229,7 +3260,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -3281,7 +3313,8 @@
       "parts": [
         "and forgotten ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " their God."
       ],
@@ -3331,7 +3364,8 @@
       "parts": [
         "for you are ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God."
       ],
@@ -3382,7 +3416,8 @@
       "parts": [
         "is in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God."
       ],
@@ -3464,7 +3499,8 @@
       "parts": [
         "We have sinned against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God,"
       ],
@@ -3498,7 +3534,8 @@
       "parts": [
         "we have not obeyed the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God.”"
       ],
@@ -3546,7 +3583,8 @@
       "parts": [
         "return to me,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -3584,7 +3622,8 @@
         },
         "and if you can swear, ‘As surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lives,’"
       ],
@@ -3632,7 +3671,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says to the men of ",
         {
@@ -3675,7 +3715,8 @@
         },
         "Circumcise yourselves to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -3948,7 +3989,8 @@
       "parts": [
         "for the fierce anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -3975,7 +4017,8 @@
         },
         "“In that day,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -4241,7 +4284,8 @@
       "parts": [
         "because she has rebelled against me,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -4634,7 +4678,8 @@
       "parts": [
         "before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -4662,7 +4707,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -5019,7 +5065,8 @@
         },
         "Although they say, ‘As surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lives,’"
       ],
@@ -5138,7 +5185,8 @@
       "parts": [
         "for they do not know the way of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -5186,7 +5234,8 @@
       "parts": [
         "Surely they know the way of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -5388,7 +5437,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -5456,7 +5506,8 @@
       "parts": [
         "for they do not belong to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -5501,7 +5552,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -5519,7 +5571,8 @@
         },
         "They have lied about ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and said:"
       ],
@@ -5605,7 +5658,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " God of Hosts says:"
       ],
@@ -5668,7 +5722,8 @@
         },
         ",” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -5814,7 +5869,8 @@
         },
         "“Yet even in those days,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “I will not make a full end of you. ",
         {
@@ -5823,7 +5879,8 @@
         },
         "And when the people ask, ‘For what offense has ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God done all these things to us?’ You are to tell them, ‘Just as you have forsaken me and served foreign gods in your land, so will you serve foreigners in a land that is not your own.’”"
       ],
@@ -5918,7 +5975,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -6021,7 +6079,8 @@
       "parts": [
         "‘Let us fear ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God,"
       ],
@@ -6227,7 +6286,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -6561,7 +6621,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -6708,7 +6769,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -6814,7 +6876,8 @@
       "parts": [
         "See, the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has become offensive to them;"
       ],
@@ -6842,7 +6905,8 @@
         },
         "But I am full of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s wrath;"
       ],
@@ -6951,7 +7015,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -7107,7 +7172,8 @@
       "parts": [
         "says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -7125,7 +7191,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -7344,7 +7411,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -7403,7 +7471,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -7808,7 +7877,8 @@
       "parts": [
         "because ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has rejected them.”"
       ],
@@ -7845,7 +7915,8 @@
         },
         " from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", saying, ",
         {
@@ -7854,11 +7925,13 @@
         },
         "“Stand in the gate of the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and proclaim this message: Hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", all you people of ",
         {
@@ -7866,7 +7939,8 @@
         },
         " who enter through these gates to worship ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -7875,7 +7949,8 @@
         },
         "Thus says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -7899,7 +7974,8 @@
       "parts": [
         "‘This is the temple of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -7914,7 +7990,8 @@
       "parts": [
         "the temple of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -7928,7 +8005,8 @@
       "parts": [
         "the temple of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".’"
       ],
@@ -7989,7 +8067,8 @@
         },
         " in your sight? Yes, I too have seen it, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8016,7 +8095,8 @@
         },
         "And now, because you have done all these things, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and because I have spoken to you again and again",
         {
@@ -8081,7 +8161,8 @@
         },
         "But am I the One they are provoking? declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". Is it not themselves they spite, to their own shame?"
       ],
@@ -8097,11 +8178,7 @@
           "c": 7,
           "v": 20
         },
-        "Therefore this is what ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "Therefore this is what the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -8122,7 +8199,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -8187,7 +8265,8 @@
         },
         "Therefore you must say to them, ‘This is the nation that would not listen to the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " their God and would not receive correction. Truth has perished; it has disappeared from their lips. ",
         {
@@ -8196,7 +8275,8 @@
         },
         "Cut off your hair and throw it away. Raise up a lamentation on the barren heights, for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has rejected and forsaken the generation of his wrath.’"
       ],
@@ -8228,7 +8308,8 @@
         },
         " have done evil in my sight, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". They have set up their abominations in the house that bears my Name, and so have defiled it. ",
         {
@@ -8251,7 +8332,8 @@
         },
         "So behold, the days are coming, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", when this place will no longer be called Topheth and the Valley of Ben-hinnom, but the Valley of Slaughter. For they will bury the dead in Topheth until there is no more room. ",
         {
@@ -8307,7 +8389,8 @@
         },
         "“At that time,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “the bones of the kings of ",
         {
@@ -8325,7 +8408,8 @@
         },
         "And wherever I have banished them, the remnant of this evil family will choose death over life,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -8344,7 +8428,8 @@
         },
         "So you are to tell them this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -8544,7 +8629,8 @@
       "parts": [
         "the requirements of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8573,7 +8659,8 @@
       "parts": [
         "and the Law of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is with us,’"
       ],
@@ -8631,7 +8718,8 @@
       "parts": [
         "Since they have rejected the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -8818,7 +8906,8 @@
       "parts": [
         "says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8847,7 +8936,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -8946,7 +9036,8 @@
       "parts": [
         "for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God has doomed us."
       ],
@@ -8970,7 +9061,8 @@
       "parts": [
         "because we have sinned against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -9132,7 +9224,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -9208,7 +9301,8 @@
       "parts": [
         "“Is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " no longer in Zion?"
       ],
@@ -9507,7 +9601,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -9637,7 +9732,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -9655,7 +9751,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -9762,7 +9859,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -9917,7 +10015,8 @@
         },
         "Who is the man wise enough to understand this? To whom has the mouth of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoken, that he may explain it? Why is the land destroyed and scorched like a desert, so no one can pass through it?"
       ],
@@ -9935,7 +10034,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " answered, “It is because they have forsaken my law, which I set before them; they have not walked in it or obeyed my voice. ",
         {
@@ -9958,7 +10058,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -9985,7 +10086,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -10132,7 +10234,8 @@
         },
         "Now, O women, hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -10225,7 +10328,8 @@
         },
         "Declare that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -10284,7 +10388,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -10353,7 +10458,8 @@
       "parts": [
         "that I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ",",
         {
@@ -10403,7 +10509,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -10421,7 +10528,8 @@
         },
         "“Behold, the days are coming,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “when I will punish all who are circumcised only in the flesh— ",
         {
@@ -10467,7 +10575,8 @@
         },
         "Hear the word that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " speaks to you, O house of ",
         {
@@ -10480,7 +10589,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -10846,7 +10956,8 @@
         },
         "But ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is the true God;"
       ],
@@ -10910,7 +11021,8 @@
           "v": 12
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " made the earth by his power;"
       ],
@@ -11120,7 +11232,8 @@
       "c": 10,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts is his name."
       ],
@@ -11153,7 +11266,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -11332,7 +11446,8 @@
       "parts": [
         "they do not seek ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -11598,7 +11713,8 @@
         },
         " from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": ",
         {
@@ -11616,7 +11732,8 @@
         },
         "You must tell them that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -11664,7 +11781,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to me, “Proclaim all these words in the cities of ",
         {
@@ -11700,7 +11818,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " told me, “There is a conspiracy among the men of ",
         {
@@ -11735,7 +11854,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘I am about to bring upon them a disaster that they cannot escape. They will cry out to me, but I will not listen to them. ",
         {
@@ -11829,7 +11949,8 @@
           "v": 16
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " once called you a flourishing olive tree,"
       ],
@@ -11876,7 +11997,8 @@
           "v": 17
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " of Hosts, who planted you, has decreed disaster against you on account of the evil that the house of ",
         {
@@ -11917,7 +12039,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " informed me, so I knew."
       ],
@@ -12054,11 +12177,13 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says concerning the people of Anathoth who are seeking your life and saying, “You must not prophesy in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", or you will die by our hand.” ",
         {
@@ -12067,7 +12192,8 @@
         },
         "So this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says: “I will punish them. Their young men will die by the sword, their sons and daughters by famine. ",
         {
@@ -12721,7 +12847,8 @@
       "parts": [
         "for the sword of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " devours"
       ],
@@ -12790,7 +12917,8 @@
       "parts": [
         "because of the fierce anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -12823,7 +12951,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: “As for all my evil neighbors who attack the inheritance that I bequeathed to my people ",
         {
@@ -12854,7 +12983,8 @@
         },
         "And if they will diligently learn the ways of my people and swear by my name, saying, ‘As surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lives’—just as they once taught my people to swear by Baal—then they will be established among my people. ",
         {
@@ -12863,7 +12993,8 @@
         },
         "But if they will not obey, then I will uproot that nation; I will uproot it and destroy it, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -12896,7 +13027,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to me: “Go and buy yourself a linen loincloth and put it around your waist, but do not let it touch water.”"
       ],
@@ -12915,7 +13047,8 @@
         },
         "So I bought a loincloth in accordance with the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and I put it around my waist."
       ],
@@ -12933,7 +13066,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to me a second time: ",
         {
@@ -12960,7 +13094,8 @@
         },
         "So I went and hid it at Perath, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded me."
       ],
@@ -12978,7 +13113,8 @@
         },
         "Many days later ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to me, “Arise, go to Perath, and get the loincloth that I commanded you to hide there.” ",
         {
@@ -13001,7 +13137,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to me: ",
         {
@@ -13010,7 +13147,8 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: In the same way I will ruin the pride of ",
         {
@@ -13045,7 +13183,8 @@
         },
         " cling to me, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", so that they might be my people for my renown and praise and glory. But they did not listen."
       ],
@@ -13073,7 +13212,8 @@
         },
         "Therefore you are to tell them that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -13096,7 +13236,8 @@
         },
         "then you are to tell them that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘I am going to fill with drunkenness all who live in this land—the kings who sit on ",
         {
@@ -13109,7 +13250,8 @@
         },
         "I will smash them against one another, fathers and sons alike, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". I will allow no mercy or pity or compassion to keep me from destroying them.’”"
       ],
@@ -13148,7 +13290,8 @@
       "parts": [
         "for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has spoken."
       ],
@@ -13166,7 +13309,8 @@
         },
         "Give glory to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God"
       ],
@@ -13264,7 +13408,8 @@
       "parts": [
         "because ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s flock has been taken captive."
       ],
@@ -13619,7 +13764,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -13760,7 +13906,8 @@
         },
         "This is the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " that came to ",
         {
@@ -14149,7 +14296,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says about this people:"
       ],
@@ -14184,7 +14332,8 @@
       "parts": [
         "So ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " does not accept them;"
       ],
@@ -14222,7 +14371,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to me, “Do not pray for the well-being of this people. ",
         {
@@ -14264,7 +14414,8 @@
         },
         "“The prophets are prophesying lies in my name,” replied ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". “I did not send them or appoint them or speak to them. They are prophesying to you a false vision, a worthless divination, the futility and delusion of their own minds."
       ],
@@ -14282,7 +14433,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says about the prophets who prophesy in my name: I did not send them, yet they say, ‘No sword or famine will touch this land.’"
       ],
@@ -14706,7 +14858,8 @@
         },
         "Then ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to me: “Even if Moses and Samuel should stand before me, my heart would not go out to this people. Send them from my presence, and let them go! ",
         {
@@ -14715,7 +14868,8 @@
         },
         "If they ask you, ‘Where shall we go?’ you are to tell them that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -14778,7 +14932,8 @@
         },
         "I will appoint over them four kinds of destroyers, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": the sword to kill, the dogs to drag away, and the birds of the air and beasts of the earth to devour and destroy. ",
         {
@@ -14858,7 +15013,8 @@
         },
         "You have forsaken me, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -15086,7 +15242,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -15178,7 +15335,8 @@
           "v": 11
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " said:"
       ],
@@ -15580,7 +15738,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -15709,7 +15868,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -15766,7 +15926,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to me, saying, ",
         {
@@ -15790,7 +15951,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says concerning the sons and daughters born in this place, and the mothers who bore them, and the fathers who fathered them in this land: ",
         {
@@ -15813,11 +15975,13 @@
         },
         "Indeed, this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: “Do not enter a house where there is a funeral meal. Do not go to mourn or show sympathy, for I have removed from this people my peace, my loving devotion, and my compassion,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -15859,7 +16023,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -15881,11 +16046,13 @@
         },
         "When you tell these people all these things, they will ask you, ‘Why has ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " pronounced all this great disaster against us? What is our iniquity? What is the sin that we have committed against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God?’"
       ],
@@ -15903,7 +16070,8 @@
         },
         "Then you are to answer them: ‘It is because your fathers have forsaken me, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and followed other gods, and served and worshiped them. They abandoned me and did not keep my instruction. ",
         {
@@ -15941,11 +16109,13 @@
         },
         "Yet behold, the days are coming, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", when they will no longer say, ‘As surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lives, who brought the Israelites up out of the land of Egypt.’ ",
         {
@@ -15954,7 +16124,8 @@
         },
         "Instead they will say, ‘As surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lives, who brought the Israelites up out of the land of the north and all the other lands to which he had banished them.’ For I will return them to their land that I gave to their forefathers."
       ],
@@ -15972,7 +16143,8 @@
         },
         "But for now I will send for many fishermen, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and they will catch them. After that I will send for many hunters, and they will hunt them down on every mountain and hill, even from the clefts of the rocks."
       ],
@@ -16144,7 +16316,8 @@
       "parts": [
         "that my name is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -16368,7 +16541,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -16406,7 +16580,8 @@
       "parts": [
         "and turns his heart from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -16468,7 +16643,8 @@
         },
         "But blessed is the man who trusts in ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -16596,7 +16772,8 @@
         },
         "I, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", search the heart;"
       ],
@@ -16765,7 +16942,8 @@
       "parts": [
         "for they have abandoned ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -16843,7 +17021,8 @@
       "parts": [
         "“Where is the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "?"
       ],
@@ -17019,7 +17198,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to me: “Go and stand at the gate of the people, through which the kings of ",
         {
@@ -17041,7 +17221,8 @@
         },
         "Say to them, ‘Hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O kings of ",
         {
@@ -17058,7 +17239,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: Take heed for yourselves; do not carry a load or bring it through the gates of Jerusalem on the Sabbath day. ",
         {
@@ -17086,7 +17268,8 @@
         },
         "If, however, you listen carefully to me, says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and bring no load through the gates of this city on the Sabbath day, and keep the Sabbath day holy, and do no work on it, ",
         {
@@ -17120,7 +17303,8 @@
         },
         " the hill country, and the Negev, bringing burnt offerings and sacrifices, grain offerings and frankincense, and thank offerings to the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -17171,7 +17355,8 @@
         },
         " from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": ",
         {
@@ -17214,7 +17399,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to me, saying, ",
         {
@@ -17227,7 +17413,8 @@
         },
         ", declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", can I not treat you as this potter treats his clay? Just like clay in the potter’s hand, so are you in my hand, O house of ",
         {
@@ -17291,7 +17478,8 @@
         },
         " and the residents of Jerusalem that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘Behold, I am planning a disaster for you and devising a plan against you. Turn now, each of you, from your evil ways, and correct your ways and deeds.’"
       ],
@@ -17323,7 +17511,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -17863,7 +18052,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: “Go and buy a clay jar from a potter. Take some of the elders of the people and leaders of the priests, ",
         {
@@ -17888,7 +18078,8 @@
         },
         "saying, ‘Hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O kings of ",
         {
@@ -17896,7 +18087,8 @@
         },
         " and residents of Jerusalem. This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -17932,7 +18124,8 @@
         },
         "So behold, the days are coming, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", when this place will no longer be called Topheth or the Valley of Ben-hinnom, but the Valley of Slaughter. ",
         {
@@ -17991,7 +18184,8 @@
         },
         "and you are to proclaim to them that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says: I will shatter this nation and this city, like one shatters a potter’s jar that can never again be repaired. They will bury the dead in Topheth until there is no more room to bury them."
       ],
@@ -18009,7 +18203,8 @@
         },
         "This is what I will do to this place and to its residents, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". I will make this city like Topheth. ",
         {
@@ -18040,11 +18235,13 @@
         },
         " returned from Topheth, where ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had sent him to prophesy, and he stood in the courtyard of the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and proclaimed to all the people, ",
         {
@@ -18053,7 +18250,8 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -18090,7 +18288,8 @@
         },
         "When Pashhur the priest, the son of Immer and the chief official in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", heard ",
         {
@@ -18111,7 +18310,8 @@
         },
         ", which was by the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -18138,7 +18338,8 @@
         },
         " said to him, “",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " does not call you Pashhur, but Magor-missabib.",
         {
@@ -18151,7 +18352,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘I will make you a terror to yourself and to all your friends. They will fall by the sword of their enemies before your very eyes. And I will hand ",
         {
@@ -18267,7 +18469,8 @@
       "parts": [
         "For the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has become to me"
       ],
@@ -18444,7 +18647,8 @@
         },
         "But ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is with me like a fearsome warrior."
       ],
@@ -18546,7 +18750,8 @@
         },
         "Sing to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "!"
       ],
@@ -18561,7 +18766,8 @@
       "parts": [
         "Praise ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "!"
       ],
@@ -18668,7 +18874,8 @@
       "parts": [
         "that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " overthrew without compassion."
       ],
@@ -18793,7 +19000,8 @@
         },
         " from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " when King Zedekiah sent to him Pashhur son of Malchijah and the priest Zephaniah son of Maaseiah. They said, ",
         {
@@ -18802,7 +19010,8 @@
         },
         "“Please inquire of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " on our behalf, since Nebuchadnezzar",
         {
@@ -18810,7 +19019,8 @@
         },
         " king of Babylon is waging war against us. Perhaps ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will perform for us something like all his past wonders, so that Nebuchadnezzar will withdraw from us.”"
       ],
@@ -18838,7 +19048,8 @@
         },
         "this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -18874,7 +19085,8 @@
         },
         "‘After that,’ declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ‘I will hand over Zedekiah king of ",
         {
@@ -18896,7 +19108,8 @@
         },
         "Furthermore, you are to tell this people that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘Behold, I set before you the way of life and the way of death. ",
         {
@@ -18910,7 +19123,8 @@
         },
         "For I have set my face against this city to bring disaster and not good, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". It will be delivered into the hand of the king of Babylon, who will destroy it with fire.’"
       ],
@@ -18942,7 +19156,8 @@
         },
         " to hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -18955,7 +19170,8 @@
         },
         ", this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -19055,7 +19271,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "—"
       ],
@@ -19103,7 +19320,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -19156,7 +19374,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: “Go down to the palace of the king of ",
         {
@@ -19169,7 +19388,8 @@
         },
         "saying, ‘Hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O king of ",
         {
@@ -19186,7 +19406,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: Administer justice and righteousness. Rescue the victim of robbery from the hand of his oppressor. Do no wrong or violence to the foreigner, the fatherless, or the widow. Do not shed innocent blood in this place."
       ],
@@ -19214,7 +19435,8 @@
         },
         "But if you do not obey these words, then I swear by myself, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", that this house will become a pile of rubble.’”"
       ],
@@ -19242,7 +19464,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says concerning the house of the king of ",
         {
@@ -19349,7 +19572,8 @@
         },
         "And many nations will pass by this city and ask one another, ‘Why has ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " done such a thing to this great city?’"
       ],
@@ -19367,7 +19591,8 @@
         },
         "Then people will reply, ‘Because they have forsaken the covenant of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " their God and have worshiped and served other gods.’”"
       ],
@@ -19450,7 +19675,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says concerning Shallum",
         {
@@ -19677,7 +19903,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -19739,7 +19966,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says concerning Jehoiakim son of ",
         {
@@ -20020,7 +20248,8 @@
         },
         "“As surely as I live,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “even if you, Coniah",
         {
@@ -20120,7 +20349,8 @@
       "parts": [
         "hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "!"
       ],
@@ -20138,7 +20368,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -20229,7 +20460,8 @@
         },
         "“Woe to the shepherds who destroy and scatter the sheep of my pasture!” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -20248,7 +20480,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -20256,7 +20489,8 @@
         },
         ", says about the shepherds who tend my people: “You have scattered my flock and driven them away, and have not attended to them. Behold, I will attend to you for the evil of your deeds, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -20279,7 +20513,8 @@
         },
         "I will raise up shepherds over them who will tend them, and they will no longer be afraid or dismayed, nor will any go missing, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -20308,7 +20543,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -20409,7 +20645,8 @@
       "c": 23,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " Our Righteousness.",
         {
@@ -20430,11 +20667,13 @@
         },
         "So behold, the days are coming, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", when they will no longer say, ‘As surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lives, who brought the Israelites up out of the land of Egypt.’ ",
         {
@@ -20443,7 +20682,8 @@
         },
         "Instead they will say, ‘As surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lives, who brought and led the descendants of the house of ",
         {
@@ -20526,7 +20766,8 @@
       "parts": [
         "because of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -20629,7 +20870,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -20687,7 +20929,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -20837,7 +21080,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says concerning the prophets:"
       ],
@@ -20896,7 +21140,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -20941,7 +21186,8 @@
       "parts": [
         "not from the mouth of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -20969,7 +21215,8 @@
       "parts": [
         "‘",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " says that you will have peace,’"
       ],
@@ -21007,7 +21254,8 @@
         },
         "But which of them has stood in the council of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -21055,7 +21303,8 @@
         },
         "Behold, the storm of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -21102,7 +21351,8 @@
         },
         "The anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will not turn back"
       ],
@@ -21239,7 +21489,8 @@
         },
         "“Am I only a God nearby,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “and not a God far away?”"
       ],
@@ -21257,7 +21508,8 @@
         },
         "“Can a man hide in secret places where I cannot see him?” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -21271,7 +21523,8 @@
       "parts": [
         "“Do I not fill the heavens and the earth?” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -21313,7 +21566,8 @@
         },
         "Let the prophet who has a dream retell it, but let him who has my word speak it truthfully. For what is straw compared to grain?” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -21322,7 +21576,8 @@
         },
         "“Is not my word like fire,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “and like a hammer that smashes a rock?”"
       ],
@@ -21340,7 +21595,8 @@
         },
         "“Therefore behold,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “I am against the prophets who steal from one another words they attribute to me.”"
       ],
@@ -21358,11 +21614,13 @@
         },
         "“Yes,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “I am against the prophets who wag their own tongues and proclaim, ‘",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " declares it.’”"
       ],
@@ -21380,11 +21638,13 @@
         },
         "“Indeed,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “I am against those who prophesy false dreams and retell them to lead my people astray with their reckless lies. It was not I who sent them or commanded them, and they are of no benefit at all to these people,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -21412,11 +21672,13 @@
         },
         "“Now when this people or a prophet or priest asks you, ‘What is the burden of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "?’ you are to say to them, ‘What burden? I will forsake you, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".’"
       ],
@@ -21434,7 +21696,8 @@
         },
         "As for the prophet or priest or anyone who claims, ‘This is the burden of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ",’ I will punish that man and his household."
       ],
@@ -21452,11 +21715,13 @@
         },
         "This is what each man is to say to his friend and to his brother: ‘What has ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " answered?’ or ‘What has ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoken?’ ",
         {
@@ -21465,11 +21730,13 @@
         },
         "But refer no more to the burden of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", for each man’s word becomes the burden, so that you pervert the words of the living God, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, our God."
       ],
@@ -21487,11 +21754,13 @@
         },
         "Thus you are to say to the prophet: ‘What has ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " answered you?’ and ‘What has ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoken?’"
       ],
@@ -21509,15 +21778,18 @@
         },
         "But if you claim, ‘This is the burden of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ",’ then this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: Because you have said, ‘This is the burden of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ",’ and I specifically told you not to make this claim, ",
         {
@@ -21579,11 +21851,13 @@
         },
         " ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " showed me two baskets of figs placed in front of the temple of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -21611,7 +21885,8 @@
         },
         ",” ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " asked, “what do you see?”"
       ],
@@ -21639,7 +21914,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to me, saying, ",
         {
@@ -21648,7 +21924,8 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -21674,7 +21951,8 @@
         },
         "I will give them a heart to know me, that I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". They will be my people, and I will be their God, for they will return to me with all their heart."
       ],
@@ -21692,7 +21970,8 @@
         },
         "But like the bad figs, so bad they cannot be eaten,’ says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ‘so will I deal with Zedekiah king of ",
         {
@@ -21799,7 +22078,8 @@
         },
         " until this very day—twenty-three years—the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has come to me, and I have spoken to you again and again,",
         {
@@ -21812,7 +22092,8 @@
         },
         "And ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has sent all his servants the prophets to you again and again,",
         {
@@ -21834,7 +22115,8 @@
         },
         "The prophets told you, ‘Turn now, each of you, from your evil ways and deeds, and you can dwell in the land that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has given to you and your fathers forever and ever. ",
         {
@@ -21857,7 +22139,8 @@
         },
         "‘But to your own harm, you have not listened to me,’ declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ‘so you have provoked me to anger with the works of your hands.’"
       ],
@@ -21875,7 +22158,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says: ‘Because you have not obeyed my words, ",
         {
@@ -21884,7 +22168,8 @@
         },
         "behold, I will summon all the families of the north, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and I will send for my servant Nebuchadnezzar king of Babylon, whom I will bring against this land, against its residents, and against all the surrounding nations. So I will devote them to destruction",
         {
@@ -21929,7 +22214,8 @@
         },
         " for their guilt, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and I will make it an everlasting desolation."
       ],
@@ -21980,7 +22266,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -22007,11 +22294,13 @@
         },
         "So I took the cup from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s hand and made all the nations drink from it, each one to whom ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had sent me, ",
         {
@@ -22082,7 +22371,8 @@
         },
         "“Then you are to tell them that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -22104,7 +22394,8 @@
         },
         "If they refuse to take the cup from your hand and drink it, you are to tell them that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says: ‘You most certainly must drink it! ",
         {
@@ -22113,7 +22404,8 @@
         },
         "For behold, I am beginning to bring disaster on the city that bears my Name, so how could you possibly go unpunished? You will not go unpunished, for I am calling down a sword upon all the inhabitants of the earth, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts.’"
       ],
@@ -22141,7 +22433,8 @@
       "parts": [
         "‘",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " will roar from on high;"
       ],
@@ -22220,7 +22513,8 @@
       "parts": [
         "because ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " brings a charge against the nations."
       ],
@@ -22254,7 +22548,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -22272,7 +22567,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -22331,7 +22627,8 @@
         },
         "Those slain by ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " on that day will be spread from one end of the earth to the other. They will not be mourned, gathered, or buried. They will be like dung lying on the ground."
       ],
@@ -22451,7 +22748,8 @@
       "parts": [
         "for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is destroying their pasture."
       ],
@@ -22479,7 +22777,8 @@
       "parts": [
         "because of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s burning anger."
       ],
@@ -22531,7 +22830,8 @@
       "parts": [
         "and because of the fierce anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -22572,7 +22872,8 @@
         },
         ", this word came from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": ",
         {
@@ -22581,11 +22882,13 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: Stand in the courtyard of the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and speak all the words I have commanded you to speak to all the cities of ",
         {
@@ -22613,7 +22916,8 @@
         },
         "And you are to tell them that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘If you do not listen to me and walk in my law, which I have set before you, ",
         {
@@ -22659,7 +22963,8 @@
         },
         " speaking these words in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ",
         {
@@ -22668,7 +22973,8 @@
         },
         "and as soon as he had finished telling all the people everything ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had commanded him to say, the priests and prophets and all the people seized him, shouting, “You must surely die! ",
         {
@@ -22677,7 +22983,8 @@
         },
         "How dare you prophesy in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " that this house will become like Shiloh and this city will be desolate and deserted!”"
       ],
@@ -22695,7 +23002,8 @@
         },
         " in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -22717,7 +23025,8 @@
         },
         " heard these things, they went up from the king’s palace to the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and sat there at the entrance of the New Gate."
       ],
@@ -22753,7 +23062,8 @@
         },
         " said to all the officials and all the people, “",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " sent me to prophesy against this house and against this city all the words that you have heard. ",
         {
@@ -22762,7 +23072,8 @@
         },
         "So now, correct your ways and deeds, and obey the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God, so that he might relent of the disaster he has pronounced against you. ",
         {
@@ -22776,7 +23087,8 @@
         },
         "But know for certain that if you put me to death, you will bring innocent blood upon yourselves, upon this city, and upon its residents; for truly ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has sent me to speak all these words in your hearing.”"
       ],
@@ -22804,7 +23116,8 @@
         },
         "Then the officials and all the people told the priests and prophets, “This man is not worthy of death, for he has spoken to us in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God!”"
       ],
@@ -22839,7 +23152,8 @@
         },
         " that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -22907,11 +23221,13 @@
         },
         " not fear ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and seek his favor, and did not ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " relent of the disaster he had pronounced against them? But we are about to bring great harm on ourselves!”"
       ],
@@ -22939,7 +23255,8 @@
         },
         "Now there was another man prophesying in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ",
         {
@@ -23050,7 +23367,8 @@
         },
         " from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".",
         {
@@ -23063,7 +23381,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " said to me:"
       ],
@@ -23092,7 +23411,8 @@
         },
         "Give them a message from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -23138,7 +23458,8 @@
         },
         "As for the nation or kingdom that does not serve Nebuchadnezzar king of Babylon and does not place its neck under his yoke, I will punish that nation by sword and famine and plague, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", until I have destroyed it by his hand."
       ],
@@ -23166,7 +23487,8 @@
         },
         "But the nation that will put its neck under the yoke of the king of Babylon and serve him, I will leave in its own land, to cultivate it and reside in it, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -23193,7 +23515,8 @@
         },
         "Why should you and your people die by sword and famine and plague, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has decreed against any nation that does not serve the king of Babylon?"
       ],
@@ -23216,7 +23539,8 @@
         },
         "For I have not sent them, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and yet they are prophesying falsely in my name; therefore I will banish you, and you will perish—you and the prophets who prophesy to you.”"
       ],
@@ -23234,11 +23558,13 @@
         },
         "Then I said to the priests and to all this people, “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: Do not listen to the words of your prophets who prophesy to you, saying, ‘Look, very soon now the articles from the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will be brought back from Babylon.’ They are prophesying to you a lie. ",
         {
@@ -23261,15 +23587,18 @@
         },
         "If they are indeed prophets and the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is with them, let them now plead with ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts that the articles remaining in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", in the palace of the king of ",
         {
@@ -23291,7 +23620,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says about the pillars, the sea, the bases, and the rest of the articles that remain in this city, ",
         {
@@ -23320,7 +23650,8 @@
         },
         "Yes, this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -23328,7 +23659,8 @@
         },
         ", says about the articles that remain in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", in the palace of the king of ",
         {
@@ -23341,7 +23673,8 @@
         },
         "‘They will be carried to Babylon and will remain there until the day I attend to them again,’ declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ‘Then I will bring them back and restore them to this place.’”"
       ],
@@ -23382,7 +23715,8 @@
         },
         " son of Azzur, who was from Gibeon, said to me in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in the presence of the priests and all the people: ",
         {
@@ -23391,7 +23725,8 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -23404,7 +23739,8 @@
         },
         "Within two years I will restore to this place all the articles of the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " that Nebuchadnezzar king of Babylon removed from here and carried to Babylon. ",
         {
@@ -23428,7 +23764,8 @@
         },
         " who went to Babylon,’ declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", ‘for I will break the yoke of the king of Babylon.’”"
       ],
@@ -23455,7 +23792,8 @@
         },
         " in the presence of the priests and all the people who were standing in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -23468,11 +23806,13 @@
         },
         " said. “May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " do so! May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " fulfill the words you have prophesied, and may he restore the articles of his house and all the exiles back to this place from Babylon."
       ],
@@ -23500,7 +23840,8 @@
         },
         "As for the prophet who prophesies peace, only if the word of the prophet comes true will the prophet be recognized as one ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has truly sent.”"
       ],
@@ -23535,7 +23876,8 @@
         },
         " proclaimed, “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘In this way, within two years I will break the yoke of Nebuchadnezzar king of Babylon off the neck of all the nations.’”"
       ],
@@ -23562,7 +23904,8 @@
         },
         " the prophet had broken the yoke off his neck, the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -23579,7 +23922,8 @@
         },
         " that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘You have broken a yoke of wood, but in its place you have fashioned a yoke of iron.’"
       ],
@@ -23597,7 +23941,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -23631,7 +23976,8 @@
         },
         "! ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " did not send you, but you have persuaded this people to trust in a lie. ",
         {
@@ -23640,11 +23986,13 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘I am about to remove you from the face of the earth. You will die this year because you have taught rebellion against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".’”"
       ],
@@ -23740,7 +24088,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -23763,7 +24112,8 @@
         },
         "Seek the prosperity of the city to which I have sent you as exiles. Pray to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " on its behalf, for if it prospers, you too will prosper.”"
       ],
@@ -23782,7 +24132,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -23795,7 +24146,8 @@
         },
         "For they are falsely prophesying to you in my name; I have not sent them, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”",
         {
@@ -23817,7 +24169,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: “When Babylon’s seventy years are complete, I will attend to you and confirm my promise to restore you to this place. ",
         {
@@ -23826,7 +24179,8 @@
         },
         "For I know the plans I have for you, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", plans to prosper you and not to harm you, to give you a future and a hope. ",
         {
@@ -23845,7 +24199,8 @@
         },
         "I will be found by you, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and I will restore you from captivity",
         {
@@ -23853,7 +24208,8 @@
         },
         " and gather you from all the nations and places to which I have banished you, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". I will restore you to the place from which I sent you into exile.”"
       ],
@@ -23871,7 +24227,8 @@
         },
         "Because you may say, “",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has raised up for us prophets in Babylon,” ",
         {
@@ -23880,7 +24237,8 @@
         },
         "this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says about the king who sits on ",
         {
@@ -23893,7 +24251,8 @@
         },
         "this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -23917,7 +24276,8 @@
         },
         "I will do this because they have not listened to my words, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", which I sent to them again and again",
         {
@@ -23925,7 +24285,8 @@
         },
         " through my servants the prophets. And neither have you exiles listened, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -23943,7 +24304,8 @@
         },
         "So hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", all you exiles I have sent away from Jerusalem to Babylon. ",
         {
@@ -23952,7 +24314,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -23969,7 +24332,8 @@
         },
         " who are in Babylon will use this curse: ‘May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " make you like Zedekiah and Ahab, whom the king of Babylon roasted in the fire!’ ",
         {
@@ -23982,7 +24346,8 @@
         },
         " by committing adultery with the wives of their neighbors and speaking lies in my name, which I did not command them to do. I am he who knows, and I am a witness, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -24015,7 +24380,8 @@
         },
         "this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -24042,11 +24408,13 @@
         },
         "‘",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has appointed you priest in place of Jehoiada, to be the chief officer in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", responsible for any madman who acts like a prophet—you must put him in stocks and neck irons. ",
         {
@@ -24097,7 +24465,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -24110,7 +24479,8 @@
         },
         "“Send a message telling all the exiles what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says concerning Shemaiah the Nehelamite. Because Shemaiah has prophesied to you—though I did not send him—and has made you trust in a lie, ",
         {
@@ -24119,15 +24489,18 @@
         },
         "this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ‘I will surely punish Shemaiah the Nehelamite and his descendants. He will have no one left among this people, nor will he see the good that I will bring to my people, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", for he has taught rebellion against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".’”"
       ],
@@ -24169,7 +24542,8 @@
         },
         " from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": ",
         {
@@ -24178,7 +24552,8 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -24191,7 +24566,8 @@
         },
         "For behold, the days are coming, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", when I will restore from captivity",
         {
@@ -24207,7 +24583,8 @@
         },
         ", declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". I will restore them to the land that I gave to their fathers, and they will possess it.’”"
       ],
@@ -24226,7 +24603,8 @@
         },
         "These are the words that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoke concerning ",
         {
@@ -24243,7 +24621,8 @@
         },
         "Yes, this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -24395,7 +24774,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts,"
       ],
@@ -24443,7 +24823,8 @@
         },
         "Instead, they will serve ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " their God"
       ],
@@ -24500,7 +24881,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -24595,7 +24977,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -24653,7 +25036,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -24910,7 +25294,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -24948,7 +25333,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -25133,7 +25519,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -25175,7 +25562,8 @@
         },
         "Behold, the storm of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -25223,7 +25611,8 @@
         },
         "The fierce anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will not turn back"
       ],
@@ -25291,7 +25680,8 @@
         },
         "“At that time,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “I will be the God of all the families of ",
         {
@@ -25314,7 +25704,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -25366,7 +25757,8 @@
           "v": 3
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " appeared to us in the past, saying:",
         {
@@ -25514,7 +25906,8 @@
       "parts": [
         "to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God!’”"
       ],
@@ -25532,7 +25925,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -25742,7 +26136,8 @@
         },
         "Hear, O nations, the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -25796,7 +26191,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has ransomed ",
         {
@@ -25837,7 +26233,8 @@
       "parts": [
         "they will be radiant over the bounty of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "—"
       ],
@@ -25960,7 +26357,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -25978,7 +26376,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -26053,7 +26452,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -26098,7 +26498,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -26146,7 +26547,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -26234,7 +26636,8 @@
       "parts": [
         "for you are ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " my God."
       ],
@@ -26364,7 +26767,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -26470,7 +26874,8 @@
       "parts": [
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has created a new thing in the land—"
       ],
@@ -26502,7 +26907,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -26518,7 +26924,8 @@
         },
         " and in its cities: ‘May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " bless you, O righteous dwelling place, O holy mountain.’ ",
         {
@@ -26579,7 +26986,8 @@
         },
         "“The days are coming,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “when I will sow the house of ",
         {
@@ -26596,7 +27004,8 @@
         },
         "Just as I watched over them to uproot and tear down, to demolish, destroy, and bring disaster, so I will watch over them to build and to plant,” declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -26663,7 +27072,8 @@
         },
         "Behold, the days are coming, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -26782,7 +27192,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -26813,7 +27224,8 @@
       "parts": [
         "after those days, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -26881,7 +27293,8 @@
       "parts": [
         "saying, ‘Know ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ",’"
       ],
@@ -26905,7 +27318,8 @@
       "parts": [
         "from the least of them to the greatest, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -26946,11 +27360,13 @@
         },
         "Thus says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", who gives the sun for light by day, who sets in order the moon and stars for light by night, who stirs up the sea so that its waves roar—",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts is his name:"
       ],
@@ -26979,7 +27395,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -27021,7 +27438,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -27080,7 +27498,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -27102,7 +27521,8 @@
         },
         " declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", “when this city will be rebuilt for me, from the tower of Hananel to the Corner Gate. ",
         {
@@ -27116,7 +27536,8 @@
         },
         "The whole valley of the dead bodies and ashes, and all the fields as far as the Kidron Valley, to the corner of the Horse Gate to the east, will be holy to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". It will never again be uprooted or demolished.”"
       ],
@@ -27153,7 +27574,8 @@
         },
         " from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in the tenth year of Zedekiah king of ",
         {
@@ -27193,7 +27615,8 @@
         },
         " had imprisoned him, saying: “Why are you prophesying like this? You claim that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says, ‘Behold, I am about to deliver this city into the hand of the king of Babylon, and he will capture it. ",
         {
@@ -27215,7 +27638,8 @@
         },
         "He will take Zedekiah to Babylon, where he will stay until I attend to him, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". If you fight against the Chaldeans, you will not succeed.’”"
       ],
@@ -27236,7 +27660,8 @@
         },
         " replied, “The word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to me, saying: ",
         {
@@ -27250,7 +27675,8 @@
         },
         "Then, as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had said, my cousin Hanamel came to me in the courtyard of the guard and urged me, ‘Please buy my field in Anathoth in the land of ",
         {
@@ -27268,7 +27694,8 @@
       "parts": [
         "Then I knew that this was the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -27328,7 +27755,8 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -27341,7 +27769,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -27377,7 +27806,8 @@
         },
         ", I prayed to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": ",
         {
@@ -27409,7 +27839,8 @@
         },
         " of their children after them, O great and mighty God whose name is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, ",
         {
@@ -27521,7 +27952,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -27534,7 +27966,8 @@
         },
         "“Behold, I am ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of all flesh. Is anything too difficult for me?"
       ],
@@ -27552,7 +27985,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: Behold, I am about to deliver this city into the hands of the Chaldeans and of Nebuchadnezzar king of Babylon, who will capture it. ",
         {
@@ -27583,7 +28017,8 @@
         },
         " have done nothing but evil in my sight from their youth; indeed, they have done nothing but provoke me to anger by the work of their hands, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -27679,7 +28114,8 @@
         },
         "Now therefore, about this city of which you say, ‘It will be delivered into the hand of the king of Babylon by sword and famine and plague,’ this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -27739,7 +28175,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: Just as I have brought all this great disaster on this people, so I will bring on them all the good I have promised them. ",
         {
@@ -27769,7 +28206,8 @@
         },
         " declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -27806,7 +28244,8 @@
         },
         " was still confined in the courtyard of the guard, the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to him a second time: ",
         {
@@ -27815,7 +28254,8 @@
         },
         "“Thus says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " who made the earth,",
         {
@@ -27823,11 +28263,13 @@
         },
         " ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " who formed it and established it, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is his name: ",
         {
@@ -27851,7 +28293,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -27941,7 +28384,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: In this place you say is a wasteland without man or beast, in the cities of ",
         {
@@ -27954,7 +28398,8 @@
         },
         "the sounds of joy and gladness, the voices of the bride and bridegroom, and the voices of those bringing thank offerings into the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", saying:"
       ],
@@ -27968,7 +28413,8 @@
       "parts": [
         "‘Give thanks to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts,"
       ],
@@ -27983,7 +28429,8 @@
       "parts": [
         "for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is good;"
       ],
@@ -28011,7 +28458,8 @@
         },
         " as in former times, says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -28029,7 +28477,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says: In this desolate place, without man or beast, and in all its cities, there will once more be pastures for shepherds to rest their flocks. ",
         {
@@ -28050,7 +28499,8 @@
         },
         ", the flocks will again pass under the hands of the one who counts them, says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -28089,7 +28539,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -28235,7 +28686,8 @@
       "c": 33,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " Our Righteousness.",
         {
@@ -28256,7 +28708,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: ",
         {
@@ -28287,7 +28740,8 @@
         },
         "And the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -28300,7 +28754,8 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: If you can break my covenant with the day and my covenant with the night, so that day and night cease to occupy their appointed time, ",
         {
@@ -28340,7 +28795,8 @@
         },
         "Moreover, the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -28353,7 +28809,8 @@
         },
         "“Have you not noticed what these people are saying: ‘",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has rejected the two families he had chosen’? So they despise my people and no longer regard them as a nation. ",
         {
@@ -28362,7 +28819,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: If I have not established my covenant with the day and the night and the fixed order of heaven and earth, ",
         {
@@ -28428,7 +28886,8 @@
         },
         " from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " when Nebuchadnezzar king of Babylon, all his army, all the earthly kingdoms under his control, and all the other nations were fighting against Jerusalem and all its surrounding cities. ",
         {
@@ -28436,7 +28895,8 @@
           "v": 2
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         ", the God of ",
         {
@@ -28452,7 +28912,8 @@
         },
         " and tell him that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: “Behold, I am about to deliver this city into the hand of the king of Babylon, and he will burn it down. ",
         {
@@ -28476,7 +28937,8 @@
         },
         "Yet hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O Zedekiah king of ",
         {
@@ -28484,7 +28946,8 @@
         },
         ". This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says concerning you: You will not die by the sword; ",
         {
@@ -28493,7 +28956,8 @@
         },
         "you will die in peace. As spices were burned for your fathers, the former kings who preceded you, so people will burn spices for you and lament, ‘Alas, O master!’ For I myself have spoken this word, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".”"
       ],
@@ -28560,7 +29024,8 @@
         },
         " from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         {
           "c": 34,
@@ -28592,7 +29057,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -28600,7 +29066,8 @@
         },
         " from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", saying, ",
         {
@@ -28609,7 +29076,8 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -28655,11 +29123,13 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: You have not obeyed me; you have not proclaimed freedom, each man for his brother and for his neighbor. So now I proclaim freedom for you, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "—freedom to fall by sword, by plague, and by famine! I will make you a horror to all the kingdoms of the earth."
       ],
@@ -28714,7 +29184,8 @@
         },
         "Behold, I am going to give the command, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and I will bring them back to this city. They will fight against it, capture it, and burn it down. And I will make the cities of ",
         {
@@ -28755,7 +29226,8 @@
         },
         " from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in the days of Jehoiakim son of ",
         {
@@ -28772,7 +29244,8 @@
         },
         "“Go to the house of the Rechabites, speak to them, and bring them to one of the chambers of the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to offer them a drink of wine.”"
       ],
@@ -28800,7 +29273,8 @@
         },
         "and I brought them into the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", to a chamber occupied by the sons of Hanan son of Igdaliah, a man of God. This room was near the chamber of the officials, which was above the chamber of Maaseiah son of Shallum the doorkeeper."
       ],
@@ -28907,7 +29381,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -28920,7 +29395,8 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -28932,7 +29408,8 @@
         },
         " and the residents of Jerusalem: ‘Will you not accept discipline and obey my words?’ declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -28991,7 +29468,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " God of Hosts, the God of ",
         {
@@ -29021,7 +29499,8 @@
         },
         " said to the house of the Rechabites: “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -29034,7 +29513,8 @@
         },
         "this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -29083,7 +29563,8 @@
         },
         " from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ": ",
         {
@@ -29140,7 +29621,8 @@
         },
         ", Baruch wrote on a scroll all the words that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had spoken to ",
         {
@@ -29166,7 +29648,8 @@
         },
         " commanded Baruch, “I am restricted; I cannot enter the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "; ",
         {
@@ -29175,11 +29658,13 @@
         },
         "so you are to go to the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " on a day of fasting, and in the hearing of the people you are to read the words of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from the scroll you have written at my dictation. Read them in the hearing of all the people of ",
         {
@@ -29201,11 +29686,13 @@
         },
         "Perhaps they will bring their petition before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and each one will turn from his wicked way; for great are the anger and fury that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has pronounced against this people.”"
       ],
@@ -29231,11 +29718,13 @@
         },
         " the prophet had commanded him. In the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " he read the words of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from the scroll."
       ],
@@ -29261,7 +29750,8 @@
         },
         ", a fast before ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " was proclaimed to all the people of Jerusalem and all who had come there from the cities of ",
         {
@@ -29274,7 +29764,8 @@
         },
         "From the chamber of Gemariah son of Shaphan the scribe, which was in the upper courtyard at the opening of the New Gate of the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", Baruch read from the scroll the words of ",
         {
@@ -29306,7 +29797,8 @@
         },
         "When Micaiah son of Gemariah, the son of Shaphan, heard all the words of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from the scroll, ",
         {
@@ -29525,7 +30017,8 @@
         },
         " the prophet. But ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had hidden them."
       ],
@@ -29557,7 +30050,8 @@
         },
         "’s dictation, the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -29592,7 +30086,8 @@
         },
         " that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: You have burned the scroll and said, ‘Why have you written on it that the king of Babylon would surely come and destroy this land and deprive it of man and beast?’"
       ],
@@ -29610,7 +30105,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says about Jehoiakim king of ",
         {
@@ -29707,7 +30203,8 @@
         },
         "But he and his officers and the people of the land refused to obey the words that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had spoken through ",
         {
@@ -29738,7 +30235,8 @@
         },
         " the prophet with the message, “Please pray to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God for us!”"
       ],
@@ -29783,7 +30281,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -29796,7 +30295,8 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -29827,7 +30327,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: Do not deceive yourselves by saying, ‘The Chaldeans will go away for good,’ for they will not! ",
         {
@@ -29975,7 +30476,8 @@
         },
         " and received him in his palace, where he asked him privately, “Is there a word from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "?”"
       ],
@@ -30089,7 +30591,8 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: Whoever stays in this city will die by sword and famine and plague, but whoever surrenders to the Chaldeans",
         {
@@ -30102,7 +30605,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: This city will surely be delivered into the hands of the army of the king of Babylon, and he will capture it.”"
       ],
@@ -30281,7 +30785,8 @@
         },
         " the prophet and received him at the third entrance to the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". “I am going to ask you something,” said the king to ",
         {
@@ -30325,7 +30830,8 @@
         },
         ", “As surely as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " lives, who has given us this life, I will not kill you, nor will I deliver you into the hands of these men who are seeking your life.”"
       ],
@@ -30347,7 +30853,8 @@
         },
         " said to Zedekiah, “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " God of Hosts, the God of ",
         {
@@ -30396,7 +30903,8 @@
         },
         " replied. “Obey the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " in what I am telling you, that it may go well with you and you may live. ",
         {
@@ -30405,7 +30913,8 @@
         },
         "But if you refuse to surrender, this is the word that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has shown me: ",
         {
@@ -30771,7 +31280,8 @@
         },
         " had been confined in the courtyard of the guard, the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had come to him: ",
         {
@@ -30780,7 +31290,8 @@
         },
         "“Go and tell Ebed-melech the Cushite that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -30793,7 +31304,8 @@
         },
         "But I will deliver you on that day, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and you will not be delivered into the hands of the men whom you fear. ",
         {
@@ -30802,7 +31314,8 @@
         },
         "For I will surely rescue you so that you do not fall by the sword. Because you have trusted in me, you will escape with your life like a spoil of war, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ".’”"
       ],
@@ -30839,7 +31352,8 @@
         },
         " from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " after Nebuzaradan captain of the guard had released him at Ramah, having found him bound in chains among all the captives of Jerusalem and ",
         {
@@ -30866,7 +31380,8 @@
         },
         " and said to him, “",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " your God decreed this disaster on this place, ",
         {
@@ -30875,11 +31390,13 @@
         },
         "and now ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has fulfilled it; he has done just as he said. Because you people have sinned against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and have not obeyed his voice, this thing has happened to you. ",
         {
@@ -31186,7 +31703,8 @@
         },
         "eighty men who had shaved off their beards, torn their garments, and cut themselves came from Shechem, Shiloh, and Samaria, carrying grain offerings and frankincense for the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ". ",
         {
@@ -31450,7 +31968,8 @@
         },
         " the prophet and said, “May our petition come before you; pray to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God on behalf of this entire remnant. For few of us remain of the many, as you can see with your own eyes. ",
         {
@@ -31459,7 +31978,8 @@
         },
         "Pray that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God will tell us the way we should walk and the thing we should do.”"
       ],
@@ -31482,11 +32002,13 @@
         },
         " the prophet. “I will surely pray to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God as you request, and I will tell you everything that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " answers. I will not withhold a word from you.”"
       ],
@@ -31508,11 +32030,13 @@
         },
         ", “May ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " be a true and faithful witness against us if we do not act upon every word that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God sends you to tell us. ",
         {
@@ -31521,11 +32045,13 @@
         },
         "Whether it is pleasant or unpleasant, we will obey the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God to whom we are sending you, so that it may go well with us when we obey the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God!”"
       ],
@@ -31543,7 +32069,8 @@
         },
         "After ten days the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -31573,7 +32100,8 @@
         },
         " told them, “Thus says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -31600,7 +32128,8 @@
         },
         "Do not be afraid of the king of Babylon, whom you now fear; do not be afraid of him, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", for I am with you to save you and deliver you from him. ",
         {
@@ -31623,7 +32152,8 @@
         },
         "But if you say, ‘We will not stay in this land,’ and you thus disobey the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God, ",
         {
@@ -31641,7 +32171,8 @@
         },
         "then hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", O remnant of ",
         {
@@ -31649,7 +32180,8 @@
         },
         "! This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -31681,7 +32213,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -31702,7 +32235,8 @@
           "v": 19
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has told you, O remnant of ",
         {
@@ -31715,15 +32249,18 @@
         },
         "For you have deceived yourselves by sending me to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God, saying, ‘Pray to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God on our behalf, and as for all that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God says, tell it to us and we will do it.’"
       ],
@@ -31741,7 +32278,8 @@
         },
         "For I have told you today, but you have not obeyed the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " your God in all he has sent me to tell you. ",
         {
@@ -31783,11 +32321,13 @@
         },
         " had finished telling all the people all the words of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " their God—everything that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " had sent him to say— ",
         {
@@ -31800,7 +32340,8 @@
         },
         ", “You are lying! ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " our God has not sent you to say, ‘You must not go to Egypt to reside there.’ ",
         {
@@ -31832,7 +32373,8 @@
         },
         "So Johanan son of Kareah and all the commanders of the forces disobeyed the command of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " to stay in the land of ",
         {
@@ -31880,7 +32422,8 @@
         },
         "So they entered the land of Egypt because they did not obey the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and they went as far as Tahpanhes."
       ],
@@ -31898,7 +32441,8 @@
         },
         "Then the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " came to ",
         {
@@ -31925,7 +32469,8 @@
         },
         "Then tell them that this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -32021,7 +32566,8 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -32095,7 +32641,8 @@
         },
         "So now, this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " God of Hosts, the God of ",
         {
@@ -32154,7 +32701,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -32239,7 +32787,8 @@
         },
         "“As for the word you have spoken to us in the name of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", we will not listen to you! ",
         {
@@ -32318,7 +32867,8 @@
         },
         " and in the streets of Jerusalem—you, your fathers, your kings, your officials, and the people of the land—did ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " not remember and bring this to mind? ",
         {
@@ -32327,7 +32877,8 @@
         },
         "So ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " could no longer endure the evil deeds and detestable acts you committed, and your land became a desolation, a horror, and an object of cursing, without inhabitant, as it is this day. ",
         {
@@ -32336,11 +32887,13 @@
         },
         "Because you burned incense and sinned against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " and did not obey the voice of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " or walk in his instruction, his statutes, and his testimonies, this disaster has befallen you, as you see today.”"
       ],
@@ -32362,7 +32915,8 @@
         },
         " said to all the people, including all the women, “Hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", all those of ",
         {
@@ -32375,7 +32929,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -32397,7 +32952,8 @@
         },
         "Nevertheless, hear the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", all you people of ",
         {
@@ -32405,17 +32961,14 @@
         },
         " living in Egypt: Behold, I have sworn by my great name, says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", that never again will any man of ",
         {
           "name": "Judah"
         },
-        " living in the land of Egypt invoke my name or say, ‘As surely as ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        " living in the land of Egypt invoke my name or say, ‘As surely as the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -32476,7 +33029,8 @@
         },
         "This will be a sign to you that I will punish you in this place, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", so that you may know that my threats of harm against you will surely stand. ",
         {
@@ -32485,7 +33039,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: Behold, I will deliver Pharaoh Hophra king of Egypt into the hands of his enemies who seek his life, just as I delivered Zedekiah king of ",
         {
@@ -32557,7 +33112,8 @@
         },
         "“This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the God of ",
         {
@@ -32570,7 +33126,8 @@
         },
         "You have said, ‘Woe is me because ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has added sorrow to my pain! I am worn out with groaning and have found no rest.’”"
       ],
@@ -32596,7 +33153,8 @@
         },
         " “This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: Throughout the land I will demolish what I have built and uproot what I have planted. ",
         {
@@ -32605,7 +33163,8 @@
         },
         "But as for you, do you seek great things for yourself? Stop seeking! For I will bring disaster on every living creature, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", but wherever you go, I will grant your life as a spoil of war.”"
       ],
@@ -32638,7 +33197,8 @@
         },
         "This is the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " about the nations—the word that came to ",
         {
@@ -32805,7 +33365,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -32983,11 +33544,7 @@
           "c": 46,
           "v": 10
         },
-        "For that day belongs to ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "For that day belongs to the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -33032,11 +33589,7 @@
       "type": "p",
       "c": 46,
       "parts": [
-        "For ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "For the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -33156,7 +33709,8 @@
         },
         "This is the word that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoke to ",
         {
@@ -33237,7 +33791,8 @@
       "parts": [
         "They cannot stand, for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has thrust them down."
       ],
@@ -33355,7 +33910,8 @@
       "parts": [
         "whose name is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts,"
       ],
@@ -33574,7 +34130,8 @@
         },
         "They will chop down her forest, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -33645,7 +34202,8 @@
           "v": 25
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " of Hosts, the God of ",
         {
@@ -33671,7 +34229,8 @@
         },
         "I will deliver them into the hands of those who seek their lives—of Nebuchadnezzar king of Babylon and his officers. But after this, Egypt will be inhabited as in days of old, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -33779,7 +34338,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", for I am with you."
       ],
@@ -33857,7 +34417,8 @@
         },
         "This is the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " that came to ",
         {
@@ -33870,7 +34431,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -34045,7 +34607,8 @@
       "parts": [
         "Indeed, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is about to destroy the Philistines,"
       ],
@@ -34123,7 +34686,8 @@
         },
         "‘Alas, O sword of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -34183,7 +34747,8 @@
       "parts": [
         "when ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has commanded it?"
       ],
@@ -34241,7 +34806,8 @@
         },
         "Concerning Moab, this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -34586,7 +35152,8 @@
       "parts": [
         "as ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has said."
       ],
@@ -34662,7 +35229,8 @@
       "parts": [
         "in doing the work of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -34775,7 +35343,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -34946,7 +35515,8 @@
       "parts": [
         "whose name is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -35267,7 +35837,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -35295,7 +35866,8 @@
       "parts": [
         "because he has magnified himself against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -35470,7 +36042,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -35715,7 +36288,8 @@
         },
         "In Moab, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -35883,7 +36457,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -35945,7 +36520,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -36038,7 +36614,8 @@
       "parts": [
         "because he vaunted himself against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -36067,7 +36644,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -36145,7 +36723,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -36274,7 +36853,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -36317,7 +36897,8 @@
         },
         "Concerning the Ammonites, this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -36395,7 +36976,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -36463,7 +37045,8 @@
       "parts": [
         "says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -36611,11 +37194,7 @@
       "type": "p",
       "c": 49,
       "parts": [
-        "declares ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "declares the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -36679,7 +37258,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -36712,7 +37292,8 @@
         },
         "Concerning Edom, this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -36946,7 +37527,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says: “If those who do not deserve to drink the cup must drink it, can you possibly remain unpunished? You will not go unpunished, for you must drink it too. ",
         {
@@ -36955,7 +37537,8 @@
         },
         "For by myself I have sworn, declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", that Bozrah will become a desolation, a disgrace, a ruin, and a curse, and all her cities will be in ruins forever.”"
       ],
@@ -36973,7 +37556,8 @@
         },
         "I have heard a message from ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ";"
       ],
@@ -37120,7 +37704,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -37192,7 +37777,8 @@
       "parts": [
         "says ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -37310,7 +37896,8 @@
       "parts": [
         "that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has drawn up against Edom"
       ],
@@ -37614,7 +38201,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -37666,7 +38254,8 @@
         },
         "Concerning Kedar and the kingdoms of Hazor, which Nebuchadnezzar king of Babylon defeated, this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -37770,7 +38359,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -37839,7 +38429,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -37938,7 +38529,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -38013,7 +38605,8 @@
         },
         "This is the word of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " that came to ",
         {
@@ -38030,7 +38623,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -38173,7 +38767,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -38231,7 +38826,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -38272,7 +38868,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -38305,7 +38902,8 @@
         },
         "This is the word that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " spoke through ",
         {
@@ -38482,7 +39080,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -38523,7 +39122,8 @@
       "parts": [
         "and will seek ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " their God."
       ],
@@ -38561,7 +39161,8 @@
       "parts": [
         "They will come and join themselves to ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         }
       ],
       "classes": [
@@ -38683,7 +39284,8 @@
       "parts": [
         "for they have sinned against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", their true pasture,"
       ],
@@ -38696,7 +39298,8 @@
       "c": 50,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the hope of their fathers.’"
       ],
@@ -38837,7 +39440,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -38964,7 +39568,8 @@
         },
         "Because of the wrath of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -39054,7 +39659,8 @@
       "parts": [
         "For she has sinned against ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -39112,7 +39718,8 @@
       "parts": [
         "Since this is the vengeance of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -39293,7 +39900,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -39399,7 +40007,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -39543,7 +40152,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -39660,7 +40270,8 @@
       "parts": [
         "because you challenged ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -39677,7 +40288,8 @@
           "v": 25
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has opened his armory"
       ],
@@ -39699,11 +40311,7 @@
       "type": "p",
       "c": 50,
       "parts": [
-        "for this is the work of ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "for this is the work of the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -39864,7 +40472,8 @@
       "parts": [
         "declaring in Zion the vengeance of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God,"
       ],
@@ -39952,7 +40561,8 @@
       "parts": [
         "For she has defied ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -40004,7 +40614,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -40030,11 +40641,7 @@
       "type": "p",
       "c": 50,
       "parts": [
-        "declares ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "declares the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -40119,7 +40726,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -40195,7 +40803,8 @@
       "c": 50,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts is his name."
       ],
@@ -40254,7 +40863,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -40506,7 +41116,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -40771,7 +41382,8 @@
       "parts": [
         "that ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has drawn up against Babylon"
       ],
@@ -40868,7 +41480,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -41058,7 +41671,8 @@
       "parts": [
         "by their God, ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts,"
       ],
@@ -41121,7 +41735,8 @@
       "parts": [
         "For this is the time of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s vengeance;"
       ],
@@ -41149,7 +41764,8 @@
         },
         "Babylon was a gold cup in the hand of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -41297,7 +41913,8 @@
         },
         "“",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has brought forth our vindication;"
       ],
@@ -41322,7 +41939,8 @@
       "parts": [
         "what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " our God has accomplished.”"
       ],
@@ -41363,7 +41981,8 @@
       "c": 51,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " has aroused the spirit"
       ],
@@ -41407,7 +42026,8 @@
       "parts": [
         "for it is the vengeance of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "—"
       ],
@@ -41476,7 +42096,8 @@
       "parts": [
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " has both devised and accomplished"
       ],
@@ -41547,7 +42168,8 @@
           "v": 14
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " of Hosts has sworn by himself:"
       ],
@@ -41600,7 +42222,8 @@
           "v": 15
         },
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "The LORD"
         },
         " made the earth by his power;"
       ],
@@ -41805,7 +42428,8 @@
       "c": 51,
       "parts": [
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts is his name."
       ],
@@ -42004,7 +42628,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -42052,7 +42677,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -42130,7 +42756,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -42281,7 +42908,8 @@
       "parts": [
         "because ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s intentions against Babylon stand:"
       ],
@@ -42461,7 +43089,8 @@
         },
         "For this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts, the God of ",
         {
@@ -42657,7 +43286,8 @@
         },
         "Therefore this is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " says:"
       ],
@@ -42837,7 +43467,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -43064,7 +43695,8 @@
       "parts": [
         "from the fierce anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -43241,7 +43873,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -43327,7 +43960,8 @@
       "parts": [
         "Remember ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " from far away,"
       ],
@@ -43386,7 +44020,8 @@
       "parts": [
         "the holy places of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "’s house.”"
       ],
@@ -43415,7 +44050,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ","
       ],
@@ -43483,7 +44119,8 @@
       "parts": [
         "declares ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         "."
       ],
@@ -43546,7 +44183,8 @@
         },
         "For ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " will destroy Babylon;"
       ],
@@ -43635,7 +44273,8 @@
       "parts": [
         "for ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " is a God of retribution;"
       ],
@@ -43713,7 +44352,8 @@
       "parts": [
         "whose name is ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts."
       ],
@@ -43731,7 +44371,8 @@
         },
         "This is what ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         " of Hosts says:"
       ],
@@ -43934,7 +44575,8 @@
         },
         "And Zedekiah did evil in the sight of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", just as Jehoiakim had done. ",
         {
@@ -43943,7 +44585,8 @@
         },
         "For because of the anger of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", all this happened in Jerusalem and ",
         {
@@ -44093,7 +44736,8 @@
         },
         "He burned down the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the royal palace, and all the houses of Jerusalem—every significant building. ",
         {
@@ -44135,7 +44779,8 @@
         },
         "Moreover, the Chaldeans broke up the bronze pillars and stands and the bronze Sea in the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", and they carried all the bronze to Babylon. ",
         {
@@ -44167,7 +44812,8 @@
         },
         " had made for the house of ",
         {
-          "name": "HWHI"
+          "fmt": "nd",
+          "text": "the LORD"
         },
         ", the weight of the bronze from all these articles was beyond measure. ",
         {

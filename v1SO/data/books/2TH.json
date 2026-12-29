@@ -45,11 +45,7 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "To the •community of the Thessalonians in God our Father and ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "To the •community of the Thessalonians in God our Father and the Lord ",
         {
           "name": "Jesus"
         },
@@ -76,11 +72,7 @@
         {
           "fn": "1-2"
         },
-        " and ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        " and the Lord ",
         {
           "name": "Jesus"
         },
@@ -142,11 +134,7 @@
           "c": 1,
           "v": 7
         },
-        "and to grant relief to you who are oppressed and to us as well. This will take place when ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "and to grant relief to you who are oppressed and to us as well. This will take place when the Lord ",
         {
           "name": "Jesus"
         },
@@ -164,11 +152,7 @@
           "c": 1,
           "v": 9
         },
-        "They will suffer the penalty of eternal destruction, separated from the presence of ",
-        {
-          "name": "HWHI"
-        },
-        " and the glory of his might, ",
+        "They will suffer the penalty of eternal destruction, separated from the presence of the Lord and the glory of his might, ",
         {
           "c": 1,
           "v": 10
@@ -201,11 +185,7 @@
         {
           "name": "Jesus"
         },
-        " will be glorified in you, and you in him, according to the grace of our God and of ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        " will be glorified in you, and you in him, according to the grace of our God and of the Lord ",
         {
           "name": "Jesus"
         },
@@ -260,11 +240,7 @@
           "c": 2,
           "v": 2
         },
-        "not to be easily disconcerted or alarmed by any spirit or message or letter seeming to be from us, alleging that the Day of ",
-        {
-          "name": "HWHI"
-        },
-        " has already come. ",
+        "not to be easily disconcerted or alarmed by any spirit or message or letter seeming to be from us, alleging that the Day of the Lord has already come. ",
         {
           "c": 2,
           "v": 3
@@ -304,11 +280,7 @@
           "c": 2,
           "v": 8
         },
-        "And then the lawless one will be revealed, whom ",
-        {
-          "name": "HWHI"
-        },
-        " ",
+        "And then the lawless one will be revealed, whom the Lord ",
         {
           "name": "Jesus"
         },
@@ -365,11 +337,7 @@
           "c": 2,
           "v": 13
         },
-        "But we should always thank God for you, brothers who are loved by ",
-        {
-          "name": "HWHI"
-        },
-        ", because God chose you from the beginning",
+        "But we should always thank God for you, brothers who are loved by the Lord, because God chose you from the beginning",
         {
           "fn": "2-13"
         },
@@ -449,11 +417,7 @@
           "c": 3,
           "v": 1
         },
-        "Finally, brothers, pray for us, that the word of ",
-        {
-          "name": "HWHI"
-        },
-        " may spread quickly and be held in honor, just as it was with you. ",
+        "Finally, brothers, pray for us, that the word of the Lord may spread quickly and be held in honor, just as it was with you. ",
         {
           "c": 3,
           "v": 2
@@ -463,11 +427,7 @@
           "c": 3,
           "v": 3
         },
-        "But ",
-        {
-          "name": "HWHI"
-        },
-        " is faithful, and he will strengthen you and guard you from the evil one.",
+        "But the Lord is faithful, and he will strengthen you and guard you from the evil one.",
         {
           "fn": "3-3"
         },
@@ -476,20 +436,12 @@
           "c": 3,
           "v": 4
         },
-        "And we have confidence in ",
-        {
-          "name": "HWHI"
-        },
-        " that you are doing and will continue to do what we command. ",
+        "And we have confidence in the Lord that you are doing and will continue to do what we command. ",
         {
           "c": 3,
           "v": 5
         },
-        "May ",
-        {
-          "name": "HWHI"
-        },
-        " direct your hearts into God’s love and ",
+        "May the Lord direct your hearts into God’s love and ",
         {
           "slot": "mashiach",
           "form": "with_one"
@@ -633,15 +585,7 @@
           "c": 3,
           "v": 16
         },
-        "Now may ",
-        {
-          "name": "HWHI"
-        },
-        " of peace himself give you peace at all times and in every way. ",
-        {
-          "name": "HWHI"
-        },
-        " be with all of you."
+        "Now may the Lord of peace himself give you peace at all times and in every way. The Lord be with all of you."
       ],
       "classes": [
         "m"
