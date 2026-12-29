@@ -12,6 +12,23 @@ HEADING_TAGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
 BLOCK_TAGS = ["h1", "h2", "h3", "h4", "h5", "h6", "p", "ul", "ol", "blockquote"]
 ALLOWED_NOTE_TAGS = {"a", "b", "strong", "i", "em", "span", "u", "sub", "sup", "br"}
 
+# Inline tags/classes we want to preserve in body parts (mapped to CSS classes)
+INLINE_FORMAT_CLASSES = {
+    "add", "addpn", "bd", "bdit", "bk", "dc", "em", "fk", "fl", "fp", "fq",
+    "fqa", "fr", "ft", "fv", "it", "k", "lik", "lit", "litl", "nd", "ndx",
+    "no", "ord", "pn", "png", "pro", "qt", "rb", "rq", "sc", "sig", "sls",
+    "sup", "tl", "wj", "youpl",
+}
+TAG_TO_FORMAT_CLASS = {
+    "i": "it",
+    "em": "it",
+    "b": "bd",
+    "strong": "bd",
+    "u": "u",
+    "sup": "sup",
+    "sub": "sub",
+}
+
 
 def clean_parts(parts: list) -> list:
     cleaned = []
@@ -23,6 +40,17 @@ def clean_parts(parts: list) -> list:
                 cleaned[-1] += p
             else:
                 cleaned.append(p)
+        elif (
+            isinstance(p, dict)
+            and "fmt" in p
+            and "text" in p
+            and cleaned
+            and isinstance(cleaned[-1], dict)
+            and cleaned[-1].get("fmt") == p["fmt"]
+            and set(cleaned[-1].keys()) == {"fmt", "text"}
+            and set(p.keys()) == {"fmt", "text"}
+        ):
+            cleaned[-1]["text"] += p["text"]
         else:
             cleaned.append(p)
     return cleaned
@@ -96,6 +124,16 @@ def extract_footnotes(soup: BeautifulSoup) -> dict[str, str]:
     return footnotes
 
 
+def detect_inline_format(node: Tag) -> str | None:
+    classes = node.get("class") or []
+    for cls in classes:
+        if cls in INLINE_FORMAT_CLASSES:
+            return cls
+    if node.name in TAG_TO_FORMAT_CLASS:
+        return TAG_TO_FORMAT_CLASS[node.name]
+    return None
+
+
 def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = None) -> dict:
     soup = BeautifulSoup(html_text, "html.parser")
     body = soup.body or soup
@@ -109,25 +147,29 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
     def make_walker():
         parts = []
 
-        def walk(node):
+        def walk(node, active_fmt: str | None = None):
             nonlocal current_c, current_v
             if isinstance(node, NavigableString):
                 text = str(node).replace("\u2060", "")
                 if text:
-                    parts.append(text)
+                    if active_fmt:
+                        parts.append({"fmt": active_fmt, "text": text})
+                    else:
+                        parts.append(text)
                 return
 
             if not isinstance(node, Tag):
                 return
 
-            # Chapter bold marker like <b>1</b>
-            if node.name == "b" and node.get_text(strip=True).isdigit():
+            # Chapter bold marker like <b>1</b> (only when not inside a formatted span)
+            if active_fmt is None and node.name == "b" and node.get_text(strip=True).isdigit():
                 current_c = int(node.get_text(strip=True))
                 parts.append({"c_marker": current_c})
                 return
 
             # Verse marker <span class="versemarker" id="1-1">¹⁠</span>
-            if "versemarker" in node.get("class", []):
+            classes = node.get("class") or []
+            if "versemarker" in classes:
                 m = VERSE_ID_RE.match(node.get("id", ""))
                 if m:
                     current_c = int(m.group(1))
@@ -143,14 +185,15 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
                 return
 
             # Footnote link
-            if node.name == "a" and "fn" in node.get("class", []):
+            if node.name == "a" and "fn" in classes:
                 fn_id = node.get("id", "").removeprefix("ref-")
                 if fn_id:
                     parts.append({"fn": fn_id})
                 return
 
+            next_fmt = detect_inline_format(node) or active_fmt
             for child in node.children:
-                walk(child)
+                walk(child, next_fmt)
 
         return walk, parts
 
