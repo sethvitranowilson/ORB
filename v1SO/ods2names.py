@@ -5,6 +5,8 @@ from pathlib import Path
 
 import pandas as pd
 
+DEFAULT_EXCLUDED_CODED = {"HWHI"}
+
 
 def normalize_header(col: str) -> str:
     return re.sub(r"\s+", " ", str(col).strip().lower())
@@ -17,7 +19,13 @@ def clean_cell(val) -> str:
     return text if text else "(blank)"
 
 
-def build_names_from_ods(ods_path: Path, sheet_name: str | int | None = 0) -> dict[str, dict[str, str]]:
+def build_names_from_ods(
+    ods_path: Path,
+    sheet_name: str | int | None = 0,
+    exclude_coded: set[str] | None = None,
+) -> dict[str, dict[str, str]]:
+    excluded = {c.strip().upper() for c in (exclude_coded or set())}
+
     df = pd.read_excel(ods_path, sheet_name=sheet_name, engine="odf")
     if isinstance(df, dict):
         # If sheet_name=None was passed, take the first sheet.
@@ -45,7 +53,7 @@ def build_names_from_ods(ods_path: Path, sheet_name: str | int | None = 0) -> di
             continue
 
         coded = str(row[col_map["coded"]] if pd.notna(row[col_map["coded"]]) else "").strip()
-        if not coded:
+        if not coded or coded.upper() in excluded:
             continue
 
         names[coded] = {
@@ -73,10 +81,17 @@ def main() -> None:
         default="0",
         help="Sheet name or 0-based index (default: 0)",
     )
+    parser.add_argument(
+        "--exclude",
+        nargs="*",
+        default=[],
+        help="Additional Coded keys to exclude from names.json (in addition to HWHI)",
+    )
     args = parser.parse_args()
 
     sheet: str | int = int(args.sheet) if args.sheet.isdigit() else args.sheet
-    personal_names = build_names_from_ods(args.ods_file, sheet_name=sheet)
+    excluded = set(DEFAULT_EXCLUDED_CODED) | {c.strip().upper() for c in args.exclude if c.strip()}
+    personal_names = build_names_from_ods(args.ods_file, sheet_name=sheet, exclude_coded=excluded)
 
     existing: dict = {}
     if args.output.exists():
