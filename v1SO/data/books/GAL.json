@@ -1,0 +1,2032 @@
+{
+  "book": "GAL",
+  "title": "To the Galatians",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Paul’s Greeting to the Galatians",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "Paul, an emissary—sent not from men nor by man, but by ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " and God the Father, who raised him from the dead— ",
+        {
+          "c": 1,
+          "v": 2
+        },
+        "and all the brothers with me,"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "To the •communities of Galatia:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 3
+        },
+        "Grace and peace to you from God our Father and ",
+        {
+          "name": "HWHI"
+        },
+        " ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ",",
+        {
+          "fn": "1-3"
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 4
+        },
+        "who gave himself for our sins to rescue us from the present evil age, according to the will of our God and Father, ",
+        {
+          "c": 1,
+          "v": 5
+        },
+        "to whom be glory forever and ever. Amen."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "No Other Good News",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 6
+        },
+        "I am amazed how quickly you are deserting the One who called you by the grace of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " and are turning to a different good news— ",
+        {
+          "c": 1,
+          "v": 7
+        },
+        "which is not even a good news. Evidently some people are troubling you and trying to distort the good news of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 8
+        },
+        "But even if we or a messenger from heaven should bring “good news” that is contrary to the good news we brought you, let him be under a curse! ",
+        {
+          "c": 1,
+          "v": 9
+        },
+        "As we have said before, so now I say again: If anyone is bringing you “good news” that is contrary to what you received, let him be under a curse!"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Paul Spreads the Good News",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 10
+        },
+        "Am I now seeking the approval of men, or of God? Or am I striving to please men? If I were still trying to please men, I would not be a servant of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ". ",
+        {
+          "c": 1,
+          "v": 11
+        },
+        "For I want you to know, brothers, that the good news I brought was not devised by man.",
+        {
+          "fn": "1-11"
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 12
+        },
+        "I did not receive it from any man, nor was I taught it; rather, I received it by revelation from ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 13
+        },
+        "For you have heard of my former way of life in Judaism, how severely I persecuted God’s community and tried to destroy it. ",
+        {
+          "c": 1,
+          "v": 14
+        },
+        "I was advancing in Judaism beyond many of my contemporaries and was extremely zealous for the traditions of my fathers."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 15
+        },
+        "But when God, who set me apart from my mother’s womb and called me by his grace, was pleased ",
+        {
+          "c": 1,
+          "v": 16
+        },
+        "to reveal his Son in me so that I might spread the good news about him among the Gentiles, I did not rush to consult with flesh and blood, ",
+        {
+          "c": 1,
+          "v": 17
+        },
+        "nor did I go up to Jerusalem to the emissaries who came before me, but I went into Arabia and later returned to Damascus."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 18
+        },
+        "Only after three years did I go up to Jerusalem to confer with Kepha,",
+        {
+          "fn": "1-18"
+        },
+        " and I stayed with him fifteen days. ",
+        {
+          "c": 1,
+          "v": 19
+        },
+        "But I saw none of the other emissaries except •",
+        {
+          "name": "Jacob"
+        },
+        ", ",
+        {
+          "name": "HWHI"
+        },
+        "’s brother. ",
+        {
+          "c": 1,
+          "v": 20
+        },
+        "I assure you before God that what I am writing to you is no lie."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 21
+        },
+        "Later I went to the regions of Syria and Cilicia. ",
+        {
+          "c": 1,
+          "v": 22
+        },
+        "I was personally unknown, however, to the communities of Judea that are in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ". ",
+        {
+          "c": 1,
+          "v": 23
+        },
+        "They only heard the account: “The man who formerly persecuted us is now proclaiming as good news the faith he once tried to destroy!” ",
+        {
+          "c": 1,
+          "v": 24
+        },
+        "And they glorified God because of me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "The Council at Jerusalem",
+      "id": "chapter2",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 2,
+      "html": "(<a href=\"Acts.html#15-5\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 15:5–21</a>)"
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c_marker": 2
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 1
+        },
+        "Fourteen years later I went up again to Jerusalem, accompanied by Barnabas. I took Titus along also. ",
+        {
+          "c": 2,
+          "v": 2
+        },
+        "I went in response to a revelation and set before them the good news that I proclaim among the Gentiles. But I spoke privately to those recognized as leaders, for fear that I was running or had already run in vain. ",
+        {
+          "c": 2,
+          "v": 3
+        },
+        "Yet not even Titus, who was with me, was compelled to be circumcised, even though he was a Greek."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 4
+        },
+        "This issue arose because some false brothers had come in under false pretenses to spy on our freedom in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", in order to enslave us. ",
+        {
+          "c": 2,
+          "v": 5
+        },
+        "We did not give in to them for a moment, so that the truth of the good news would remain with you."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 6
+        },
+        "But as for the highly esteemed—whatever they were makes no difference to me; God does not show favoritism",
+        {
+          "fn": "2-6"
+        },
+        "—those leaders added nothing to me. ",
+        {
+          "c": 2,
+          "v": 7
+        },
+        "On the contrary, they saw that I had been entrusted to bring the good news to the uncircumcised, just as Rock had been to the circumcised. ",
+        {
+          "c": 2,
+          "v": 8
+        },
+        "For the One who was at work in Rock’s role as an emissary to the circumcised was also at work in my role as an emissary to the Gentiles."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 9
+        },
+        "And recognizing the grace that I had been given, •",
+        {
+          "name": "Jacob"
+        },
+        ", Kepha,",
+        {
+          "fn": "2-9"
+        },
+        " and ",
+        {
+          "name": "John"
+        },
+        "—those reputed to be pillars—gave me and Barnabas the right hand of fellowship, so that we should go to the Gentiles, and they to the circumcised. ",
+        {
+          "c": 2,
+          "v": 10
+        },
+        "They only asked us to remember the poor, the very thing I was eager to do."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Paul Confronts Kepha",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 11
+        },
+        "When Kepha came to Antioch, however, I opposed him to his face, because he stood condemned. ",
+        {
+          "c": 2,
+          "v": 12
+        },
+        "For before certain men came from ",
+        {
+          "name": "Jacob"
+        },
+        ", he used to eat with the Gentiles. But when they arrived, he began to draw back and separate himself, for fear of those in the circumcision group. ",
+        {
+          "c": 2,
+          "v": 13
+        },
+        "The other •Jews joined him in his hypocrisy, so that by their hypocrisy even Barnabas was led astray."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 14
+        },
+        "When I saw that they were not walking in line with the truth of the good news, I said to Kepha in front of them all, “If you, who are a Jew, live like a Gentile and not like a Jew, how can you compel the Gentiles to live like Jews?”",
+        {
+          "fn": "2-14"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 15
+        },
+        "We who are Jews by birth and not Gentile “sinners” ",
+        {
+          "c": 2,
+          "v": 16
+        },
+        "know that a man is not justified by works of the law, but by faith in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ". So we, too, have believed in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", that we may be justified by faith in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " and not by works of the law, because by works of the law no one will be justified."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 17
+        },
+        "But if, while we seek to be justified in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", we ourselves are found to be sinners, does that make ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " a minister of sin? Certainly not! ",
+        {
+          "c": 2,
+          "v": 18
+        },
+        "If I rebuild what I have already torn down, I prove myself to be a lawbreaker."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 19
+        },
+        "For through the law I died to the law so that I might live to God. ",
+        {
+          "c": 2,
+          "v": 20
+        },
+        "I have been crucified with ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", and I no longer live, but ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " lives in me. The life I live in the body, I live by faith in the Son of God, who loved me and gave himself up for me. ",
+        {
+          "c": 2,
+          "v": 21
+        },
+        "I do not set aside the grace of God. For if righteousness comes through the law, then ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " died for nothing."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "Faith and Belief",
+      "id": "chapter3",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 3,
+      "html": "(<a href=\"James.html#2-14\" rel=\"noopener noreferrer\" target=\"_blank\">James 2:14–26</a>)"
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c_marker": 3
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 1
+        },
+        "O foolish Galatians! Who has bewitched you? Before your very eyes ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " was clearly portrayed as crucified. ",
+        {
+          "c": 3,
+          "v": 2
+        },
+        "I would like to learn just one thing from you: Did you receive the Spirit by works of the law, or by hearing with faith?"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 3
+        },
+        "Are you so foolish? After starting in the Spirit, are you now finishing in the flesh? ",
+        {
+          "c": 3,
+          "v": 4
+        },
+        "Have you suffered so much for nothing, if it really was for nothing? ",
+        {
+          "c": 3,
+          "v": 5
+        },
+        "Does God lavish his Spirit on you and work miracles among you because you practice the law, or because you hear and believe?"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 6
+        },
+        "So also, “",
+        {
+          "name": "Abraham"
+        },
+        " believed God, and it was credited to him as righteousness.”",
+        {
+          "fn": "3-6"
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 7
+        },
+        "Understand, then, that those who have faith are sons of ",
+        {
+          "name": "Abraham"
+        },
+        ". ",
+        {
+          "c": 3,
+          "v": 8
+        },
+        "The Scripture foresaw that God would justify the Gentiles by faith, and foretold the good news to ",
+        {
+          "name": "Abraham"
+        },
+        ": “All nations will be blessed through you.”",
+        {
+          "fn": "3-8"
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 9
+        },
+        "So those who have faith are blessed along with ",
+        {
+          "name": "Abraham"
+        },
+        ", the man of faith."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "the Anointed One Has Redeemed Us",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 10
+        },
+        "All who rely on works of the law are under a curse. For it is written: “Cursed is everyone who does not continue to do everything written in the Book of the Law.”",
+        {
+          "fn": "3-10"
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 11
+        },
+        "Now it is clear that no one is justified before God by the law, because, “The righteous will live by faith.”",
+        {
+          "fn": "3-11"
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 12
+        },
+        "The law, however, is not based on faith; on the contrary, “The man who does these things will live by them.”",
+        {
+          "fn": "3-12"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 13
+        },
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " redeemed us from the curse of the law by becoming a curse for us. For it is written: “Cursed is everyone who is hung on a tree.”",
+        {
+          "fn": "3-13"
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 14
+        },
+        "He redeemed us in order that the blessing promised to ",
+        {
+          "name": "Abraham"
+        },
+        {
+          "fn": "3-14"
+        },
+        " would come to the Gentiles in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", so that by faith we might receive the promise of the Spirit."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "The Purpose of the Law",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 3,
+      "html": "(<a href=\"Romans.html#7-1\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 7:1–6</a>)"
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 15
+        },
+        "Brothers, let me put this in human terms. Even a human covenant, once it is ratified, cannot be canceled or amended. ",
+        {
+          "c": 3,
+          "v": 16
+        },
+        "The promises were spoken to ",
+        {
+          "name": "Abraham"
+        },
+        " and to his seed. The Scripture does not say, “and to seeds,” meaning many, but “and to your seed,”",
+        {
+          "fn": "3-16"
+        },
+        " meaning One, who is ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 17
+        },
+        "What I mean is this: The law that came 430 years later does not revoke the covenant previously established by God, so as to nullify the promise. ",
+        {
+          "c": 3,
+          "v": 18
+        },
+        "For if the inheritance depends on the law, then it no longer depends on a promise; but God freely granted it to ",
+        {
+          "name": "Abraham"
+        },
+        " through a promise."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 19
+        },
+        "Why then was the law given? It was added because of transgressions, until the arrival of the seed to whom the promise referred. It was administered through messengers by a mediator. ",
+        {
+          "c": 3,
+          "v": 20
+        },
+        "A mediator is unnecessary, however, for only one party; but God is one."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 21
+        },
+        "Is the law, then, opposed to the promises of God? Certainly not! For if a law had been given that could impart life, then righteousness would certainly have come from the law. ",
+        {
+          "c": 3,
+          "v": 22
+        },
+        "But the Scripture pronounces all things confined by sin, so that by faith in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " the promise might be given to those who believe."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 23
+        },
+        "Before this faith came, we were held in custody under the law, locked up until faith should be revealed. ",
+        {
+          "c": 3,
+          "v": 24
+        },
+        "So the law became our guardian to lead us to ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", that we might be justified by faith. ",
+        {
+          "c": 3,
+          "v": 25
+        },
+        "Now that faith has come, we are no longer under a guardian."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "Sons through Faith in the Anointed One",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 26
+        },
+        "You are all sons of God through faith in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ". ",
+        {
+          "c": 3,
+          "v": 27
+        },
+        "For all of you who were •cleansed into ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " have clothed yourselves with ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ". ",
+        {
+          "c": 3,
+          "v": 28
+        },
+        "There is neither •Jew nor Greek, slave nor free, male nor female, for you are all one in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ". ",
+        {
+          "c": 3,
+          "v": 29
+        },
+        "And if you belong to ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", then you are ",
+        {
+          "name": "Abraham"
+        },
+        "’s seed and heirs according to the promise."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Sons and Heirs",
+      "id": "chapter4",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c_marker": 4
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 1
+        },
+        "What I am saying is that as long as the heir is a child, he is no different from a slave, although he is the owner of everything. ",
+        {
+          "c": 4,
+          "v": 2
+        },
+        "He is subject to guardians and trustees until the date set by his father."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 3
+        },
+        "So also, when we were children, we were enslaved under the basic principles",
+        {
+          "fn": "4-3"
+        },
+        " of the world. ",
+        {
+          "c": 4,
+          "v": 4
+        },
+        "But when the time had fully come, God sent his Son, born of a woman, born under the law, ",
+        {
+          "c": 4,
+          "v": 5
+        },
+        "to redeem those under the law, that we might receive our adoption as sons. ",
+        {
+          "c": 4,
+          "v": 6
+        },
+        "And because you are sons, God sent the Spirit of his Son into our hearts, crying out, “",
+        {
+          "name": "Abba"
+        },
+        ", Father!” ",
+        {
+          "c": 4,
+          "v": 7
+        },
+        "So you are no longer a slave, but a son; and since you are a son, you are also an heir through God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Paul’s Concern for the Galatians",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 8
+        },
+        "Formerly, when you did not know God, you were slaves to those who by nature are not gods. ",
+        {
+          "c": 4,
+          "v": 9
+        },
+        "But now that you know God, or rather are known by God, how is it that you are turning back to those weak and worthless principles? Do you wish to be enslaved by them all over again? ",
+        {
+          "c": 4,
+          "v": 10
+        },
+        "You are observing special days and months and seasons and years! ",
+        {
+          "c": 4,
+          "v": 11
+        },
+        "I fear for you, that my efforts for you may have been in vain. ",
+        {
+          "c": 4,
+          "v": 12
+        },
+        "I beg you, brothers, become like me, for I became like you. You have done me no wrong."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 13
+        },
+        "You know that it was because of an illness that I first brought the good news to you. ",
+        {
+          "c": 4,
+          "v": 14
+        },
+        "And although my illness was a trial to you, you did not despise or reject me. Instead, you welcomed me as if I were a messenger of God, as if I were ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " himself. ",
+        {
+          "c": 4,
+          "v": 15
+        },
+        "What then has become of your blessing? For I can testify that, if it were possible, you would have torn out your eyes and given them to me. ",
+        {
+          "c": 4,
+          "v": 16
+        },
+        "Have I now become your enemy by telling you the truth?"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 17
+        },
+        "Those people are zealous for you, but not in a good way. Instead, they want to isolate you from us, so that you may be zealous for them. ",
+        {
+          "c": 4,
+          "v": 18
+        },
+        "Nevertheless, it is good to be zealous if it serves a noble purpose—at any time, and not only when I am with you."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 19
+        },
+        "My children, for whom I am again in the pains of childbirth until ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " is formed in you, ",
+        {
+          "c": 4,
+          "v": 20
+        },
+        "how I wish I could be with you now and change my tone, because I am perplexed about you."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Hagar and Sarah",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 4,
+      "html": "(<a href=\"Genesis.html#21-9\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 21:9–21</a>)"
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 21
+        },
+        "Tell me, you who want to be under the law, do you not understand what the law says? ",
+        {
+          "c": 4,
+          "v": 22
+        },
+        "For it is written that ",
+        {
+          "name": "Abraham"
+        },
+        " had two sons, one by the slave woman and the other by the free woman.",
+        {
+          "fn": "4-22"
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 23
+        },
+        "His son by the slave woman was born according to the flesh, but his son by the free woman was born through the promise."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 24
+        },
+        "These things serve as illustrations, for the women represent two covenants. One covenant is from Mount Sinai and bears children into slavery: This is Hagar. ",
+        {
+          "c": 4,
+          "v": 25
+        },
+        "Now Hagar stands for Mount Sinai in Arabia and corresponds to the present-day Jerusalem, because she is in slavery with her children. ",
+        {
+          "c": 4,
+          "v": 26
+        },
+        "But the Jerusalem above is free, and she is our mother. ",
+        {
+          "c": 4,
+          "v": 27
+        },
+        "For it is written:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "“Rejoice, O barren woman,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "who bears no children;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "break forth and cry aloud,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "you who have never travailed;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "because more are the children of the desolate woman"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "than of her who has a husband.”",
+        {
+          "fn": "4-27"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 28
+        },
+        "Now you,",
+        {
+          "fn": "4-28"
+        },
+        " brothers, like ",
+        {
+          "name": "Isaac"
+        },
+        ", are children of promise. ",
+        {
+          "c": 4,
+          "v": 29
+        },
+        "At that time, however, the son born by the flesh persecuted the son born by the Spirit. It is the same now."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 30
+        },
+        "But what does the Scripture say? “Expel the slave woman and her son, for the slave woman’s son will never share in the inheritance with the free woman’s son.”",
+        {
+          "fn": "4-30"
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 31
+        },
+        "Therefore, brothers, we are not children of the slave woman, but of the free woman."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Freedom in the Anointed One",
+      "id": "chapter5",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c_marker": 5
+        },
+        " ",
+        {
+          "c": 5,
+          "v": 1
+        },
+        "It is for freedom that ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " has set us free. Stand firm, then, and do not be encumbered once more by a yoke of slavery."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 2
+        },
+        "Take notice: I, Paul, tell you that if you let yourselves be circumcised, ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " will be of no value to you at all. ",
+        {
+          "c": 5,
+          "v": 3
+        },
+        "Again I testify to every man who gets himself circumcised that he is obligated to obey the whole law. ",
+        {
+          "c": 5,
+          "v": 4
+        },
+        "You who are trying to be justified by the law have been severed from ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "; you have fallen away from grace."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 5
+        },
+        "But by faith we eagerly await through the Spirit the hope of righteousness. ",
+        {
+          "c": 5,
+          "v": 6
+        },
+        "For in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " neither circumcision nor uncircumcision has any value. What matters is faith expressing itself through love."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 7
+        },
+        "You were running so well. Who has obstructed you from obeying the truth? ",
+        {
+          "c": 5,
+          "v": 8
+        },
+        "Such persuasion does not come from the One who calls you. ",
+        {
+          "c": 5,
+          "v": 9
+        },
+        "A little leaven works through the whole batch of dough. ",
+        {
+          "c": 5,
+          "v": 10
+        },
+        "I am confident in ",
+        {
+          "name": "HWHI"
+        },
+        " that you will take no other view. The one who is troubling you will bear the judgment, whoever he may be."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 11
+        },
+        "Now, brothers, if I am still preaching circumcision, why am I still being persecuted? In that case the offense of the cross has been abolished. ",
+        {
+          "c": 5,
+          "v": 12
+        },
+        "As for those who are agitating you, I wish they would proceed to emasculate themselves!"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 13
+        },
+        "For you, brothers, were called to freedom; but do not use your freedom as an opportunity for the flesh. Rather, serve one another in love. ",
+        {
+          "c": 5,
+          "v": 14
+        },
+        "The entire law is fulfilled in a single decree: “Love your neighbor as yourself.”",
+        {
+          "fn": "5-14"
+        },
+        " ",
+        {
+          "c": 5,
+          "v": 15
+        },
+        "But if you keep on biting and devouring one another, watch out, or you will be consumed by one another."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Walking by the Spirit",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 5,
+      "html": "(<a href=\"Ezekiel.html#36-16\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 36:16–38</a>; <a href=\"Romans.html#8-9\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 8:9–11</a>)"
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 16
+        },
+        "So I say, walk by the Spirit, and you will not gratify the desires of the flesh. ",
+        {
+          "c": 5,
+          "v": 17
+        },
+        "For the flesh craves what is contrary to the Spirit, and the Spirit what is contrary to the flesh. They are opposed to each other, so that you do not do what you want. ",
+        {
+          "c": 5,
+          "v": 18
+        },
+        "But if you are led by the Spirit, you are not under the law."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 19
+        },
+        "The acts of the flesh are obvious: sexual immorality, impurity, and debauchery; ",
+        {
+          "c": 5,
+          "v": 20
+        },
+        "idolatry and sorcery; hatred, discord, jealousy, and rage; rivalries, divisions, factions, ",
+        {
+          "c": 5,
+          "v": 21
+        },
+        "and envy; drunkenness, orgies, and the like. I warn you, as I did before, that those who practice such things will not inherit the kingdom of God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 22
+        },
+        "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, ",
+        {
+          "c": 5,
+          "v": 23
+        },
+        "gentleness, and self-control. Against such things there is no law."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 24
+        },
+        "Those who belong to ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " have crucified the flesh with its passions and desires. ",
+        {
+          "c": 5,
+          "v": 25
+        },
+        "Since we live by the Spirit, let us walk in step with the Spirit. ",
+        {
+          "c": 5,
+          "v": 26
+        },
+        "Let us not become conceited, provoking and envying one another."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "Carry One Another’s Burdens",
+      "id": "chapter6",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c_marker": 6
+        },
+        " ",
+        {
+          "c": 6,
+          "v": 1
+        },
+        "Brothers, if someone is caught in a trespass, you who are spiritual should restore him with a spirit of gentleness. But watch yourself, or you also may be tempted. ",
+        {
+          "c": 6,
+          "v": 2
+        },
+        "Carry one another’s burdens, and in this way you will fulfill the law of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 3
+        },
+        "If anyone thinks he is something when he is nothing, he deceives himself."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 4
+        },
+        "Each one should test his own work. Then he will have reason to boast in himself alone, and not in someone else. ",
+        {
+          "c": 6,
+          "v": 5
+        },
+        "For each one should carry his own load. ",
+        {
+          "c": 6,
+          "v": 6
+        },
+        "Nevertheless, the one who receives instruction in the word must share in all good things with his instructor."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 7
+        },
+        "Do not be deceived: God is not to be mocked. Whatever a man sows, he will reap in return. ",
+        {
+          "c": 6,
+          "v": 8
+        },
+        "The one who sows to please his flesh, from the flesh will reap destruction; but the one who sows to please the Spirit, from the Spirit will reap eternal life."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 9
+        },
+        "Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up. ",
+        {
+          "c": 6,
+          "v": 10
+        },
+        "Therefore, as we have opportunity, let us do good to everyone, and especially to the family of faith."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "Final Warnings and Blessings",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 11
+        },
+        "See what large letters I am using to write to you with my own hand!"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 12
+        },
+        "Those who want to make a good impression outwardly are trying to compel you to be circumcised. They only do this to avoid persecution for the cross of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ". ",
+        {
+          "c": 6,
+          "v": 13
+        },
+        "For the circumcised do not even keep the law themselves, yet they want you to be circumcised that they may boast in your flesh."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 14
+        },
+        "But as for me, may I never boast, except in the cross of our Lord ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", through which",
+        {
+          "fn": "6-14"
+        },
+        " the world has been crucified to me, and I to the world. ",
+        {
+          "c": 6,
+          "v": 15
+        },
+        "For neither circumcision nor uncircumcision means anything. What counts is a new creation."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 16
+        },
+        "Peace and mercy to all who walk by this rule, even to the ",
+        {
+          "name": "Israel"
+        },
+        " of God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 17
+        },
+        "From now on let no one cause me trouble, for I bear on my body the marks of ",
+        {
+          "name": "Jesus"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 18
+        },
+        "The grace of our Lord ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " be with your spirit, brothers."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        "Amen."
+      ],
+      "classes": [
+        "m"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-3": "SBL, BYZ, and TR <span class=\"fqa\">God the Father and our Lord Jesus the Anointed</span>",
+    "1-11": "More literally <span class=\"fqa\">not according to man</span>",
+    "1-18": "That is, •Rock (Peter)",
+    "2-6": "More literally <span class=\"fqa\">God does not accept the face of man</span>",
+    "2-9": "That is, •Rock (Peter); also in verses 11 and 14",
+    "2-14": "Some translators close this quotation after verse 16 or 21.",
+    "3-6": "<a href=\"Genesis.html#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>",
+    "3-8": "See <a href=\"Genesis.html#12-3\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 12:3</a>, <a href=\"Genesis.html#18-18\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 18:18</a>, and <a href=\"Genesis.html#22-18\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 22:18</a>.",
+    "3-10": "<a href=\"Deuteronomy.html#27-26\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 27:26</a> (see also Septuagint Greek)",
+    "3-11": "<a href=\"Habakkuk.html#2-4\" rel=\"noopener noreferrer\" target=\"_blank\">Habakkuk 2:4</a>",
+    "3-12": "<a href=\"Leviticus.html#18-5\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:5</a>; see also <a href=\"Ezekiel.html#20-11\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 20:11</a>, 13, and 21.",
+    "3-13": "<a href=\"Deuteronomy.html#21-23\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 21:23</a> (see also Septuagint Greek)",
+    "3-14": "More literally <span class=\"fqa\">the blessing of Abraham</span>",
+    "3-16": "<a href=\"Genesis.html#12-7\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 12:7</a>; <a href=\"Genesis.html#13-15\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 13:15</a>",
+    "4-3": "Or <span class=\"fqa\">elemental forces</span>; similarly in verse 9",
+    "4-22": "See <a href=\"Genesis.html#16-15\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 16:15</a> and <a href=\"Genesis.html#21-2\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 21:2–3</a>.",
+    "4-27": "<a href=\"Isaiah.html#54-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 54:1</a>",
+    "4-28": "WH, BYZ, and TR <span class=\"fqa\">we</span>",
+    "4-30": "<a href=\"Genesis.html#21-10\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 21:10</a>",
+    "5-14": "<a href=\"Leviticus.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>",
+    "6-14": "Or <span class=\"fqa\">through whom</span>"
+  },
+  "title_parts": [
+    "To the Galatians"
+  ]
+}

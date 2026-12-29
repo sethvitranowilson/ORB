@@ -1,0 +1,507 @@
+{
+  "book": "JUD",
+  "title": "From Judah (Jude)",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "A Greeting from Judah",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"James.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">James 1:1</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        {
+          "name": "Judah"
+        },
+        ",",
+        {
+          "fn": "1-1"
+        },
+        " a servant of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " and a brother of •",
+        {
+          "name": "Jacob"
+        },
+        ","
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "To those who are called, loved by God the Father, and kept in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ":"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 2
+        },
+        "Mercy, peace, and love be multiplied to you."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "God’s Judgment on the Ungodly",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"2_Peter.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:1–7</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 3
+        },
+        "Beloved, although I made every effort to write to you about the salvation we share, I felt it necessary to write and urge you to contend earnestly for the faith entrusted once for all to his holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        ". ",
+        {
+          "c": 1,
+          "v": 4
+        },
+        "For certain men have crept in among you unnoticed—ungodly ones who were designated long ago for condemnation. They turn the grace of our God into a license for immorality, and they deny our only Master and Lord, ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 5
+        },
+        "Although you are fully aware of this, I want to remind you that after ",
+        {
+          "name": "Jesus"
+        },
+        {
+          "fn": "1-5"
+        },
+        " had delivered his people out of the land of Egypt, he destroyed those who did not believe. ",
+        {
+          "c": 1,
+          "v": 6
+        },
+        "And the messengers who did not stay within their own domain but abandoned their proper dwelling—these he has kept in eternal chains under darkness, bound for judgment on that great day. ",
+        {
+          "c": 1,
+          "v": 7
+        },
+        "In like manner, Sodom and Gomorrah and the cities around them, who indulged in sexual immorality and pursued strange flesh, are on display as an example of those who sustain the punishment of eternal fire."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 8
+        },
+        "Yet in the same way these dreamers defile their bodies, reject authority, and slander glorious beings. ",
+        {
+          "c": 1,
+          "v": 9
+        },
+        "But even the archmessenger Michael, when he disputed with the •Accuser over the body of Moses, did not presume to bring a slanderous charge against him, but said, “",
+        {
+          "name": "HWHI"
+        },
+        " rebuke you!”",
+        {
+          "fn": "1-9"
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 10
+        },
+        "These men, however, slander what they do not understand, and like irrational animals, they will be destroyed by the things they do instinctively. ",
+        {
+          "c": 1,
+          "v": 11
+        },
+        "Woe to them! They have traveled the path of ",
+        {
+          "name": "Cain"
+        },
+        "; they have rushed headlong into the error of Balaam; they have perished in Korah’s rebellion."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 12
+        },
+        "These men are hidden reefs",
+        {
+          "fn": "1-12"
+        },
+        " in your love feasts, shamelessly feasting with you but shepherding only themselves. They are clouds without water, carried along by the wind; fruitless trees in autumn, twice dead after being uprooted. ",
+        {
+          "c": 1,
+          "v": 13
+        },
+        "They are wild waves of the sea, foaming up their own shame; wandering stars, for whom blackest darkness has been reserved forever."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 14
+        },
+        {
+          "name": "Enoch"
+        },
+        ", the seventh from ",
+        {
+          "name": "Adam"
+        },
+        ", also prophesied about them:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“Behold, ",
+        {
+          "name": "HWHI"
+        },
+        " is coming"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "with myriads of his holy ones"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 15
+        },
+        "to execute judgment on everyone,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and to convict all the ungodly"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "of every ungodly act of wickedness"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and every harsh word spoken against him by ungodly sinners.”",
+        {
+          "fn": "1-15"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 16
+        },
+        "These men are discontented grumblers, following after their own lusts; their mouths spew arrogance; they flatter others for their own advantage."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "A Call to Persevere",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Hebrews.html#10-19\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:19–39</a>; <a href=\"2_Peter.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:1–7</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 17
+        },
+        "But you, beloved, remember what was foretold by the emissaries of our Lord ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 18
+        },
+        "when they said to you, “In the last times there will be scoffers who will follow after their own ungodly desires.”",
+        {
+          "fn": "1-18"
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 19
+        },
+        "These are the ones who cause divisions, who are worldly and devoid of the Spirit."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 20
+        },
+        "But you, beloved, by building yourselves up in your most holy faith and praying in the Holy Spirit, ",
+        {
+          "c": 1,
+          "v": 21
+        },
+        "keep yourselves in the love of God as you await the mercy of our Lord ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " to bring you eternal life."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 22
+        },
+        "And indeed, have mercy on those who doubt; ",
+        {
+          "c": 1,
+          "v": 23
+        },
+        "save others by snatching them from the fire; and to still others show mercy tempered with fear, hating even the clothing stained by the flesh."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Doxology",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Romans.html#16-25\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 16:25–27</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 24
+        },
+        "Now to him who is able to keep you from stumbling and to present you unblemished in his glorious presence, with great joy— ",
+        {
+          "c": 1,
+          "v": 25
+        },
+        "to the only God our Savior be glory, majesty, dominion, and authority through ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " our Lord before all time, and now, and for all eternity."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Amen."
+      ],
+      "classes": [
+        "m"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-1": "Traditionally <span class=\"fqa\">Jude</span>; the name of Jesus’s brother who wrote this epistle is identical to the name of Judah the ancestor of David, and to the name of “Judas” the two apostles.",
+    "1-5": "NE, WH, BYZ, and TR <span class=\"fqa\">the Lord</span>",
+    "1-9": "This account is attributed by Origen to the Testament of Moses, also called the Assumption of Moses.",
+    "1-12": "Or <span class=\"fqa\">are blemishes</span>",
+    "1-15": "See the First Book of Enoch (1 Enoch 1:9).",
+    "1-18": "See <a href=\"2_Peter.html#3-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:3</a>."
+  },
+  "title_parts": [
+    "From Judah (Jude)"
+  ]
+}

@@ -1,0 +1,2217 @@
+{
+  "book": "EPH",
+  "title": "To the Ephesians",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Paul’s Greeting to the Ephesians",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Acts.html#19-8\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 19:8–12</a>; <a href=\"Revelation.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 2:1–7</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "Paul, an emissary of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " by the will of God,"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "To the holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        " in Ephesus,",
+        {
+          "fn": "1-1"
+        },
+        " the faithful in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ":"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 2
+        },
+        "Grace and peace to you from God our Father and ",
+        {
+          "name": "HWHI"
+        },
+        " ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Spiritual Blessings",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Romans.html#8-28\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 8:28–34</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 3
+        },
+        "Blessed be the God and Father of our Lord ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", who has blessed us in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " with every spiritual blessing in the heavenly realms. ",
+        {
+          "c": 1,
+          "v": 4
+        },
+        "For he chose us in him before the foundation of the world to be holy and blameless in his presence. In love ",
+        {
+          "c": 1,
+          "v": 5
+        },
+        "he predestined us for adoption as his sons through ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", according to the good pleasure of his will, ",
+        {
+          "c": 1,
+          "v": 6
+        },
+        "to the praise of his glorious grace, which he has freely given us in the Beloved One."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 7
+        },
+        "In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace ",
+        {
+          "c": 1,
+          "v": 8
+        },
+        "that he lavished on us with all wisdom and understanding. ",
+        {
+          "c": 1,
+          "v": 9
+        },
+        "And he has made known to us the ",
+        {
+          "fmt": "add",
+          "text": "declassified"
+        },
+        " •secret of his will according to his good pleasure, which he purposed in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 10
+        },
+        "as a plan for the fullness of time, to bring all things in heaven and on earth together in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 11
+        },
+        "In him we were also chosen as God’s own, having been predestined according to the plan of him who works out everything by the counsel of his will, ",
+        {
+          "c": 1,
+          "v": 12
+        },
+        "in order that we, who were the first to hope in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", would be for the praise of his glory."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 13
+        },
+        "And in him, having heard and believed the word of truth—the good news of your salvation—you were sealed with the promised Holy Spirit, ",
+        {
+          "c": 1,
+          "v": 14
+        },
+        "who is the pledge of our inheritance until the redemption of those who are God’s possession, to the praise of his glory."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Spiritual Wisdom",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"1_Corinthians.html#2-6\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 2:6–16</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 15
+        },
+        "For this reason, ever since I heard about your faith in ",
+        {
+          "name": "HWHI"
+        },
+        " ",
+        {
+          "name": "Jesus"
+        },
+        " and your love for all his holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        ", ",
+        {
+          "c": 1,
+          "v": 16
+        },
+        "I have not stopped giving thanks for you, remembering you in my prayers, ",
+        {
+          "c": 1,
+          "v": 17
+        },
+        "that the God of our Lord ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", the glorious Father, may give you a spirit of wisdom and revelation in your knowledge of him."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 18
+        },
+        "I ask that the eyes of your heart",
+        {
+          "fn": "1-18"
+        },
+        " may be enlightened, so that you may know the hope of his calling, the riches of his glorious inheritance in his holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        ", ",
+        {
+          "c": 1,
+          "v": 19
+        },
+        "and the surpassing greatness of his power to us who believe. These are in accordance with the working of his mighty strength, ",
+        {
+          "c": 1,
+          "v": 20
+        },
+        "which he exerted in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " when he raised him from the dead and seated him at his right hand in the heavenly realms, ",
+        {
+          "c": 1,
+          "v": 21
+        },
+        "far above all rule and authority, power and dominion, and every name that is named, not only in the present age but also in the one to come."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 22
+        },
+        "And God put everything under his feet and made him head over everything for ",
+        {
+          "fmt": "add",
+          "text": "his"
+        },
+        " •community, ",
+        {
+          "c": 1,
+          "v": 23
+        },
+        "which is his body, the fullness of him who fills all in all."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Alive with the Anointed One",
+      "id": "chapter2",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 2,
+      "html": "(<a href=\"Colossians.html#2-6\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 2:6–23</a>)"
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c_marker": 2
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 1
+        },
+        "And you were dead in your trespasses and sins, ",
+        {
+          "c": 2,
+          "v": 2
+        },
+        "in which you used to walk when you conformed to the ways of this world and of the ruler of the power of the air, the spirit who is now at work in the sons of disobedience. ",
+        {
+          "c": 2,
+          "v": 3
+        },
+        "All of us also lived among them at one time, fulfilling the cravings of our flesh and indulging its desires and thoughts. Like the rest, we were by nature children of wrath."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 4
+        },
+        "But because of his great love for us, God, who is rich in mercy, ",
+        {
+          "c": 2,
+          "v": 5
+        },
+        "made us alive with ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " even when we were dead in our trespasses. It is by grace you have been saved! ",
+        {
+          "c": 2,
+          "v": 6
+        },
+        "And God raised us up with ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " and seated us with him in the heavenly realms in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", ",
+        {
+          "c": 2,
+          "v": 7
+        },
+        "in order that in the coming ages he might display the surpassing riches of his grace, demonstrated by his kindness to us in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 8
+        },
+        "For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, ",
+        {
+          "c": 2,
+          "v": 9
+        },
+        "not by works, so that no one can boast. ",
+        {
+          "c": 2,
+          "v": 10
+        },
+        "For we are God’s workmanship, created in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " to do good works, which God prepared in advance as our way of life.",
+        {
+          "fn": "2-10"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "One in the Anointed One",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 2,
+      "html": "(<a href=\"Philippians.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Philippians 2:1–4</a>)"
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 11
+        },
+        "Therefore remember that formerly you who are Gentiles in the flesh and called uncircumcised by the so-called circumcision (that done in the body by human hands)— ",
+        {
+          "c": 2,
+          "v": 12
+        },
+        "remember that at that time you were separate from ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", alienated from the commonwealth of ",
+        {
+          "name": "Israel"
+        },
+        ", and strangers to the covenants of the promise, without hope and without God in the world. ",
+        {
+          "c": 2,
+          "v": 13
+        },
+        "But now in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " you who once were far away have been brought near through the blood of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 14
+        },
+        "For he himself is our peace, who has made the two one and has torn down the dividing wall of hostility ",
+        {
+          "c": 2,
+          "v": 15
+        },
+        "by abolishing in his flesh the law of commandments and decrees. He did this to create in himself one new man out of the two, thus making peace ",
+        {
+          "c": 2,
+          "v": 16
+        },
+        "and reconciling both of them to God in one body through the cross, by which he put to death their hostility."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 17
+        },
+        "He came and brought the good news of peace to you who were far away and peace to those who were near. ",
+        {
+          "c": 2,
+          "v": 18
+        },
+        "For through him we both have access to the Father by one Spirit."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "The Anointed One Is Our Cornerstone",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 2,
+      "html": "(<a href=\"Isaiah.html#28-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 28:14–22</a>; <a href=\"1_Corinthians.html#3-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 3:10–15</a>; <a href=\"1_Peter.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:1–8</a>)"
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 19
+        },
+        "Therefore you are no longer strangers and foreigners, but fellow citizens with the holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        " and members of God’s household, ",
+        {
+          "c": 2,
+          "v": 20
+        },
+        "built on the foundation of the emissaries and prophets, with ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " himself as the cornerstone. ",
+        {
+          "c": 2,
+          "v": 21
+        },
+        "In him the whole building is fitted together and grows into a holy temple in ",
+        {
+          "name": "HWHI"
+        },
+        ". ",
+        {
+          "c": 2,
+          "v": 22
+        },
+        "And in him you too are being built together into a dwelling place for God in his Spirit."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "The Declassified Intel of the Good News",
+      "id": "chapter3",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c_marker": 3
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 1
+        },
+        "For this reason I, Paul, the prisoner of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " for the sake of you Gentiles...",
+        {
+          "fn": "3-1"
+        }
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 2
+        },
+        "Surely you have heard about the stewardship of God’s grace that was given to me for you, ",
+        {
+          "c": 3,
+          "v": 3
+        },
+        "that is, the ",
+        {
+          "fmt": "add",
+          "text": "declassified"
+        },
+        " •secret made known to me by revelation, as I have already written briefly. ",
+        {
+          "c": 3,
+          "v": 4
+        },
+        "In reading this, then, you will be able to understand my insight into the ",
+        {
+          "fmt": "add",
+          "text": "declassified"
+        },
+        " secret of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", ",
+        {
+          "c": 3,
+          "v": 5
+        },
+        "which was not made known to men in other generations as it has now been revealed by the Spirit to God’s holy emissaries and prophets— ",
+        {
+          "c": 3,
+          "v": 6
+        },
+        "that through the good news the Gentiles are fellow heirs, fellow members of the body, and fellow partakers of the promise in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 7
+        },
+        "I became a servant of this good news by the gift of God’s grace, given me through the working of his power. ",
+        {
+          "c": 3,
+          "v": 8
+        },
+        "Though I am less than the least of all his holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        ", this grace was given me: to bring the good news to the Gentiles of the unsearchable riches of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", ",
+        {
+          "c": 3,
+          "v": 9
+        },
+        "and to illuminate for everyone the stewardship",
+        {
+          "fn": "3-9"
+        },
+        " of this ",
+        {
+          "fmt": "add",
+          "text": "declassified"
+        },
+        " secret, which for ages past was kept hidden in God, who created all things. ",
+        {
+          "c": 3,
+          "v": 10
+        },
+        "His purpose was that now, through ",
+        {
+          "fmt": "add",
+          "text": "his"
+        },
+        " •community, the manifold wisdom of God should be made known to the rulers and authorities in the heavenly realms, ",
+        {
+          "c": 3,
+          "v": 11
+        },
+        "according to the eternal purpose that he accomplished in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " our Lord."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 12
+        },
+        "In him and through faith in him",
+        {
+          "fn": "3-12"
+        },
+        " we may enter God’s presence with boldness and confidence. ",
+        {
+          "c": 3,
+          "v": 13
+        },
+        "So I ask you not to be discouraged because of my sufferings for you, which are your glory."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "Paul’s Prayer for the Ephesians",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 14
+        },
+        "... for this reason I bow my knees before the Father,",
+        {
+          "fn": "3-14"
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 15
+        },
+        "from whom every family in heaven and on earth derives its name. ",
+        {
+          "c": 3,
+          "v": 16
+        },
+        "I ask that out of the riches of his glory he may strengthen you with power through his Spirit in your inner being, ",
+        {
+          "c": 3,
+          "v": 17
+        },
+        "so that ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " may dwell in your hearts through faith. Then you, being rooted and grounded in love, ",
+        {
+          "c": 3,
+          "v": 18
+        },
+        "will have power, together with all his holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        ", to comprehend the length and width and height and depth ",
+        {
+          "c": 3,
+          "v": 19
+        },
+        "of the love of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", and to know this love that surpasses knowledge, that you may be filled with all the fullness of God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 20
+        },
+        "Now to him who is able to do immeasurably more than all we ask or imagine, according to his power that is at work within us, ",
+        {
+          "c": 3,
+          "v": 21
+        },
+        "to him be the glory in ",
+        {
+          "fmt": "add",
+          "text": "his"
+        },
+        " community and in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " throughout all generations, forever and ever. Amen."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Unity in the Body",
+      "id": "chapter4",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 4,
+      "html": "(<a href=\"Psalms.html#133-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 133:1–3</a>; <a href=\"1_Corinthians.html#1-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 1:10–17</a>)"
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c_marker": 4
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 1
+        },
+        "As a prisoner in ",
+        {
+          "name": "HWHI"
+        },
+        ", then, I urge you to walk in a manner worthy of the calling you have received: ",
+        {
+          "c": 4,
+          "v": 2
+        },
+        "with all humility and gentleness, with patience, bearing with one another in love, ",
+        {
+          "c": 4,
+          "v": 3
+        },
+        "and with diligence to preserve the unity of the Spirit through the bond of peace."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 4
+        },
+        "There is one body and one Spirit, just as you were called to one hope when you were called; ",
+        {
+          "c": 4,
+          "v": 5
+        },
+        "one Lord, one faith, one •cleansing; ",
+        {
+          "c": 4,
+          "v": 6
+        },
+        "one God and Father of all, who is over all and through all and in all."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 7
+        },
+        "Now to each one of us grace has been given according to the measure of the gift of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ". ",
+        {
+          "c": 4,
+          "v": 8
+        },
+        "This is why it says:",
+        {
+          "fn": "4-8"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "“When he ascended on high,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "he led captives away,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "and gave gifts to men.”",
+        {
+          "fn": "4-8b"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 9
+        },
+        "What does “he ascended” mean, except that he also descended",
+        {
+          "fn": "4-9"
+        },
+        " to the lower parts of the earth? ",
+        {
+          "c": 4,
+          "v": 10
+        },
+        "He who descended is the very one who ascended above all the heavens, in order to fill all things."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 11
+        },
+        "And it was he who gave some to be emissaries, some to be prophets, some to be evmessengerists, and some to be pastors and teachers, ",
+        {
+          "c": 4,
+          "v": 12
+        },
+        "to equip his holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        " for works of ministry and to build up the body of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", ",
+        {
+          "c": 4,
+          "v": 13
+        },
+        "until we all reach unity in the faith and in the knowledge of the Son of God, as we mature to the full measure of the stature of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 14
+        },
+        "Then we will no longer be infants, tossed about by the waves and carried around by every wind of teaching and by the clever cunning of men in their deceitful scheming. ",
+        {
+          "c": 4,
+          "v": 15
+        },
+        "Instead, speaking the truth in love, we will in all things grow up into ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " himself, who is the head. ",
+        {
+          "c": 4,
+          "v": 16
+        },
+        "From him the whole body, fitted and held together by every supporting ligament, grows and builds itself up in love through the work of each individual part."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "New Life in the Anointed One",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 4,
+      "html": "(<a href=\"Colossians.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 3:1–17</a>)"
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 17
+        },
+        "So I tell you this, and insist on it in ",
+        {
+          "name": "HWHI"
+        },
+        ", that you must no longer walk as the Gentiles do, in the futility of their thinking. ",
+        {
+          "c": 4,
+          "v": 18
+        },
+        "They are darkened in their understanding and alienated from the life of God because of the ignorance that is in them due to the hardness of their hearts. ",
+        {
+          "c": 4,
+          "v": 19
+        },
+        "Having lost all sense of shame, they have given themselves over to sensuality for the practice of every kind of impurity, with a craving for more."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 20
+        },
+        "But this is not the way you came to know ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ". ",
+        {
+          "c": 4,
+          "v": 21
+        },
+        "Surely you heard of him and were taught in him—in keeping with the truth that is in ",
+        {
+          "name": "Jesus"
+        },
+        "— ",
+        {
+          "c": 4,
+          "v": 22
+        },
+        "to put off your former way of life, your old self, which is being corrupted by its deceitful desires; ",
+        {
+          "c": 4,
+          "v": 23
+        },
+        "to be renewed in the spirit of your minds; ",
+        {
+          "c": 4,
+          "v": 24
+        },
+        "and to put on the new self, created to be like God in true righteousness and holiness."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 25
+        },
+        "Therefore each of you must put off falsehood and speak truthfully to his neighbor, for we are all members of one another. ",
+        {
+          "c": 4,
+          "v": 26
+        },
+        "“Be angry, yet do not sin.”",
+        {
+          "fn": "4-26"
+        },
+        " Do not let the sun set upon your anger, ",
+        {
+          "c": 4,
+          "v": 27
+        },
+        "and do not give the •Accuser a foothold."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 28
+        },
+        "He who has been stealing must steal no longer, but must work, doing good with his own hands, that he may have something to share with the one in need."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 29
+        },
+        "Let no unwholesome talk come out of your mouths, but only what is helpful for building up the one in need and bringing grace to those who listen."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 30
+        },
+        "And do not grieve the Holy Spirit of God, in whom you were sealed for the day of redemption."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 31
+        },
+        "Get rid of all bitterness, rage and anger, outcry and slander, along with every form of malice. ",
+        {
+          "c": 4,
+          "v": 32
+        },
+        "Be kind and tenderhearted to one another, forgiving each other just as in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " God forgave you."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Imitators of God",
+      "id": "chapter5",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c_marker": 5
+        },
+        " ",
+        {
+          "c": 5,
+          "v": 1
+        },
+        "Be imitators of God, therefore, as beloved children, ",
+        {
+          "c": 5,
+          "v": 2
+        },
+        "and walk in love, just as ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " loved us",
+        {
+          "fn": "5-2"
+        },
+        " and gave himself up for us as a fragrant sacrificial offering to God."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 3
+        },
+        "But among you, as is proper among his holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        ", there must not be even a hint of sexual immorality, or of any kind of impurity, or of greed. ",
+        {
+          "c": 5,
+          "v": 4
+        },
+        "Nor should there be obscenity, foolish talk, or crude joking, which are out of character, but rather thanksgiving. ",
+        {
+          "c": 5,
+          "v": 5
+        },
+        "For of this you can be sure: No immoral, impure, or greedy person (that is, an idolater) has any inheritance in the kingdom of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " and of God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 6
+        },
+        "Let no one deceive you with empty words, for because of such things the wrath of God is coming on the sons of disobedience. ",
+        {
+          "c": 5,
+          "v": 7
+        },
+        "Therefore do not be partakers with them."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Children of Light",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 8
+        },
+        "For you were once darkness, but now you are light in ",
+        {
+          "name": "HWHI"
+        },
+        ". Walk as children of light, ",
+        {
+          "c": 5,
+          "v": 9
+        },
+        "for the fruit of the light consists in all goodness, righteousness, and truth. ",
+        {
+          "c": 5,
+          "v": 10
+        },
+        "Test and prove what pleases ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 11
+        },
+        "Have no fellowship with the fruitless deeds of darkness, but rather expose them. ",
+        {
+          "c": 5,
+          "v": 12
+        },
+        "For it is shameful even to mention what the disobedient do in secret. ",
+        {
+          "c": 5,
+          "v": 13
+        },
+        "But everything exposed by the light becomes visible,",
+        {
+          "fn": "5-13"
+        },
+        " for everything that is illuminated becomes a light itself. ",
+        {
+          "c": 5,
+          "v": 14
+        },
+        "So it is said:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "“Wake up, O sleeper,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "rise up from the dead,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "and ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " will shine on you.”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 15
+        },
+        "Pay careful attention, then, to how you walk, not as unwise but as wise, ",
+        {
+          "c": 5,
+          "v": 16
+        },
+        "redeeming the time, because the days are evil. ",
+        {
+          "c": 5,
+          "v": 17
+        },
+        "Therefore do not be foolish, but understand what ",
+        {
+          "name": "HWHI"
+        },
+        "’s will is. ",
+        {
+          "c": 5,
+          "v": 18
+        },
+        "Do not get drunk on wine, which leads to reckless indiscretion. Instead, be filled with the Spirit."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 19
+        },
+        "Speak to one another with psalms, hymns, and spiritual songs. Sing and make music in your hearts to ",
+        {
+          "name": "HWHI"
+        },
+        ", ",
+        {
+          "c": 5,
+          "v": 20
+        },
+        "always giving thanks to God the Father for everything in the name of our Lord ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Wives and Husbands",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 5,
+      "html": "(<a href=\"Song_of_Solomon.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Song 1:1–17</a>; <a href=\"1_Peter.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 3:1–7</a>)"
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 21
+        },
+        "Submit to one another out of reverence for ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ".",
+        {
+          "fn": "5-21"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 22
+        },
+        "Wives, submit to your husbands as to ",
+        {
+          "name": "HWHI"
+        },
+        ". ",
+        {
+          "c": 5,
+          "v": 23
+        },
+        "For the husband is the head of the wife as ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " is the head of ",
+        {
+          "fmt": "add",
+          "text": "his"
+        },
+        " •community, his body, of which he is the Savior. ",
+        {
+          "c": 5,
+          "v": 24
+        },
+        "Now as the community submits to ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", so also wives should submit to their husbands in everything."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 25
+        },
+        "Husbands, love your wives, just as ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " loved ",
+        {
+          "fmt": "add",
+          "text": "his"
+        },
+        " community and gave himself up for her ",
+        {
+          "c": 5,
+          "v": 26
+        },
+        "to sanctify her, cleansing her by the washing with water through the word, ",
+        {
+          "c": 5,
+          "v": 27
+        },
+        "and to present the community to himself as glorious, without stain or wrinkle or any such blemish, but holy and blameless."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 28
+        },
+        "In the same way, husbands ought to love their wives as their own bodies. He who loves his wife loves himself. ",
+        {
+          "c": 5,
+          "v": 29
+        },
+        "Indeed, no one ever hated his own body, but he nourishes and cherishes it, just as ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " does ",
+        {
+          "fmt": "add",
+          "text": "for his"
+        },
+        " community. ",
+        {
+          "c": 5,
+          "v": 30
+        },
+        "For we are members of his body.",
+        {
+          "fn": "5-30"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 31
+        },
+        "“For this reason a man will leave his father and mother and be united to his wife, and the two will become one flesh.”",
+        {
+          "fn": "5-31"
+        },
+        " ",
+        {
+          "c": 5,
+          "v": 32
+        },
+        "This ",
+        {
+          "fmt": "add",
+          "text": "declassified"
+        },
+        " •secret is profound, but I am speaking about ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " and ",
+        {
+          "fmt": "add",
+          "text": "his"
+        },
+        " community. ",
+        {
+          "c": 5,
+          "v": 33
+        },
+        "Nevertheless, each one of you also must love his wife as he loves himself, and the wife must respect her husband."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "Children and Parents",
+      "id": "chapter6",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 6,
+      "html": "(<a href=\"Colossians.html#3-18\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 3:18–21</a>)"
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c_marker": 6
+        },
+        " ",
+        {
+          "c": 6,
+          "v": 1
+        },
+        "Children, obey your parents in ",
+        {
+          "name": "HWHI"
+        },
+        ", for this is right. ",
+        {
+          "c": 6,
+          "v": 2
+        },
+        "“Honor your father and mother” (which is the first commandment with a promise), ",
+        {
+          "c": 6,
+          "v": 3
+        },
+        "“that it may go well with you and that you may have a long life on the earth.”",
+        {
+          "fn": "6-3"
+        }
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 4
+        },
+        "Fathers, do not provoke your children to wrath; instead, bring them up in the discipline and instruction of ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "Serving with Honor",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 6,
+      "html": "(<a href=\"Colossians.html#3-22\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 3:22–25</a>; <a href=\"1_Timothy.html#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Timothy 6:1–2</a>)"
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 5
+        },
+        "Slaves, obey your earthly masters with respect and fear and sincerity of heart, just as you would obey ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ". ",
+        {
+          "c": 6,
+          "v": 6
+        },
+        "And do this not only to please them while they are watching, but as servants of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", doing the will of God from your heart. ",
+        {
+          "c": 6,
+          "v": 7
+        },
+        "Serve with good will, as to ",
+        {
+          "name": "HWHI"
+        },
+        " and not to men, ",
+        {
+          "c": 6,
+          "v": 8
+        },
+        "because you know that ",
+        {
+          "name": "HWHI"
+        },
+        " will reward each one for whatever good he does, whether he is slave or free."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 9
+        },
+        "And masters, do the same for your slaves. Give up your use of threats, because you know that he who is both their Master and yours is in heaven, and there is no favoritism with him."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "The Full Armor of God",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 10
+        },
+        "Finally, be strong in ",
+        {
+          "name": "HWHI"
+        },
+        " and in his mighty power. ",
+        {
+          "c": 6,
+          "v": 11
+        },
+        "Put on the full armor of God, so that you can make your stand against the •Accuser’s schemes. ",
+        {
+          "c": 6,
+          "v": 12
+        },
+        "For our struggle is not against flesh and blood, but against the rulers, against the authorities, against the powers of this world’s darkness, and against the spiritual forces of evil in the heavenly realms."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 13
+        },
+        "Therefore take up the full armor of God, so that when the day of evil comes, you will be able to stand your ground, and having done everything, to stand. ",
+        {
+          "c": 6,
+          "v": 14
+        },
+        "Stand firm then, with the belt of truth buckled around your waist, with the breastplate of righteousness arrayed, ",
+        {
+          "c": 6,
+          "v": 15
+        },
+        "and with your feet fitted with the readiness of the good news of peace. ",
+        {
+          "c": 6,
+          "v": 16
+        },
+        "In addition to all this, take up the shield of faith, with which you can extinguish all the flaming arrows of the evil one. ",
+        {
+          "c": 6,
+          "v": 17
+        },
+        "And take the helmet of salvation and the sword of the Spirit, which is the word of God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 18
+        },
+        "Pray in the Spirit at all times, with every kind of prayer and petition. To this end, stay alert with all perseverance in your prayers for all his holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        ". ",
+        {
+          "c": 6,
+          "v": 19
+        },
+        "Pray also for me, that whenever I open my mouth, words may be given me so that I will boldly make known the ",
+        {
+          "fmt": "add",
+          "text": "declassified"
+        },
+        " •secret of the good news, ",
+        {
+          "c": 6,
+          "v": 20
+        },
+        "for which I am an ambassador in chains. Pray that I may proclaim it fearlessly, as I should."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "Final Greetings",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 6,
+      "html": "(<a href=\"Philippians.html#4-21\" rel=\"noopener noreferrer\" target=\"_blank\">Philippians 4:21–23</a>; <a href=\"2_Timothy.html#4-19\" rel=\"noopener noreferrer\" target=\"_blank\">2 Timothy 4:19–22</a>)"
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 21
+        },
+        "Tychicus, the beloved brother and faithful servant in ",
+        {
+          "name": "HWHI"
+        },
+        ", will tell you everything, so that you also may know about me and what I am doing. ",
+        {
+          "c": 6,
+          "v": 22
+        },
+        "I have sent him to you for this very purpose, that you may know about us, and that he may encourage your hearts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 23
+        },
+        "Peace to the brothers and love with faith from God the Father and ",
+        {
+          "name": "HWHI"
+        },
+        " ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 24
+        },
+        "Grace to all who love our Lord ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " with an undying love."
+      ],
+      "classes": [
+        "m"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-1": "Some manuscripts do not include <span class=\"fq\">in Ephesus</span>.",
+    "1-18": "TR <span class=\"fqa\">the eyes of your understanding</span>",
+    "2-10": "More literally <span class=\"fqa\">which God prepared beforehand, that we should walk in them.</span>",
+    "3-1": "This train of thought is continued in verse 14.",
+    "3-9": "NE and WH <span class=\"fqa\">and to illuminate the stewardship</span>; TR <span class=\"fqa\">and to illuminate for everyone the fellowship</span>",
+    "3-12": "Or <span class=\"fqa\">through his faithfulness</span>",
+    "3-14": "BYZ and TR <span class=\"fqa\">before the Father of our Lord Jesus the Anointed,</span>",
+    "4-8": "Or <span class=\"fqa\">he says</span>",
+    "4-8b": "<a href=\"Psalms.html#68-18\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 68:18</a>",
+    "4-9": "BYZ and TR <span class=\"fqa\">except that he also descended first</span>",
+    "4-26": "Or <span class=\"fqa\">“In your anger do not sin.”</span> <a href=\"Psalms.html#4-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 4:4</a>",
+    "5-2": "NE and WH <span class=\"fqa\">the Anointed One loved you</span>",
+    "5-13": "SBL begins verse 14 after <span class=\"fq\">visible,</span>",
+    "5-21": "Or <span class=\"fqa\">in the fear of the Anointed One.</span>",
+    "5-30": "BYZ and TR include<span class=\"fqa\">—of his flesh and of his bones.</span>",
+    "5-31": "<a href=\"Genesis.html#2-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 2:24</a> (see also Septuagint Greek)",
+    "6-3": "<a href=\"Exodus.html#20-12\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:12</a>; <a href=\"Deuteronomy.html#5-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:16</a>"
+  },
+  "title_parts": [
+    "To the Ephesians"
+  ]
+}

@@ -1,0 +1,5513 @@
+{
+  "book": "1CO",
+  "title": "1 st Letter to the Corinthians",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Greetings from Paul and Sosthenes",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Acts.html#18-1\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 18:1–11</a>; <a href=\"2_Corinthians.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 1:1–2</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "Paul, called to be an emissary of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " by the will of God, and our brother Sosthenes,"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 2
+        },
+        "To the •community of God in Corinth, to those sanctified in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " and called to be holy, together with all those everywhere who call on the name of our Lord ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", their Lord and ours:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 3
+        },
+        "Grace and peace to you from God our Father and ",
+        {
+          "name": "HWHI"
+        },
+        " ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Thanksgiving",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Philippians.html#1-3\" rel=\"noopener noreferrer\" target=\"_blank\">Philippians 1:3–11</a>; <a href=\"Colossians.html#1-3\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 1:3–14</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 4
+        },
+        "I always thank my God for you because of the grace he has given you in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ". ",
+        {
+          "c": 1,
+          "v": 5
+        },
+        "For in him you have been enriched in every way, in all speech and all knowledge, ",
+        {
+          "c": 1,
+          "v": 6
+        },
+        "because our testimony about ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " was confirmed in you."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 7
+        },
+        "Therefore you do not lack any spiritual gift as you eagerly await the revelation of our Lord ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ". ",
+        {
+          "c": 1,
+          "v": 8
+        },
+        "He will sustain you to the end, so that you will be blameless on the day of our Lord ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ". ",
+        {
+          "c": 1,
+          "v": 9
+        },
+        "God, who has called you into fellowship with his Son ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " our Lord, is faithful."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Unity in the Church",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Psalms.html#133-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 133:1–3</a>; <a href=\"Ephesians.html#4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 4:1–16</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 10
+        },
+        "I appeal to you, brothers, in the name of our Lord ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", that all of you agree together, so that there may be no divisions among you and that you may be united in mind and conviction. ",
+        {
+          "c": 1,
+          "v": 11
+        },
+        "My brothers, some from Chloe’s household have informed me that there are quarrels among you. ",
+        {
+          "c": 1,
+          "v": 12
+        },
+        "What I mean is this: Individuals among you are saying, “I follow Paul,” “I follow Apollos,” “I follow Kepha,”",
+        {
+          "fn": "1-12"
+        },
+        " or “I follow ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ".”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 13
+        },
+        "Is ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " divided? Was Paul crucified for you? Were you •cleansed into the name of Paul? ",
+        {
+          "c": 1,
+          "v": 14
+        },
+        "I thank God that I did not ",
+        {
+          "slot": "baptizo",
+          "form": "base"
+        },
+        " any of you except Crispus and Gaius, ",
+        {
+          "c": 1,
+          "v": 15
+        },
+        "so no one can say that you were cleansed into my name. ",
+        {
+          "c": 1,
+          "v": 16
+        },
+        "Yes, I also cleansed the household of Stephanas; beyond that I do not remember if I cleansed anyone else. ",
+        {
+          "c": 1,
+          "v": 17
+        },
+        "For ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " did not send me to ",
+        {
+          "slot": "baptizo",
+          "form": "base"
+        },
+        ", but to spread the good news, not with words of wisdom, lest the cross of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " be emptied of its power."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "The Message of the Cross",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 18
+        },
+        "For the message of the cross is foolishness to those who are perishing, but to us who are being saved it is the power of God. ",
+        {
+          "c": 1,
+          "v": 19
+        },
+        "For it is written:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“I will destroy the wisdom of the wise;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the intelligence of the intelligent I will frustrate.”",
+        {
+          "fn": "1-19"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 20
+        },
+        "Where is the wise man? Where is the scribe? Where is the philosopher of this age? Has not God made foolish the wisdom of the world? ",
+        {
+          "c": 1,
+          "v": 21
+        },
+        "For since in the wisdom of God the world through its wisdom did not know him, God was pleased through the foolishness of what was proclaimed to save those who believe."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 22
+        },
+        "•Jews demand signs and Greeks search for wisdom, ",
+        {
+          "c": 1,
+          "v": 23
+        },
+        "but we proclaim a crucified Messiah",
+        {
+          "fn": "1-23"
+        },
+        "—a stumbling block to Jews and foolishness to Gentiles,",
+        {
+          "fn": "1-23b"
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 24
+        },
+        "but to those who are called, both Jews and Greeks, ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " the power of God and the wisdom of God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 25
+        },
+        "For the foolishness of God is wiser than man’s wisdom,",
+        {
+          "fn": "1-25"
+        },
+        " and the weakness of God is stronger than man’s strength."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Wisdom from God",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 26
+        },
+        "Brothers, consider the time of your calling: Not many of you were wise by human standards; not many were powerful; not many were of noble birth. ",
+        {
+          "c": 1,
+          "v": 27
+        },
+        "But God chose the foolish things of the world to shame the wise; God chose the weak things of the world to shame the strong. ",
+        {
+          "c": 1,
+          "v": 28
+        },
+        "He chose the lowly and despised things of the world, and the things that are not, to nullify the things that are, ",
+        {
+          "c": 1,
+          "v": 29
+        },
+        "so that no one may boast in his presence."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 30
+        },
+        "It is because of him that you are in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", who has become for us wisdom from God: our righteousness, holiness, and redemption. ",
+        {
+          "c": 1,
+          "v": 31
+        },
+        "Therefore, as it is written: “Let him who boasts boast in ",
+        {
+          "name": "HWHI"
+        },
+        ".”",
+        {
+          "fn": "1-31"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Paul’s Message by the Spirit’s Power",
+      "id": "chapter2",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c_marker": 2
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 1
+        },
+        "When I came to you, brothers, I did not come with eloquence or wisdom as I proclaimed God’s ",
+        {
+          "fmt": "add",
+          "text": "declassified"
+        },
+        " •secret to you. ",
+        {
+          "c": 2,
+          "v": 2
+        },
+        "For I resolved to know nothing while I was with you except ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " and him crucified. ",
+        {
+          "c": 2,
+          "v": 3
+        },
+        "I came to you in weakness and fear, and with much trembling. ",
+        {
+          "c": 2,
+          "v": 4
+        },
+        "My message and my proclamation were not with persuasive words of wisdom, but with a demonstration of the Spirit’s power, ",
+        {
+          "c": 2,
+          "v": 5
+        },
+        "so that your faith would not rest on men’s wisdom, but on God’s power."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Spiritual Wisdom",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 2,
+      "html": "(<a href=\"Ephesians.html#1-15\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 1:15–23</a>)"
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 6
+        },
+        "Among the mature, however, we speak a message of wisdom—but not the wisdom of this age or of the rulers of this age, who are coming to nothing. ",
+        {
+          "c": 2,
+          "v": 7
+        },
+        "No, we speak God’s •declassified ",
+        {
+          "fmt": "add",
+          "text": "yet"
+        },
+        " hidden wisdom,",
+        {
+          "fn": "2-7"
+        },
+        " which he destined for our glory before time began. ",
+        {
+          "c": 2,
+          "v": 8
+        },
+        "None of the rulers of this age understood it. For if they had, they would not have crucified ",
+        {
+          "name": "HWHI"
+        },
+        " of glory. ",
+        {
+          "c": 2,
+          "v": 9
+        },
+        "Rather, as it is written:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“No eye has seen,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "no ear has heard,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "no heart has imagined,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "what God has prepared for those who love him.”",
+        {
+          "fn": "2-9"
+        }
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 10
+        },
+        "But God has revealed it to us by the Spirit."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "The Spirit searches all things, even the deep things of God. ",
+        {
+          "c": 2,
+          "v": 11
+        },
+        "For who among men knows the thoughts of man except his own spirit within him? So too, no one knows the thoughts of God except the Spirit of God. ",
+        {
+          "c": 2,
+          "v": 12
+        },
+        "We have not received the spirit of the world, but the Spirit who is from God, that we may understand what God has freely given us. ",
+        {
+          "c": 2,
+          "v": 13
+        },
+        "And this is what we speak, not in words taught us by human wisdom, but in words taught by the Spirit, expressing spiritual truths in spiritual words.",
+        {
+          "fn": "2-13"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 14
+        },
+        "The natural man does not accept the things that come from the Spirit of God. For they are foolishness to him, and he cannot understand them, because they are spiritually discerned. ",
+        {
+          "c": 2,
+          "v": 15
+        },
+        "The spiritual man judges all things, but he himself is not subject to anyone’s judgment. ",
+        {
+          "c": 2,
+          "v": 16
+        },
+        "“For who has known the mind of ",
+        {
+          "name": "HWHI"
+        },
+        ", so as to instruct him?”",
+        {
+          "fn": "2-16"
+        },
+        " But we have the mind of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "God’s Fellow Workers",
+      "id": "chapter3",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 3,
+      "html": "(<a href=\"Hebrews.html#5-11\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 5:11–14</a>)"
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c_marker": 3
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 1
+        },
+        "Brothers, I could not address you as spiritual, but as worldly—as infants in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ". ",
+        {
+          "c": 3,
+          "v": 2
+        },
+        "I gave you milk, not solid food, for you were not yet ready for solid food. In fact, you are still not ready, ",
+        {
+          "c": 3,
+          "v": 3
+        },
+        "for you are still worldly. For since there is jealousy and dissension among you, are you not worldly? Are you not walking in the way of man? ",
+        {
+          "c": 3,
+          "v": 4
+        },
+        "For when one of you says, “I follow Paul,” and another, “I follow Apollos,” are you not mere men?"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 5
+        },
+        "What then is Apollos? And what is Paul? They are servants through whom you believed, as ",
+        {
+          "name": "HWHI"
+        },
+        " has assigned to each his role. ",
+        {
+          "c": 3,
+          "v": 6
+        },
+        "I planted the seed and Apollos watered it, but God made it grow. ",
+        {
+          "c": 3,
+          "v": 7
+        },
+        "So neither he who plants nor he who waters is anything, but only God, who makes things grow. ",
+        {
+          "c": 3,
+          "v": 8
+        },
+        "He who plants and he who waters are one ",
+        {
+          "fmt": "add",
+          "text": "in purpose"
+        },
+        ", and each will be rewarded according to his own labor. ",
+        {
+          "c": 3,
+          "v": 9
+        },
+        "For we are God’s fellow workers; you are God’s field, God’s building."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "The Anointed One Is Our Foundation",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 3,
+      "html": "(<a href=\"Isaiah.html#28-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 28:14–22</a>; <a href=\"Ephesians.html#2-19\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 2:19–22</a>; <a href=\"1_Peter.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:1–8</a>)"
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 10
+        },
+        "By the grace God has given me, I laid a foundation as an expert builder, and someone else is building on it. But each one must be careful how he builds. ",
+        {
+          "c": 3,
+          "v": 11
+        },
+        "For no one can lay a foundation other than the one already laid, which is ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 12
+        },
+        "If anyone builds on this foundation using gold, silver, precious stones, wood, hay, or straw, ",
+        {
+          "c": 3,
+          "v": 13
+        },
+        "his workmanship will be evident, because the Day will bring it to light. It will be revealed with fire, and the fire will prove the quality of each man’s work. ",
+        {
+          "c": 3,
+          "v": 14
+        },
+        "If what he has built survives, he will receive a reward. ",
+        {
+          "c": 3,
+          "v": 15
+        },
+        "If it is burned up, he will suffer loss. He himself will be saved, but only as if through the flames."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "God’s Temple and God’s Wisdom",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 3,
+      "html": "(<a href=\"Romans.html#12-1\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 12:1–8</a>; <a href=\"1_Corinthians.html#6-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 6:18–20</a>)"
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 16
+        },
+        "Do you not know that you yourselves are God’s temple, and that God’s Spirit dwells in",
+        {
+          "fn": "3-16"
+        },
+        " you? ",
+        {
+          "c": 3,
+          "v": 17
+        },
+        "If anyone destroys God’s temple, God will destroy him; for God’s temple is holy, and you are that temple."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 18
+        },
+        "Let no one deceive himself. If any of you thinks he is wise in this age, he should become a fool, so that he may become wise. ",
+        {
+          "c": 3,
+          "v": 19
+        },
+        "For the wisdom of this world is foolishness in God’s sight. As it is written: “He catches the wise in their craftiness.”",
+        {
+          "fn": "3-19"
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 20
+        },
+        "And again, “",
+        {
+          "name": "HWHI"
+        },
+        " knows that the thoughts of the wise are futile.”",
+        {
+          "fn": "3-20"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 21
+        },
+        "Therefore, stop boasting in men. All things are yours, ",
+        {
+          "c": 3,
+          "v": 22
+        },
+        "whether Paul or Apollos or Kepha",
+        {
+          "fn": "3-22"
+        },
+        " or the world or life or death or the present or the future. All of them belong to you, ",
+        {
+          "c": 3,
+          "v": 23
+        },
+        "and you belong to ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", and ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " belongs to God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Servants of the Anointed One",
+      "id": "chapter4",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c_marker": 4
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 1
+        },
+        "So then, men ought to regard us as servants of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " and stewards of the ",
+        {
+          "fmt": "add",
+          "text": "declassified"
+        },
+        " •secrets of God. ",
+        {
+          "c": 4,
+          "v": 2
+        },
+        "Now it is required of stewards that they be found faithful."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 3
+        },
+        "I care very little, however, if I am judged by you or by any human court. In fact, I do not even judge myself. ",
+        {
+          "c": 4,
+          "v": 4
+        },
+        "My conscience is clear, but that does not vindicate me. It is ",
+        {
+          "name": "HWHI"
+        },
+        " who judges me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 5
+        },
+        "Therefore judge nothing before the appointed time; wait until ",
+        {
+          "name": "HWHI"
+        },
+        " comes. He will bring to light what is hidden in darkness and will expose the motives of men’s hearts. At that time each will receive his praise from God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 6
+        },
+        "Brothers, I have applied these things to myself and Apollos for your benefit, so that you may learn from us not to go beyond what is written. Then you will not take pride in one man over another. ",
+        {
+          "c": 4,
+          "v": 7
+        },
+        "For who makes you so superior? What do you have that you did not receive? And if you did receive it, why do you boast as though you did not?"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 8
+        },
+        "Already you have all you want. Already you have become rich. Without us, you have become kings. How I wish you really were kings, so that we might be kings with you! ",
+        {
+          "c": 4,
+          "v": 9
+        },
+        "For it seems to me that God has displayed us emissaries at the end of the procession, like prisoners appointed for death. We have become a spectacle to the whole world, to messengers as well as to men."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 10
+        },
+        "We are fools for ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", but you are wise in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ". We are weak, but you are strong. You are honored, but we are dishonored. ",
+        {
+          "c": 4,
+          "v": 11
+        },
+        "To this very hour we are hungry and thirsty, we are poorly clothed, we are brutally treated, we are homeless. ",
+        {
+          "c": 4,
+          "v": 12
+        },
+        "We work hard with our own hands. When we are vilified, we bless; when we are persecuted, we endure it; ",
+        {
+          "c": 4,
+          "v": 13
+        },
+        "when we are slandered, we answer gently. Up to this moment we have become the scum of the earth, the refuse of the world."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Paul’s Fatherly Warning",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 14
+        },
+        "I am not writing this to shame you, but to warn you as my beloved children. ",
+        {
+          "c": 4,
+          "v": 15
+        },
+        "Even if you have ten thousand guardians in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", you do not have many fathers; for in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " I became your father through the good news. ",
+        {
+          "c": 4,
+          "v": 16
+        },
+        "Therefore I urge you to imitate me. ",
+        {
+          "c": 4,
+          "v": 17
+        },
+        "That is why I have sent you Timothy, my beloved and faithful child in ",
+        {
+          "name": "HWHI"
+        },
+        ". He will remind you of my way of life in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ",",
+        {
+          "fn": "4-17"
+        },
+        " which is exactly what I teach everywhere in every •community."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 18
+        },
+        "Some of you have become arrogant, as if I were not coming to you. ",
+        {
+          "c": 4,
+          "v": 19
+        },
+        "But I will come to you shortly, if ",
+        {
+          "name": "HWHI"
+        },
+        " is willing, and then I will find out not only what these arrogant people are saying, but what power they have. ",
+        {
+          "c": 4,
+          "v": 20
+        },
+        "For the kingdom of God is not a matter of talk but of power. ",
+        {
+          "c": 4,
+          "v": 21
+        },
+        "Which do you prefer? Shall I come to you with a rod, or in love and with a gentle spirit?"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Immorality Rebuked",
+      "id": "chapter5",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 5,
+      "html": "(<a href=\"Leviticus.html#20-10\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 20:10–21</a>; <a href=\"Proverbs.html#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 5:1–23</a>)"
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c_marker": 5
+        },
+        " ",
+        {
+          "c": 5,
+          "v": 1
+        },
+        "It is actually reported that there is sexual immorality among you, and of a kind that is intolerable even among pagans: A man has his father’s wife. ",
+        {
+          "c": 5,
+          "v": 2
+        },
+        "And you are proud! Shouldn’t you rather have been stricken with grief and have removed from your fellowship the man who did this?"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 3
+        },
+        "Although I am absent from you in body, I am present with you in spirit, and I have already pronounced judgment on the one who did this, just as if I were present. ",
+        {
+          "c": 5,
+          "v": 4
+        },
+        "When you are assembled in the name of our Lord ",
+        {
+          "name": "Jesus"
+        },
+        {
+          "fn": "5-4"
+        },
+        " and I am with you in spirit, along with the power of ",
+        {
+          "name": "HWHI"
+        },
+        " ",
+        {
+          "name": "Jesus"
+        },
+        ", ",
+        {
+          "c": 5,
+          "v": 5
+        },
+        "hand this man over to the •Satan for the destruction of the flesh, so that his spirit may be saved on the Day of ",
+        {
+          "name": "HWHI"
+        },
+        ".",
+        {
+          "fn": "5-5"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 6
+        },
+        "Your boasting is not good. Do you not know that a little leaven works through the whole batch of dough? ",
+        {
+          "c": 5,
+          "v": 7
+        },
+        "Get rid of the old leaven, that you may be a new unleavened batch, as you really are. For ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", our Passover lamb, has been sacrificed. ",
+        {
+          "c": 5,
+          "v": 8
+        },
+        "Therefore let us keep the feast, not with the old bread, leavened with malice and wickedness, but with the unleavened bread of sincerity and of truth."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Expel the Immoral Brother",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 9
+        },
+        "I wrote you in my letter not to associate with sexually immoral people. ",
+        {
+          "c": 5,
+          "v": 10
+        },
+        "I was not including the sexually immoral of this world, or the greedy and swindlers, or idolaters. In that case you would have to leave this world. ",
+        {
+          "c": 5,
+          "v": 11
+        },
+        "But now I am writing you not to associate with anyone who claims to be a brother but is sexually immoral or greedy, an idolater or a verbal abuser, a drunkard or a swindler. With such a man do not even eat."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 12
+        },
+        "What business of mine is it to judge those outside the ",
+        {
+          "fmt": "add",
+          "text": "Lord’s"
+        },
+        " •community? Are you not to judge those inside? ",
+        {
+          "c": 5,
+          "v": 13
+        },
+        "God will judge those outside. “Expel the wicked man from among you.”",
+        {
+          "fn": "5-13"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "Lawsuits among Believers",
+      "id": "chapter6",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c_marker": 6
+        },
+        " ",
+        {
+          "c": 6,
+          "v": 1
+        },
+        "If any of you has a grievance against another, how dare he go to law before the unrighteous instead of before ",
+        {
+          "fmt": "add",
+          "text": "God’s"
+        },
+        " holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        "! ",
+        {
+          "c": 6,
+          "v": 2
+        },
+        "Do you not know that the holy ",
+        {
+          "fmt": "add",
+          "text": "ones"
+        },
+        " will judge the world? And if you are to judge the world, are you not competent to judge trivial cases? ",
+        {
+          "c": 6,
+          "v": 3
+        },
+        "Do you not know that we will judge ",
+        {
+          "fmt": "add",
+          "text": "God’s"
+        },
+        " messengers? How much more the things of this life!"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 4
+        },
+        "So if you need to settle everyday matters, do you appoint as judges those of no standing in the ",
+        {
+          "fmt": "add",
+          "text": "Lord’s"
+        },
+        " •community? ",
+        {
+          "c": 6,
+          "v": 5
+        },
+        "I say this to your shame. Is there really no one among you wise enough to arbitrate between his brothers? ",
+        {
+          "c": 6,
+          "v": 6
+        },
+        "Instead, one brother goes to law against another, and this in front of unbelievers!"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 7
+        },
+        "The very fact that you have lawsuits among you means that you are thoroughly defeated already. Why not rather be wronged? Why not rather be cheated? ",
+        {
+          "c": 6,
+          "v": 8
+        },
+        "Instead, you yourselves cheat and do wrong, even against ",
+        {
+          "fmt": "add",
+          "text": "your own"
+        },
+        " brothers!",
+        {
+          "fn": "6-8"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "Members of the Anointed One",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 9
+        },
+        "Do you not know that the wicked will not inherit the kingdom of God? Do not be deceived: Neither the sexually immoral, nor idolaters, nor adulterers, nor men who submit to or perform homosexual acts, ",
+        {
+          "c": 6,
+          "v": 10
+        },
+        "nor thieves, nor the greedy, nor drunkards, nor verbal abusers, nor swindlers, will inherit the kingdom of God. ",
+        {
+          "c": 6,
+          "v": 11
+        },
+        "And that is what some of you were. But you were washed, you were sanctified, you were justified, in the name of ",
+        {
+          "name": "HWHI"
+        },
+        " ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " and by the Spirit of our God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 12
+        },
+        "“Everything is permissible for me,” but not everything is beneficial. “Everything is permissible for me,” but I will not be mastered by anything. ",
+        {
+          "c": 6,
+          "v": 13
+        },
+        "“Food for the stomach and the stomach for food,” but God will destroy them both. The body is not intended for sexual immorality, but for ",
+        {
+          "name": "HWHI"
+        },
+        ", and ",
+        {
+          "name": "HWHI"
+        },
+        " for the body. ",
+        {
+          "c": 6,
+          "v": 14
+        },
+        "By his power God raised ",
+        {
+          "name": "HWHI"
+        },
+        " from the dead, and he will raise us also."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 15
+        },
+        "Do you not know that your bodies are members of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "? Shall I then take the members of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " and unite them with a prostitute? Never! ",
+        {
+          "c": 6,
+          "v": 16
+        },
+        "Or don’t you know that he who unites himself with a prostitute is one with her in body? For it is said, “The two will become one flesh.”",
+        {
+          "fn": "6-16"
+        },
+        " ",
+        {
+          "c": 6,
+          "v": 17
+        },
+        "But he who unites himself with ",
+        {
+          "name": "HWHI"
+        },
+        " is one with him in spirit."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "The Temple of the Holy Spirit",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 6,
+      "html": "(<a href=\"Romans.html#12-1\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 12:1–8</a>; <a href=\"1_Corinthians.html#3-16\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 3:16–23</a>)"
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 18
+        },
+        "Flee from sexual immorality. Every other sin a man can commit is outside his body, but he who sins sexually sins against his own body. ",
+        {
+          "c": 6,
+          "v": 19
+        },
+        "Do you not know that your body is a temple of the Holy Spirit who is in you, whom you have received from God? You are not your own; ",
+        {
+          "c": 6,
+          "v": 20
+        },
+        "you were bought at a price. Therefore glorify God with your body.",
+        {
+          "fn": "6-20"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 7,
+      "text": "Principles of Marriage",
+      "id": "chapter7",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c_marker": 7
+        },
+        " ",
+        {
+          "c": 7,
+          "v": 1
+        },
+        "Now for the matters you wrote about: It is good to abstain from sexual relations.",
+        {
+          "fn": "7-1"
+        },
+        " ",
+        {
+          "c": 7,
+          "v": 2
+        },
+        "But because there is so much sexual immorality, each man should have his own wife, and each woman her own husband."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 3
+        },
+        "The husband should fulfill his marital duty to his wife, and likewise the wife to her husband. ",
+        {
+          "c": 7,
+          "v": 4
+        },
+        "The wife does not have authority over her own body, but the husband. Likewise the husband does not have authority over his own body, but the wife."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 5
+        },
+        "Do not deprive each other, except by mutual consent and for a time, so you may devote yourselves to prayer. Then come together again, so that the •Satan will not tempt you through your lack of self-control. ",
+        {
+          "c": 7,
+          "v": 6
+        },
+        "I say this as a concession, not as a command. ",
+        {
+          "c": 7,
+          "v": 7
+        },
+        "I wish that all men were as I am. But each man has his own gift from God; one has this gift, another has that."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 8
+        },
+        "Now to the unmarried and widows I say this: It is good for them to remain unmarried, as I am. ",
+        {
+          "c": 7,
+          "v": 9
+        },
+        "But if they cannot control themselves, let them marry. For it is better to marry than to burn with passion."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 10
+        },
+        "To the married I give this command (not I, but ",
+        {
+          "name": "HWHI"
+        },
+        "): A wife must not separate from her husband. ",
+        {
+          "c": 7,
+          "v": 11
+        },
+        "But if she does, she must remain unmarried or else be reconciled to her husband. And a husband must not divorce his wife."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 12
+        },
+        "To the rest I say this (I, not ",
+        {
+          "name": "HWHI"
+        },
+        "): If a brother has an unbelieving wife and she is willing to live with him, he must not divorce her. ",
+        {
+          "c": 7,
+          "v": 13
+        },
+        "And if a woman has an unbelieving husband and he is willing to live with her, she must not divorce him. ",
+        {
+          "c": 7,
+          "v": 14
+        },
+        "For the unbelieving husband is sanctified through his believing wife, and the unbelieving wife is sanctified through her believing husband. Otherwise your children would be impure, but now they are holy."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 15
+        },
+        "But if the unbeliever leaves, let him go. The believing brother or sister is not bound in such cases. God has called you",
+        {
+          "fn": "7-15"
+        },
+        " to live in peace. ",
+        {
+          "c": 7,
+          "v": 16
+        },
+        "How do you know, wife, whether you will save your husband? Or how do you know, husband, whether you will save your wife?"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 7,
+      "text": "Live Your Calling",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 17
+        },
+        "Regardless, each one should lead the life that ",
+        {
+          "name": "HWHI"
+        },
+        " has assigned to him and to which God has called him. This is what I prescribe in all the ",
+        {
+          "fmt": "add",
+          "text": "Lord’s"
+        },
+        " •communities. ",
+        {
+          "c": 7,
+          "v": 18
+        },
+        "Was a man already circumcised when he was called? He should not become uncircumcised. Was a man still uncircumcised when called? He should not be circumcised. ",
+        {
+          "c": 7,
+          "v": 19
+        },
+        "Circumcision is nothing and uncircumcision is nothing. Keeping God’s commandments is what counts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 20
+        },
+        "Each one should remain in the situation he was in when he was called. ",
+        {
+          "c": 7,
+          "v": 21
+        },
+        "Were you a slave when you were called? Do not let it concern you—but if you can gain your freedom, take the opportunity. ",
+        {
+          "c": 7,
+          "v": 22
+        },
+        "For he who was a slave when he was called by ",
+        {
+          "name": "HWHI"
+        },
+        " is ",
+        {
+          "name": "HWHI"
+        },
+        "’s freedman. Conversely, he who was a free man when he was called is ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "’s slave."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 23
+        },
+        "You were bought at a price; do not become slaves of men. ",
+        {
+          "c": 7,
+          "v": 24
+        },
+        "Brothers, each one should remain in the situation he was in when God called him."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 7,
+      "text": "The Unmarried and Widowed",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 25
+        },
+        "Now about virgins, I have no command from ",
+        {
+          "name": "HWHI"
+        },
+        ", but I give a judgment as one who by ",
+        {
+          "name": "HWHI"
+        },
+        "’s mercy is trustworthy. ",
+        {
+          "c": 7,
+          "v": 26
+        },
+        "Because of the present",
+        {
+          "fn": "7-26"
+        },
+        " crisis, I think it is good for a man to remain as he is. ",
+        {
+          "c": 7,
+          "v": 27
+        },
+        "Are you committed to a wife? Do not seek to be released. Are you free of commitment? Do not look for a wife. ",
+        {
+          "c": 7,
+          "v": 28
+        },
+        "But if you do marry, you have not sinned. And if a virgin marries, she has not sinned. But those who marry will face troubles in this life, and I want to spare you this."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 29
+        },
+        "What I am saying, brothers, is that the time is short. From now on those who have wives should live as if they had none; ",
+        {
+          "c": 7,
+          "v": 30
+        },
+        "those who weep, as if they did not; those who are joyful, as if they were not; those who make a purchase, as if they had nothing; ",
+        {
+          "c": 7,
+          "v": 31
+        },
+        "and those who use the things of this world, as if not dependent on them. For this world in its present form is passing away."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 32
+        },
+        "I want you to be free from concern. The unmarried man is concerned about the work of ",
+        {
+          "name": "HWHI"
+        },
+        ", how he can please ",
+        {
+          "name": "HWHI"
+        },
+        ". ",
+        {
+          "c": 7,
+          "v": 33
+        },
+        "But the married man is concerned about the affairs of this world, how he can please his wife, ",
+        {
+          "c": 7,
+          "v": 34
+        },
+        "and his interests are divided. The unmarried woman or virgin is concerned about the work of ",
+        {
+          "name": "HWHI"
+        },
+        ", how she can be holy in both body and spirit. But the married woman is concerned about the affairs of this world, how she can please her husband."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 35
+        },
+        "I am saying this for your own good, not to restrict you, but in order to promote proper decorum and undivided devotion to ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 36
+        },
+        "However, if someone thinks he is acting inappropriately toward his betrothed, and if she is beyond her youth and they ought to marry,",
+        {
+          "fn": "7-36"
+        },
+        " let him do as he wishes; he is not sinning; they should get married. ",
+        {
+          "c": 7,
+          "v": 37
+        },
+        "But the man who is firmly established in his heart and under no constraint, with control over his will and resolve in his heart not to marry the virgin,",
+        {
+          "fn": "7-37"
+        },
+        " he will do well."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 38
+        },
+        "So then, he who marries the virgin does well, but he who does not marry her does even better."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 39
+        },
+        "A wife is bound to her husband as long as he lives. But if her husband dies, she is free to marry anyone she wishes, as long as he belongs to ",
+        {
+          "name": "HWHI"
+        },
+        ".",
+        {
+          "fn": "7-39"
+        },
+        " ",
+        {
+          "c": 7,
+          "v": 40
+        },
+        "In my judgment, however, she is happier if she remains as she is. And I think that I too have the Spirit of God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 8,
+      "text": "Food Sacrificed to Idols",
+      "id": "chapter8",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 8,
+      "html": "(<a href=\"Ezekiel.html#14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 14:1–11</a>; <a href=\"Romans.html#14-13\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 14:13–23</a>)"
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c_marker": 8
+        },
+        " ",
+        {
+          "c": 8,
+          "v": 1
+        },
+        "Now about food sacrificed to idols: We know that we all have knowledge. Knowledge puffs up, but love builds up. ",
+        {
+          "c": 8,
+          "v": 2
+        },
+        "The one who thinks he knows something does not yet know as he ought to know. ",
+        {
+          "c": 8,
+          "v": 3
+        },
+        "But the one who loves God is known by God."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 4
+        },
+        "So about eating food sacrificed to idols: We know that an idol is nothing at all in the world, and that there is no God but one. ",
+        {
+          "c": 8,
+          "v": 5
+        },
+        "For even if there are so-called gods, whether in heaven or on earth (as there are many so-called gods and lords), ",
+        {
+          "c": 8,
+          "v": 6
+        },
+        "yet for us there is but one God, the Father, from whom all things came and for whom we exist. And there is but one Lord, ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", through whom all things came and through whom we exist."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 7
+        },
+        "But not everyone has this knowledge. Some people are still so accustomed to idols that they eat such food as if it were sacrificed to an idol. And since their conscience is weak, it is defiled. ",
+        {
+          "c": 8,
+          "v": 8
+        },
+        "But food does not bring us closer to God: We are no worse if we do not eat, and no better if we do."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 9
+        },
+        "Be careful, however, that your freedom does not become a stumbling block to the weak. ",
+        {
+          "c": 8,
+          "v": 10
+        },
+        "For if someone with a weak conscience sees you who are well informed eating in an idol’s temple, will he not be encouraged to eat food sacrificed to idols? ",
+        {
+          "c": 8,
+          "v": 11
+        },
+        "So this weak brother, for whom ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " died, is destroyed by your knowledge. ",
+        {
+          "c": 8,
+          "v": 12
+        },
+        "By sinning against your brothers in this way and wounding their weak conscience, you sin against ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 13
+        },
+        "Therefore, if what I eat causes my brother to stumble, I will never eat meat again, so that I will not cause him to stumble."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 9,
+      "text": "The Rights of an Emissary",
+      "id": "chapter9",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 9,
+      "html": "(<a href=\"Deuteronomy.html#18-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 18:1–8</a>)"
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c_marker": 9
+        },
+        " ",
+        {
+          "c": 9,
+          "v": 1
+        },
+        "Am I not free? Am I not an emissary? Have I not seen ",
+        {
+          "name": "Jesus"
+        },
+        " our Lord? Are you yourselves not my workmanship in ",
+        {
+          "name": "HWHI"
+        },
+        "? ",
+        {
+          "c": 9,
+          "v": 2
+        },
+        "Even if I am not an emissary to others, surely I am to you. For you are the seal of my status as an emissary in ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 3
+        },
+        "This is my defense to those who scrutinize me: ",
+        {
+          "c": 9,
+          "v": 4
+        },
+        "Have we no right to food and to drink? ",
+        {
+          "c": 9,
+          "v": 5
+        },
+        "Have we no right to take along a believing wife,",
+        {
+          "fn": "9-5"
+        },
+        " as do the other emissaries and ",
+        {
+          "name": "HWHI"
+        },
+        "’s brothers and Kepha?",
+        {
+          "fn": "9-5b"
+        },
+        " ",
+        {
+          "c": 9,
+          "v": 6
+        },
+        "Or are Barnabas and I the only emissaries who must work for a living?",
+        {
+          "fn": "9-6"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 7
+        },
+        "Who serves as a soldier at his own expense? Who plants a vineyard and does not eat of its fruit? Who tends a flock and does not drink of its milk?"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 8
+        },
+        "Do I say this from a human perspective? Doesn’t the Law say the same thing? ",
+        {
+          "c": 9,
+          "v": 9
+        },
+        "For it is written in the Law of Moses: “Do not muzzle an ox while it is treading out the grain.”",
+        {
+          "fn": "9-9"
+        },
+        " Is it about oxen that God is concerned? ",
+        {
+          "c": 9,
+          "v": 10
+        },
+        "Isn’t he actually speaking on our behalf? Indeed, this was written for us, because when the plowman plows and the thresher threshes, they should also expect to share in the harvest."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 11
+        },
+        "If we have sown spiritual seed among you, is it too much for us to reap a material harvest from you? ",
+        {
+          "c": 9,
+          "v": 12
+        },
+        "If others have this right to your support, shouldn’t we have it all the more? But we did not exercise this right. Instead, we put up with anything rather than hinder the good news of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 13
+        },
+        "Do you not know that those who work in the temple eat of its food, and those who serve at the altar partake of its offerings? ",
+        {
+          "c": 9,
+          "v": 14
+        },
+        "In the same way, ",
+        {
+          "name": "HWHI"
+        },
+        " has prescribed that those who spread the good news should receive their living from the good news. ",
+        {
+          "c": 9,
+          "v": 15
+        },
+        "But I have not used any of these rights. And I am not writing this to suggest that something be done for me. Indeed, I would rather die than let anyone nullify my boast."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 16
+        },
+        "Yet when I spread the good news, I have no reason to boast, because I am obligated to do so. Woe to me if I do not spread the good news! ",
+        {
+          "c": 9,
+          "v": 17
+        },
+        "If I do this voluntarily, I have a reward. But if not voluntarily, I am still entrusted with a responsibility. ",
+        {
+          "c": 9,
+          "v": 18
+        },
+        "What then is my reward? That in spreading the good news I may offer it free of charge, and so not use up my rights in spreading it."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 9,
+      "text": "Paul the Servant to All",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 19
+        },
+        "Though I am free of obligation to anyone, I make myself a slave to everyone, to win as many as possible. ",
+        {
+          "c": 9,
+          "v": 20
+        },
+        "To the •Jews I became like a Jew, to win the Jews. To those under the law I became like one under the law (though I myself am not under the law), to win those under the law. ",
+        {
+          "c": 9,
+          "v": 21
+        },
+        "To those without the law I became like one without the law (though I am not outside the law of God but am under the law of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "), to win those without the law. ",
+        {
+          "c": 9,
+          "v": 22
+        },
+        "To the weak I became weak, to win the weak. I have become all things to all people so that by all possible means I might save some."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 23
+        },
+        "I do all this for the sake of the good news, so that I may share in its blessings."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 9,
+      "text": "Run Your Race to Win",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 24
+        },
+        "Do you not know that in a race all the runners run, but only one receives the prize? Run in such a way as to take the prize. ",
+        {
+          "c": 9,
+          "v": 25
+        },
+        "Everyone who competes in the games trains with strict discipline. They do it for a crown that is perishable, but we do it for a crown that is imperishable. ",
+        {
+          "c": 9,
+          "v": 26
+        },
+        "Therefore I do not run aimlessly; I do not fight like I am beating the air. ",
+        {
+          "c": 9,
+          "v": 27
+        },
+        "No, I discipline my body and make it my slave, so that after I have preached to others, I myself will not be disqualified."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 10,
+      "text": "Warnings from Israel’s Past",
+      "id": "chapter10",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 10,
+      "html": "(<a href=\"Numbers.html#16-41\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 16:41–50</a>; <a href=\"Numbers.html#25-1\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 25:1–5</a>)"
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c_marker": 10
+        },
+        " ",
+        {
+          "c": 10,
+          "v": 1
+        },
+        "I do not want you to be unaware, brothers, that our forefathers were all under the cloud, and that they all passed through the sea. ",
+        {
+          "c": 10,
+          "v": 2
+        },
+        "They were all •cleansed into Moses in the cloud and in the sea. ",
+        {
+          "c": 10,
+          "v": 3
+        },
+        "They all ate the same spiritual food ",
+        {
+          "c": 10,
+          "v": 4
+        },
+        "and drank the same spiritual drink; for they drank from the spiritual rock that accompanied them, and that rock was ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ". ",
+        {
+          "c": 10,
+          "v": 5
+        },
+        "Nevertheless, God was not pleased with most of them, for they were struck down in the wilderness."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 6
+        },
+        "These things took place as examples to keep us from craving evil things as they did. ",
+        {
+          "c": 10,
+          "v": 7
+        },
+        "Do not be idolaters, as some of them were. As it is written: “The people sat down to eat and drink and got up to indulge in revelry.”",
+        {
+          "fn": "10-7"
+        },
+        " ",
+        {
+          "c": 10,
+          "v": 8
+        },
+        "We should not commit sexual immorality, as some of them did, and in one day twenty-three thousand of them died. ",
+        {
+          "c": 10,
+          "v": 9
+        },
+        "We should not test ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ",",
+        {
+          "fn": "10-9"
+        },
+        " as some of them did, and were killed by snakes. ",
+        {
+          "c": 10,
+          "v": 10
+        },
+        "And do not complain, as some of them did, and were killed by the destroyer."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 11
+        },
+        "Now these things happened to them as examples and were written down as warnings for us, on whom the fulfillment of the ages has come. ",
+        {
+          "c": 10,
+          "v": 12
+        },
+        "So the one who thinks he is standing firm should be careful not to fall. ",
+        {
+          "c": 10,
+          "v": 13
+        },
+        "No temptation has seized you except what is common to man. And God is faithful; he will not let you be tempted beyond what you can bear. But when you are tempted, he will also provide an escape, so that you can stand up under it."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 10,
+      "text": "Flee from Idolatry",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 10,
+      "html": "(<a href=\"Exodus.html#20-22\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:22–26</a>)"
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 14
+        },
+        "Therefore, my beloved, flee from idolatry. ",
+        {
+          "c": 10,
+          "v": 15
+        },
+        "I speak to reasonable people; judge for yourselves what I say. ",
+        {
+          "c": 10,
+          "v": 16
+        },
+        "Is not the cup of blessing that we bless a participation in the blood of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "? And is not the bread that we break a participation in the body of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "? ",
+        {
+          "c": 10,
+          "v": 17
+        },
+        "Because there is one loaf, we who are many are one body; for we all partake of the one loaf."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 18
+        },
+        "Consider the people of ",
+        {
+          "name": "Israel"
+        },
+        ": Are not those who eat the sacrifices fellow partakers in the altar? ",
+        {
+          "c": 10,
+          "v": 19
+        },
+        "Am I suggesting, then, that food sacrificed to an idol is anything, or that an idol is anything? ",
+        {
+          "c": 10,
+          "v": 20
+        },
+        "No, but the sacrifices of pagans are offered to demons, not to God. And I do not want you to be participants with demons. ",
+        {
+          "c": 10,
+          "v": 21
+        },
+        "You cannot drink the cup of ",
+        {
+          "name": "HWHI"
+        },
+        " and the cup of demons too; you cannot partake in the table of ",
+        {
+          "name": "HWHI"
+        },
+        " and the table of demons too. ",
+        {
+          "c": 10,
+          "v": 22
+        },
+        "Are we trying to provoke ",
+        {
+          "name": "HWHI"
+        },
+        " to jealousy? Are we stronger than he?"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 10,
+      "text": "All to God’s Glory",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 10,
+      "html": "(<a href=\"1_Peter.html#4-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:1–11</a>)"
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 23
+        },
+        "“Everything is permissible,”",
+        {
+          "fn": "10-23"
+        },
+        " but not everything is beneficial. “Everything is permissible,” but not everything is edifying. ",
+        {
+          "c": 10,
+          "v": 24
+        },
+        "No one should seek his own good, but the good of others."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 25
+        },
+        "Eat anything sold in the meat market without raising questions of conscience, ",
+        {
+          "c": 10,
+          "v": 26
+        },
+        "for, “The earth is ",
+        {
+          "name": "HWHI"
+        },
+        "’s, and the fullness thereof.”",
+        {
+          "fn": "10-26"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 27
+        },
+        "If an unbeliever invites you to a meal and you want to go, eat anything set before you without raising questions of conscience. ",
+        {
+          "c": 10,
+          "v": 28
+        },
+        "But if someone tells you, “This food was offered to idols,” then do not eat it, for the sake of the one who told you and for the sake of conscience—",
+        {
+          "fn": "10-28"
+        },
+        " ",
+        {
+          "c": 10,
+          "v": 29
+        },
+        "the other one’s conscience, I mean, not your own. For why should my freedom be determined by someone else’s conscience? ",
+        {
+          "c": 10,
+          "v": 30
+        },
+        "If I partake in the meal with thankfulness, why am I denounced because of that for which I give thanks?"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 31
+        },
+        "So whether you eat or drink or whatever you do, do it all to the glory of God. ",
+        {
+          "c": 10,
+          "v": 32
+        },
+        "Do not become a stumbling block, whether to •Jews or to Greeks or to God’s •community— ",
+        {
+          "c": 10,
+          "v": 33
+        },
+        "as I also try to please everyone in all I do. For I am not seeking my own good, but the good of many, that they may be saved."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 11,
+      "text": "Roles in Worship",
+      "id": "chapter11",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c_marker": 11
+        },
+        " ",
+        {
+          "c": 11,
+          "v": 1
+        },
+        "You are to imitate me, just as I imitate ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 2
+        },
+        "Now I commend you for remembering me in everything and for maintaining the traditions, just as I passed them on to you. ",
+        {
+          "c": 11,
+          "v": 3
+        },
+        "But I want you to understand that the head of every man is ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", and the head of the woman is man, and the head of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " is God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 4
+        },
+        "Every man who prays or prophesies with his head covered dishonors his head. ",
+        {
+          "c": 11,
+          "v": 5
+        },
+        "And every woman who prays or prophesies with her head uncovered dishonors her head, for it is just as if her head were shaved. ",
+        {
+          "c": 11,
+          "v": 6
+        },
+        "If a woman does not cover her head, she should have her hair cut off. And if it is shameful for a woman to have her hair cut or shaved off, she should cover her head."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 7
+        },
+        "A man ought not to cover his head, since he is the image and glory of God; but the woman is the glory of man. ",
+        {
+          "c": 11,
+          "v": 8
+        },
+        "For man did not come from woman, but woman from man. ",
+        {
+          "c": 11,
+          "v": 9
+        },
+        "Neither was man created for woman, but woman for man. ",
+        {
+          "c": 11,
+          "v": 10
+        },
+        "For this reason a woman ought to have a sign of authority on",
+        {
+          "fn": "11-10"
+        },
+        " her head, because of the messengers."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 11
+        },
+        "In ",
+        {
+          "name": "HWHI"
+        },
+        ", however, woman is not independent of man, nor is man independent of woman. ",
+        {
+          "c": 11,
+          "v": 12
+        },
+        "For just as woman came from man, so also man is born of woman. But everything comes from God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 13
+        },
+        "Judge for yourselves: Is it proper for a woman to pray to God with her head uncovered? ",
+        {
+          "c": 11,
+          "v": 14
+        },
+        "Doesn’t nature itself teach you that if a man has long hair, it is a disgrace to him, ",
+        {
+          "c": 11,
+          "v": 15
+        },
+        "but that if a woman has long hair, it is her glory? For long hair is given to her as a covering. ",
+        {
+          "c": 11,
+          "v": 16
+        },
+        "If anyone is inclined to dispute this, we have no other practice, nor do God’s •communities."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 11,
+      "text": "Sharing in the Lord’s Supper",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 11,
+      "html": "(<a href=\"Matthew.html#26-20\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 26:20–30</a>; <a href=\"Mark.html#14-17\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:17–26</a>; <a href=\"Luke.html#22-14\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:14–23</a>)"
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 17
+        },
+        "In the following instructions I have no praise to offer, because your gatherings do more harm than good. ",
+        {
+          "c": 11,
+          "v": 18
+        },
+        "First of all, I hear that when you come together as a community, there are divisions among you, and in part I believe it. ",
+        {
+          "c": 11,
+          "v": 19
+        },
+        "And indeed, there must be differences among you to show which of you are approved."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 20
+        },
+        "Now then, when you come together, it is not ",
+        {
+          "name": "HWHI"
+        },
+        "’s Supper you eat. ",
+        {
+          "c": 11,
+          "v": 21
+        },
+        "For as you eat, each of you goes ahead without sharing his meal.",
+        {
+          "fn": "11-21"
+        },
+        " While one remains hungry, another gets drunk. ",
+        {
+          "c": 11,
+          "v": 22
+        },
+        "Don’t you have your own homes in which to eat and drink? Or do you despise God’s community and humiliate those who have nothing? What can I say to you? Shall I praise you for this? No, I will not!"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 23
+        },
+        "For I received from ",
+        {
+          "name": "HWHI"
+        },
+        " what I also passed on to you: ",
+        {
+          "name": "HWHI"
+        },
+        " ",
+        {
+          "name": "Jesus"
+        },
+        ", on the night he was betrayed, took bread, ",
+        {
+          "c": 11,
+          "v": 24
+        },
+        "and when he had given thanks, he broke it and said, “This is my body, which is for you;",
+        {
+          "fn": "11-24"
+        },
+        " do this in remembrance of me.” ",
+        {
+          "c": 11,
+          "v": 25
+        },
+        "In the same way, after supper he took the cup, saying, “This cup is the new covenant in my blood; do this, as often as you drink it, in remembrance of me.” ",
+        {
+          "c": 11,
+          "v": 26
+        },
+        "For as often as you eat this bread and drink this cup, you proclaim ",
+        {
+          "name": "HWHI"
+        },
+        "’s death until he comes."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 27
+        },
+        "Therefore, whoever eats the bread or drinks the cup of ",
+        {
+          "name": "HWHI"
+        },
+        " in an unworthy manner will be guilty of sinning against the",
+        {
+          "fn": "11-27"
+        },
+        " body and blood of ",
+        {
+          "name": "HWHI"
+        },
+        ". ",
+        {
+          "c": 11,
+          "v": 28
+        },
+        "Each one must examine himself before he eats of the bread and drinks of the cup. ",
+        {
+          "c": 11,
+          "v": 29
+        },
+        "For anyone who eats and drinks without recognizing the body",
+        {
+          "fn": "11-29"
+        },
+        " eats and drinks judgment on himself. ",
+        {
+          "c": 11,
+          "v": 30
+        },
+        "That is why many among you are weak and sick, and a number of you have fallen asleep."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 31
+        },
+        "Now if we judged ourselves properly, we would not come under judgment. ",
+        {
+          "c": 11,
+          "v": 32
+        },
+        "But when we are judged by ",
+        {
+          "name": "HWHI"
+        },
+        ", we are being disciplined so that we will not be condemned with the world."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 33
+        },
+        "So, my brothers, when you come together to eat, wait for one another. ",
+        {
+          "c": 11,
+          "v": 34
+        },
+        "If anyone is hungry, he should eat at home, so that when you come together it will not result in judgment. And when I come, I will give instructions about the remaining matters."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 12,
+      "text": "Spiritual Gifts",
+      "id": "chapter12",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c_marker": 12
+        },
+        " ",
+        {
+          "c": 12,
+          "v": 1
+        },
+        "Now about spiritual gifts, brothers, I do not want you to be uninformed. ",
+        {
+          "c": 12,
+          "v": 2
+        },
+        "You know that when you were pagans, you were influenced and led astray to mute idols. ",
+        {
+          "c": 12,
+          "v": 3
+        },
+        "Therefore I inform you that no one who is speaking by the Spirit of God says, “",
+        {
+          "name": "Jesus"
+        },
+        " be cursed,” and no one can say, “",
+        {
+          "name": "Jesus"
+        },
+        " is Lord,” except by the Holy Spirit."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 4
+        },
+        "There are different gifts, but the same Spirit. ",
+        {
+          "c": 12,
+          "v": 5
+        },
+        "There are different ministries, but the same Lord. ",
+        {
+          "c": 12,
+          "v": 6
+        },
+        "There are different ways of working, but the same God works all things in all people."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 7
+        },
+        "Now to each one the manifestation of the Spirit is given for the common good. ",
+        {
+          "c": 12,
+          "v": 8
+        },
+        "To one there is given through the Spirit the message of wisdom, to another the message of knowledge by the same Spirit, ",
+        {
+          "c": 12,
+          "v": 9
+        },
+        "to another faith by the same Spirit, to another gifts of healing by that one Spirit, ",
+        {
+          "c": 12,
+          "v": 10
+        },
+        "to another the working of miracles, to another prophecy, to another distinguishing between spirits, to another speaking in various tongues, and to still another the interpretation of tongues. ",
+        {
+          "c": 12,
+          "v": 11
+        },
+        "All these are the work of one and the same Spirit, who apportions them to each one as he determines."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 12,
+      "text": "The Body of the Anointed One",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 12
+        },
+        "The body is a unit, though it is composed of many parts. And although its parts are many, they all form one body. So it is with ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ". ",
+        {
+          "c": 12,
+          "v": 13
+        },
+        "For in one Spirit we were all •cleansed into one body, whether •Jews or Greeks, slave or free, and we were all given one Spirit to drink."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 14
+        },
+        "For the body does not consist of one part, but of many. ",
+        {
+          "c": 12,
+          "v": 15
+        },
+        "If the foot should say, “Because I am not a hand, I do not belong to the body,” that would not make it any less a part of the body. ",
+        {
+          "c": 12,
+          "v": 16
+        },
+        "And if the ear should say, “Because I am not an eye, I do not belong to the body,” that would not make it any less a part of the body. ",
+        {
+          "c": 12,
+          "v": 17
+        },
+        "If the whole body were an eye, where would the sense of hearing be? If the whole body were an ear, where would the sense of smell be?"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 18
+        },
+        "But in fact, God has arranged the members of the body, every one of them, according to his design. ",
+        {
+          "c": 12,
+          "v": 19
+        },
+        "If they were all one part, where would the body be? ",
+        {
+          "c": 12,
+          "v": 20
+        },
+        "As it is, there are many parts, but one body."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 21
+        },
+        "The eye cannot say to the hand, “I do not need you.” Nor can the head say to the feet, “I do not need you.” ",
+        {
+          "c": 12,
+          "v": 22
+        },
+        "On the contrary, the parts of the body that seem to be weaker are indispensable, ",
+        {
+          "c": 12,
+          "v": 23
+        },
+        "and the parts we consider less honorable, we treat with greater honor. And our unpresentable parts are treated with special modesty, ",
+        {
+          "c": 12,
+          "v": 24
+        },
+        "whereas our presentable parts have no such need."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "But God has composed the body and has given greater honor to the parts that lacked it, ",
+        {
+          "c": 12,
+          "v": 25
+        },
+        "so that there should be no division in the body, but that its members should have mutual concern for one another. ",
+        {
+          "c": 12,
+          "v": 26
+        },
+        "If one part suffers, every part suffers with it; if one part is honored, every part rejoices with it."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 12,
+      "text": "The Greater Gifts",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 27
+        },
+        "Now you are the body of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", and each of you is a member of it. ",
+        {
+          "c": 12,
+          "v": 28
+        },
+        "And in ",
+        {
+          "fmt": "add",
+          "text": "his"
+        },
+        " •community God has appointed first of all emissaries, second prophets, third teachers, then workers of miracles, and those with gifts of healing, helping, administration, and various tongues. ",
+        {
+          "c": 12,
+          "v": 29
+        },
+        "Are all emissaries? Are all prophets? Are all teachers? Do all work miracles? ",
+        {
+          "c": 12,
+          "v": 30
+        },
+        "Do all have gifts of healing? Do all speak in tongues? Do all interpret? ",
+        {
+          "c": 12,
+          "v": 31
+        },
+        "But eagerly desire the greater gifts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "And now I will show you the most excellent way."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 13,
+      "text": "Love",
+      "id": "chapter13",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c_marker": 13
+        },
+        " ",
+        {
+          "c": 13,
+          "v": 1
+        },
+        "If I speak in the tongues of men and of messengers, but have not love, I am only a ringing gong or a clanging cymbal. ",
+        {
+          "c": 13,
+          "v": 2
+        },
+        "If I have the gift of prophecy and can fathom all •secrets and all knowledge, and if I have absolute faith so as to move mountains, but have not love, I am nothing. ",
+        {
+          "c": 13,
+          "v": 3
+        },
+        "If I give all I possess to the poor and exult in the surrender of my body,",
+        {
+          "fn": "13-3"
+        },
+        " but have not love, I gain nothing."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 4
+        },
+        "Love is patient, love is kind. It does not envy, it does not boast, it is not proud. ",
+        {
+          "c": 13,
+          "v": 5
+        },
+        "It is not rude, it is not self-seeking, it is not easily angered, it keeps no account of wrongs. ",
+        {
+          "c": 13,
+          "v": 6
+        },
+        "Love takes no pleasure in evil, but rejoices in the truth. ",
+        {
+          "c": 13,
+          "v": 7
+        },
+        "It bears all things, believes all things, hopes all things, endures all things."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 8
+        },
+        "Love never fails. But where there are prophecies, they will cease; where there are tongues, they will be restrained; where there is knowledge, it will be dismissed. ",
+        {
+          "c": 13,
+          "v": 9
+        },
+        "For we know in part and we prophesy in part, ",
+        {
+          "c": 13,
+          "v": 10
+        },
+        "but when the perfect comes, the partial passes away."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 11
+        },
+        "When I was a child, I talked like a child, I thought like a child, I reasoned like a child. When I became a man, I set aside childish ways. ",
+        {
+          "c": 13,
+          "v": 12
+        },
+        "Now we see but a dim reflection as in a mirror; then we shall see face to face. Now I know in part; then I shall know fully, even as I am fully known."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 13
+        },
+        "And now these three remain: faith, hope, and love; but the greatest of these is love."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 14,
+      "text": "Prophecy and Tongues",
+      "id": "chapter14",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c_marker": 14
+        },
+        " ",
+        {
+          "c": 14,
+          "v": 1
+        },
+        "Earnestly pursue love and eagerly desire spiritual gifts, especially the gift of prophecy. ",
+        {
+          "c": 14,
+          "v": 2
+        },
+        "For he who speaks in a tongue does not speak to men, but to God. Indeed, no one understands him; he utters secrets",
+        {
+          "fn": "14-2"
+        },
+        " in the Spirit. ",
+        {
+          "c": 14,
+          "v": 3
+        },
+        "But he who prophesies speaks to men for their edification, encouragement, and comfort. ",
+        {
+          "c": 14,
+          "v": 4
+        },
+        "The one who speaks in a tongue edifies himself, but the one who prophesies edifies the •community."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 5
+        },
+        "I wish that all of you could speak in tongues, but I would rather have you prophesy. He who prophesies is greater than one who speaks in tongues, unless he interprets so that the community may be edified."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 6
+        },
+        "Now, brothers, if I come to you speaking in tongues, how will I benefit you, unless I bring you some revelation or knowledge or prophecy or teaching? ",
+        {
+          "c": 14,
+          "v": 7
+        },
+        "Even in the case of lifeless instruments, such as the flute or harp, how will anyone recognize the tune they are playing unless the notes are distinct? ",
+        {
+          "c": 14,
+          "v": 8
+        },
+        "Again, if the trumpet sounds a muffled call, who will prepare for battle? ",
+        {
+          "c": 14,
+          "v": 9
+        },
+        "So it is with you. Unless you speak intelligible words with your tongue, how will anyone know what you are saying? You will just be speaking into the air."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 10
+        },
+        "Assuredly, there are many different languages in the world, yet none of them is without meaning. ",
+        {
+          "c": 14,
+          "v": 11
+        },
+        "If, then, I do not know the meaning of someone’s language, I am a foreigner",
+        {
+          "fn": "14-11"
+        },
+        " to the speaker, and he is a foreigner to me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 12
+        },
+        "It is the same with you. Since you are eager to have spiritual gifts, strive to excel in gifts that build up the community. ",
+        {
+          "c": 14,
+          "v": 13
+        },
+        "Therefore, the one who speaks in a tongue should pray that he may interpret. ",
+        {
+          "c": 14,
+          "v": 14
+        },
+        "For if I pray in a tongue, my spirit prays, but my mind is unfruitful."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 15
+        },
+        "What then shall I do? I will pray with my spirit, but I will also pray with my mind. I will sing with my spirit, but I will also sing with my mind. ",
+        {
+          "c": 14,
+          "v": 16
+        },
+        "Otherwise, if you speak a blessing in spirit,",
+        {
+          "fn": "14-16"
+        },
+        " how can someone who is uninstructed say “Amen” to your thanksgiving, since he does not know what you are saying? ",
+        {
+          "c": 14,
+          "v": 17
+        },
+        "You may be giving thanks well enough, but the other one is not edified."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 18
+        },
+        "I thank God that I speak in tongues more than all of you. ",
+        {
+          "c": 14,
+          "v": 19
+        },
+        "But in the community gathering, I would rather speak five coherent words to instruct others than ten thousand words in a tongue."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 20
+        },
+        "Brothers, stop thinking like children. In regard to evil be infants, but in your thinking be mature. ",
+        {
+          "c": 14,
+          "v": 21
+        },
+        "It is written in the Law:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        "“By strange tongues and foreign lips"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        "I will speak to this people,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        "but even then they will not listen to me,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        "says ",
+        {
+          "name": "HWHI"
+        },
+        ".”",
+        {
+          "fn": "14-21"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 22
+        },
+        "Tongues, then, are a sign, not for believers, but for unbelievers. Prophecy, however, is for believers, not for unbelievers."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 23
+        },
+        "So if the whole community comes together and everyone speaks in tongues, and some who are uninstructed or some unbelievers come in, will they not say that you are out of your minds? ",
+        {
+          "c": 14,
+          "v": 24
+        },
+        "But if an unbeliever or uninstructed person comes in while everyone is prophesying, he will be convicted and called to account by all, ",
+        {
+          "c": 14,
+          "v": 25
+        },
+        "and the secrets of his heart will be made known. So he will fall facedown and worship God, proclaiming, “God is truly among you!”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 14,
+      "text": "Orderly Worship",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 26
+        },
+        "What then shall we say, brothers? When you come together, everyone has a psalm or a teaching, a revelation, a tongue, or an interpretation. All of these must be done to build up the community."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 27
+        },
+        "If anyone speaks in a tongue, two, or at most three, should speak in turn, and someone must interpret. ",
+        {
+          "c": 14,
+          "v": 28
+        },
+        "But if there is no interpreter, he should remain silent in the community gathering and speak only to himself and God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 29
+        },
+        "Two or three prophets should speak, and the others should weigh carefully what is said. ",
+        {
+          "c": 14,
+          "v": 30
+        },
+        "And if a revelation comes to someone who is seated, the first speaker should stop. ",
+        {
+          "c": 14,
+          "v": 31
+        },
+        "For you can all prophesy in turn so that everyone may be instructed and encouraged. ",
+        {
+          "c": 14,
+          "v": 32
+        },
+        "The spirits of prophets are subject to prophets. ",
+        {
+          "c": 14,
+          "v": 33
+        },
+        "For God is not a God of disorder, but of peace—as in all the communities of his •holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        ".",
+        {
+          "fn": "14-33"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 34
+        },
+        "Women are to be silent in the community gatherings. They are not permitted to speak, but must be in submission, as the law says. ",
+        {
+          "c": 14,
+          "v": 35
+        },
+        "If they wish to inquire about something, they are to ask their own husbands at home; for it is dishonorable for a woman to speak in the community.",
+        {
+          "fn": "14-35"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 36
+        },
+        "Did the word of God originate with you? Or are you the only ones it has reached? ",
+        {
+          "c": 14,
+          "v": 37
+        },
+        "If anyone considers himself a prophet or spiritual person, let him acknowledge that what I am writing you is ",
+        {
+          "name": "HWHI"
+        },
+        "’s command. ",
+        {
+          "c": 14,
+          "v": 38
+        },
+        "But if anyone ignores this, he himself will be ignored.",
+        {
+          "fn": "14-38"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 39
+        },
+        "So, my brothers, be eager to prophesy, and do not forbid speaking in tongues. ",
+        {
+          "c": 14,
+          "v": 40
+        },
+        "But everything must be done in a proper and orderly manner."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 15,
+      "text": "The Resurrection of the Anointed One",
+      "id": "chapter15",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c_marker": 15
+        },
+        " ",
+        {
+          "c": 15,
+          "v": 1
+        },
+        "Now, brothers, I want to remind you of the good news I brought you, which you received, and in which you stand firm. ",
+        {
+          "c": 15,
+          "v": 2
+        },
+        "By this good news you are saved, if you hold firmly to the word I brought you. Otherwise, you have believed in vain."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 3
+        },
+        "For what I received I passed on to you as of first importance: that ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " died for our sins according to the Scriptures, ",
+        {
+          "c": 15,
+          "v": 4
+        },
+        "that he was buried, that he was raised on the third day according to the Scriptures, ",
+        {
+          "c": 15,
+          "v": 5
+        },
+        "and that he appeared to Kepha",
+        {
+          "fn": "15-5"
+        },
+        " and then to the Twelve. ",
+        {
+          "c": 15,
+          "v": 6
+        },
+        "After that, he appeared to more than five hundred brothers at once, most of whom are still living, though some have fallen asleep. ",
+        {
+          "c": 15,
+          "v": 7
+        },
+        "Then he appeared to •",
+        {
+          "name": "Jacob"
+        },
+        ", then to all the emissaries. ",
+        {
+          "c": 15,
+          "v": 8
+        },
+        "And last of all he appeared to me also, as to one of untimely birth."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 9
+        },
+        "For I am the least of the emissaries and am unworthy to be called an emissary, because I persecuted God’s •community. ",
+        {
+          "c": 15,
+          "v": 10
+        },
+        "But by the grace of God I am what I am, and his grace to me was not in vain. No, I worked harder than all of them—yet not I, but the grace of God that was with me. ",
+        {
+          "c": 15,
+          "v": 11
+        },
+        "Whether, then, it was I or they, this is what we proclaim, and this is what you believed."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 15,
+      "text": "The Resurrection of the Dead",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 12
+        },
+        "But if it is proclaimed that ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " has been raised from the dead, how can some of you say that there is no resurrection of the dead? ",
+        {
+          "c": 15,
+          "v": 13
+        },
+        "If there is no resurrection of the dead, then not even ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " has been raised. ",
+        {
+          "c": 15,
+          "v": 14
+        },
+        "And if ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " has not been raised, our proclamation is worthless, and so is your faith. ",
+        {
+          "c": 15,
+          "v": 15
+        },
+        "In that case, we are also exposed as false witnesses about God. For we have testified about God that he raised ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " from the dead, but he did not raise him if in fact the dead are not raised."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 16
+        },
+        "For if the dead are not raised, then not even ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " has been raised. ",
+        {
+          "c": 15,
+          "v": 17
+        },
+        "And if ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " has not been raised, your faith is futile; you are still in your sins. ",
+        {
+          "c": 15,
+          "v": 18
+        },
+        "Then those also who have fallen asleep in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " have perished. ",
+        {
+          "c": 15,
+          "v": 19
+        },
+        "If our hope in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " is for this life alone, we are to be pitied more than all men."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 15,
+      "text": "The Order of Resurrection",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 20
+        },
+        "But ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " has indeed been raised from the dead, the firstfruits of those who have fallen asleep. ",
+        {
+          "c": 15,
+          "v": 21
+        },
+        "For since death came through a man, the resurrection of the dead comes also through a man. ",
+        {
+          "c": 15,
+          "v": 22
+        },
+        "For as in ",
+        {
+          "name": "Adam"
+        },
+        " all die, so in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " all will be made alive. ",
+        {
+          "c": 15,
+          "v": 23
+        },
+        "But each in his own turn: ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " the firstfruits; then at his coming, those who belong to him."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 24
+        },
+        "Then the end will come, when he hands over the kingdom to God the Father after he has destroyed all dominion, authority, and power. ",
+        {
+          "c": 15,
+          "v": 25
+        },
+        "For he must reign until he has put all his enemies under his feet. ",
+        {
+          "c": 15,
+          "v": 26
+        },
+        "The last enemy to be destroyed is death. ",
+        {
+          "c": 15,
+          "v": 27
+        },
+        "For “God has put everything under his feet.”",
+        {
+          "fn": "15-27"
+        },
+        " Now when it says that everything has been put under him, this clearly does not include the One who put everything under him. ",
+        {
+          "c": 15,
+          "v": 28
+        },
+        "And when all things have been subjected to him, then the Son himself will be made subject to him who put all things under him, so that God may be all in all."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 29
+        },
+        "If these things are not so, what will those do who are •cleansed for the dead? If the dead are not raised at all, why are people cleansed for them? ",
+        {
+          "c": 15,
+          "v": 30
+        },
+        "And why do we endanger ourselves every hour? ",
+        {
+          "c": 15,
+          "v": 31
+        },
+        "I face death every day, brothers, as surely as I boast about you in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " our Lord. ",
+        {
+          "c": 15,
+          "v": 32
+        },
+        "If I fought wild beasts in Ephesus for human motives, what did I gain? If the dead are not raised,"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        "“Let us eat and drink,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        "for tomorrow we die.”",
+        {
+          "fn": "15-32"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 33
+        },
+        "Do not be deceived: “Bad company corrupts good character.”",
+        {
+          "fn": "15-33"
+        },
+        " ",
+        {
+          "c": 15,
+          "v": 34
+        },
+        "Sober up as you ought, and stop sinning; for some of you are ignorant of God. I say this to your shame."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 15,
+      "text": "The Resurrection Body",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 35
+        },
+        "But someone will ask, “How are the dead raised? With what kind of body will they come?” ",
+        {
+          "c": 15,
+          "v": 36
+        },
+        "You fool! What you sow does not come to life unless it dies. ",
+        {
+          "c": 15,
+          "v": 37
+        },
+        "And what you sow is not the body that will be, but just a seed, perhaps of wheat or something else. ",
+        {
+          "c": 15,
+          "v": 38
+        },
+        "But God gives it a body as he has designed, and to each kind of seed he gives its own body."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 39
+        },
+        "Not all flesh is the same: Men have one kind of flesh, animals have another, birds another, and fish another. ",
+        {
+          "c": 15,
+          "v": 40
+        },
+        "There are also heavenly bodies and earthly bodies. But the splendor of the heavenly bodies is of one degree, and the splendor of the earthly bodies is of another. ",
+        {
+          "c": 15,
+          "v": 41
+        },
+        "The sun has one degree of splendor, the moon another, and the stars another; and star differs from star in splendor."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 42
+        },
+        "So will it be with the resurrection of the dead: What is sown is perishable; it is raised imperishable. ",
+        {
+          "c": 15,
+          "v": 43
+        },
+        "It is sown in dishonor; it is raised in glory. It is sown in weakness; it is raised in power. ",
+        {
+          "c": 15,
+          "v": 44
+        },
+        "It is sown a natural body; it is raised a spiritual body. If there is a natural body, there is also a spiritual body. ",
+        {
+          "c": 15,
+          "v": 45
+        },
+        "So it is written: “The first man ",
+        {
+          "name": "Adam"
+        },
+        " became a living being”;",
+        {
+          "fn": "15-45"
+        },
+        " the last ",
+        {
+          "name": "Adam"
+        },
+        " a life-giving spirit."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 46
+        },
+        "The spiritual, however, was not first, but the natural, and then the spiritual. ",
+        {
+          "c": 15,
+          "v": 47
+        },
+        "The first man was of the dust of the earth, the second man from heaven. ",
+        {
+          "c": 15,
+          "v": 48
+        },
+        "As was the earthly man, so also are those who are of the earth; and as is the heavenly man, so also are those who are of heaven. ",
+        {
+          "c": 15,
+          "v": 49
+        },
+        "And just as we have borne the likeness of the earthly man, so also shall we bear the likeness of the heavenly man."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 15,
+      "text": "Where, O Death, Is Your Victory?",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 15,
+      "html": "(<a href=\"Hosea.html#13-9\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 13:9–14</a>)"
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 50
+        },
+        "Now I declare to you, brothers, that flesh and blood cannot inherit the kingdom of God, nor does the perishable inherit the imperishable."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 51
+        },
+        "Listen, I tell you a ",
+        {
+          "fmt": "add",
+          "text": "declassified"
+        },
+        " •secret: We will not all sleep, but we will all be changed— ",
+        {
+          "c": 15,
+          "v": 52
+        },
+        "in an instant, in the twinkling of an eye, at the last trumpet. For the trumpet will sound, the dead will be raised imperishable, and we will be changed. ",
+        {
+          "c": 15,
+          "v": 53
+        },
+        "For the perishable must be clothed",
+        {
+          "fn": "15-53"
+        },
+        " with the imperishable, and the mortal with immortality."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 54
+        },
+        "When the perishable has been clothed with the imperishable and the mortal with immortality,",
+        {
+          "fn": "15-54"
+        },
+        " then the saying that is written will come to pass: “Death has been swallowed up in victory.”",
+        {
+          "fn": "15-54b"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 55
+        },
+        "“Where, O Death, is your victory?"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        "Where, O Death, is your sting?”",
+        {
+          "fn": "15-55"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 56
+        },
+        "The sting of death is sin, and the power of sin is the law. ",
+        {
+          "c": 15,
+          "v": 57
+        },
+        "But thanks be to God, who gives us the victory through our Lord ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        "!"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 15,
+      "parts": [
+        {
+          "c": 15,
+          "v": 58
+        },
+        "Therefore, my beloved brothers, be steadfast and immovable. Always excel in the work of ",
+        {
+          "name": "HWHI"
+        },
+        ", because you know that your labor in ",
+        {
+          "name": "HWHI"
+        },
+        " is not in vain."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 16,
+      "text": "The Collection for His Holy People",
+      "id": "chapter16",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 16,
+      "html": "(<a href=\"2_Corinthians.html#9-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 9:1–15</a>)"
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        {
+          "c_marker": 16
+        },
+        " ",
+        {
+          "c": 16,
+          "v": 1
+        },
+        "Now about the collection for his holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        ", you are to do as I directed the •communities of Galatia: ",
+        {
+          "c": 16,
+          "v": 2
+        },
+        "On the first day of every week, each of you should set aside a portion of his income, saving it up, so that when I come no collections will be needed. ",
+        {
+          "c": 16,
+          "v": 3
+        },
+        "Then, on my arrival, I will send letters with those you recommend to carry your gift to Jerusalem. ",
+        {
+          "c": 16,
+          "v": 4
+        },
+        "And if it is advisable for me to go also, they can travel with me."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 16,
+      "text": "Paul’s Travel Plans",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 16,
+      "html": "(<a href=\"Romans.html#15-23\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 15:23–33</a>)"
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        {
+          "c": 16,
+          "v": 5
+        },
+        "After I go through Macedonia, however, I will come to you; for I will be going through Macedonia. ",
+        {
+          "c": 16,
+          "v": 6
+        },
+        "Perhaps I will stay with you awhile, or even spend the winter, so that you can help me on my journey, wherever I go. ",
+        {
+          "c": 16,
+          "v": 7
+        },
+        "For I do not want to see you now only in passing; I hope to spend some time with you, if ",
+        {
+          "name": "HWHI"
+        },
+        " permits. ",
+        {
+          "c": 16,
+          "v": 8
+        },
+        "But I will stay in Ephesus until Pentecost,",
+        {
+          "fn": "16-8"
+        },
+        " ",
+        {
+          "c": 16,
+          "v": 9
+        },
+        "because a great door for effective work has opened to me, even though many oppose me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 16,
+      "text": "Timothy and Apollos",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 16,
+      "html": "(<a href=\"Philippians.html#2-19\" rel=\"noopener noreferrer\" target=\"_blank\">Philippians 2:19–30</a>)"
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        {
+          "c": 16,
+          "v": 10
+        },
+        "If Timothy comes, see to it that he has nothing to fear while he is with you, for he is doing the work of ",
+        {
+          "name": "HWHI"
+        },
+        ", just as I am. ",
+        {
+          "c": 16,
+          "v": 11
+        },
+        "No one, then, should treat him with contempt. Send him on his way in peace so that he can return to me, for I am expecting him along with the brothers."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        {
+          "c": 16,
+          "v": 12
+        },
+        "Now about our brother Apollos: I strongly urged him to go to you with the brothers. He was not at all inclined to go now, but he will go when he has the opportunity."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 16,
+      "text": "Concluding Exhortations",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        {
+          "c": 16,
+          "v": 13
+        },
+        "Be on the alert. Stand firm in the faith. Be men of courage. Be strong. ",
+        {
+          "c": 16,
+          "v": 14
+        },
+        "Do everything in love."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        {
+          "c": 16,
+          "v": 15
+        },
+        "You know that Stephanas and his household were the first converts in Achaia, and they have devoted themselves to the service of the ",
+        {
+          "fmt": "add",
+          "text": "Lord’s"
+        },
+        " holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        ". Now I urge you, brothers, ",
+        {
+          "c": 16,
+          "v": 16
+        },
+        "to submit to such as these, and to every fellow worker and laborer."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        {
+          "c": 16,
+          "v": 17
+        },
+        "I am glad that Stephanas, Fortunatus, and Achaicus have arrived, because they have supplied what was lacking from you. ",
+        {
+          "c": 16,
+          "v": 18
+        },
+        "For they refreshed my spirit and yours as well. Show your appreciation, therefore, to such men."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 16,
+      "text": "Signature and Final Greetings",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 16,
+      "html": "(<a href=\"Colossians.html#4-15\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 4:15–18</a>; <a href=\"2_Thessalonians.html#3-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Thessalonians 3:16–18</a>)"
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        {
+          "c": 16,
+          "v": 19
+        },
+        "The ",
+        {
+          "fmt": "add",
+          "text": "Lord’s"
+        },
+        " communities in ",
+        {
+          "fmt": "add",
+          "text": "the province of"
+        },
+        " Asia",
+        {
+          "fn": "16-19"
+        },
+        " send you greetings."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        "Aquila and Prisca",
+        {
+          "fn": "16-19b"
+        },
+        " greet you warmly in ",
+        {
+          "name": "HWHI"
+        },
+        ", and so does the community that meets at their house."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        {
+          "c": 16,
+          "v": 20
+        },
+        "All the brothers here send you greetings. Greet one another with a holy kiss."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        {
+          "c": 16,
+          "v": 21
+        },
+        "This greeting is in my own hand—Paul."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        {
+          "c": 16,
+          "v": 22
+        },
+        "If anyone does not love ",
+        {
+          "name": "HWHI"
+        },
+        ", let him be under a curse. Come, O Lord!",
+        {
+          "fn": "16-22"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        {
+          "c": 16,
+          "v": 23
+        },
+        "The grace of ",
+        {
+          "name": "HWHI"
+        },
+        " ",
+        {
+          "name": "Jesus"
+        },
+        " be with you."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        {
+          "c": 16,
+          "v": 24
+        },
+        "My love be with all of you in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 16,
+      "parts": [
+        "Amen.",
+        {
+          "fn": "16-24"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-12": "That is, •Rock (Peter)",
+    "1-19": "<a href=\"Isaiah.html#29-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 29:14</a> (see also Septuagint Greek)",
+    "1-23": "<span class=\"fq\">Messiah</span>: Or <span class=\"fqa\">Anointed One</span> (Greek <span class=\"tl\">Christos</span>), the same word as in verse 24",
+    "1-23b": "BYZ and TR <span class=\"fqa\">to Greeks</span>",
+    "1-25": "More literally <span class=\"fqa\">than men</span>; twice in this verse",
+    "1-31": "<a href=\"Jeremiah.html#9-24\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 9:24</a>",
+    "2-7": "More literally <span class=\"fqa\">God’s wisdom in a</span><span class=\"add\">revealed</span> secret, hidden",
+    "2-9": "<a href=\"Isaiah.html#64-4\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 64:4</a>",
+    "2-13": "Or <span class=\"fqa\">to spiritual people</span>",
+    "2-16": "<a href=\"Isaiah.html#40-13\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:13</a> (see also Septuagint Greek)",
+    "3-16": "Or <span class=\"fqa\">among</span>",
+    "3-19": "<a href=\"Job.html#5-13\" rel=\"noopener noreferrer\" target=\"_blank\">Job 5:13</a>",
+    "3-20": "<a href=\"Psalms.html#94-11\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 94:11</a>",
+    "3-22": "That is, •Rock (Peter)",
+    "4-17": "BYZ and TR <span class=\"fqa\">my way of life in the Anointed One,</span>",
+    "5-4": "Or <span class=\"fqa\">In the name of our Lord Jesus, when you are assembled</span>",
+    "5-5": "BYZ and TR <span class=\"fqa\">the Lord Jesus</span>",
+    "5-13": "More literally <span class=\"fqa\">Expel the evil from among you</span>; <a href=\"Deuteronomy.html#13-5\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 13:5</a>, 17:7, 19:19, 21:21, 22:21, 22:24, and 24:7",
+    "6-8": "More literally <span class=\"fqa\">do wrong, and this to brothers!</span>",
+    "6-16": "<a href=\"Genesis.html#2-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 2:24</a> (see also Septuagint Greek)",
+    "6-20": "BYZ and TR include <span class=\"fqa\">and with your spirit, which belong to God.</span>",
+    "7-1": "More literally <span class=\"fqa\">It is good for a man not to touch a woman.</span>",
+    "7-15": "SBL, BYZ, and TR <span class=\"fqa\">us</span>",
+    "7-26": "Or <span class=\"fqa\">impending</span>",
+    "7-36": "More literally <span class=\"fqa\">and it ought to be so</span>",
+    "7-37": "More literally <span class=\"fqa\">in his heart to keep the virgin or in his heart to keep the betrothed</span>",
+    "7-39": "More literally <span class=\"fqa\">she is free to be married to whom she wishes, only in the Lord</span>",
+    "9-5": "More literally <span class=\"fqa\">take along a sister—a wife—</span>",
+    "9-5b": "That is, •Rock (Peter)",
+    "9-6": "More literally <span class=\"fqa\">Or is it only Barnabas and I who do not have authority not to work?</span>",
+    "9-9": "<a href=\"Deuteronomy.html#25-4\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 25:4</a>",
+    "10-7": "Or <span class=\"fqa\">to play</span>; <a href=\"Exodus.html#32-6\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 32:6</a>",
+    "10-9": "WH, NE, and Tischendorf <span class=\"fqa\">test the Lord</span>",
+    "10-23": "Or <span class=\"fqa\">“All things are lawful,”</span> twice in this verse",
+    "10-26": "<a href=\"Psalms.html#24-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 24:1</a>",
+    "10-28": "BYZ and TR <span class=\"fqa\">and for the sake of conscience—for the earth is the Lord’s, and the fullness thereof—</span>",
+    "11-10": "Or <span class=\"fqa\">have authority over</span>",
+    "11-21": "More literally <span class=\"fqa\">each one takes first his own meal.</span>",
+    "11-24": "BYZ and TR <span class=\"fqa\">which is broken for you</span>",
+    "11-27": "Or <span class=\"fqa\">will be responsible for the</span>",
+    "11-29": "BYZ and TR <span class=\"fqa\">the body of the Lord</span>",
+    "13-3": "SBL, NE, BYZ, and TR <span class=\"fqa\">surrender my body to be burned</span>",
+    "14-2": "Greek <span class=\"tl\">mysteria</span>, often translated <span class=\"fqa\"><span class=\"add\">declassified</span></span> secrets; for a fuller explanation of this term, see •secret(s). Here, the meaning is not that this knowledge should be kept secret, nor that every believer with the Spirit can automatically understand it, but rather that the listeners lack the specific Spirit-given “encryption key”—the ability to interpret the message (see verses 5 and 13)—that is necessary to understand these revealed secrets.",
+    "14-11": "More literally <span class=\"fqa\">a barbarian</span>; twice in this verse",
+    "14-16": "Or <span class=\"fqa\">in the Spirit</span>",
+    "14-21": "<a href=\"Isaiah.html#28-11\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 28:11–12</a>",
+    "14-33": "Or <span class=\"fqa\">of peace. As in all the communities of his holy people:</span> Thus, some translators begin the new paragraph after peace.",
+    "14-35": "Some manuscripts place verses 34–35 after verse 40.",
+    "14-38": "BYZ and TR <span class=\"fqa\">let him be ignorant</span>",
+    "15-5": "That is, •Rock (Peter)",
+    "15-27": "<a href=\"Psalms.html#8-6\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 8:6</a>",
+    "15-32": "<a href=\"Isaiah.html#22-13\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 22:13</a>",
+    "15-33": "Probably a quote from the Greek comedy Thais by Menander",
+    "15-45": "<a href=\"Genesis.html#2-7\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 2:7</a>",
+    "15-53": "Or <span class=\"fqa\">clothe itself</span>",
+    "15-54": "WH does not include <span class=\"fqa\">and the mortal with immortality.</span>",
+    "15-54b": "<a href=\"Isaiah.html#25-8\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 25:8</a>",
+    "15-55": "<a href=\"Hosea.html#13-14\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 13:14</a> (see also Septuagint Greek); BYZ and TR <span class=\"fqa\">“Where, O Death, is your sting? Where, O •Underworld, is your victory?”</span>",
+    "16-8": "That is, Shavuot, the late spring feast of pilgrimage to Jerusalem; it is also known as the Feast of Harvest (see <a href=\"Exodus.html#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a>) or the Feast of Weeks (see <a href=\"Exodus.html#34-22\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 34:22</a>).",
+    "16-19": "Asia was a Roman province in what is now western Turkey.",
+    "16-19b": "<span class=\"fq\">Prisca</span> is a variant of <span class=\"fqa\">Priscilla</span>; see <a href=\"Acts.html#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 18:2</a>.",
+    "16-22": "Greek <span class=\"tl\">Marana Tha!</span> from a transliteration of the Aramaic, an exclamation of approaching divine judgment",
+    "16-24": "SBL, WH, and NA do not include <span class=\"fq\">Amen</span>."
+  },
+  "title_parts": [
+    "1",
+    {
+      "fmt": "sup",
+      "text": "st"
+    },
+    " ",
+    {
+      "fmt": "add",
+      "text": "Letter"
+    },
+    " to the Corinthians"
+  ]
+}

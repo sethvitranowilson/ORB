@@ -1,0 +1,1212 @@
+{
+  "book": "MAL",
+  "title": "Malachi",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "The LORD ’s Love for Israel",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Genesis.html#25-19\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 25:19–28</a>; <a href=\"Romans.html#9-6\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:6–29</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "This is the burden of the word of ",
+        {
+          "name": "HWHI"
+        },
+        " to ",
+        {
+          "name": "Israel"
+        },
+        " through Malachi:",
+        {
+          "fn": "1-1"
+        }
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 2
+        },
+        "“I have loved you,” says ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "But you ask, “How have you loved us?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“Was not ",
+        {
+          "name": "Esau"
+        },
+        " ",
+        {
+          "name": "Jacob"
+        },
+        "’s brother?” declares ",
+        {
+          "name": "HWHI"
+        },
+        ". “Yet ",
+        {
+          "name": "Jacob"
+        },
+        " I have loved, ",
+        {
+          "c": 1,
+          "v": 3
+        },
+        "but ",
+        {
+          "name": "Esau"
+        },
+        " I have hated,",
+        {
+          "fn": "1-3"
+        },
+        " and I have made his mountains a wasteland and left his inheritance to the desert jackals.”",
+        {
+          "fn": "1-3b"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 4
+        },
+        "Though Edom may say, “We have been devastated, but we will rebuild the ruins,” this is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: “They may build, but I will demolish. They will be called the Land of Wickedness, and a people with whom ",
+        {
+          "name": "HWHI"
+        },
+        " is indignant forever. ",
+        {
+          "c": 1,
+          "v": 5
+        },
+        "You will see this with your own eyes, and you yourselves will say, ‘",
+        {
+          "name": "HWHI"
+        },
+        " is great—even beyond the borders of ",
+        {
+          "name": "Israel"
+        },
+        ".’”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "The Polluted Offerings",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 6
+        },
+        "“A son honors his father, and a servant his master. But if I am a father, where is my honor? And if I am a master, where is your fear of me?” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts to you priests who despise my name."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“But you ask, ‘How have we despised your name?’"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 7
+        },
+        "By presenting defiled food on my altar."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "But you ask, ‘How have we defiled you?’",
+        {
+          "fn": "1-7"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "By saying that the table of ",
+        {
+          "name": "HWHI"
+        },
+        " is contemptible."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 8
+        },
+        "When you offer blind animals for sacrifice, is it not wrong? And when you present the lame and sick ones, is it not wrong? Try offering them to your governor! Would he be pleased with you or show you favor?” asks ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 9
+        },
+        "“But ask now for God’s favor. Will he be gracious? Since this has come from your hands, will he show you favor?” asks ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 10
+        },
+        "“Oh, that one of you would shut the temple doors, so that you would no longer kindle useless fires on my altar! I take no pleasure in you,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, “and I will accept no offering from your hands."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 11
+        },
+        "For my name will be great among the nations, from where the sun rises to where it sets. In every place, incense and pure offerings will be presented in my name, because my name will be great among the nations,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts. ",
+        {
+          "c": 1,
+          "v": 12
+        },
+        "“But you profane it when you say, ‘The table of ",
+        {
+          "name": "HWHI"
+        },
+        " is defiled, and as for its fruit, its food is contemptible.’"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 13
+        },
+        "You also say: ‘Oh, what a nuisance!’ And you turn up your nose at it,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“You bring offerings that are stolen, lame, or sick! Should I accept these from your hands?” asks ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 14
+        },
+        "“But cursed is the deceiver who has an acceptable male in his flock and vows to give it, but sacrifices a defective animal to ",
+        {
+          "name": "HWHI"
+        },
+        ". For I am a great King,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, “and my name is to be feared among the nations."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "A Warning to the Priests",
+      "id": "chapter2",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c_marker": 2
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 1
+        },
+        "“And now this decree is for you, O priests:"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 2
+        },
+        "If you do not listen, and if you do not take it to heart to honor my name,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, “I will send a curse among you, and I will curse your blessings. Yes, I have already begun to curse them, because you are not taking it to heart."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 3
+        },
+        "Behold, I will rebuke your descendants,",
+        {
+          "fn": "2-3"
+        },
+        " and I will spread dung on your faces, the waste from your feasts, and you will be carried off with it."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 4
+        },
+        "Then you will know that I have sent you this commandment so that my covenant with ",
+        {
+          "name": "Levi"
+        },
+        " may continue,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts. ",
+        {
+          "c": 2,
+          "v": 5
+        },
+        "“My covenant with him was one of life and peace, which I gave to him; it called for reverence, and he revered me and stood in awe of my name."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 6
+        },
+        "True instruction was in his mouth, and nothing false was found on his lips. He walked with me in peace and uprightness, and he turned many from iniquity. ",
+        {
+          "c": 2,
+          "v": 7
+        },
+        "For the lips of a priest should preserve knowledge, and people should seek instruction from his mouth, because he is the messenger of ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 8
+        },
+        "But you have departed from the way, and your instruction has caused many to stumble. You have violated the covenant of ",
+        {
+          "name": "Levi"
+        },
+        ",” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts. ",
+        {
+          "c": 2,
+          "v": 9
+        },
+        "“So I in turn have made you despised and humiliated before all the people, because you have not kept my ways, but have shown partiality in matters of the law.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Judah’s Unfaithfulness",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 10
+        },
+        "Do we not all have one Father? Did not one God create us? Why then do we break faith with one another so as to profane the covenant of our fathers?"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 11
+        },
+        {
+          "name": "Judah"
+        },
+        " has broken faith; an abomination has been committed in ",
+        {
+          "name": "Israel"
+        },
+        " and in Jerusalem. For ",
+        {
+          "name": "Judah"
+        },
+        " has profaned ",
+        {
+          "name": "HWHI"
+        },
+        "’s beloved sanctuary by marrying the daughter of a foreign god. ",
+        {
+          "c": 2,
+          "v": 12
+        },
+        "As for the man who does this, may ",
+        {
+          "name": "HWHI"
+        },
+        " cut off from the tents of ",
+        {
+          "name": "Jacob"
+        },
+        " everyone who is awake and aware—even if he brings an offering to ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 13
+        },
+        "And this is another thing you do: You cover the altar of ",
+        {
+          "name": "HWHI"
+        },
+        " with tears, with weeping and groaning, because he no longer regards your offerings or receives them gladly from your hands."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 14
+        },
+        "Yet you ask, “Why?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "It is because ",
+        {
+          "name": "HWHI"
+        },
+        " has been a witness between you and the wife of your youth, against whom you have broken faith, though she is your companion and your wife by covenant."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 15
+        },
+        "Has not ",
+        {
+          "name": "HWHI"
+        },
+        " made them one, having a portion of the Spirit? And why one? Because he seeks godly offspring. So guard yourselves in your spirit and do not break faith with the wife of your youth."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 16
+        },
+        "“For I hate divorce,” says ",
+        {
+          "name": "HWHI"
+        },
+        ", the God of ",
+        {
+          "name": "Israel"
+        },
+        ". “He who divorces his wife covers his garment with violence,”",
+        {
+          "fn": "2-16"
+        },
+        " says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts. So guard yourselves in your spirit and do not break faith."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 17
+        },
+        "You have wearied ",
+        {
+          "name": "HWHI"
+        },
+        " with your words; yet you ask, “How have we wearied him?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "By saying, “All who do evil are good in the sight of ",
+        {
+          "name": "HWHI"
+        },
+        ", and in them he delights,” or, “Where is the God of justice?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "I Will Send My Messenger",
+      "id": "chapter3",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 3,
+      "html": "(<a href=\"Matthew.html#11-7\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 11:7–19</a>; <a href=\"Luke.html#7-24\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 7:24–35</a>)"
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c_marker": 3
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 1
+        },
+        "“Behold, I will send my messenger, who will prepare the way before me.",
+        {
+          "fn": "3-1"
+        },
+        " Then ",
+        {
+          "name": "HWHI"
+        },
+        " whom you seek will suddenly come to his temple—the Messenger of the covenant, in whom you delight—see, he is coming,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 2
+        },
+        "But who can endure the day of his coming? And who can stand when he appears? For he will be like a refiner’s fire, like a launderer’s soap."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 3
+        },
+        "And he will sit as a refiner and purifier of silver; he will ",
+        {
+          "slot": "baptizo",
+          "form": "base"
+        },
+        " the sons of ",
+        {
+          "name": "Levi"
+        },
+        " and refine them like gold and silver. Then they will present offerings to ",
+        {
+          "name": "HWHI"
+        },
+        " in righteousness."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 4
+        },
+        "Then the offerings of ",
+        {
+          "name": "Judah"
+        },
+        " and Jerusalem will please ",
+        {
+          "name": "HWHI"
+        },
+        ", as in days of old and years gone by."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 5
+        },
+        "“Then I will draw near to you for judgment. And I will be a swift witness against sorcerers and adulterers and perjurers, against oppressors of the widowed and fatherless, and against those who defraud laborers of their wages and deny justice to the foreigner but do not fear me,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "Robbing God",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 6
+        },
+        "“Because I, ",
+        {
+          "name": "HWHI"
+        },
+        ", do not change, you descendants of ",
+        {
+          "name": "Jacob"
+        },
+        " have not been destroyed. ",
+        {
+          "c": 3,
+          "v": 7
+        },
+        "Yet from the days of your fathers, you have turned away from my statutes and have not kept them. Return to me, and I will return to you,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "“But you ask, ‘How can we return?’"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 8
+        },
+        "Will a man rob God? Yet you are robbing me!"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "But you ask, ‘How do we rob you?’"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "In tithes and offerings. ",
+        {
+          "c": 3,
+          "v": 9
+        },
+        "You are cursed with a curse, yet you—the whole nation—are still robbing me. ",
+        {
+          "c": 3,
+          "v": 10
+        },
+        "Bring the full tithe into the storehouse, so that there may be food in my house. Test me in this,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts. “See if I will not open the windows of heaven and pour out for you blessing without measure.",
+        {
+          "fn": "3-10"
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 11
+        },
+        "I will rebuke the devourer",
+        {
+          "fn": "3-11"
+        },
+        " for you, so that it will not destroy the fruits of your land, and the vine in your field will not fail to produce fruit,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 12
+        },
+        "“Then all the nations will call you blessed, for you will be a land of delight,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "The Book of Remembrance",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 13
+        },
+        "“Your words against me have been harsh,” says ",
+        {
+          "name": "HWHI"
+        },
+        ". “Yet you ask, ‘What have we spoken against you?’"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 14
+        },
+        "You have said, ‘It is futile to serve God. What have we gained by keeping his requirements and walking mournfully before ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts? ",
+        {
+          "c": 3,
+          "v": 15
+        },
+        "So now we call the arrogant blessed. Not only do evildoers prosper, they even test God and escape.’”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 16
+        },
+        "At that time those who feared ",
+        {
+          "name": "HWHI"
+        },
+        " spoke with one another, and ",
+        {
+          "name": "HWHI"
+        },
+        " listened and heard them. So a scroll of remembrance was written before him regarding those who feared ",
+        {
+          "name": "HWHI"
+        },
+        " and honored his name."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 17
+        },
+        "“They will be mine,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, “on the day when I prepare my treasured possession. And I will spare them as a man spares his own son who serves him. ",
+        {
+          "c": 3,
+          "v": 18
+        },
+        "So you will again distinguish between the righteous and the wicked, between those who serve God and those who do not.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "The Day of the LORD",
+      "id": "chapter4",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 4,
+      "html": "(<a href=\"Zephaniah.html#1-7\" rel=\"noopener noreferrer\" target=\"_blank\">Zephaniah 1:7–18</a>; <a href=\"1_Thessalonians.html#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Thessalonians 5:1–11</a>; <a href=\"2_Peter.html#3-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:8–13</a>)"
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c_marker": 4
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 1
+        },
+        "“For behold, the day is coming, burning like a furnace, when all the arrogant and every evildoer will be stubble; the day is coming when I will set them ablaze,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts. “Not a root or branch will be left to them.”"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 2
+        },
+        "“But for you who fear my name, the sun of righteousness will rise with healing in its wings,",
+        {
+          "fn": "4-2"
+        },
+        " and you will go out and leap like calves from the stall. ",
+        {
+          "c": 4,
+          "v": 3
+        },
+        "Then you will trample the wicked, for they will be ashes under the soles of your feet on the day I am preparing,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 4
+        },
+        "“Remember the law of my servant Moses, the statutes and ordinances I commanded him for all ",
+        {
+          "name": "Israel"
+        },
+        " at Horeb.",
+        {
+          "fn": "4-4"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 5
+        },
+        "Behold, I will send you ",
+        {
+          "name": "Elijah"
+        },
+        " the prophet before the coming of the great and awesome",
+        {
+          "fn": "4-5"
+        },
+        " Day of ",
+        {
+          "name": "HWHI"
+        },
+        ". ",
+        {
+          "c": 4,
+          "v": 6
+        },
+        "And he will turn the hearts of the fathers to their children, and the hearts of the children to their fathers.",
+        {
+          "fn": "4-6"
+        },
+        " Otherwise, I will come and strike the land with a curse.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-1": "<span class=\"fq\">Malachi</span> means <span class=\"fqa\">my messenger</span>.",
+    "1-3": "Cited in <a href=\"Romans.html#9-13\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:13</a>",
+    "1-3b": "Or <span class=\"fqa\">to the serpents of the wilderness</span> or <span class=\"fqa\">to the dragons of the wilderness</span>",
+    "1-7": "Septuagint Greek <span class=\"fqa\">defiled it</span>",
+    "2-3": "Or <span class=\"fqa\">I will blight your grain</span>",
+    "2-16": "Or <span class=\"fqa\">“For the man who hates his wife and divorces her,” says</span><span class=\"nd\">the LORD</span>, the God of Israel, “covers his garment with violence,”",
+    "3-1": "Cited in <a href=\"Matthew.html#11-10\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 11:10</a>, <a href=\"Mark.html#1-2\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:2</a>, and <a href=\"Luke.html#7-27\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 7:27</a>",
+    "3-10": "More literally <span class=\"fqa\">blessing for which there will be no room</span>",
+    "3-11": "<span class=\"fq\">The devourer</span> is probably a name for a crop-destroying pest.",
+    "4-2": "Or <span class=\"fqa\">the Sun of Righteousness will rise with healing in his wings</span>",
+    "4-4": "That is, Mount Sinai, or possibly a mountain in the range containing Mount Sinai",
+    "4-5": "Or <span class=\"fqa\">dreadful</span>; Septuagint Greek <span class=\"fqa\">glorious</span>",
+    "4-6": "Cited in <a href=\"Luke.html#1-17\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 1:17</a>"
+  },
+  "title_parts": [
+    "Malachi"
+  ]
+}

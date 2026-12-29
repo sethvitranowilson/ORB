@@ -1,0 +1,3502 @@
+{
+  "book": "JOL",
+  "title": "Joel",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "The Invasion of Locusts",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "This is the word of ",
+        {
+          "name": "HWHI"
+        },
+        " that came to Joel son of Pethuel:"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 2
+        },
+        "Hear this, O elders;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and give ear, all who dwell in the land."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Has anything like this ever happened in your days"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "or in the days of your fathers?"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 3
+        },
+        "Tell it to your children;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "let your children tell it to their children,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and their children to the next generation."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 4
+        },
+        "What the devouring locust has left,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the swarming locust has eaten;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "what the swarming locust has left,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the young locust has eaten;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and what the young locust has left,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the destroying locust has eaten.",
+        {
+          "fn": "1-4"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 5
+        },
+        "Wake up, you drunkards, and weep;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "wail, all you drinkers of wine,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "because of the sweet wine,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "for it has been cut off from your mouth."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 6
+        },
+        "For a nation has invaded my land,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "powerful and without number;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "its teeth are the teeth of a lion,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and its fangs are the fangs of a lioness."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 7
+        },
+        "It has laid waste my grapevine"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and splintered my fig tree."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "It has stripped off the bark and thrown it away;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the branches have turned white."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "A Call to Mourning",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 8
+        },
+        "Wail like a virgin dressed in sackcloth,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "grieving for the husband of her youth."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 9
+        },
+        "Grain and drink offerings have been cut off"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "from the house of ",
+        {
+          "name": "HWHI"
+        },
+        ";"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the priests are in mourning,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "those who minister before ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 10
+        },
+        "The field is ruined;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the land mourns."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "For the grain is destroyed,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the new wine is dried up, and the oil fails."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 11
+        },
+        "Be dismayed, O farmers,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "wail, O vinedressers,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "over the wheat and barley,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "because the harvest of the field has perished."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 12
+        },
+        "The grapevine is dried up,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and the fig tree is withered;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the pomegranate, palm, and apple—"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "all the trees of the orchard—are withered."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Surely the joy of mankind has dried up."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "A Call to Repentance",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Amos.html#5-4\" rel=\"noopener noreferrer\" target=\"_blank\">Amos 5:4–15</a>; <a href=\"Zephaniah.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Zephaniah 2:1–3</a>; <a href=\"Luke.html#13-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 13:1–5</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 13
+        },
+        "Put on sackcloth and lament, O priests;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "wail, O ministers of the altar."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Come, spend the night in sackcloth,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "O ministers of my God,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "because the grain and drink offerings"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "are withheld from the house of your God."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 14
+        },
+        "Consecrate a fast;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "proclaim a solemn assembly!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Gather the elders"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and all the residents of the land"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "to the house of ",
+        {
+          "name": "HWHI"
+        },
+        " your God,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and cry out to ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 15
+        },
+        "Alas for the day!"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "For the Day of ",
+        {
+          "name": "HWHI"
+        },
+        " is near,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and it will come"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "as destruction from the Almighty.",
+        {
+          "fn": "1-15"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 16
+        },
+        "Has not the food been cut off"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "before our very eyes—"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "joy and gladness"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "from the house of our God?"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 17
+        },
+        "The seeds lie shriveled beneath the clods;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the storehouses are in ruins;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the granaries are broken down,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "for the grain has withered away."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 18
+        },
+        "How the cattle groan!"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "The herds wander in confusion"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "because they have no pasture."
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Even the flocks of sheep are suffering."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 19
+        },
+        "To you, O ",
+        {
+          "fmt": "nd",
+          "text": "LORD"
+        },
+        ", I call,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "for fire has consumed the open pastures"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and flames have scorched all the trees of the field."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 20
+        },
+        "Even the beasts of the field pant for you,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "for the streams of water have dried up,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and fire has consumed the open pastures."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "The Army of Locusts",
+      "id": "chapter2",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 2,
+      "html": "(<a href=\"Amos.html#7-1\" rel=\"noopener noreferrer\" target=\"_blank\">Amos 7:1–9</a>)"
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c_marker": 2
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 1
+        },
+        "Blow the ",
+        {
+          "name": "Ram"
+        },
+        "’s horn in Zion;"
+      ],
+      "classes": [
+        "q1",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "sound the alarm on my holy mountain!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Let all who dwell in the land tremble,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "for the Day of ",
+        {
+          "name": "HWHI"
+        },
+        " is coming;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "indeed, it is near—"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 2
+        },
+        "a day of darkness and gloom,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "a day of clouds and blackness."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Like the dawn overspreading the mountains"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "a great and strong army appears,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "such as never was of old,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "nor will ever be in ages to come."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 3
+        },
+        "Before them a fire devours,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and behind them a flame scorches."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "The land before them is like the Garden of Eden,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "but behind them, it is like a desert wasteland—"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "surely nothing will escape them."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 4
+        },
+        "Their appearance is like that of horses,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and they gallop like swift steeds.",
+        {
+          "fn": "2-4"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 5
+        },
+        "With a sound like that of chariots"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "they bound over the mountaintops,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "like the crackling of fire consuming stubble,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "like a mighty army deployed for battle."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 6
+        },
+        "Nations writhe in horror before them;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "every face turns pale."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 7
+        },
+        "They charge like mighty men;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "they scale the walls like men of war."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Each one marches in formation,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "not swerving from the course."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 8
+        },
+        "They do not jostle one another;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "each proceeds in his path."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "They burst through the defenses,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "never breaking ranks."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 9
+        },
+        "They storm the city;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "they run along the wall;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "they climb into houses,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "entering through windows like thieves."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 10
+        },
+        "Before them the earth quakes;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "the heavens tremble."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "The sun and moon grow dark,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and the stars lose their brightness."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 11
+        },
+        {
+          "name": "HWHI"
+        },
+        " raises his voice"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "in the presence of his army."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Indeed, his camp is very large,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "for mighty are those who obey his command."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "For the Day of ",
+        {
+          "name": "HWHI"
+        },
+        " is great and very dreadful."
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Who can endure it?"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Return with All Your Heart",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 12
+        },
+        "“Yet even now,”"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        ","
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“return to me with all your heart,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "with fasting, weeping, and mourning.”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 13
+        },
+        "So rend your hearts and not your garments,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and return to ",
+        {
+          "name": "HWHI"
+        },
+        " your God."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "For he is gracious and compassionate,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "slow to anger, abounding in loving devotion.",
+        {
+          "fn": "2-13"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "And he relents from sending disaster."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 14
+        },
+        "Who knows? He may turn and relent"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and leave a blessing behind him—"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "grain and drink offerings"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "for ",
+        {
+          "name": "HWHI"
+        },
+        " your God."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 15
+        },
+        "Blow the ",
+        {
+          "name": "Ram"
+        },
+        "’s horn in Zion,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "consecrate a fast,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "proclaim a sacred assembly."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 16
+        },
+        "Gather the people, sanctify the •community,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "assemble the aged, gather the children,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "even those nursing at the breast."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Let the bridegroom leave his room,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and the bride her chamber."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 17
+        },
+        "Let the priests who minister before ",
+        {
+          "name": "HWHI"
+        }
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "weep between the portico and the altar,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "saying, “Spare your people, O ",
+        {
+          "fmt": "nd",
+          "text": "LORD"
+        },
+        ","
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and do not make your heritage a reproach,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "an object of scorn among the nations."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Why should they say among the peoples,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "‘Where is their God?’”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Restoration Promised",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 18
+        },
+        "Then ",
+        {
+          "name": "HWHI"
+        },
+        " became jealous for his land,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and he spared his people."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 19
+        },
+        "And ",
+        {
+          "name": "HWHI"
+        },
+        " answered his people:"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“Behold, I will send you"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "grain, new wine, and oil,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and by them you will be satisfied."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "I will never again make you"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "a reproach among the nations."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 20
+        },
+        "The northern army I will drive away from you,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "banishing it to a barren and desolate land,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "its front ranks into the Eastern Sea,",
+        {
+          "fn": "2-20"
+        }
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and its rear guard into the Western Sea.",
+        {
+          "fn": "2-20b"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "And its stench will rise;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "its foul odor will ascend."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "For he has done great things."
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 21
+        },
+        "Do not be afraid, O land;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "rejoice and be glad,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "for ",
+        {
+          "name": "HWHI"
+        },
+        " has done great things."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 22
+        },
+        "Do not be afraid, O beasts of the field,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "for the open pastures have turned green,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "the trees bear their fruit,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and the fig tree and vine yield their best.",
+        {
+          "fn": "2-22"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 23
+        },
+        "Be glad, O children of Zion,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and rejoice in ",
+        {
+          "name": "HWHI"
+        },
+        " your God,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "for he has given you the autumn rains"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "for your vindication."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "He sends you showers,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "both autumn and spring rains, as before."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 24
+        },
+        "The threshing floors will be full of grain,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and the vats will overflow with new wine and oil."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 25
+        },
+        "I will repay you for the years eaten by locusts—"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "the swarming locust, the young locust,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "the destroying locust, and the devouring locust",
+        {
+          "fn": "2-25"
+        },
+        "—"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "My great army that I sent against you."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 26
+        },
+        "You will have plenty to eat,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "until you are satisfied."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "You will praise the name of ",
+        {
+          "name": "HWHI"
+        },
+        " your God,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "who has worked wonders for you."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "My people will never again"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "be put to shame."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 27
+        },
+        "Then you will know that I am present in ",
+        {
+          "name": "Israel"
+        }
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and that I am ",
+        {
+          "name": "HWHI"
+        },
+        " your God,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and there is no other."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "My people will never again"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "be put to shame."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "I Will Pour Out My Spirit",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 2,
+      "html": "(<a href=\"Acts.html#2-14\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:14–36</a>)"
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 28
+        },
+        "And afterward, I will pour out my Spirit on all people."
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Your sons and daughters will prophesy,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "your old men will dream dreams,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "your young men will see visions."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 29
+        },
+        "Even on my menservants and maidservants,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "I will pour out my Spirit in those days."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 30
+        },
+        "I will show wonders in the heavens and on the earth,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "blood and fire and columns",
+        {
+          "fn": "2-30"
+        },
+        " of smoke."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 31
+        },
+        "The sun will be turned to darkness"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and the moon to blood"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "before the coming of the great and awesome",
+        {
+          "fn": "2-31"
+        },
+        " Day of ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 32
+        },
+        "And everyone who calls on the name of ",
+        {
+          "name": "HWHI"
+        }
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "will be saved;",
+        {
+          "fn": "2-32"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "for on Mount Zion and in Jerusalem"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "there will be deliverance, as ",
+        {
+          "name": "HWHI"
+        },
+        " has promised,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "among the remnant called by ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "The LORD Judges the Nations",
+      "id": "chapter3",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c_marker": 3
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 1
+        },
+        "“Yes, in those days and at that time,"
+      ],
+      "classes": [
+        "q1",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "when I restore ",
+        {
+          "name": "Judah"
+        },
+        " and Jerusalem from captivity,",
+        {
+          "fn": "3-1"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 2
+        },
+        "I will gather all the nations"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and bring them down to the Valley of ",
+        {
+          "name": "Jehoshaphat"
+        },
+        ".",
+        {
+          "fn": "3-2"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "There I will enter into judgment against them"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "concerning my people, my inheritance, ",
+        {
+          "name": "Israel"
+        },
+        ","
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "whom they have scattered among the nations"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "as they divided up my land."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 3
+        },
+        "They cast lots for my people;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "they bartered a boy for a prostitute"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and sold a girl for wine to drink."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 4
+        },
+        "Now what do you have against me, O Tyre, Sidon, and all the regions of Philistia? Are you rendering against me a recompense? If you retaliate against me, I will swiftly and speedily return your recompense upon your heads. ",
+        {
+          "c": 3,
+          "v": 5
+        },
+        "For you took my silver and gold and carried off my finest treasures to your temples.",
+        {
+          "fn": "3-5"
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 6
+        },
+        "You sold the people of ",
+        {
+          "name": "Judah"
+        },
+        " and Jerusalem to the Greeks,",
+        {
+          "fn": "3-6"
+        },
+        " to send them far from their homeland."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 7
+        },
+        "Behold, I will rouse them from the places to which you sold them; I will return your recompense upon your heads. ",
+        {
+          "c": 3,
+          "v": 8
+        },
+        "I will sell your sons and daughters into the hands of the people of ",
+        {
+          "name": "Judah"
+        },
+        ", and they will sell them to the Sabeans—to a distant nation.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "Indeed, ",
+        {
+          "name": "HWHI"
+        },
+        " has spoken."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 9
+        },
+        "Proclaim this among the nations:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "“Prepare for war;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "rouse the mighty men;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "let all the men of war"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "advance and attack!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 10
+        },
+        "Beat your plowshares into swords"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and your pruning hooks into spears."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "Let the weak say, ‘I am strong!’"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 11
+        },
+        "Come quickly, all you surrounding nations,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and gather yourselves."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "Bring down your mighty ones,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "O ",
+        {
+          "fmt": "nd",
+          "text": "LORD"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 12
+        },
+        "Let the nations be roused"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and advance to the Valley of ",
+        {
+          "name": "Jehoshaphat"
+        },
+        ","
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "for there I will sit down"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "to judge all the nations on every side."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 13
+        },
+        "Swing the sickle,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "for the harvest is ripe.",
+        {
+          "fn": "3-13"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "Come, trample the grapes,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "for the winepress is full;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "the wine vats overflow"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "because their wickedness is great."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 14
+        },
+        "Multitudes, multitudes"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "in the valley of decision!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "For the Day of ",
+        {
+          "name": "HWHI"
+        },
+        " is near"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "in the valley of decision."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 15
+        },
+        "The sun and moon will grow dark,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and the stars will no longer shine."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 16
+        },
+        {
+          "name": "HWHI"
+        },
+        " will roar from Zion"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and raise his voice from Jerusalem;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "heaven and earth will tremble."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "But ",
+        {
+          "name": "HWHI"
+        },
+        " will be a refuge for his people,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "a stronghold for the people of ",
+        {
+          "name": "Israel"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "Blessings for God’s People",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 17
+        },
+        "Then you will know that I am ",
+        {
+          "name": "HWHI"
+        },
+        " your God,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "who dwells in Zion, my holy mountain."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "Jerusalem will be holy,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "never again to be overrun by foreigners."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 18
+        },
+        "And in that day the mountains will drip with sweet wine,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and the hills will flow with milk."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "All the streams of ",
+        {
+          "name": "Judah"
+        },
+        " will run with water,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and a spring will flow from the house of ",
+        {
+          "name": "HWHI"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "to water the Valley of Acacias.",
+        {
+          "fn": "3-18"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 19
+        },
+        "Egypt will become desolate,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and Edom a desert wasteland,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "because of the violence done to the people of ",
+        {
+          "name": "Judah"
+        },
+        ","
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "in whose land they shed innocent blood."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 20
+        },
+        "But ",
+        {
+          "name": "Judah"
+        },
+        " will be inhabited forever,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and Jerusalem from generation to generation."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 21
+        },
+        "For I will avenge their blood,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "which I have not yet avenged.”",
+        {
+          "fn": "3-21"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "For ",
+        {
+          "name": "HWHI"
+        },
+        " dwells in Zion."
+      ],
+      "classes": [
+        "qr"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-4": "The precise identification of the four kinds of locusts mentioned here is uncertain.",
+    "1-15": "Hebrew <span class=\"tl\">Shaddai</span>",
+    "2-4": "Or <span class=\"fqa\">like charioteers</span> or <span class=\"fqa\">like cavalry</span>",
+    "2-13": "Forms of the Hebrew <span class=\"tl\">chesed</span> are translated here and in most cases throughout the Scriptures as <span class=\"fq\">loving devotion</span>; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant.",
+    "2-20": "That is, the Dead Sea",
+    "2-20b": "That is, the Mediterranean Sea, also called the Great Sea",
+    "2-22": "More literally <span class=\"fqa\">their strength</span>",
+    "2-25": "The precise identification of the four kinds of insects mentioned here is uncertain.",
+    "2-30": "Septuagint Greek <span class=\"fqa\">clouds</span> or <span class=\"fqa\">billows</span>",
+    "2-31": "Or <span class=\"fqa\">dreadful</span>; Septuagint Greek <span class=\"fqa\">glorious</span>",
+    "2-32": "Cited in <a href=\"Acts.html#2-17\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:17–21</a> and <a href=\"Romans.html#10-13\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 10:13</a>",
+    "3-1": "Or <span class=\"fqa\">restore the fortunes of Judah and Jerusalem</span>",
+    "3-2": "<span class=\"fq\">Jehoshaphat</span> means <span class=\"fqa\"><span class=\"nd\">the LORD</span></span> judges; also in verse 12.",
+    "3-5": "Or <span class=\"fqa\">palaces</span>",
+    "3-6": "Or <span class=\"fqa\">to the peoples of Javan</span>",
+    "3-13": "Septuagint Greek <span class=\"fqa\">the harvest has come</span>; see also <a href=\"Mark.html#4-29\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:29</a>.",
+    "3-18": "Or <span class=\"fqa\">Valley of Shittim</span>",
+    "3-21": "Or <span class=\"fqa\">For I will pardon their bloodguilt, which I have not yet pardoned.</span>"
+  },
+  "title_parts": [
+    "Joel"
+  ]
+}

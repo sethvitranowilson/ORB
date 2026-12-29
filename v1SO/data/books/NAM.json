@@ -1,0 +1,2394 @@
+{
+  "book": "NAM",
+  "title": "Nahum",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "The Burden against Nineveh",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Jonah.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jonah 1:1–3</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "This is the burden against Nineveh, the book of the vision of ",
+        {
+          "name": "Nahum"
+        },
+        " the Elkoshite:"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 2
+        },
+        {
+          "name": "HWHI"
+        },
+        " is a jealous and avenging God;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "name": "HWHI"
+        },
+        " is avenging and full of wrath."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "name": "HWHI"
+        },
+        " takes vengeance on his foes"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and reserves wrath for his enemies."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 3
+        },
+        {
+          "name": "HWHI"
+        },
+        " is slow to anger"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and great in power;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "name": "HWHI"
+        },
+        " will by no means"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "leave the guilty unpunished."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "His path is in the whirlwind and storm,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and clouds are the dust beneath his feet."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 4
+        },
+        "He rebukes the sea and dries it up;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "he makes all the rivers run dry."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Bashan and Carmel wither,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and the flower of Lebanon wilts."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 5
+        },
+        "The mountains quake before him,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and the hills melt away;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the earth trembles at his presence—"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the world and all its dwellers."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 6
+        },
+        "Who can withstand his indignation?"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Who can endure his burning anger?"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "His wrath is poured out like fire;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "even rocks are shattered before him."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 7
+        },
+        {
+          "name": "HWHI"
+        },
+        " is good,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "a stronghold in the day of distress;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "he cares for those who trust in him."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 8
+        },
+        "But with an overwhelming flood"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "He will make an end of Nineveh",
+        {
+          "fn": "1-8"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and pursue his enemies into darkness."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 9
+        },
+        "Whatever you plot against ",
+        {
+          "name": "HWHI"
+        },
+        ","
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "he will bring to an end."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Affliction will not rise up"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "a second time."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 10
+        },
+        "For they will be entangled as with thorns"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and consumed like the drink of a drunkard—"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "like stubble that is fully dry."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 11
+        },
+        "From you, O Nineveh, comes forth"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "a plotter of evil against ",
+        {
+          "name": "HWHI"
+        },
+        ","
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "a counselor of wickedness."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 12
+        },
+        "This is what ",
+        {
+          "name": "HWHI"
+        },
+        " says:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“Though they are allied and numerous,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "yet they will be cut down and pass away."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Though I have afflicted you, O ",
+        {
+          "name": "Judah"
+        },
+        ","
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "I will afflict you no longer."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 13
+        },
+        "For I will now break their yoke from your neck"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and tear away your shackles.”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 14
+        },
+        {
+          "name": "HWHI"
+        },
+        " has issued a command concerning you, O Nineveh:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“There will be no descendants"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "to carry on your name."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "I will cut off the carved image and cast idol"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "from the house of your gods;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "I will prepare your grave,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "for you are contemptible.”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 15
+        },
+        "Look to the mountains—"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the feet of one who brings good news,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "who proclaims peace!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Celebrate your feasts, O ",
+        {
+          "name": "Judah"
+        },
+        ";"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "fulfill your vows."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "For the wicked will never again march through you;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "they will be utterly cut off."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "The Overthrow of Nineveh",
+      "id": "chapter2",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c_marker": 2
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 1
+        },
+        "One who scatters advances"
+      ],
+      "classes": [
+        "q1",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "against you, O Nineveh."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Guard the fortress!"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Watch the road!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Brace yourselves!",
+        {
+          "fn": "2-1"
+        }
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Summon all your strength!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 2
+        },
+        "For ",
+        {
+          "name": "HWHI"
+        },
+        " will restore the splendor of ",
+        {
+          "name": "Jacob"
+        }
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "like the splendor of ",
+        {
+          "name": "Israel"
+        },
+        ","
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "though destroyers have laid them waste"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and ruined the branches of their vine."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 3
+        },
+        "The shields of his mighty men are red;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "the valiant warriors are dressed in scarlet."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "The fittings of the chariots flash like fire"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "on the day they are prepared,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and the spears of cypress"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "have been brandished.",
+        {
+          "fn": "2-3"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 4
+        },
+        "The chariots dash through the streets;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "they rush around the plazas,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "appearing like torches,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "darting about like lightning."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 5
+        },
+        "He summons his nobles;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "they stumble as they advance."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "They race to its wall;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "the protective shield is set in place."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 6
+        },
+        "The river gates are thrown open"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and the palace collapses."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 7
+        },
+        "It is decreed that the city be exiled"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and carried away;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "her maidservants moan like doves,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and beat upon their breasts."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 8
+        },
+        "Nineveh has been like a pool of water"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "throughout her days,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "but now it is draining away."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“Stop! Stop!” they cry,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "but no one turns back."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 9
+        },
+        "“Plunder the silver!"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Plunder the gold!”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "There is no end to the treasure,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "an abundance of every precious thing."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 10
+        },
+        "She is emptied!"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Yes, she is desolate and laid waste!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Hearts melt, knees knock,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "bodies tremble, and every face grows pale!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 11
+        },
+        "Where is the lions’ lair"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "or the feeding ground of the young lions,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "where the lion and lioness prowled with their cubs,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "with nothing to frighten them away?"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 12
+        },
+        "The lion mauled enough for its cubs"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and strangled prey for the lioness."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "It filled its dens with the kill,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and its lairs with mauled prey."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 13
+        },
+        "“Behold, I am against you,”"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“I will reduce your chariots to cinders,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and the sword will devour your young lions."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "I will cut off your prey from the earth,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and the voices of your messengers"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "will no longer be heard.”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "Judgment on Nineveh",
+      "id": "chapter3",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c_marker": 3
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 1
+        },
+        "Woe to the city of blood,"
+      ],
+      "classes": [
+        "q1",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "full of lies,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "full of plunder,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "never without prey."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 2
+        },
+        "The crack of the whip,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "the rumble of the wheel,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "galloping horse"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and bounding chariot!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 3
+        },
+        "Charging horseman,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "flashing sword,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "shining spear;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "heaps of slain,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "mounds of corpses,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "dead bodies without end—"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "they stumble over their dead—"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 4
+        },
+        "because of the many harlotries of the harlot,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "the seductive mistress of sorcery,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "who betrays nations by her prostitution"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and clans by her witchcraft."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 5
+        },
+        "“Behold, I am against you,”"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "“I will lift your skirts over your face."
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "I will show your nakedness to the nations"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and your shame to the kingdoms."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 6
+        },
+        "I will pelt you with filth"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and treat you with contempt;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "I will make a spectacle of you."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 7
+        },
+        "Then all who see you"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "will recoil from you and say,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "‘Nineveh is devastated;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "who will grieve for her?’"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "Where can I find"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "comforters for you?”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 8
+        },
+        "Are you better than Thebes,",
+        {
+          "fn": "3-8"
+        }
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "stationed by the Nile with water around her,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "whose rampart was the sea,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "whose wall was the water?"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 9
+        },
+        "Cush",
+        {
+          "fn": "3-9"
+        },
+        " and Egypt were her boundless strength;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "Put and Libya were her allies."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 10
+        },
+        "Yet she became an exile;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "she went into captivity."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "Her infants were dashed to pieces"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "at the head of every street."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "They cast lots for her dignitaries,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and all her nobles were bound in chains."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 11
+        },
+        "You too will become drunk;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "you will go into hiding"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and seek refuge from the enemy."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 12
+        },
+        "All your fortresses are fig trees"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "with the first ripe figs;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "when shaken, they fall"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "into the mouth of the eater!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 13
+        },
+        "Look at your troops—"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "they are like your women!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "The gates of your land"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "are wide open to your enemies;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "fire consumes their bars."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 14
+        },
+        "Draw your water for the siege;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "strengthen your fortresses."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "Work the clay and tread the mortar;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "repair the brick kiln!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 15
+        },
+        "There the fire will devour you;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "the sword will cut you down"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and consume you like a young locust."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "Make yourself many like the young locust;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "make yourself many like the swarming locust!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 16
+        },
+        "You have multiplied your merchants"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "more than the stars of the sky."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "The young locust strips the land"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and flies away."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 17
+        },
+        "Your guards",
+        {
+          "fn": "3-17"
+        },
+        " are like the swarming locust,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and your scribes",
+        {
+          "fn": "3-17b"
+        },
+        " like clouds of locusts"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "that settle on the walls on a cold day."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "When the sun rises, they fly away,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and no one knows where."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 18
+        },
+        "O king of Assyria, your shepherds slumber;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "your officers sleep."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "Your people are scattered on the mountains"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "with no one to gather them."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 19
+        },
+        "There is no healing for your injury;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "your wound is severe."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "All who hear the news of you"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "applaud your downfall,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "for who has not experienced"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "your constant cruelty?"
+      ],
+      "classes": [
+        "q2"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-8": "More literally <span class=\"fqa\">of her place</span>",
+    "2-1": "More literally <span class=\"fqa\">Strengthen your loins!</span>",
+    "2-3": "Masoretic Hebrew; alternately, the spears may be of pine or juniper or fir; Septuagint Greek and Syriac <span class=\"fqa\">they are prepared, and the horsemen rush to and fro</span>.",
+    "3-8": "Hebrew <span class=\"tl\">No-amon</span>",
+    "3-9": "That is, the upper Nile region",
+    "3-17": "Or <span class=\"fqa\">princes</span>",
+    "3-17b": "Or <span class=\"fqa\">marshals</span>"
+  },
+  "title_parts": [
+    "Nahum"
+  ]
+}

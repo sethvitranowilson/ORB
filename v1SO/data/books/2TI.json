@@ -1,0 +1,1281 @@
+{
+  "book": "2TI",
+  "title": "2 nd Letter to Timothy",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Paul’s Greeting to Timothy",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"1_Timothy.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Timothy 1:1–2</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "Paul, an emissary of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " by the will of God, according to the promise of life in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ","
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 2
+        },
+        "To Timothy, my beloved child:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Grace, mercy, and peace from God the Father and ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " our Lord."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Faithfulness under Persecution",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Matthew.html#10-16\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 10:16–25</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 3
+        },
+        "I thank God, whom I serve with a clear conscience as did my forefathers, as I constantly remember you night and day in my prayers. ",
+        {
+          "c": 1,
+          "v": 4
+        },
+        "Recalling your tears, I long to see you so that I may be filled with joy."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 5
+        },
+        "I am reminded of your sincere faith, which first dwelt in your grandmother Lois and your mother Eunice, and I am convinced is in you as well."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 6
+        },
+        "For this reason I remind you to fan into flame the gift of God, which is in you through the laying on of my hands. ",
+        {
+          "c": 1,
+          "v": 7
+        },
+        "For God has not given us a spirit of fear,",
+        {
+          "fn": "1-7"
+        },
+        " but of power, love, and self-control."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 8
+        },
+        "So do not be ashamed of the testimony of our Lord, or of me, his prisoner. Instead, join me in suffering for the good news by the power of God. ",
+        {
+          "c": 1,
+          "v": 9
+        },
+        "He has saved us and called us to a holy calling, not because of our works, but by his own purpose and by the grace he granted us in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " before time began.",
+        {
+          "fn": "1-9"
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 10
+        },
+        "And now he has revealed this grace through the appearing of our Savior, ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", who has abolished death and illuminated the way to life and immortality through the good news, ",
+        {
+          "c": 1,
+          "v": 11
+        },
+        "to which I was appointed as a preacher, an emissary, and a teacher."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 12
+        },
+        "For this reason, even though I suffer as I do, I am not ashamed; for I know whom I have believed, and I am convinced that he is able to guard what I have entrusted to him",
+        {
+          "fn": "1-12"
+        },
+        " for that day."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Holding to Sound Teaching",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 13
+        },
+        "Hold on to the pattern of sound teaching",
+        {
+          "fn": "1-13"
+        },
+        " you have heard from me, with the faith and love that are in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ". ",
+        {
+          "c": 1,
+          "v": 14
+        },
+        "Guard the treasure entrusted to you,",
+        {
+          "fn": "1-14"
+        },
+        " with the help of the Holy Spirit who dwells in us."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 15
+        },
+        "You know that everyone in ",
+        {
+          "fmt": "add",
+          "text": "the province of"
+        },
+        " Asia",
+        {
+          "fn": "1-15"
+        },
+        " has deserted me, including Phygelus and Hermogenes."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 16
+        },
+        "May ",
+        {
+          "name": "HWHI"
+        },
+        " grant mercy to the household of Onesiphorus, because he has often refreshed me and was unashamed of my chains. ",
+        {
+          "c": 1,
+          "v": 17
+        },
+        "Indeed, when he arrived in Rome, he searched diligently until he found me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 18
+        },
+        "May ",
+        {
+          "name": "HWHI"
+        },
+        " grant Onesiphorus his mercy on that day. You know very well how much he ministered to me in Ephesus."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Grace and Perseverance",
+      "id": "chapter2",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 2,
+      "html": "(<a href=\"Hebrews.html#12-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:1–3</a>)"
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c_marker": 2
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 1
+        },
+        "You therefore, my child, be strong in the grace that is in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ". ",
+        {
+          "c": 2,
+          "v": 2
+        },
+        "And the things that you have heard me say among many witnesses, entrust these to faithful men who will be qualified to teach others as well."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 3
+        },
+        "Join me in suffering, like a good soldier of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ". ",
+        {
+          "c": 2,
+          "v": 4
+        },
+        "A soldier refrains from entangling himself in civilian affairs, in order to please the one who enlisted him. ",
+        {
+          "c": 2,
+          "v": 5
+        },
+        "Likewise, a competitor does not receive the crown unless he competes according to the rules. ",
+        {
+          "c": 2,
+          "v": 6
+        },
+        "The hardworking farmer should be the first to partake of the crops. ",
+        {
+          "c": 2,
+          "v": 7
+        },
+        "Consider what I am saying, for ",
+        {
+          "name": "HWHI"
+        },
+        " will give you insight into all things."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 8
+        },
+        "Remember ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", raised from the dead, descended from ",
+        {
+          "name": "David"
+        },
+        ", as proclaimed by my good news, ",
+        {
+          "c": 2,
+          "v": 9
+        },
+        "for which I suffer to the extent of being chained like a criminal. But the word of God cannot be chained! ",
+        {
+          "c": 2,
+          "v": 10
+        },
+        "For this reason I endure all things for the sake of the elect, so that they too may obtain the salvation that is in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", with eternal glory."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 11
+        },
+        "This is a trustworthy saying:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "If we died with him,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "we will also live with him;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 12
+        },
+        "if we endure,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "we will also reign with him;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "if we deny him,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "he will also deny us;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 13
+        },
+        "if we are faithless,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "he remains faithful,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "for he cannot deny himself."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "The Lord’s Approved Workman",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 14
+        },
+        "Remind the believers of these things, charging them before God",
+        {
+          "fn": "2-14"
+        },
+        " to avoid quarreling over words, which succeeds only in leading the listeners to ruin."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 15
+        },
+        "Make every effort to present yourself approved to God, an unashamed workman who accurately handles the word of truth."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 16
+        },
+        "But avoid irreverent, empty chatter, which will only lead to more ungodliness, ",
+        {
+          "c": 2,
+          "v": 17
+        },
+        "and the talk of such men will spread like gangrene. Among them are Hymenaeus and Philetus, ",
+        {
+          "c": 2,
+          "v": 18
+        },
+        "who have deviated from the truth. They say that the resurrection has already occurred, and they undermine the faith of some."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 19
+        },
+        "Nevertheless, God’s firm foundation stands, bearing this seal: “",
+        {
+          "name": "HWHI"
+        },
+        " knows those who are his,”",
+        {
+          "fn": "2-19"
+        },
+        " and, “Everyone who calls on the name of ",
+        {
+          "name": "HWHI"
+        },
+        " must turn away from iniquity.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 20
+        },
+        "A large house contains not only vessels of gold and silver, but also of wood and clay. Some indeed are for honorable use, but others are for common use. ",
+        {
+          "c": 2,
+          "v": 21
+        },
+        "So if anyone purifies himself of what is unfit,",
+        {
+          "fn": "2-21"
+        },
+        " he will be a vessel for honor: sanctified, useful to the Master, and prepared for every good work."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 22
+        },
+        "Flee from youthful passions and pursue righteousness, faith, love, and peace, together with those who call on ",
+        {
+          "name": "HWHI"
+        },
+        " out of a pure heart."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 23
+        },
+        "But reject foolish and ignorant speculation, for you know that it breeds quarreling. ",
+        {
+          "c": 2,
+          "v": 24
+        },
+        "And a servant of ",
+        {
+          "name": "HWHI"
+        },
+        " must not be quarrelsome, but must be kind to everyone, able to teach, and forbearing. ",
+        {
+          "c": 2,
+          "v": 25
+        },
+        "He must gently reprove those who oppose him, in the hope that God may grant them repentance leading to a knowledge of the truth. ",
+        {
+          "c": 2,
+          "v": 26
+        },
+        "Then they will come to their senses and escape the snare of the •Accuser, who has taken them captive to his will."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "Evil in the Last Days",
+      "id": "chapter3",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c_marker": 3
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 1
+        },
+        "But understand this: In the last days terrible times will come. ",
+        {
+          "c": 3,
+          "v": 2
+        },
+        "For men will be lovers of themselves, lovers of money, boastful, arrogant, abusive, disobedient to their parents, ungrateful, unholy, ",
+        {
+          "c": 3,
+          "v": 3
+        },
+        "unloving, unforgiving, slanderous,",
+        {
+          "fn": "3-3"
+        },
+        " without self-control, brutal, without love of good, ",
+        {
+          "c": 3,
+          "v": 4
+        },
+        "traitorous, reckless, conceited, lovers of pleasure rather than lovers of God, ",
+        {
+          "c": 3,
+          "v": 5
+        },
+        "having a form of godliness but denying its power. Turn away from such as these!"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 6
+        },
+        "They are the kind who worm their way into households and captivate vulnerable women who are weighed down with sins and led astray by various passions, ",
+        {
+          "c": 3,
+          "v": 7
+        },
+        "who are always learning but never able to come to a knowledge of the truth."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 8
+        },
+        "Just as Jannes and Jambres opposed Moses,",
+        {
+          "fn": "3-8"
+        },
+        " so also these men oppose the truth. They are depraved in mind and disqualified from the faith. ",
+        {
+          "c": 3,
+          "v": 9
+        },
+        "But they will not advance much further. For just like Jannes and Jambres, their folly will be plain to everyone."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "All Scripture Is God-Breathed",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 3,
+      "html": "(<a href=\"Hebrews.html#4-12\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 4:12–16</a>)"
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 10
+        },
+        "You, however, have observed my teaching, my conduct, my purpose, my faith, my patience, my love, my perseverance, ",
+        {
+          "c": 3,
+          "v": 11
+        },
+        "my persecutions, and the sufferings that came upon me in Antioch, Iconium, and Lystra. What persecutions I endured! Yet ",
+        {
+          "name": "HWHI"
+        },
+        " rescued me from all of them. ",
+        {
+          "c": 3,
+          "v": 12
+        },
+        "Indeed, all who desire to live godly lives in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " will be persecuted, ",
+        {
+          "c": 3,
+          "v": 13
+        },
+        "while evil men and imposters go from bad to worse, deceiving and being deceived."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 14
+        },
+        "But as for you, continue in the things you have learned and firmly believed, since you know from whom you have learned them. ",
+        {
+          "c": 3,
+          "v": 15
+        },
+        "From infancy you have known the Holy Scriptures, which are able to make you wise for salvation through faith in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ". ",
+        {
+          "c": 3,
+          "v": 16
+        },
+        "All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness, ",
+        {
+          "c": 3,
+          "v": 17
+        },
+        "so that the man of God may be complete, fully equipped for every good work."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Proclaim the Word",
+      "id": "chapter4",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c_marker": 4
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 1
+        },
+        "I charge you in the presence of God and of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", who will judge the living and the dead, and in view of his appearing and his kingdom: ",
+        {
+          "c": 4,
+          "v": 2
+        },
+        "Proclaim the word; be prepared in season and out of season; reprove, rebuke, and encourage with every form of patient instruction."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 3
+        },
+        "For the time will come when men will not tolerate sound doctrine, but with itching ears they will gather around themselves teachers to suit their own desires. ",
+        {
+          "c": 4,
+          "v": 4
+        },
+        "So they will turn their ears away from the truth and turn aside to myths."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 5
+        },
+        "But you, be sober in all things, endure hardship, do the work of an evmessengerist, fulfill your ministry. ",
+        {
+          "c": 4,
+          "v": 6
+        },
+        "For I am already being poured out like a drink offering, and the time of my departure is at hand. ",
+        {
+          "c": 4,
+          "v": 7
+        },
+        "I have fought the good fight, I have finished the race, I have kept the faith. ",
+        {
+          "c": 4,
+          "v": 8
+        },
+        "From now on there is laid up for me the crown of righteousness, which ",
+        {
+          "name": "HWHI"
+        },
+        ", the righteous Judge, will award to me on that day—and not only to me, but to all who crave his appearing."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Personal Concerns",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 9
+        },
+        "Make every effort to come to me quickly, ",
+        {
+          "c": 4,
+          "v": 10
+        },
+        "because Demas, in his love of this world, has deserted me and gone to Thessalonica. Crescens has gone to Galatia, and Titus to Dalmatia. ",
+        {
+          "c": 4,
+          "v": 11
+        },
+        "Only Luke is with me. Get Mark and bring him with you, because he is useful to me in the ministry. ",
+        {
+          "c": 4,
+          "v": 12
+        },
+        "Tychicus, however, I have sent to Ephesus. ",
+        {
+          "c": 4,
+          "v": 13
+        },
+        "When you come, bring the cloak that I left with Carpus at Troas, and my scrolls, especially the parchments."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 14
+        },
+        {
+          "name": "Alexander"
+        },
+        " the coppersmith did great harm to me. ",
+        {
+          "name": "HWHI"
+        },
+        " will repay him according to his deeds. ",
+        {
+          "c": 4,
+          "v": 15
+        },
+        "You too should beware of him, for he has vigorously opposed our message."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "The Lord Remains Faithful",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 16
+        },
+        "At my first defense, no one stood with me, but everyone deserted me. May it not be charged against them. ",
+        {
+          "c": 4,
+          "v": 17
+        },
+        "But ",
+        {
+          "name": "HWHI"
+        },
+        " stood by me and strengthened me, so that through me the message would be fully proclaimed, and all the Gentiles would hear it. So I was delivered from the mouth of the lion. ",
+        {
+          "c": 4,
+          "v": 18
+        },
+        "And ",
+        {
+          "name": "HWHI"
+        },
+        " will rescue me from every evil action and bring me safely into his heavenly kingdom. To him be the glory forever and ever. Amen."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Final Greetings",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 4,
+      "html": "(<a href=\"Ephesians.html#6-21\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 6:21–24</a>; <a href=\"Philippians.html#4-21\" rel=\"noopener noreferrer\" target=\"_blank\">Philippians 4:21–23</a>)"
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 19
+        },
+        "Greet Prisca",
+        {
+          "fn": "4-19"
+        },
+        " and Aquila, as well as the household of Onesiphorus."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 20
+        },
+        "Erastus has remained at Corinth, and Trophimus I left sick in Miletus."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 21
+        },
+        "Make every effort to come to me before winter."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "Eubulus sends you greetings, as do Pudens, Linus, Claudia, and all the brothers."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 22
+        },
+        {
+          "name": "HWHI"
+        },
+        " be with your spirit. Grace be with you all.",
+        {
+          "fn": "4-22"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-7": "Or <span class=\"fqa\">timidity</span> or <span class=\"fqa\">cowardice</span>",
+    "1-9": "More literally <span class=\"fqa\">before times eternal</span>",
+    "1-12": "Or <span class=\"fqa\">what he has entrusted to me</span>",
+    "1-13": "More literally <span class=\"fqa\">sound words</span>",
+    "1-14": "Or <span class=\"fqa\">the good deposit entrusted to you</span>",
+    "1-15": "Asia was a Roman province in what is now western Turkey.",
+    "2-14": "SBL, BYZ, and TR <span class=\"fqa\">the Lord</span>",
+    "2-19": "<a href=\"Numbers.html#16-5\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 16:5</a> (see also Septuagint Greek)",
+    "2-21": "More literally <span class=\"fqa\">purifies himself of these</span>",
+    "3-3": "Or <span class=\"fqa\">accusatory</span>; this is the same word translated <span class=\"fq\">Accuser</span> at the end of the previous chapter (see •Accuser).",
+    "3-8": "See Jasher 79:27. The <span class=\"it\">Book of Jashar</span> or the <span class=\"it\">Book of the Upright One</span> is often cited as <span class=\"it\">Jasher</span>.",
+    "4-19": "<span class=\"fq\">Prisca</span> is a variant of <span class=\"fqa\">Priscilla</span>; see <a href=\"Acts.html#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 18:2</a>.",
+    "4-22": "BYZ and TR include <span class=\"fqa\">Amen.</span>"
+  },
+  "title_parts": [
+    "2",
+    {
+      "fmt": "sup",
+      "text": "nd"
+    },
+    " ",
+    {
+      "fmt": "add",
+      "text": "Letter"
+    },
+    " to Timothy"
+  ]
+}

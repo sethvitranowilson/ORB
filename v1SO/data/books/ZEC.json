@@ -1,0 +1,5151 @@
+{
+  "book": "ZEC",
+  "title": "Zechariah",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "A Call to Repentance",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Jeremiah.html#3-11\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 3:11–25</a>; <a href=\"Hosea.html#14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 14:1–3</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "In the eighth month of the second year of Darius, the word of ",
+        {
+          "name": "HWHI"
+        },
+        " came to the prophet ",
+        {
+          "name": "Zechariah"
+        },
+        " son of ",
+        {
+          "name": "Berechiah"
+        },
+        ", the son of Iddo, saying:"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 2
+        },
+        "“",
+        {
+          "name": "HWHI"
+        },
+        " was very angry with your fathers. ",
+        {
+          "c": 1,
+          "v": 3
+        },
+        "So tell the people that this is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: ‘Return to me, declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, and I will return to you, says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts.’"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 4
+        },
+        "Do not be like your fathers, to whom the former prophets proclaimed that this is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: ‘Turn now from your evil ways and deeds.’"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "But they did not listen or pay attention to me, declares ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 5
+        },
+        "Where are your fathers now? And the prophets, do they live forever? ",
+        {
+          "c": 1,
+          "v": 6
+        },
+        "But did not my words and my statutes, which I commanded my servants the prophets, overtake your fathers? They repented and said, ‘Just as ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts purposed to do to us according to our ways and deeds, so he has done to us.’”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "The Vision of the Horses",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 7
+        },
+        "On the twenty-fourth day of the eleventh month, the month of Shebat,",
+        {
+          "fn": "1-7"
+        },
+        " in the second year of Darius, the word of ",
+        {
+          "name": "HWHI"
+        },
+        " came to the prophet ",
+        {
+          "name": "Zechariah"
+        },
+        " son of ",
+        {
+          "name": "Berechiah"
+        },
+        ", the son of Iddo."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 8
+        },
+        "I looked out into the night and saw a man riding on a red horse. He was standing among the myrtle trees in the hollow, and behind him were red, sorrel, and white horses."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 9
+        },
+        "“What are these, my lord?” I asked."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "And the messenger who was speaking with me replied, “I will show you what they are.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 10
+        },
+        "Then the man standing among the myrtle trees explained, “They are the ones ",
+        {
+          "name": "HWHI"
+        },
+        " has sent to patrol the earth.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 11
+        },
+        "And the riders answered the messenger of ",
+        {
+          "name": "HWHI"
+        },
+        " who was standing among the myrtle trees, “We have patrolled the earth, and behold, all the earth is at rest and tranquil.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 12
+        },
+        "Then the messenger of ",
+        {
+          "name": "HWHI"
+        },
+        " said, “How long, O ",
+        {
+          "fmt": "nd",
+          "text": "LORD"
+        },
+        " of Hosts, will you withhold mercy from Jerusalem and the cities of ",
+        {
+          "name": "Judah"
+        },
+        ", with which you have been angry these seventy years?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 13
+        },
+        "So ",
+        {
+          "name": "HWHI"
+        },
+        " spoke kind and comforting words to the messenger who was speaking with me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 14
+        },
+        "Then the messenger who was speaking with me said, “Proclaim this word: This is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: ‘I am very jealous for Jerusalem and Zion, ",
+        {
+          "c": 1,
+          "v": 15
+        },
+        "but I am fiercely angry with the nations that are at ease. For I was a little angry, but they have added to the calamity.’",
+        {
+          "fn": "1-15"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 16
+        },
+        "Therefore this is what ",
+        {
+          "name": "HWHI"
+        },
+        " says: ‘I will return to Jerusalem with mercy, and there my house will be rebuilt, declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, and a measuring line will be stretched out over Jerusalem.’"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 17
+        },
+        "Proclaim further that this is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: ‘My cities will again overflow with prosperity; ",
+        {
+          "name": "HWHI"
+        },
+        " will again comfort Zion and choose Jerusalem.’”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "The Vision of the Horns and the Craftsmen",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 18
+        },
+        "Then I looked up and saw four horns. ",
+        {
+          "c": 1,
+          "v": 19
+        },
+        "So I asked the messenger who was speaking with me, “What are these?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "And he told me, “These are the horns that have scattered ",
+        {
+          "name": "Judah"
+        },
+        ", ",
+        {
+          "name": "Israel"
+        },
+        ", and Jerusalem.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 20
+        },
+        "Then ",
+        {
+          "name": "HWHI"
+        },
+        " showed me four craftsmen."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 21
+        },
+        "“What are these coming to do?” I asked."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "And he replied, “These are the horns that scattered ",
+        {
+          "name": "Judah"
+        },
+        " so that no one could raise his head; but the craftsmen have come to terrify them and throw down these horns of the nations that have lifted up their horns against the land of ",
+        {
+          "name": "Judah"
+        },
+        " to scatter it.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "The Vision of the Measuring Line",
+      "id": "chapter2",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 2,
+      "html": "(<a href=\"Ezekiel.html#40-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 40:1–4</a>)"
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c_marker": 2
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 1
+        },
+        "Then I lifted up my eyes and saw a man with a measuring line in his hand."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 2
+        },
+        "“Where are you going?” I asked."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“To measure Jerusalem,” he replied, “and to determine its width and length.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 3
+        },
+        "Then the messenger who was speaking with me went forth, and another messenger came forward to meet him ",
+        {
+          "c": 2,
+          "v": 4
+        },
+        "and said to him, “Run and tell that young man: ‘Jerusalem will be a city without walls because of the multitude of men and livestock within it. ",
+        {
+          "c": 2,
+          "v": 5
+        },
+        "For I will be a wall of fire around it, declares ",
+        {
+          "name": "HWHI"
+        },
+        ", and I will be the glory within it.’”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "The Redemption of Zion",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 2,
+      "html": "(<a href=\"Hosea.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 3:1–5</a>)"
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 6
+        },
+        "“Get up! Get up! Flee from the land of the north,” declares ",
+        {
+          "name": "HWHI"
+        },
+        ", “for I have scattered you like the four winds of heaven,” declares ",
+        {
+          "name": "HWHI"
+        },
+        ". ",
+        {
+          "c": 2,
+          "v": 7
+        },
+        "“Get up, O Zion! Escape, you who dwell with the Daughter of Babylon!”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 8
+        },
+        "For this is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: “After his Glory has sent me",
+        {
+          "fn": "2-8"
+        },
+        " against the nations that have plundered you—for whoever touches you touches the apple",
+        {
+          "fn": "2-8b"
+        },
+        " of his eye— ",
+        {
+          "c": 2,
+          "v": 9
+        },
+        "I will surely wave my hand over them, so that they will become plunder for their own servants. Then you will know that ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts has sent me.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 10
+        },
+        "“Shout for joy and be glad, O Daughter of Zion, for I am coming to dwell among you,” declares ",
+        {
+          "name": "HWHI"
+        },
+        ". ",
+        {
+          "c": 2,
+          "v": 11
+        },
+        "“On that day many nations will join themselves to ",
+        {
+          "name": "HWHI"
+        },
+        ", and they will become my people. I will dwell among you, and you will know that ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts has sent me to you. ",
+        {
+          "c": 2,
+          "v": 12
+        },
+        "And ",
+        {
+          "name": "HWHI"
+        },
+        " will take possession of ",
+        {
+          "name": "Judah"
+        },
+        " as his portion in the Holy Land, and he will once again choose Jerusalem. ",
+        {
+          "c": 2,
+          "v": 13
+        },
+        "Be silent before ",
+        {
+          "name": "HWHI"
+        },
+        ", all people, for he has roused himself from his holy dwelling.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "The Vision of Joshua the High Priest",
+      "id": "chapter3",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c_marker": 3
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 1
+        },
+        "Then the messenger showed me ",
+        {
+          "name": "Joshua"
+        },
+        " the high priest standing before the messenger",
+        {
+          "fn": "3-1"
+        },
+        " of ",
+        {
+          "name": "HWHI"
+        },
+        ", with the Accuser",
+        {
+          "fn": "3-1b"
+        },
+        " standing at his right hand to accuse him."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 2
+        },
+        "And ",
+        {
+          "name": "HWHI"
+        },
+        " said to the •Accuser: “",
+        {
+          "name": "HWHI"
+        },
+        " rebukes you, Accuser! Indeed, ",
+        {
+          "name": "HWHI"
+        },
+        ", who has chosen Jerusalem, rebukes you! Is not this man a firebrand",
+        {
+          "fn": "3-2"
+        },
+        " snatched from the fire?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 3
+        },
+        "Now ",
+        {
+          "name": "Joshua"
+        },
+        " was dressed in filthy garments as he stood before the messenger. ",
+        {
+          "c": 3,
+          "v": 4
+        },
+        "So the messenger said to those standing before him, “Take off his filthy clothes!”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "Then he said to ",
+        {
+          "name": "Joshua"
+        },
+        ", “See, I have removed your iniquity, and I will clothe you with splendid robes.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 5
+        },
+        "Then I said, “Let them put a clean turban on his head.” So a clean turban was placed on his head, and they clothed him, as the messenger of ",
+        {
+          "name": "HWHI"
+        },
+        " stood by."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 6
+        },
+        "Then the messenger of ",
+        {
+          "name": "HWHI"
+        },
+        " gave this charge to ",
+        {
+          "name": "Joshua"
+        },
+        ": ",
+        {
+          "c": 3,
+          "v": 7
+        },
+        "“This is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: ‘If you walk in my ways and keep my instructions, then you will govern my house and will also have charge of my courts; and I will give you a place among these who are standing here."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 8
+        },
+        "Hear now, O high priest ",
+        {
+          "name": "Joshua"
+        },
+        ", you and your companions seated before you, who are indeed a sign. For behold, I am going to bring my servant, the Branch. ",
+        {
+          "c": 3,
+          "v": 9
+        },
+        "See the stone I have set before ",
+        {
+          "name": "Joshua"
+        },
+        "; on that one stone are seven eyes.",
+        {
+          "fn": "3-9"
+        },
+        " Behold, I will engrave on it an inscription, declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, and I will remove the iniquity of this land in a single day. ",
+        {
+          "c": 3,
+          "v": 10
+        },
+        "On that day, declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, you will each invite your neighbor to sit under your own vine and fig tree.’”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "The Vision of the Lampstand and Olive Trees",
+      "id": "chapter4",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c_marker": 4
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 1
+        },
+        "Then the messenger who was speaking with me returned and woke me, as a man is awakened from his sleep."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 2
+        },
+        "“What do you see?” he asked."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "“I see a solid gold lampstand,” I replied, “with a bowl at the top and seven lamps on it, with seven spouts to the lamps. ",
+        {
+          "c": 4,
+          "v": 3
+        },
+        "There are also two olive trees beside it, one on the right side of the bowl and the other on its left.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 4
+        },
+        "“What are these, my lord?” I asked the messenger who was speaking with me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 5
+        },
+        "“Do you not know what they are?” replied the messenger."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "“No, my lord,” I answered."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 6
+        },
+        "So he said to me, “This is the word of ",
+        {
+          "name": "HWHI"
+        },
+        " to ",
+        {
+          "name": "Zerubbabel"
+        },
+        ": Not by might nor by power, but by my Spirit, says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts. ",
+        {
+          "c": 4,
+          "v": 7
+        },
+        "What are you, O great mountain? Before ",
+        {
+          "name": "Zerubbabel"
+        },
+        " you will become a plain. Then he will bring forth the capstone accompanied by shouts of ‘Grace, grace to it!’”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 8
+        },
+        "Then the word of ",
+        {
+          "name": "HWHI"
+        },
+        " came to me, saying, ",
+        {
+          "c": 4,
+          "v": 9
+        },
+        "“The hands of ",
+        {
+          "name": "Zerubbabel"
+        },
+        " have laid the foundation of this house, and his hands will complete it. Then you will know that ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts has sent me to you. ",
+        {
+          "c": 4,
+          "v": 10
+        },
+        "For who has despised the day of small things? But these seven eyes",
+        {
+          "fn": "4-10"
+        },
+        " of ",
+        {
+          "name": "HWHI"
+        },
+        ", which scan the whole earth, will rejoice when they see the plumb line",
+        {
+          "fn": "4-10b"
+        },
+        " in the hand of ",
+        {
+          "name": "Zerubbabel"
+        },
+        ".”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 11
+        },
+        "Then I asked the messenger, “What are the two olive trees on the right and left of the lampstand?” ",
+        {
+          "c": 4,
+          "v": 12
+        },
+        "And I questioned him further, “What are the two olive branches beside the two gold pipes from which the gold",
+        {
+          "fmt": "add",
+          "text": "en oil"
+        },
+        " pours?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 13
+        },
+        "“Do you not know what these are?” he inquired."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "“No, my lord,” I replied."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 14
+        },
+        "So he said, “These are the two anointed ones",
+        {
+          "fn": "4-14"
+        },
+        " who are standing beside ",
+        {
+          "name": "HWHI"
+        },
+        " of all the earth.”",
+        {
+          "fn": "4-14b"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "The Vision of the Flying Scroll",
+      "id": "chapter5",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c_marker": 5
+        },
+        " ",
+        {
+          "c": 5,
+          "v": 1
+        },
+        "Again I lifted up my eyes and saw before me a flying scroll."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 2
+        },
+        "“What do you see?” asked the messenger."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "“I see a flying scroll,” I replied, “twenty cubits long and ten cubits wide.”",
+        {
+          "fn": "5-2"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 3
+        },
+        "Then he told me, “This is the curse that is going out over the face of all the land, for according to one side of the scroll, every thief will be removed; and according to the other side, every perjurer will be removed. ",
+        {
+          "c": 5,
+          "v": 4
+        },
+        "I will send it out, declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, and it will enter the house of the thief and the house of him who swears falsely by my name. It will remain inside his house and destroy it, down to its timbers and stones.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "The Vision of the Woman in a Basket",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 5
+        },
+        "Then the messenger who was speaking with me came forward and told me, “Now lift up your eyes and see what is approaching.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 6
+        },
+        "“What is it?” I asked."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "And he replied, “A measuring basket",
+        {
+          "fn": "5-6"
+        },
+        " is going forth.” Then he continued, “This is their iniquity",
+        {
+          "fn": "5-6b"
+        },
+        " in all the land.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 7
+        },
+        "And behold, the cover of lead was raised, and there was a woman sitting inside the basket."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 8
+        },
+        "“This is Wickedness,” he said. And he shoved her down into the basket, pushing down the lead cover over its opening."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 9
+        },
+        "Then I lifted up my eyes and saw two women approaching, with the wind in their wings. Their wings were like those of a stork, and they lifted up the basket between heaven and earth."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 10
+        },
+        "“Where are they taking the basket?” I asked the messenger who was speaking with me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 11
+        },
+        "“To build a house for it in the land of Shinar,”",
+        {
+          "fn": "5-11"
+        },
+        " he told me. “And when it is ready, the basket will be set there on its pedestal.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "The Vision of the Four Chariots",
+      "id": "chapter6",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c_marker": 6
+        },
+        " ",
+        {
+          "c": 6,
+          "v": 1
+        },
+        "And again I lifted up my eyes and saw four chariots coming out from between two mountains—mountains of bronze. ",
+        {
+          "c": 6,
+          "v": 2
+        },
+        "The first chariot had red horses, the second black horses, ",
+        {
+          "c": 6,
+          "v": 3
+        },
+        "the third white horses, and the fourth dappled horses—all of them strong."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 4
+        },
+        "So I inquired of the messenger who was speaking with me, “What are these, my lord?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 5
+        },
+        "And the messenger told me, “These are the four spirits",
+        {
+          "fn": "6-5"
+        },
+        " of heaven, going forth from their station before ",
+        {
+          "name": "HWHI"
+        },
+        " of all the earth. ",
+        {
+          "c": 6,
+          "v": 6
+        },
+        "The one with the black horses is going toward the land of the north, the one with the white horses toward the west,",
+        {
+          "fn": "6-6"
+        },
+        " and the one with the dappled horses toward the south.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 7
+        },
+        "As the strong horses went out, they were eager to go and patrol the earth; and ",
+        {
+          "name": "HWHI"
+        },
+        " said, “Go and patrol the earth.” So they patrolled the earth."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 8
+        },
+        "Then ",
+        {
+          "name": "HWHI"
+        },
+        " summoned me and said, “Behold, those going to the land of the north have given rest to my Spirit in the land of the north.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "The Crown and the Temple",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 9
+        },
+        "The word of ",
+        {
+          "name": "HWHI"
+        },
+        " also came to me, saying, ",
+        {
+          "c": 6,
+          "v": 10
+        },
+        "“Take an offering from the exiles—from Heldai, Tobijah, and Jedaiah, who have arrived from Babylon—and go that same day to the house of ",
+        {
+          "name": "Josiah"
+        },
+        " son of Zephaniah. ",
+        {
+          "c": 6,
+          "v": 11
+        },
+        "Take silver and gold, make an ornate crown, and set it on the head of the high priest, ",
+        {
+          "name": "Joshua"
+        },
+        " son of Jehozadak.",
+        {
+          "fn": "6-11"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 12
+        },
+        "And you are to tell him that this is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: ‘Here is a man whose name is the Branch, and he will branch out from his place and build the temple of ",
+        {
+          "name": "HWHI"
+        },
+        ". ",
+        {
+          "c": 6,
+          "v": 13
+        },
+        "Yes, he will build the temple of ",
+        {
+          "name": "HWHI"
+        },
+        "; he will be clothed in splendor and will sit on his throne and rule. And he will be a priest on his throne,",
+        {
+          "fn": "6-13"
+        },
+        " and there will be peaceful counsel between the two.’"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 14
+        },
+        "The crown will reside in the temple of ",
+        {
+          "name": "HWHI"
+        },
+        " as a memorial to Helem,",
+        {
+          "fn": "6-14"
+        },
+        " Tobijah, Jedaiah, and the gracious",
+        {
+          "fn": "6-14b"
+        },
+        " son of Zephaniah. ",
+        {
+          "c": 6,
+          "v": 15
+        },
+        "Even those far away will come and build the temple of ",
+        {
+          "name": "HWHI"
+        },
+        ", and you will know that ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts has sent me to you. This will happen if you diligently obey the voice of ",
+        {
+          "name": "HWHI"
+        },
+        " your God.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 7,
+      "text": "A Call to Justice and Mercy",
+      "id": "chapter7",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c_marker": 7
+        },
+        " ",
+        {
+          "c": 7,
+          "v": 1
+        },
+        "In the fourth year of King Darius, the word of ",
+        {
+          "name": "HWHI"
+        },
+        " came to ",
+        {
+          "name": "Zechariah"
+        },
+        " on the fourth day of the ninth month, the month of Chislev.",
+        {
+          "fn": "7-1"
+        },
+        " ",
+        {
+          "c": 7,
+          "v": 2
+        },
+        "Now the people of Bethel had sent Sharezer and Regem-melech, along with their men,",
+        {
+          "fn": "7-2"
+        },
+        " to plead before ",
+        {
+          "name": "HWHI"
+        },
+        {
+          "c": 7,
+          "v": 3
+        },
+        "by asking the priests of the house of ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, as well as the prophets, “Should I weep and fast in the fifth month, as I have done these many years?”"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 4
+        },
+        "Then the word of ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts came to me, saying, ",
+        {
+          "c": 7,
+          "v": 5
+        },
+        "“Ask all the people of the land and the priests, ‘When you fasted and mourned in the fifth and seventh months for these seventy years, was it really for me that you fasted? ",
+        {
+          "c": 7,
+          "v": 6
+        },
+        "And when you were eating and drinking, were you not doing so simply for yourselves? ",
+        {
+          "c": 7,
+          "v": 7
+        },
+        "Are these not the words that ",
+        {
+          "name": "HWHI"
+        },
+        " proclaimed through the earlier prophets, when Jerusalem and its surrounding towns were populous and prosperous, and the Negev and the foothills",
+        {
+          "fn": "7-7"
+        },
+        " were inhabited?’”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 8
+        },
+        "Then the word of ",
+        {
+          "name": "HWHI"
+        },
+        " came to ",
+        {
+          "name": "Zechariah"
+        },
+        ", saying, ",
+        {
+          "c": 7,
+          "v": 9
+        },
+        "“This is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: ‘Administer true justice. Show loving devotion",
+        {
+          "fn": "7-9"
+        },
+        " and compassion to one another. ",
+        {
+          "c": 7,
+          "v": 10
+        },
+        "Do not oppress the widow or the fatherless, the foreigner or the poor. And do not plot evil in your hearts against one another.’"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 11
+        },
+        "But they refused to pay attention and turned a stubborn shoulder; they stopped up their ears from hearing.",
+        {
+          "fn": "7-11"
+        },
+        " ",
+        {
+          "c": 7,
+          "v": 12
+        },
+        "They made their hearts like flint and would not listen to the law or to the words that ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts had sent by his Spirit through the earlier prophets. Therefore great anger came from ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 13
+        },
+        "And just as I had called and they would not listen, so when they called I would not listen, says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts. ",
+        {
+          "c": 7,
+          "v": 14
+        },
+        "But I scattered them with a whirlwind among all the nations that they had not known, and the land was left desolate behind them so that no one could come or go. Thus they turned the pleasant land into a desolation.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 8,
+      "text": "The Restoration of Jerusalem",
+      "id": "chapter8",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 8,
+      "html": "(<a href=\"Micah.html#4-6\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 4:6–13</a>)"
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c_marker": 8
+        },
+        " ",
+        {
+          "c": 8,
+          "v": 1
+        },
+        "Again the word of ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts came to me, saying: ",
+        {
+          "c": 8,
+          "v": 2
+        },
+        "This is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: “I am jealous for Zion with great zeal; I am jealous for her with great fervor.”"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 3
+        },
+        "This is what ",
+        {
+          "name": "HWHI"
+        },
+        " says: “I will return to Zion and dwell in Jerusalem. Then Jerusalem will be called the City of Truth, and the mountain of ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts will be called the Holy Mountain.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 4
+        },
+        "This is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: “Old men and old women will again sit along the streets of Jerusalem, each with a staff in hand because of great age. ",
+        {
+          "c": 8,
+          "v": 5
+        },
+        "And the streets of the city will be filled with boys and girls playing there.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 6
+        },
+        "This is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: “If this is impossible",
+        {
+          "fn": "8-6"
+        },
+        " in the eyes of the remnant of this people in these days, should it also be impossible in my eyes?” declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 7
+        },
+        "This is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: “I will save my people from the land of the east and from the land of the west. ",
+        {
+          "c": 8,
+          "v": 8
+        },
+        "I will bring them back to dwell in Jerusalem, where they will be my people, and I will be their faithful and righteous God.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 9
+        },
+        "This is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: “Let your hands be strong, you who now hear these words spoken by the prophets who were present when the foundations were laid to rebuild the temple, the house of ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts. ",
+        {
+          "c": 8,
+          "v": 10
+        },
+        "For before those days neither man nor beast received wages, nor was there safety from the enemy for anyone who came or went, for I had turned every man against his neighbor. ",
+        {
+          "c": 8,
+          "v": 11
+        },
+        "But now I will not treat the remnant of this people as I did in the past,” declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 12
+        },
+        "“For the seed will be prosperous, the vine will yield its fruit, the ground will yield its produce, and the skies will give their dew. To the remnant of this people I will give all these things as an inheritance. ",
+        {
+          "c": 8,
+          "v": 13
+        },
+        "As you have been a curse among the nations, O house of ",
+        {
+          "name": "Judah"
+        },
+        " and house of ",
+        {
+          "name": "Israel"
+        },
+        ", so I will save you, and you will be a blessing. Do not be afraid; let your hands be strong.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 14
+        },
+        "For this is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: “Just as I resolved to bring disaster upon you when your fathers provoked me to anger, and I did not relent,” says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, ",
+        {
+          "c": 8,
+          "v": 15
+        },
+        "“so now I have resolved to do good again to Jerusalem and ",
+        {
+          "name": "Judah"
+        },
+        ". Do not be afraid. ",
+        {
+          "c": 8,
+          "v": 16
+        },
+        "These are the things you must do: Speak truth to one another, render true and sound judgments in your gates, ",
+        {
+          "c": 8,
+          "v": 17
+        },
+        "do not plot evil in your hearts against your neighbor, and do not love to swear falsely, for I hate all these things,” declares ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 18
+        },
+        "Then the word of ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts came to me, saying, ",
+        {
+          "c": 8,
+          "v": 19
+        },
+        "“This is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: The fasts of the fourth, the fifth, the seventh, and the tenth months will become times of joy and gladness, cheerful feasts for the house of ",
+        {
+          "name": "Judah"
+        },
+        ". Therefore you are to love both truth and peace.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 20
+        },
+        "This is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: “Peoples will yet come—the residents of many cities— ",
+        {
+          "c": 8,
+          "v": 21
+        },
+        "and the residents of one city will go to another, saying: ‘Let us go at once to plead before ",
+        {
+          "name": "HWHI"
+        },
+        " and to seek ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts. I myself am going.’ ",
+        {
+          "c": 8,
+          "v": 22
+        },
+        "And many peoples and strong nations will come to seek ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts in Jerusalem and to plead before ",
+        {
+          "name": "HWHI"
+        },
+        ".”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 23
+        },
+        "This is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: “In those days ten men from the nations of every tongue will tightly grasp the robe of a •Judean, saying, ‘Let us go with you, for we have heard that God is with you.’”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 9,
+      "text": "The Burden against Israel’s Enemies",
+      "id": "chapter9",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c_marker": 9
+        },
+        " ",
+        {
+          "c": 9,
+          "v": 1
+        },
+        "This is the burden of the word of ",
+        {
+          "name": "HWHI"
+        }
+      ],
+      "classes": [
+        "q1",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "against the land of Hadrach"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and Damascus its resting place—"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "for the eyes of men"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and of all the tribes of ",
+        {
+          "name": "Israel"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "are upon ",
+        {
+          "name": "HWHI"
+        },
+        {
+          "fn": "9-1"
+        },
+        "—"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 2
+        },
+        "and also against Hamath,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "which borders it,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "as well as Tyre and Sidon,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "though they are very shrewd."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 3
+        },
+        "Tyre has built herself a fortress;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "she has heaped up silver like dust,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and gold like the dirt of the streets."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 4
+        },
+        "Behold, ",
+        {
+          "name": "HWHI"
+        },
+        " will impoverish her"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and cast her wealth into the sea,",
+        {
+          "fn": "9-4"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and she will be consumed by fire."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 5
+        },
+        "Ashkelon will see and fear;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "Gaza will writhe in agony,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "as will Ekron,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "for her hope will wither."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "There will cease to be a king in Gaza,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and Ashkelon will be uninhabited."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 6
+        },
+        "A mixed race will occupy Ashdod,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and I will cut off the pride of the Philistines."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 7
+        },
+        "I will remove the blood from their mouths"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and the abominations from between their teeth."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "Then they too will become a remnant for our God;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "they will become like a clan",
+        {
+          "fn": "9-7"
+        },
+        " in ",
+        {
+          "name": "Judah"
+        },
+        ","
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and Ekron will be like the Jebusites."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 8
+        },
+        "But I will camp around my house because of an army,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "because of those who march to and fro,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and never again will an oppressor overrun my people,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "for now I keep watch with my own eyes."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 9,
+      "text": "Zion’s Coming King",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 9,
+      "html": "(<a href=\"Matthew.html#21-1\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:1–11</a>; <a href=\"Mark.html#11-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:1–11</a>; <a href=\"Luke.html#19-28\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:28–40</a>; <a href=\"John.html#12-12\" rel=\"noopener noreferrer\" target=\"_blank\">John 12:12–19</a>)"
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 9
+        },
+        "Rejoice greatly, O Daughter of Zion!"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "Shout in triumph, O Daughter of Jerusalem!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "See, your King comes to you,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "righteous and victorious,",
+        {
+          "fn": "9-9"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "humble and riding on a donkey,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "on a colt, the foal of a donkey.",
+        {
+          "fn": "9-9b"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 10
+        },
+        "And I will cut off the chariot from ",
+        {
+          "name": "Ephraim"
+        },
+        {
+          "fn": "9-10"
+        }
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and the horse from Jerusalem,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and the bow of war will be broken."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "Then he will proclaim peace to the nations."
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "His dominion will extend from sea to sea,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and from the Euphrates",
+        {
+          "fn": "9-10b"
+        }
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "to the ends of the earth."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 11
+        },
+        "As for you,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "because of the blood of my covenant,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "I will release your prisoners"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "from the waterless pit."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 12
+        },
+        "Return to your stronghold,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "O prisoners of hope;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "even today I declare"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "that I will restore to you double."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 13
+        },
+        "For I will bend ",
+        {
+          "name": "Judah"
+        },
+        " as my bow"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and fit it with ",
+        {
+          "name": "Ephraim"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "I will rouse your sons, O Zion,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "against the sons of Greece.",
+        {
+          "fn": "9-13"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "I will make you like the sword"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "of a mighty man."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 9,
+      "text": "The LORD Will Save His People",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 14
+        },
+        "Then ",
+        {
+          "name": "HWHI"
+        },
+        " will appear over them,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and his arrow will go forth like lightning."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "name": "HWHI"
+        },
+        " ",
+        {
+          "fmt": "nd",
+          "text": "GOD"
+        },
+        " will sound the ",
+        {
+          "name": "Ram"
+        },
+        "’s horn"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and advance in the whirlwinds of the south."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 15
+        },
+        {
+          "name": "HWHI"
+        },
+        " of Hosts will shield them."
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "They will destroy and conquer with slingstones;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "they will drink and roar as with wine."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "And they will be filled like sprinkling bowls,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "drenched like the corners of the altar."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 16
+        },
+        "On that day ",
+        {
+          "name": "HWHI"
+        },
+        " their God will save them"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "as the flock of his people;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "for like jewels in a crown"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "they will sparkle over his land."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 17
+        },
+        "How lovely they will be,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and how beautiful!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "Grain will make the young men flourish,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and new wine, the young women."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 10,
+      "text": "Judah and Israel Will Be Restored",
+      "id": "chapter10",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c_marker": 10
+        },
+        " ",
+        {
+          "c": 10,
+          "v": 1
+        },
+        "Ask ",
+        {
+          "name": "HWHI"
+        },
+        " for rain in springtime;"
+      ],
+      "classes": [
+        "q1",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "name": "HWHI"
+        },
+        " makes the storm clouds,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and he will give everyone showers of rain"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and crops in the field."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 2
+        },
+        "For idols speak deceit"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and diviners see illusions;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "they tell false dreams"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and offer empty comfort."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "Therefore the people wander like sheep,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "oppressed for lack of a shepherd."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 3
+        },
+        "“My anger burns against the shepherds,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and I will punish the leaders.",
+        {
+          "fn": "10-3"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "For ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts attends to his flock,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "the house of ",
+        {
+          "name": "Judah"
+        },
+        ";"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "he will make them"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "like his royal steed in battle."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 4
+        },
+        "The cornerstone will come from ",
+        {
+          "name": "Judah"
+        },
+        ","
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "the tent peg from him,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "as well as the battle bow"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and every ruler together."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 5
+        },
+        "They will be like mighty men in battle,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "trampling the enemy in the mire of the streets."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "They will fight because ",
+        {
+          "name": "HWHI"
+        },
+        " is with them,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and they will put the horsemen to shame."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 6
+        },
+        "I will strengthen the house of ",
+        {
+          "name": "Judah"
+        }
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and save the house of ",
+        {
+          "name": "Joseph"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "I will restore them because I have compassion on them,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and they will be as though I had not rejected them."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "For I am ",
+        {
+          "name": "HWHI"
+        },
+        " their God,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and I will answer them."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 7
+        },
+        {
+          "name": "Ephraim"
+        },
+        " will be like a mighty man,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and their hearts will be glad as with wine."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "Their children will see it and be joyful;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "their hearts will rejoice in ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 8
+        },
+        "I will whistle for them to gather,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "for I have redeemed them;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and they will be as numerous"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "as they once were."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 9
+        },
+        "Though I sow them among the nations,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "they will remember me in distant lands;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "they and their children"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "will live and return."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 10
+        },
+        "I will bring them back from Egypt"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and gather them from Assyria."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "I will bring them to Gilead and Lebanon"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "until no more room is found for them."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 11
+        },
+        "They will pass through the sea of distress"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and strike the waves of the sea;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "all the depths of the Nile will dry up."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "The pride of Assyria will be brought down,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and the scepter of Egypt will depart."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 12
+        },
+        "I will strengthen them in ",
+        {
+          "name": "HWHI"
+        },
+        ","
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and in his name they will walk,”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "qr"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 11,
+      "text": "The Doomed Flock",
+      "id": "chapter11",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c_marker": 11
+        },
+        " ",
+        {
+          "c": 11,
+          "v": 1
+        },
+        "Open your doors, O Lebanon,"
+      ],
+      "classes": [
+        "q1",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "that the fire may consume your cedars!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 2
+        },
+        "Wail, O cypress,",
+        {
+          "fn": "11-2"
+        },
+        " for the cedar has fallen;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "the majestic trees are ruined!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "Wail, O oaks of Bashan,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "for the dense forest has been cut down!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 3
+        },
+        "Listen to the wailing of the shepherds,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "for their glory is in ruins."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "Listen to the roaring of the young lions,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "for the thickets of the Jordan are destroyed."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 4
+        },
+        "This is what ",
+        {
+          "name": "HWHI"
+        },
+        " my God says: “Pasture the flock marked for slaughter, ",
+        {
+          "c": 11,
+          "v": 5
+        },
+        "whose buyers slaughter them without remorse. Those who sell them say, ‘Blessed be ",
+        {
+          "name": "HWHI"
+        },
+        ", for I am rich!’ Even their own shepherds have no compassion on them."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 6
+        },
+        "For I will no longer have compassion on the people of the land, declares ",
+        {
+          "name": "HWHI"
+        },
+        ", but behold, I will cause each man to fall into the hands of his neighbor and his king, who will devastate the land, and I will not deliver it from their hands.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 7
+        },
+        "So I pastured the flock marked for slaughter, especially the afflicted of the flock. Then I took for myself two staffs, calling one Favor and the other Union, and I pastured the flock. ",
+        {
+          "c": 11,
+          "v": 8
+        },
+        "And in one month I dismissed three shepherds."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "My soul grew impatient with the flock, and their souls also detested me. ",
+        {
+          "c": 11,
+          "v": 9
+        },
+        "Then I said, “I will no longer shepherd you. Let the dying die, and the perishing perish; and let those who remain devour one another’s flesh.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 11,
+      "text": "Thirty Pieces of Silver",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 11,
+      "html": "(<a href=\"Matthew.html#27-3\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 27:3–10</a>)"
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 10
+        },
+        "Next I took my staff called Favor and cut it in two,",
+        {
+          "fn": "11-10"
+        },
+        " revoking the covenant I had made with all the nations. ",
+        {
+          "c": 11,
+          "v": 11
+        },
+        "It was revoked on that day, and so the afflicted of the flock who were watching me knew that it was the word of ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 12
+        },
+        "Then I told them, “If it seems right to you, give me my wages; but if not, keep them.” So they weighed out my wages, thirty pieces of silver."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 13
+        },
+        "And ",
+        {
+          "name": "HWHI"
+        },
+        " said to me, “Throw it to the potter”—this magnificent price at which they valued me. So I took the thirty pieces of silver and threw them to the potter in the house of ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 14
+        },
+        "Then I cut in two my second staff called Union, breaking the brotherhood between ",
+        {
+          "name": "Judah"
+        },
+        " and ",
+        {
+          "name": "Israel"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 15
+        },
+        "And ",
+        {
+          "name": "HWHI"
+        },
+        " said to me: “Take up once more the equipment of a foolish shepherd. ",
+        {
+          "c": 11,
+          "v": 16
+        },
+        "For behold, I will raise up a shepherd in the land who will neither care for the lost, nor seek the young, nor heal the broken, nor sustain the healthy, but he will devour the flesh of the choice sheep and tear off their hooves."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 17
+        },
+        "Woe to the worthless shepherd,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "who deserts the flock!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "May a sword strike his arm"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "and his right eye!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "May his arm be completely withered"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "and his right eye utterly blinded!”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 12,
+      "text": "The Coming Deliverance of Jerusalem",
+      "id": "chapter12",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c_marker": 12
+        },
+        " ",
+        {
+          "c": 12,
+          "v": 1
+        },
+        "This is the burden of the word of ",
+        {
+          "name": "HWHI"
+        },
+        " concerning ",
+        {
+          "name": "Israel"
+        },
+        "."
+      ],
+      "classes": [
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "Thus declares ",
+        {
+          "name": "HWHI"
+        },
+        ", who stretches out the heavens and lays the foundation of the earth, who forms the spirit of man within him:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 2
+        },
+        "“Behold, I will make Jerusalem a cup of drunkenness to all the surrounding peoples. ",
+        {
+          "name": "Judah"
+        },
+        " will be besieged, as well as Jerusalem."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 3
+        },
+        "On that day, when all the nations of the earth gather against her, I will make Jerusalem a heavy stone for all the peoples; all who would heave it away will be severely injured."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 4
+        },
+        "On that day, declares ",
+        {
+          "name": "HWHI"
+        },
+        ", I will strike every horse with panic, and every rider with madness. I will keep a watchful eye on the house of ",
+        {
+          "name": "Judah"
+        },
+        ", but I will strike with blindness all the horses of the nations."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 5
+        },
+        "Then the leaders of ",
+        {
+          "name": "Judah"
+        },
+        " will say in their hearts: ‘The people of Jerusalem are my strength, for ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts is their God.’"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 6
+        },
+        "On that day I will make the clans of ",
+        {
+          "name": "Judah"
+        },
+        " like a firepot in a woodpile, like a flaming torch among the sheaves; they will consume all the peoples around them on the right and on the left, while the people of Jerusalem remain secure there."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 7
+        },
+        {
+          "name": "HWHI"
+        },
+        " will save the tents of ",
+        {
+          "name": "Judah"
+        },
+        " first, so that the glory of the house of ",
+        {
+          "name": "David"
+        },
+        " and of the people of Jerusalem may not be greater than that of ",
+        {
+          "name": "Judah"
+        },
+        ". ",
+        {
+          "c": 12,
+          "v": 8
+        },
+        "On that day ",
+        {
+          "name": "HWHI"
+        },
+        " will defend the people of Jerusalem, so that the weakest among them will be like ",
+        {
+          "name": "David"
+        },
+        ", and the house of ",
+        {
+          "name": "David"
+        },
+        " will be like God, like the messenger",
+        {
+          "fn": "12-8"
+        },
+        " of ",
+        {
+          "name": "HWHI"
+        },
+        " going before them."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 9
+        },
+        "So on that day I will set out to destroy all the nations that come against Jerusalem."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 12,
+      "text": "Mourning the One They Pierced",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 12,
+      "html": "(<a href=\"John.html#19-31\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:31–37</a>)"
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 10
+        },
+        "Then I will pour out on the house of ",
+        {
+          "name": "David"
+        },
+        " and on the people of Jerusalem a spirit",
+        {
+          "fn": "12-10"
+        },
+        " of grace and prayer, and they will look on me,",
+        {
+          "fn": "12-10b"
+        },
+        " the One they have pierced.",
+        {
+          "fn": "12-10c"
+        },
+        " They will mourn for him as one mourns for an only child, and grieve bitterly for him as one grieves for a firstborn son."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 11
+        },
+        "On that day the wailing in Jerusalem will be as great as the wailing of Hadad-rimmon in the plain of Megiddo. ",
+        {
+          "c": 12,
+          "v": 12
+        },
+        "The land will mourn, each clan on its own: the clan of the house of ",
+        {
+          "name": "David"
+        },
+        " and their wives, the clan of the house of ",
+        {
+          "name": "Nathan"
+        },
+        " and their wives, ",
+        {
+          "c": 12,
+          "v": 13
+        },
+        "the clan of the house of ",
+        {
+          "name": "Levi"
+        },
+        " and their wives, the clan of ",
+        {
+          "name": "Shimei"
+        },
+        " and their wives, ",
+        {
+          "c": 12,
+          "v": 14
+        },
+        "and all the remaining clans and their wives."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 13,
+      "text": "An End to Idolatry",
+      "id": "chapter13",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c_marker": 13
+        },
+        " ",
+        {
+          "c": 13,
+          "v": 1
+        },
+        "“On that day a fountain will be opened to the house of ",
+        {
+          "name": "David"
+        },
+        " and the people of Jerusalem, to ",
+        {
+          "slot": "baptizo",
+          "form": "base"
+        },
+        " them from sin and impurity. ",
+        {
+          "c": 13,
+          "v": 2
+        },
+        "And on that day, declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, I will erase the names of the idols from the land, and they will no longer be remembered. I will also remove the prophets and the spirit of impurity",
+        {
+          "fn": "13-2"
+        },
+        " from the land."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 3
+        },
+        "And if anyone still prophesies, his father and mother who bore him will say to him, ‘You shall not remain alive, because you have spoken falsely in the name of ",
+        {
+          "name": "HWHI"
+        },
+        ".’ When he prophesies, his father and mother who bore him will pierce him through."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 4
+        },
+        "And on that day every prophet who prophesies will be ashamed of his vision, and he will not put on a hairy cloak in order to deceive. ",
+        {
+          "c": 13,
+          "v": 5
+        },
+        "He will say, ‘I am not a prophet; I work the land, for I was purchased as a servant in my youth.’",
+        {
+          "fn": "13-5"
+        },
+        " ",
+        {
+          "c": 13,
+          "v": 6
+        },
+        "If someone asks him, ‘What are these wounds on your chest?’",
+        {
+          "fn": "13-6"
+        },
+        " he will answer, ‘These are the wounds I received in the house of my friends.’"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 13,
+      "text": "The Shepherd Struck, the Sheep Scattered",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 13,
+      "html": "(<a href=\"Matthew.html#26-31\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 26:31–35</a>; <a href=\"Mark.html#14-27\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:27–31</a>)"
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 7
+        },
+        "Awake, O sword, against my Shepherd,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "against the man who is my Companion,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "Strike the Shepherd, and the sheep will be scattered,",
+        {
+          "fn": "13-7"
+        }
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "and I will turn my hand against the little ones."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 8
+        },
+        "And in all the land,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        ","
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "two-thirds will be cut off and perish,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "but a third will be left in it."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 9
+        },
+        "This third I will bring through the fire;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "I will refine them like silver"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "and test them like gold."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "They will call on my name,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "and I will answer them."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "I will say, ‘They are my people,’"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "and they will say, ‘",
+        {
+          "name": "HWHI"
+        },
+        " is our God.’”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 14,
+      "text": "The Destroyers of Jerusalem Destroyed",
+      "id": "chapter14",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c_marker": 14
+        },
+        " ",
+        {
+          "c": 14,
+          "v": 1
+        },
+        "Behold, a day of ",
+        {
+          "name": "HWHI"
+        },
+        " is coming when your plunder will be divided in your presence. ",
+        {
+          "c": 14,
+          "v": 2
+        },
+        "For I will gather all the nations for battle against Jerusalem, and the city will be captured, the houses looted, and the women ravished. Half of the city will go into exile, but the rest of the people will not be removed from the city."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 3
+        },
+        "Then ",
+        {
+          "name": "HWHI"
+        },
+        " will go out to fight against those nations, as he fights in the day of battle. ",
+        {
+          "c": 14,
+          "v": 4
+        },
+        "On that day his feet will stand on the Mount of Olives, east of Jerusalem, and the Mount of Olives will be split in two from east to west, forming a great valley, with half the mountain moving to the north and half to the south. ",
+        {
+          "c": 14,
+          "v": 5
+        },
+        "You will flee by my mountain valley, for it will extend to Azal. You will flee as you fled from the earthquake in the days of ",
+        {
+          "name": "Uzziah"
+        },
+        " king of ",
+        {
+          "name": "Judah"
+        },
+        ". Then ",
+        {
+          "name": "HWHI"
+        },
+        " my God will come, and all the holy ones with him.",
+        {
+          "fn": "14-5"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 6
+        },
+        "On that day there will be no light, no cold or frost. ",
+        {
+          "c": 14,
+          "v": 7
+        },
+        "It will be a unique day known only to ",
+        {
+          "name": "HWHI"
+        },
+        ", without day or night; but when evening comes, there will be light."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 8
+        },
+        "And on that day living water will flow out from Jerusalem, half of it toward the Eastern Sea",
+        {
+          "fn": "14-8"
+        },
+        " and the other half toward the Western Sea,",
+        {
+          "fn": "14-8b"
+        },
+        " in summer and winter alike. ",
+        {
+          "c": 14,
+          "v": 9
+        },
+        "On that day ",
+        {
+          "name": "HWHI"
+        },
+        " will become King over all the earth—",
+        {
+          "name": "HWHI"
+        },
+        " alone, and his name alone."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 10
+        },
+        "All the land from Geba to Rimmon south of Jerusalem will be turned into a plain, but Jerusalem will be raised up and will remain in her place, from the ",
+        {
+          "name": "Benjamin"
+        },
+        " Gate to the site of the First Gate to the Corner Gate, and from the Tower of Hananel to the royal winepresses. ",
+        {
+          "c": 14,
+          "v": 11
+        },
+        "People will live there, and never again will there be an utter destruction. So Jerusalem will dwell securely."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 12
+        },
+        "And this will be the plague with which ",
+        {
+          "name": "HWHI"
+        },
+        " strikes all the peoples who have warred against Jerusalem: Their flesh will rot while they stand on their feet, their eyes will rot in their sockets, and their tongues will rot in their mouths."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 13
+        },
+        "On that day a great panic from ",
+        {
+          "name": "HWHI"
+        },
+        " will come upon them, so that each will seize the hand of another, and the hand of one will rise against the other. ",
+        {
+          "c": 14,
+          "v": 14
+        },
+        {
+          "name": "Judah"
+        },
+        " will also fight at Jerusalem, and the wealth of all the surrounding nations will be collected—gold, silver, and apparel in great abundance. ",
+        {
+          "c": 14,
+          "v": 15
+        },
+        "And a similar plague will strike the horses and mules, camels and donkeys, and all the animals in those camps."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 14,
+      "text": "All Nations Will Worship the King",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 14,
+      "html": "(<a href=\"Leviticus.html#23-33\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:33–44</a>; <a href=\"Nehemiah.html#8-13\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 8:13–18</a>)"
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 16
+        },
+        "Then all the survivors from the nations that came against Jerusalem will go up year after year to worship the King, ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, and to celebrate the Feast of Tabernacles.",
+        {
+          "fn": "14-16"
+        },
+        " ",
+        {
+          "c": 14,
+          "v": 17
+        },
+        "And should any of the families of the earth not go up to Jerusalem to worship the King, ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, then the rain will not fall on them. ",
+        {
+          "c": 14,
+          "v": 18
+        },
+        "And if the people of Egypt will not go up and enter in, then the rain will not fall on them; this will be the plague with which ",
+        {
+          "name": "HWHI"
+        },
+        " strikes the nations who do not go up to celebrate the Feast of Tabernacles. ",
+        {
+          "c": 14,
+          "v": 19
+        },
+        "This will be the punishment of Egypt and of all the nations that do not go up to celebrate the Feast of Tabernacles."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 14,
+      "parts": [
+        {
+          "c": 14,
+          "v": 20
+        },
+        "On that day, HOLY TO THE ",
+        {
+          "fmt": "nd",
+          "text": "LORD"
+        },
+        {
+          "fn": "14-20"
+        },
+        " will be inscribed on the bells of the horses, and the cooking pots in the house of ",
+        {
+          "name": "HWHI"
+        },
+        " will be like the sprinkling bowls before the altar. ",
+        {
+          "c": 14,
+          "v": 21
+        },
+        "Indeed, every pot in Jerusalem and ",
+        {
+          "name": "Judah"
+        },
+        " will be holy to ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, and all who sacrifice will come and take some pots and cook in them. And on that day there will no longer be a Canaanite",
+        {
+          "fn": "14-21"
+        },
+        " in the house of ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "m"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-7": "Shebat is the eleventh month of the Hebrew lunar calendar, usually occurring within the months of January and February.",
+    "1-15": "Or <span class=\"fqa\">they have overdone the punishment</span>",
+    "2-8": "Or <span class=\"fqa\">After the Glorious One has sent me</span> or <span class=\"fqa\">After he has honored me and sent me</span>",
+    "2-8b": "Or <span class=\"fqa\">the pupil</span>",
+    "3-1": "Or <span class=\"fqa\">Messenger</span>; also in verses 3, 4, 5, and 6",
+    "3-1b": "Hebrew <span class=\"tl\">ha-satan</span> (see •Accuser); here and in verse 2",
+    "3-2": "That is, a burning stick",
+    "3-9": "Or <span class=\"fqa\">facets</span>",
+    "4-10": "Or <span class=\"fqa\">facets</span>",
+    "4-10b": "Or <span class=\"fqa\">the chosen capstone</span>",
+    "4-14": "More literally <span class=\"fqa\">the two sons of new oil</span>",
+    "4-14b": "See <a href=\"Revelation.html#11-4\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 11:4</a>.",
+    "5-2": "The flying scroll was approximately 30 feet long and 15 feet wide (9.1 meters long and 4.6 meters wide).",
+    "5-6": "Or <span class=\"fqa\">An ephah</span>",
+    "5-6b": "One Hebrew manuscript, Septuagint Greek, and Syriac; most Hebrew manuscripts <span class=\"fqa\">their appearance</span>, or more literally <span class=\"fqa\">their eye</span>",
+    "5-11": "That is, Babylonia",
+    "6-5": "Or <span class=\"fqa\">winds</span>",
+    "6-6": "Or <span class=\"fqa\">the one with the white horses after them</span>",
+    "6-11": "<span class=\"fq\">Jehozadak</span> is a variant of <span class=\"fqa\">Jozadak</span>; see <a href=\"Ezra.html#3-2\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 3:2</a>.",
+    "6-13": "Or <span class=\"fqa\">And there will be a priest on his throne</span>",
+    "6-14": "Masoretic Hebrew; Syriac <span class=\"fqa\">Heldai</span>; see verse 10.",
+    "6-14b": "Or <span class=\"fqa\">and Hen</span>; Syriac <span class=\"fqa\">and Josiah</span>; see verse 10.",
+    "7-1": "Chislev is the ninth month of the Hebrew lunar calendar, usually occurring within the months of November and December.",
+    "7-2": "Or <span class=\"fqa\">Bethel-sharezer had sent Regem-melech, along with his men,</span>",
+    "7-7": "Hebrew <span class=\"tl\">Shephelah</span> or <span class=\"fqa\">lowlands</span>; that is, the western foothills of Judea",
+    "7-9": "Forms of the Hebrew <span class=\"tl\">chesed</span> are translated here and in most cases throughout the Scriptures as <span class=\"fq\">loving devotion</span>; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant.",
+    "7-11": "More literally <span class=\"fqa\">they made their ears too heavy to hear</span>",
+    "8-6": "Or <span class=\"fqa\">marvelous</span>; twice in this verse",
+    "9-1": "Or <span class=\"fqa\">for the eye of</span><span class=\"nd\">the LORD</span> is on all men and all the tribes of Israel",
+    "9-4": "Or <span class=\"fqa\">strike down her power on the sea</span>",
+    "9-7": "Or <span class=\"fqa\">like a leader</span>",
+    "9-9": "Or <span class=\"fqa\">righteous and endowed with salvation</span>",
+    "9-9b": "Cited in <a href=\"Matthew.html#21-5\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:5</a> and <a href=\"John.html#12-15\" rel=\"noopener noreferrer\" target=\"_blank\">John 12:15</a>",
+    "9-10": "That is, the northern kingdom of Israel",
+    "9-10b": "More literally <span class=\"fqa\">the River</span>",
+    "9-13": "Hebrew <span class=\"tl\">Javan</span>",
+    "10-3": "Or <span class=\"fqa\">these male goats</span>",
+    "11-2": "Or <span class=\"fqa\">pine</span> or <span class=\"fqa\">juniper</span> or <span class=\"fqa\">fir</span>",
+    "11-10": "Or <span class=\"fqa\">broke it</span>; similarly in verse 14",
+    "12-8": "Or <span class=\"fqa\">Messenger</span>",
+    "12-10": "Or <span class=\"fqa\">the Spirit</span>",
+    "12-10b": "Or <span class=\"fqa\">to me</span>",
+    "12-10c": "Cited in <a href=\"John.html#19-37\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:37</a>",
+    "13-2": "Or <span class=\"fqa\">the impure spirit</span>",
+    "13-5": "Or <span class=\"fqa\">I am a farmer, for the land has been my livelihood since my youth.</span>",
+    "13-6": "More literally <span class=\"fqa\">between your hands</span>",
+    "13-7": "Cited in <a href=\"Matthew.html#26-31\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 26:31</a> and <a href=\"Mark.html#14-27\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:27</a>",
+    "14-5": "Septuagint Greek; Masoretic Hebrew <span class=\"fqa\">with you</span>",
+    "14-8": "That is, the Dead Sea",
+    "14-8b": "That is, the Mediterranean Sea, also called the Great Sea",
+    "14-16": "That is, Sukkot, the autumn feast of pilgrimage to Jerusalem; also translated as the Feast of Booths or the Feast of Shelters and originally called the Feast of Ingathering (see <a href=\"Exodus.html#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a> and <a href=\"Exodus.html#34-22\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 34:22</a>).",
+    "14-20": "That is, <span class=\"nd\">the LORD</span>",
+    "14-21": "Or <span class=\"fqa\">merchant</span>"
+  },
+  "title_parts": [
+    "Zechariah"
+  ]
+}

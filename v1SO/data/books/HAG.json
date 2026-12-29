@@ -1,0 +1,1428 @@
+{
+  "book": "HAG",
+  "title": "Haggai",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "A Call to Rebuild the Temple",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Ezra.html#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 5:1–5</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "In the second year of the reign of Darius, on the first day of the sixth month, the word of ",
+        {
+          "name": "HWHI"
+        },
+        " came through Haggai the prophet to ",
+        {
+          "name": "Zerubbabel"
+        },
+        " son of ",
+        {
+          "name": "Shealtiel"
+        },
+        ", governor of ",
+        {
+          "name": "Judah"
+        },
+        ", and to ",
+        {
+          "name": "Joshua"
+        },
+        " son of Jehozadak,",
+        {
+          "fn": "1-1"
+        },
+        " the high priest, stating ",
+        {
+          "c": 1,
+          "v": 2
+        },
+        "that this is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says:"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“These people say, ‘The time has not yet come"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "to rebuild the house of ",
+        {
+          "name": "HWHI"
+        },
+        ".’”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 3
+        },
+        "Then the word of ",
+        {
+          "name": "HWHI"
+        },
+        " came through Haggai the prophet, saying:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 4
+        },
+        "“Is it a time for you yourselves"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "to live in your paneled houses,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "while this house lies in ruins?”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 5
+        },
+        "Now this is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“Consider carefully your ways."
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 6
+        },
+        "You have planted much"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "but harvested little."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "You eat but never have enough."
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "You drink but never have your fill."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "You put on clothes but never get warm."
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "You earn wages to put into a bag pierced through.”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 7
+        },
+        "This is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“Consider carefully your ways."
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 8
+        },
+        "Go up into the hills,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "bring down lumber, and build the house,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "so that I may take pleasure in it and be glorified,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "says ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 9
+        },
+        "You expected much,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "but behold, it amounted to little."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "And what you brought home, I blew away."
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Why? declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Because my house still lies in ruins,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "while each of you is busy"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "with his own house."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 10
+        },
+        "Therefore, on account of you"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the heavens have withheld their dew"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and the earth has withheld its crops."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 11
+        },
+        "I have summoned a drought"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "on the fields and on the mountains,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "on the grain, new wine, and oil,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and on whatever the ground yields,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "on man and beast,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and on all the labor of your hands.”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "The People Obey",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 12
+        },
+        "Then ",
+        {
+          "name": "Zerubbabel"
+        },
+        " son of ",
+        {
+          "name": "Shealtiel"
+        },
+        " and ",
+        {
+          "name": "Joshua"
+        },
+        " son of Jehozadak, the high priest, as well as all the remnant of the people, obeyed the voice of ",
+        {
+          "name": "HWHI"
+        },
+        " their God and the words of the prophet Haggai, because ",
+        {
+          "name": "HWHI"
+        },
+        " their God had sent him. So the people feared ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 13
+        },
+        "Haggai, the messenger of ",
+        {
+          "name": "HWHI"
+        },
+        ", delivered the message of ",
+        {
+          "name": "HWHI"
+        },
+        " to the people:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“I am with you,”"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 14
+        },
+        "So ",
+        {
+          "name": "HWHI"
+        },
+        " stirred the spirit of ",
+        {
+          "name": "Zerubbabel"
+        },
+        " son of ",
+        {
+          "name": "Shealtiel"
+        },
+        ", governor of ",
+        {
+          "name": "Judah"
+        },
+        ", and the spirit of ",
+        {
+          "name": "Joshua"
+        },
+        " son of Jehozadak, the high priest, as well as the spirit of all the remnant of the people. And they came and began the work on the house of ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts, their God, ",
+        {
+          "c": 1,
+          "v": 15
+        },
+        "on the twenty-fourth day of the sixth month, in the second year of King Darius."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "The Coming Glory of God’s House",
+      "id": "chapter2",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c_marker": 2
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 1
+        },
+        "On the twenty-first day of the seventh month, the word of ",
+        {
+          "name": "HWHI"
+        },
+        " came through Haggai the prophet, saying: ",
+        {
+          "c": 2,
+          "v": 2
+        },
+        "“Speak to ",
+        {
+          "name": "Zerubbabel"
+        },
+        " son of ",
+        {
+          "name": "Shealtiel"
+        },
+        ", governor of ",
+        {
+          "name": "Judah"
+        },
+        ", and to ",
+        {
+          "name": "Joshua"
+        },
+        " son of Jehozadak,",
+        {
+          "fn": "2-2"
+        },
+        " the high priest, and also to the remnant of the people. Ask them, ",
+        {
+          "c": 2,
+          "v": 3
+        },
+        "‘Who is left among you who saw this house in its former glory? How does it look to you now? Does it not appear to you like nothing in comparison?’"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 4
+        },
+        "But now be strong, O ",
+        {
+          "name": "Zerubbabel"
+        },
+        ","
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Be strong, O ",
+        {
+          "name": "Joshua"
+        },
+        " son of Jehozadak,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "the high priest."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "And be strong, all you people of the land,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "Work! For I am with you,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 5
+        },
+        "This is the promise I made to you"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "when you came out of Egypt."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "And my Spirit remains among you;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "do not be afraid.”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 6
+        },
+        "For this is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“Once more, in a little while,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "I will shake the heavens and the earth,",
+        {
+          "fn": "2-6"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "the sea and the dry land."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 7
+        },
+        "I will shake all the nations,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and they will come with all their treasures,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and I will fill this house with glory,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 8
+        },
+        "The silver is mine, and the gold is mine,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 9
+        },
+        "The latter glory of this house"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "will be greater than the former,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "says ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "And in this place I will provide peace,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts.”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Blessings for a Defiled People",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 10
+        },
+        "On the twenty-fourth day of the ninth month, in the second year of Darius, the word of ",
+        {
+          "name": "HWHI"
+        },
+        " came to Haggai the prophet, saying, ",
+        {
+          "c": 2,
+          "v": 11
+        },
+        "“This is what ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts says: ‘Ask the priests for a ruling. ",
+        {
+          "c": 2,
+          "v": 12
+        },
+        "If a man carries consecrated meat in the fold of his garment, and it touches bread, stew, wine, oil, or any other food, does that item become holy?’”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“No,” replied the priests."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 13
+        },
+        "So Haggai asked, “If one who is defiled by contact with a corpse touches any of these, does it become defiled?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“Yes, it becomes defiled,” the priests answered."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 14
+        },
+        "Then Haggai replied, “So it is with this people and this nation before me, declares ",
+        {
+          "name": "HWHI"
+        },
+        ", and so it is with every work of their hands; whatever they offer there is defiled."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 15
+        },
+        "Now consider carefully from this day forward:",
+        {
+          "fn": "2-15"
+        },
+        " Before one stone was placed on another in the temple of ",
+        {
+          "name": "HWHI"
+        },
+        ", ",
+        {
+          "c": 2,
+          "v": 16
+        },
+        "from that time, when one came expecting a heap of twenty ",
+        {
+          "fmt": "add",
+          "text": "ephahs of grain"
+        },
+        ", there were but ten. When one came to the winepress to draw out fifty ",
+        {
+          "fmt": "add",
+          "text": "baths"
+        },
+        ",",
+        {
+          "fn": "2-16"
+        },
+        " there were but twenty. ",
+        {
+          "c": 2,
+          "v": 17
+        },
+        "I struck you—all the work of your hands—with blight, mildew, and hail, but you did not turn to me, declares ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 18
+        },
+        "Consider carefully from this day forward—from the twenty-fourth day of the ninth month, the day the foundation of ",
+        {
+          "name": "HWHI"
+        },
+        "’s temple was laid—consider carefully: ",
+        {
+          "c": 2,
+          "v": 19
+        },
+        "Is there still seed in the barn? The vine, the fig, the pomegranate, and the olive tree have not yet yielded fruit. But from this day on, I will bless you.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Zerubbabel the LORD ’s Signet Ring",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 20
+        },
+        "For the second time that day, the twenty-fourth day of the month, the word of ",
+        {
+          "name": "HWHI"
+        },
+        " came to Haggai, saying, ",
+        {
+          "c": 2,
+          "v": 21
+        },
+        "“Tell ",
+        {
+          "name": "Zerubbabel"
+        },
+        " governor of ",
+        {
+          "name": "Judah"
+        },
+        " that I am about to shake the heavens and the earth:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 22
+        },
+        "I will overturn royal thrones"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and destroy the power"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "of the kingdoms of the nations."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "I will overturn chariots and their riders;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "horses and their riders will fall,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "each by the sword of his brother."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 23
+        },
+        "On that day,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "I will take you, my servant,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "name": "Zerubbabel"
+        },
+        " son of ",
+        {
+          "name": "Shealtiel"
+        },
+        ","
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        ","
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and I will make you like my signet ring,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "for I have chosen you,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        " of Hosts.”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-1": "<span class=\"fq\">Jehozadak</span> is a variant of <span class=\"fqa\">Jozadak</span>; also in verses 12 and 14; see <a href=\"Ezra.html#3-2\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 3:2</a>.",
+    "2-2": "<span class=\"fq\">Jehozadak</span> is a variant of <span class=\"fqa\">Jozadak</span>; also in verse 4; see <a href=\"Ezra.html#3-2\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 3:2</a>.",
+    "2-6": "Cited in <a href=\"Hebrews.html#12-26\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:26</a>",
+    "2-15": "Or <span class=\"fqa\">backward</span>; also in verse 18",
+    "2-16": "More literally <span class=\"fqa\">to draw out fifty from the winepress</span>"
+  },
+  "title_parts": [
+    "Haggai"
+  ]
+}

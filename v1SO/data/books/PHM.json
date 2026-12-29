@@ -1,0 +1,418 @@
+{
+  "book": "PHM",
+  "title": "To Philemon",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Greetings from Paul and Timothy",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Philippians.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Philippians 1:1–2</a>; <a href=\"Colossians.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 1:1–2</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "Paul, a prisoner of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", and Timothy our brother,"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "To Philemon our beloved fellow worker, ",
+        {
+          "c": 1,
+          "v": 2
+        },
+        "to Apphia our sister, to Archippus our fellow soldier, and to the •community that meets at your",
+        {
+          "fn": "1-2"
+        },
+        " house:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 3
+        },
+        "Grace and peace to you from God our Father and ",
+        {
+          "name": "HWHI"
+        },
+        " ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Philemon’s Faith and Love",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 4
+        },
+        "I always thank my God, remembering you in my prayers, ",
+        {
+          "c": 1,
+          "v": 5
+        },
+        "because I hear about your faith in ",
+        {
+          "name": "HWHI"
+        },
+        " ",
+        {
+          "name": "Jesus"
+        },
+        " and your love for all his holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        ". ",
+        {
+          "c": 1,
+          "v": 6
+        },
+        "I pray that your partnership in the faith may become effective as you fully acknowledge every good thing that is ours in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ". ",
+        {
+          "c": 1,
+          "v": 7
+        },
+        "I take great joy and encouragement in your love, because you, brother, have refreshed the hearts of his holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Paul’s Appeal for Onesimus",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 8
+        },
+        "So although in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " I am bold enough to order you to do what is proper, ",
+        {
+          "c": 1,
+          "v": 9
+        },
+        "I prefer to appeal on the basis of love. For I, Paul, am now aged, and a prisoner of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " as well."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 10
+        },
+        "I appeal to you for my child Onesimus,",
+        {
+          "fn": "1-10"
+        },
+        " whose father I became while I was in chains. ",
+        {
+          "c": 1,
+          "v": 11
+        },
+        "Formerly he was useless to you, but now he has become useful both to you and to me. ",
+        {
+          "c": 1,
+          "v": 12
+        },
+        "I am sending back to you him who is my very heart."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 13
+        },
+        "I would have liked to keep him with me, so that on your behalf he could minister to me in my chains for the good news. ",
+        {
+          "c": 1,
+          "v": 14
+        },
+        "But I did not want to do anything without your consent, so that your goodness will not be out of compulsion, but by your own free will. ",
+        {
+          "c": 1,
+          "v": 15
+        },
+        "For perhaps this is why he was separated from you for a while, so that you might have him back for good— ",
+        {
+          "c": 1,
+          "v": 16
+        },
+        "no longer as a slave, but better than a slave, as a beloved brother. He is especially beloved to me, but even more so to you, both in person and in ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 17
+        },
+        "So if you consider me a partner, receive him as you would receive me. ",
+        {
+          "c": 1,
+          "v": 18
+        },
+        "But if he has wronged you in any way or owes you anything, charge it to my account. ",
+        {
+          "c": 1,
+          "v": 19
+        },
+        "I, Paul, write this with my own hand. I will repay it—not to mention that you owe me your very self."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 20
+        },
+        "Yes, brother, let me have some benefit",
+        {
+          "fn": "1-20"
+        },
+        " from you in ",
+        {
+          "name": "HWHI"
+        },
+        ". Refresh my heart in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 21
+        },
+        "Confident of your obedience, I write to you, knowing that you will do even more than I ask."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 22
+        },
+        "In the meantime, prepare a guest room for me, because I hope that through your prayers I will be restored to you."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Additional Greetings",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 23
+        },
+        "Epaphras, my fellow prisoner in ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", sends you greetings, ",
+        {
+          "c": 1,
+          "v": 24
+        },
+        "as do Mark, Aristarchus, Demas, and Luke, my fellow workers."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 25
+        },
+        "The grace of ",
+        {
+          "name": "HWHI"
+        },
+        " ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " be with your spirit.",
+        {
+          "fn": "1-25"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-2": "<span class=\"fq\">You</span> and <span class=\"fq\">your</span> are singular throughout this letter, except in verses 3, 22, and 25.",
+    "1-10": "<span class=\"fq\">Onesimus</span> means <span class=\"fqa\">useful</span> (see verse 11) or <span class=\"fqa\">beneficial</span> (see verse 20).",
+    "1-20": "Greek <span class=\"tl\">onaimēn</span>, a play on the name <span class=\"fq\">Onesimus</span>",
+    "1-25": "BYZ and TR include <span class=\"fqa\">Amen.</span>"
+  },
+  "title_parts": [
+    "To Philemon"
+  ]
+}

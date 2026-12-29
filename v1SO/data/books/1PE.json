@@ -1,0 +1,1955 @@
+{
+  "book": "1PE",
+  "title": "1 st Letter from Rock (Peter)",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "A Greeting from Rock",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"2_Peter.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 1:1–2</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "•Rock, an emissary of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ","
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "To the elect who are exiles of the Dispersion throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia, chosen",
+        {
+          "fn": "1-1"
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 2
+        },
+        "according to the foreknowledge of God the Father and sanctified by the Spirit for obedience to ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " and sprinkling by his blood:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Grace and peace be yours in abundance."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "A Living Hope",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 3
+        },
+        "Blessed be the God and Father of our Lord ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        "! By his great mercy he has given us new birth",
+        {
+          "fn": "1-3"
+        },
+        " into a living hope through the resurrection of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " from the dead, ",
+        {
+          "c": 1,
+          "v": 4
+        },
+        "and into an inheritance that is imperishable, undefiled, and unfading, reserved in heaven for you, ",
+        {
+          "c": 1,
+          "v": 5
+        },
+        "who through faith are shielded by God’s power for the salvation that is ready to be revealed in the last time."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 6
+        },
+        "In this you greatly rejoice, though now for a little while you may have had to suffer grief in various trials ",
+        {
+          "c": 1,
+          "v": 7
+        },
+        "so that the proven character of your faith—more precious than gold, which perishes even though refined by fire—may result in praise, glory, and honor at the revelation of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 8
+        },
+        "Though you have not seen him, you love him; and though you do not see him now, you believe in him and rejoice with an inexpressible and glorious joy, ",
+        {
+          "c": 1,
+          "v": 9
+        },
+        "now that you are receiving the goal of your faith, the salvation of your souls."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 10
+        },
+        "Concerning this salvation, the prophets who foretold the grace to come to you searched and investigated carefully, ",
+        {
+          "c": 1,
+          "v": 11
+        },
+        "trying to determine the time and setting to which the Spirit of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " in them was pointing when he predicted the sufferings of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " and the glories to follow."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 12
+        },
+        "It was revealed to them that they were not serving themselves, but you, when they foretold the things now announced by those who brought you the good news by the Holy Spirit sent from heaven. Even messengers long to look into these things."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "A Call to Holiness",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Hebrews.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:14–17</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 13
+        },
+        "Therefore prepare your minds for action.",
+        {
+          "fn": "1-13"
+        },
+        " Be sober-minded. Set your hope fully on the grace to be given you at the revelation of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ". ",
+        {
+          "c": 1,
+          "v": 14
+        },
+        "As obedient children, do not conform to the passions of your former ignorance. ",
+        {
+          "c": 1,
+          "v": 15
+        },
+        "But just as he who called you is holy, so be holy in all you do, ",
+        {
+          "c": 1,
+          "v": 16
+        },
+        "for it is written: “Be holy, because I am holy.”",
+        {
+          "fn": "1-16"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 17
+        },
+        "Since you call on a Father who judges each one’s work impartially, conduct yourselves in reverent fear during your stay as foreigners. ",
+        {
+          "c": 1,
+          "v": 18
+        },
+        "For you know that it was not with perishable things such as silver or gold that you were redeemed from the empty way of life you inherited from your forefathers, ",
+        {
+          "c": 1,
+          "v": 19
+        },
+        "but with the precious blood of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", a lamb without blemish or spot. ",
+        {
+          "c": 1,
+          "v": 20
+        },
+        "He was known before the foundation of the world, but was revealed in the last times for your sake."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 21
+        },
+        "Through him you believe in God, who raised him from the dead and glorified him; and so your faith and hope are in God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "The Enduring Word",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Isaiah.html#40-6\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:6–8</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 22
+        },
+        "Since you have purified your souls by obedience to the truth so that you have a genuine love for your brothers, love one another deeply, from a pure heart.",
+        {
+          "fn": "1-22"
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 23
+        },
+        "For you have been born again, not of perishable seed, but of imperishable, through the living and enduring word of God. ",
+        {
+          "c": 1,
+          "v": 24
+        },
+        "For,"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“All flesh is like grass,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and all its glory like the flowers of the field;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "the grass withers and the flowers fall,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 25
+        },
+        "but the word of ",
+        {
+          "name": "HWHI"
+        },
+        " stands forever.”",
+        {
+          "fn": "1-25"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "And this is the word that was proclaimed to you."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "The Living Stone and Chosen People",
+      "id": "chapter2",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 2,
+      "html": "(<a href=\"Isaiah.html#28-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 28:14–22</a>; <a href=\"1_Corinthians.html#3-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 3:10–15</a>; <a href=\"Ephesians.html#2-19\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 2:19–22</a>)"
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c_marker": 2
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 1
+        },
+        "Rid yourselves, therefore, of all malice, deceit, hypocrisy, envy, and slander. ",
+        {
+          "c": 2,
+          "v": 2
+        },
+        "Like newborn babies, crave pure spiritual milk, so that by it you may grow up in your salvation, ",
+        {
+          "c": 2,
+          "v": 3
+        },
+        "now that you have tasted that ",
+        {
+          "name": "HWHI"
+        },
+        " is good."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 4
+        },
+        "As you come to him, the living stone, rejected by men but chosen and precious in God’s sight, ",
+        {
+          "c": 2,
+          "v": 5
+        },
+        "you also, like living stones, are being built into a spiritual house to be a holy priesthood, offering spiritual sacrifices acceptable to God through ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ". ",
+        {
+          "c": 2,
+          "v": 6
+        },
+        "For it stands in Scripture:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“See, I lay in Zion a stone,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "a chosen and precious cornerstone;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and the one who believes in him"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "will never be put to shame.”",
+        {
+          "fn": "2-6"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 7
+        },
+        "To you who believe, then, this stone is precious. But to those who do not believe,"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“The stone the builders rejected"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "has become the cornerstone,”",
+        {
+          "fn": "2-7"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 8
+        },
+        "and,"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“A stone of stumbling"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and a rock of offense.”",
+        {
+          "fn": "2-8"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "They stumble because they disobey the word—and to this they were appointed."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 9
+        },
+        "But you are a chosen people, a royal priesthood, a holy nation, a people for God’s own possession, to proclaim the virtues of him who called you out of darkness into his marvelous light. ",
+        {
+          "c": 2,
+          "v": 10
+        },
+        "Once you were not a people, but now you are the people of God; once you had not received mercy, but now you have received mercy.",
+        {
+          "fn": "2-10"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 11
+        },
+        "Beloved, I urge you, as foreigners and exiles, to abstain from the desires of the flesh, which war against your soul. ",
+        {
+          "c": 2,
+          "v": 12
+        },
+        "Conduct yourselves with such honor among the Gentiles that, though they slander you as evildoers, they may see your good deeds and glorify God on the day he visits us."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Submission to Authorities",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 2,
+      "html": "(<a href=\"Romans.html#13-1\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 13:1–7</a>)"
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 13
+        },
+        "Submit yourselves for ",
+        {
+          "name": "HWHI"
+        },
+        "’s sake to every human institution, whether to the king as the supreme authority, ",
+        {
+          "c": 2,
+          "v": 14
+        },
+        "or to governors as those sent by him to punish those who do wrong and to praise those who do right. ",
+        {
+          "c": 2,
+          "v": 15
+        },
+        "For it is God’s will that by doing good you should silence the ignorance of foolish men."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 16
+        },
+        "Live in freedom, but do not use your freedom as a cover-up for evil; live as servants of God. ",
+        {
+          "c": 2,
+          "v": 17
+        },
+        "Treat everyone with high regard: Love the brotherhood of believers,",
+        {
+          "fn": "2-17"
+        },
+        " fear God, honor the king."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 18
+        },
+        "Servants, submit yourselves to your masters with all respect,",
+        {
+          "fn": "2-18"
+        },
+        " not only to those who are good and gentle, but even to those who are unreasonable. ",
+        {
+          "c": 2,
+          "v": 19
+        },
+        "For if anyone endures the pain of unjust suffering because he is conscious of God, this is to be commended. ",
+        {
+          "c": 2,
+          "v": 20
+        },
+        "How is it to your credit if you are beaten for doing wrong and you endure it? But if you suffer for doing good and you endure it, this is commendable before God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "The Anointed One’s Example of Suffering",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 2,
+      "html": "(<a href=\"Isaiah.html#53-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:1–8</a>)"
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 21
+        },
+        "For to this you were called, because ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " also suffered for you, leaving you an example, that you should follow in his footsteps:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 22
+        },
+        "“He committed no sin,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and no deceit was found in his mouth.”",
+        {
+          "fn": "2-22"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 23
+        },
+        "When they heaped abuse on him,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "he did not retaliate;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "when he suffered, he made no threats,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "but entrusted himself to him who judges justly."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 24
+        },
+        "He himself bore our sins",
+        {
+          "fn": "2-24"
+        }
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "in his body on the tree,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "so that we might die to sin"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "and live to righteousness."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“By his stripes you are healed.”",
+        {
+          "fn": "2-24b"
+        }
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 25
+        },
+        "For “you were like sheep going astray,”",
+        {
+          "fn": "2-25"
+        },
+        " but now you have returned to the Shepherd and Overseer of your souls."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "Wives and Husbands",
+      "id": "chapter3",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 3,
+      "html": "(<a href=\"Song_of_Solomon.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Song 1:1–17</a>; <a href=\"Ephesians.html#5-22\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 5:22–33</a>)"
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c_marker": 3
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 1
+        },
+        "Wives, in the same way, submit yourselves to your husbands, so that even if they refuse to believe the word, they will be won over without words by the behavior of their wives ",
+        {
+          "c": 3,
+          "v": 2
+        },
+        "when they see your pure and reverent demeanor."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 3
+        },
+        "Your beauty should not come from outward adornment, such as braided hair or gold jewelry or fine clothes, ",
+        {
+          "c": 3,
+          "v": 4
+        },
+        "but from the inner disposition of your heart, the unfading beauty of a gentle and quiet spirit, which is precious in God’s sight. ",
+        {
+          "c": 3,
+          "v": 5
+        },
+        "For this is how the holy women of the past adorned themselves. They put their hope in God and were submissive to their husbands, ",
+        {
+          "c": 3,
+          "v": 6
+        },
+        "just as ",
+        {
+          "name": "Sarah"
+        },
+        " obeyed ",
+        {
+          "name": "Abraham"
+        },
+        " and called him lord. And you are her children if you do what is right and refuse to give way to fear."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 7
+        },
+        "Husbands, in the same way, treat your wives with consideration as a delicate vessel, and with honor as fellow heirs of the gracious gift of life, so that your prayers will not be hindered."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "Turning from Evil",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 8
+        },
+        "Finally, all of you, be like-minded and sympathetic, love as brothers, be tenderhearted and humble. ",
+        {
+          "c": 3,
+          "v": 9
+        },
+        "Do not repay evil with evil or insult with insult, but with blessing, because to this you were called so that you may inherit a blessing. ",
+        {
+          "c": 3,
+          "v": 10
+        },
+        "For,"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "“Whoever would love life"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and see good days"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "must keep his tongue from evil"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and his lips from deceitful speech."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 11
+        },
+        "He must turn from evil and do good;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "he must seek peace and pursue it."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 12
+        },
+        "For the eyes of ",
+        {
+          "name": "HWHI"
+        },
+        " are on the righteous,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and his ears are inclined to their prayer."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "But the face of ",
+        {
+          "name": "HWHI"
+        },
+        " is against"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "those who do evil.”",
+        {
+          "fn": "3-12"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 13
+        },
+        "Who can harm you if you are zealous for what is good?"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "Suffering for Righteousness",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 14
+        },
+        "But even if you should suffer for what is right, you are blessed. “Do not fear what they fear; do not be shaken.”",
+        {
+          "fn": "3-14"
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 15
+        },
+        "But in your hearts sanctify ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " as Lord.",
+        {
+          "fn": "3-15"
+        },
+        " Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you. But respond with gentleness and respect, ",
+        {
+          "c": 3,
+          "v": 16
+        },
+        "keeping a clear conscience, so that those who slander you may be put to shame by your good behavior in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ". ",
+        {
+          "c": 3,
+          "v": 17
+        },
+        "For it is better, if it is God’s will, to suffer for doing good than for doing evil."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 18
+        },
+        "For ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " also suffered",
+        {
+          "fn": "3-18"
+        },
+        " for sins once for all, the righteous for the unrighteous, to bring you to God. He was put to death in the body but made alive in the Spirit, ",
+        {
+          "c": 3,
+          "v": 19
+        },
+        "in whom",
+        {
+          "fn": "3-19"
+        },
+        " he also went and preached to the spirits in prison ",
+        {
+          "c": 3,
+          "v": 20
+        },
+        "who disobeyed long ago when God waited patiently in the days of ",
+        {
+          "name": "Noah"
+        },
+        " while the ",
+        {
+          "fmt": "add",
+          "text": "shrine"
+        },
+        " box",
+        {
+          "fn": "3-20"
+        },
+        " was being built."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "In it a few people, only eight souls, were saved through water. ",
+        {
+          "c": 3,
+          "v": 21
+        },
+        "And this water symbolizes the •cleansing that now saves you also—not the removal of dirt from the body, but the pledge of",
+        {
+          "fn": "3-21"
+        },
+        " a clear conscience toward God—through the resurrection of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", ",
+        {
+          "c": 3,
+          "v": 22
+        },
+        "who has gone into heaven and is at the right hand of God, with messengers, authorities, and powers subject to him."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Living for God’s Glory",
+      "id": "chapter4",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 4,
+      "html": "(<a href=\"1_Corinthians.html#10-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 10:23–33</a>)"
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c_marker": 4
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 1
+        },
+        "Therefore, since ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " suffered",
+        {
+          "fn": "4-1"
+        },
+        " in his body, arm yourselves with the same resolve, because anyone who has suffered in his body is done with sin. ",
+        {
+          "c": 4,
+          "v": 2
+        },
+        "Consequently, he does not live out his remaining time on earth for human passions, but for the will of God. ",
+        {
+          "c": 4,
+          "v": 3
+        },
+        "For you have spent enough time in the past carrying out the same desires as the Gentiles: living in debauchery, lust, drunkenness, orgies, carousing, and detestable idolatry."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 4
+        },
+        "Because of this, they consider it strange of you not to plunge with them into the same flood of reckless indiscretion, and they heap abuse on you. ",
+        {
+          "c": 4,
+          "v": 5
+        },
+        "But they will have to give an account to him who is ready to judge the living and the dead. ",
+        {
+          "c": 4,
+          "v": 6
+        },
+        "That is why the good news was brought even to those who are now dead,",
+        {
+          "fn": "4-6"
+        },
+        " so that they might be judged as men in the flesh, but live according to God in the spirit."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 7
+        },
+        "The end of all things is near. Therefore be clear-minded and sober, so that you can pray. ",
+        {
+          "c": 4,
+          "v": 8
+        },
+        "Above all, love one another deeply, because love covers over a multitude of sins.",
+        {
+          "fn": "4-8"
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 9
+        },
+        "Show hospitality to one another without complaining."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 10
+        },
+        "As good stewards of the manifold grace of God, each of you should use whatever gift he has received to serve one another. ",
+        {
+          "c": 4,
+          "v": 11
+        },
+        "If anyone speaks, he should speak as one conveying the words of God. If anyone serves, he should serve with the strength God provides, so that in all things God may be glorified through ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", to whom be the glory and the power forever and ever. Amen."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Suffering as Christians",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 12
+        },
+        "Beloved, do not be surprised at the fiery trial that has come upon you, as though something strange were happening to you. ",
+        {
+          "c": 4,
+          "v": 13
+        },
+        "But rejoice that you share in the sufferings of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", so that you may be overjoyed at the revelation of his glory."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 14
+        },
+        "If you are insulted for the name of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", you are blessed, because the Spirit of glory and of God rests on you.",
+        {
+          "fn": "4-14"
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 15
+        },
+        "Indeed, none of you should suffer as a murderer or thief or wrongdoer, or even as a meddler. ",
+        {
+          "c": 4,
+          "v": 16
+        },
+        "But if you suffer as a “follower of that ‘Christus’,”",
+        {
+          "fn": "4-16"
+        },
+        " do not be ashamed, but glorify God that you bear that name!",
+        {
+          "fn": "4-16b"
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 17
+        },
+        "For it is time for judgment to begin with the family of God; and if it begins with us, what will the outcome be for those who disobey the good news of God? ",
+        {
+          "c": 4,
+          "v": 18
+        },
+        "And,"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "“If it is hard for the righteous to be saved,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "what will become of the ungodly and the sinner?”",
+        {
+          "fn": "4-18"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 19
+        },
+        "So then, those who suffer according to God’s will should entrust their souls to their faithful Creator and continue to do good."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Instructions to Elders",
+      "id": "chapter5",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 5,
+      "html": "(<a href=\"1_Timothy.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Timothy 3:1–7</a>; <a href=\"Titus.html#1-5\" rel=\"noopener noreferrer\" target=\"_blank\">Titus 1:5–9</a>)"
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c_marker": 5
+        },
+        " ",
+        {
+          "c": 5,
+          "v": 1
+        },
+        "As a fellow elder, a witness of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "’s sufferings, and a partaker of the glory to be revealed, I appeal to the elders",
+        {
+          "fn": "5-1"
+        },
+        " among you: ",
+        {
+          "c": 5,
+          "v": 2
+        },
+        "Be shepherds of God’s flock that is among you, watching over them",
+        {
+          "fn": "5-2"
+        },
+        " not out of compulsion, but willingly, as God would have you;",
+        {
+          "fn": "5-2b"
+        },
+        " not out of greed, but out of eagerness; ",
+        {
+          "c": 5,
+          "v": 3
+        },
+        "not lording it over those entrusted to you, but being examples to the flock. ",
+        {
+          "c": 5,
+          "v": 4
+        },
+        "And when the Chief Shepherd appears, you will receive the crown of glory that will never fade away."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Cast Your Cares on Him",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 5
+        },
+        "Young men, in the same way, submit yourselves to your elders. And all of you, clothe yourselves with humility toward one another, because,"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "“God opposes the proud,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "but gives grace to the humble.”",
+        {
+          "fn": "5-5"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 6
+        },
+        "Humble yourselves, therefore, under God’s mighty hand, so that in due time he may exalt you. ",
+        {
+          "c": 5,
+          "v": 7
+        },
+        "Cast all your anxiety on him, because he cares for you."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 8
+        },
+        "Be sober-minded and alert. Your adversary the •Accuser prowls around like a roaring lion, seeking someone to devour. ",
+        {
+          "c": 5,
+          "v": 9
+        },
+        "Resist him, standing firm in your faith and in the knowledge that your brothers throughout the world are undergoing the same kinds of suffering."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Benediction and Farewell",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 10
+        },
+        "And after you have suffered for a little while, the God of all grace, who has called you to his eternal glory in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ",",
+        {
+          "fn": "5-10"
+        },
+        " will himself restore you, secure you, strengthen you, and establish you. ",
+        {
+          "c": 5,
+          "v": 11
+        },
+        "To him be the power forever and ever. Amen."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 12
+        },
+        "Through Silvanus,",
+        {
+          "fn": "5-12"
+        },
+        " whom I regard as a faithful brother, I have written to you briefly, encouraging you and testifying that this is the true grace of God. Stand firm in it."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 13
+        },
+        "The ",
+        {
+          "fmt": "add",
+          "text": "Lord’s •community"
+        },
+        " in Babylon,",
+        {
+          "fn": "5-13"
+        },
+        " chosen together with you, sends you greetings, as does my son Mark."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 14
+        },
+        "Greet one another with a kiss of love."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "Peace to all of you who are in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ".",
+        {
+          "fn": "5-14"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-1": "More literally <span class=\"fqa\">To the elect sojourners of the Diaspora of Pontus, Galatia, Cappadocia, Asia, and Bithynia</span>. These provinces were located in what is now Turkey.",
+    "1-3": "Or <span class=\"fqa\">has caused us to be born again</span> or <span class=\"fqa\">has begotten us again</span>",
+    "1-13": "More literally <span class=\"fqa\">Wherefore gird up the loins of your mind</span>",
+    "1-16": "<a href=\"Leviticus.html#11-44\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 11:44–45</a>; <a href=\"Leviticus.html#19-2\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:2</a>",
+    "1-22": "SBL, NE, and WH <span class=\"fqa\">from the heart</span>",
+    "1-25": "<a href=\"Isaiah.html#40-6\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:6–8</a>",
+    "2-6": "<a href=\"Isaiah.html#28-16\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 28:16</a> (see also Septuagint Greek)",
+    "2-7": "<a href=\"Psalms.html#118-22\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:22</a>",
+    "2-8": "<a href=\"Isaiah.html#8-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:14</a>",
+    "2-10": "<a href=\"Hosea.html#2-23\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 2:23</a>",
+    "2-17": "More literally <span class=\"fqa\">Love the brotherhood</span>",
+    "2-18": "Or <span class=\"fqa\">in all fear</span>",
+    "2-22": "<a href=\"Isaiah.html#53-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:9</a>",
+    "2-24": "<a href=\"Isaiah.html#53-4\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:4</a> (see also Septuagint Greek)",
+    "2-24b": "<a href=\"Isaiah.html#53-5\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:5</a>",
+    "2-25": "<a href=\"Isaiah.html#53-6\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:6</a>",
+    "3-12": "<a href=\"Psalms.html#34-12\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 34:12–16</a> (see also Septuagint Greek)",
+    "3-14": "Or <span class=\"fqa\">“Do not fear their threats; do not be shaken.”</span> <a href=\"Isaiah.html#8-12\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:12</a>",
+    "3-15": "BYZ and TR <span class=\"fqa\">But sanctify the Lord God in your hearts</span>. This sentence may also be included with the quotation from the previous verse; see <a href=\"Isaiah.html#8-13\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:13</a>.",
+    "3-18": "NE and WH <span class=\"fqa\">died</span>",
+    "3-19": "Or <span class=\"fqa\">in the spirit, ¹⁹in which</span>",
+    "3-20": "<span class=\"fq\"><span class=\"add\">shrine</span> box:</span> Traditionally <span class=\"fqa\">ark</span>; see note at <a href=\"Genesis.html#6-14\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 6:14</a>.",
+    "3-21": "Or <span class=\"fqa\">appeal for</span>",
+    "4-1": "BYZ and TR include <span class=\"fqa\">for us</span>.",
+    "4-6": "Or <span class=\"fqa\">to those who are dead</span>",
+    "4-8": "See <a href=\"Proverbs.html#10-12\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 10:12</a>",
+    "4-14": "BYZ and TR include <span class=\"fqa\">On their part he is spoken of as evil, but on your part he is glorified.</span>",
+    "4-16": "Or <span class=\"fqa\">suffer as a “Christianus”</span>. This Greek word comes from the Latin <span class=\"tl\">Christianus</span>, from Latin <span class=\"tl\">Christus</span> (a borrowing of the Greek word <span class=\"tl\">Christos</span> “Anointed One” as if it were a name), plus the Latin suffix <span class=\"tl\">-ianus</span> that turns it into an adjective. This was a scornful Roman way of referring to someone who followed this strange “Christus” character, but Peter is telling his readers to glorify God that we bear the name of the Anointed One.",
+    "4-16b": "More literally <span class=\"fqa\">glorify God in that name</span>; NA <span class=\"fqa\">glorify God in this matter</span>",
+    "4-18": "<a href=\"Proverbs.html#11-31\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 11:31</a> (see also Septuagint Greek)",
+    "5-1": "SBL, NE, and WH <span class=\"fqa\">I appeal therefore to the elders</span>",
+    "5-2": "NE and WH do not include <span class=\"fq\">watching over them</span>.",
+    "5-2b": "WH, BYZ, and TR <span class=\"fqa\">but willingly</span>",
+    "5-5": "<a href=\"Proverbs.html#3-34\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 3:34</a> (see also Septuagint Greek)",
+    "5-10": "BYZ and TR <span class=\"fqa\">in Jesus the Anointed</span>",
+    "5-12": "That is, Silas",
+    "5-13": "More literally <span class=\"fqa\">She in Babylon</span>",
+    "5-14": "BYZ and TR include <span class=\"fqa\">Amen</span>."
+  },
+  "title_parts": [
+    "1",
+    {
+      "fmt": "sup",
+      "text": "st"
+    },
+    " ",
+    {
+      "fmt": "add",
+      "text": "Letter"
+    },
+    " from Rock (Peter)"
+  ]
+}

@@ -1,0 +1,8460 @@
+{
+  "book": "NEH",
+  "title": "Nehemiah",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Nehemiah’s Prayer",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Deuteronomy.html#30-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:1–10</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "These are the words of Nehemiah son of Hacaliah:"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "In the month of Chislev,",
+        {
+          "fn": "1-1"
+        },
+        " in the twentieth year, while I was in the citadel of Susa, ",
+        {
+          "c": 1,
+          "v": 2
+        },
+        "Hanani, one of my brothers, arrived with men from ",
+        {
+          "name": "Judah"
+        },
+        ". So I questioned them about the remnant of the •Judeans who had survived the exile, and also about Jerusalem."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 3
+        },
+        "And they told me, “The remnant who survived the exile are there in the province, in great trouble and disgrace. The wall of Jerusalem is broken down, and its gates have been burned with fire.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 4
+        },
+        "When I heard these words, I sat down and wept. I mourned for days, fasting and praying before the God of heaven."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 5
+        },
+        "Then I said:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“O ",
+        {
+          "fmt": "nd",
+          "text": "LORD"
+        },
+        ", God of heaven, the great and awesome God who keeps his covenant of loving devotion",
+        {
+          "fn": "1-5"
+        },
+        " with those who love him and keep his commandments, ",
+        {
+          "c": 1,
+          "v": 6
+        },
+        "let your eyes be open and your ears attentive to hear the prayer that I, your servant, now pray before you day and night for your servants, the Israelites."
+      ],
+      "classes": [
+        "pmo",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "I confess the sins that we Israelites have committed against you. Both I and my father’s house have sinned. ",
+        {
+          "c": 1,
+          "v": 7
+        },
+        "We have behaved corruptly against you and have not kept the commandments, statutes, and ordinances that you gave your servant Moses."
+      ],
+      "classes": [
+        "pmo",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 8
+        },
+        "Remember, I pray, the word that you commanded your servant Moses when you said, ‘If you are unfaithful, I will scatter you among the nations, ",
+        {
+          "c": 1,
+          "v": 9
+        },
+        "but if you return to me and keep and practice my commandments, then even if your exiles have been banished to the farthest horizon,",
+        {
+          "fn": "1-9"
+        },
+        " I will gather them from there and bring them to the place I have chosen as a dwelling for my Name.’",
+        {
+          "fn": "1-9b"
+        }
+      ],
+      "classes": [
+        "pmo",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 10
+        },
+        "They are your servants and your people. You redeemed them by your great power and mighty hand. ",
+        {
+          "c": 1,
+          "v": 11
+        },
+        "O Lord, may your ear be attentive to my prayer and to the prayers of your servants",
+        {
+          "fn": "1-11"
+        },
+        " who delight to revere your name. Give your servant success this day, I pray, and grant him mercy in the sight of this man.”"
+      ],
+      "classes": [
+        "pmo",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "(At that time I was the cupbearer to the king.)"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Nehemiah Sent to Jerusalem",
+      "id": "chapter2",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c_marker": 2
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 1
+        },
+        "Now in the month of Nisan,",
+        {
+          "fn": "2-1"
+        },
+        " in the twentieth year of King Artaxerxes, when wine was set before him, I took the wine and gave it to the king. I had never been sad in his presence, ",
+        {
+          "c": 2,
+          "v": 2
+        },
+        "so the king said to me, “Why is your face sad, though you are not ill? This could only be sadness of the heart.”"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "I was overwhelmed with fear ",
+        {
+          "c": 2,
+          "v": 3
+        },
+        "and replied to the king, “May the king live forever! Why should I not be sad when the city where my fathers are buried lies in ruins, and its gates have been destroyed by fire?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 4
+        },
+        "“What is your request?” replied the king."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "So I prayed to the God of heaven ",
+        {
+          "c": 2,
+          "v": 5
+        },
+        "and answered the king, “If it pleases the king, and if your servant has found favor in your sight, I ask that you send me to ",
+        {
+          "name": "Judah"
+        },
+        ", to the city where my fathers are buried, so that I may rebuild it.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 6
+        },
+        "Then the king, with the queen seated beside him, asked me, “How long will your journey take, and when will you return?” So it pleased the king to send me, and I set a time."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 7
+        },
+        "I also said to him, “If it pleases the king, may letters be given to me for the governors west of the Euphrates,",
+        {
+          "fn": "2-7"
+        },
+        " so that they will grant me safe passage until I reach ",
+        {
+          "name": "Judah"
+        },
+        ". ",
+        {
+          "c": 2,
+          "v": 8
+        },
+        "And may I have a letter to ",
+        {
+          "name": "Asaph"
+        },
+        ", keeper of the king’s forest, so that he will give me timber to make beams for the gates of the citadel to the temple, for the city wall, and for the house I will occupy.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "And because the gracious hand of my God was upon me, the king granted my requests."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 9
+        },
+        "Then I went to the governors west of the Euphrates and gave them the king’s letters. The king had also sent army officers and cavalry with me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 10
+        },
+        "But when Sanballat the Horonite and Tobiah the Ammonite official heard about this, they were deeply disturbed that someone had come to seek the well-being of the Israelites."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Nehemiah Inspects the Walls",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 11
+        },
+        "After I had arrived in Jerusalem and had been there three days, ",
+        {
+          "c": 2,
+          "v": 12
+        },
+        "I set out at night with a few men. I did not tell anyone what my God had laid on my heart to do for Jerusalem. The only animal with me was the one on which I was riding."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 13
+        },
+        "So I went out at night through the Valley Gate toward the Well of the Serpent",
+        {
+          "fn": "2-13"
+        },
+        " and the Dung Gate, and I inspected the walls of Jerusalem that had been broken down and the gates that had been destroyed by fire."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 14
+        },
+        "Then I went on to the Fountain Gate and the King’s Pool, but there was no room for the animal under me to get through; ",
+        {
+          "c": 2,
+          "v": 15
+        },
+        "so I went up the valley by night and inspected the wall. Then I headed back and reentered through the Valley Gate."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 16
+        },
+        "The officials did not know where I had gone or what I was doing, for I had not yet told the •Judeans or priests or nobles or officials or any other workers. ",
+        {
+          "c": 2,
+          "v": 17
+        },
+        "Then I said to them, “You see the trouble we are in. Jerusalem lies in ruins, and its gates have been burned down. Come, let us rebuild the wall of Jerusalem, so that we will no longer be a disgrace.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 18
+        },
+        "I also told them about the gracious hand of my God upon me, and what the king had said to me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“Let us start rebuilding,” they replied, and they set their hands to this good work."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 19
+        },
+        "But when Sanballat the Horonite, Tobiah the Ammonite official, and Geshem the Arab heard about this, they mocked us and ridiculed us, saying, “What is this you are doing? Are you rebelling against the king?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 20
+        },
+        "So I answered them and said, “The God of heaven is the One who will grant us success. We, his servants, will start rebuilding, but you have no portion, right, or claim in Jerusalem.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "The Builders of the Walls",
+      "id": "chapter3",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c_marker": 3
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 1
+        },
+        "At the Sheep Gate, Eliashib the high priest and his fellow priests began rebuilding. They dedicated it and installed its doors. After building as far as the Tower of the Hundred and the Tower of Hananel, they dedicated the wall. ",
+        {
+          "c": 3,
+          "v": 2
+        },
+        "The men of Jericho built next to Eliashib, and Zaccur son of Imri built next to them."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 3
+        },
+        "The Fish Gate was rebuilt by the sons of Hassenaah. They laid its beams and installed its doors, bolts, and bars. ",
+        {
+          "c": 3,
+          "v": 4
+        },
+        "Next to them, Meremoth son of ",
+        {
+          "name": "Uriah"
+        },
+        ", the son of Hakkoz, made repairs. Next to him, Meshullam son of ",
+        {
+          "name": "Berechiah"
+        },
+        ", the son of Meshezabel, made repairs; and next to him, ",
+        {
+          "name": "Zadok"
+        },
+        " son of Baana made repairs as well. ",
+        {
+          "c": 3,
+          "v": 5
+        },
+        "Next to him, the Tekoites made repairs, but their nobles did not put their shoulders to the work under their supervisors.",
+        {
+          "fn": "3-5"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 6
+        },
+        "The Jeshanah Gate",
+        {
+          "fn": "3-6"
+        },
+        " was repaired by Joiada son of Paseah and Meshullam son of Besodeiah. They laid its beams and installed its doors, bolts, and bars. ",
+        {
+          "c": 3,
+          "v": 7
+        },
+        "Next to them, repairs were made by Melatiah the Gibeonite, Jadon the Meronothite, and the men of Gibeon and Mizpah, who were under the authority of the governor of the region west of the Euphrates.",
+        {
+          "fn": "3-7"
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 8
+        },
+        "Next to them, Uzziel son of Harhaiah, one of the goldsmiths, made repairs. And next to him, ",
+        {
+          "name": "Hananiah"
+        },
+        ", one of the perfumers, made repairs. They fortified Jerusalem as far as the Broad Wall."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 9
+        },
+        "Next to them, Rephaiah son of Hur, ruler of a half-district of Jerusalem, made repairs; ",
+        {
+          "c": 3,
+          "v": 10
+        },
+        "next to him, Jedaiah son of Harumaph made repairs across from his house; and next to him, Hattush son of Hashabneiah made repairs. ",
+        {
+          "c": 3,
+          "v": 11
+        },
+        "Malchijah son of Harim and Hasshub son of Pahath-moab repaired another section, as well as the Tower of the Ovens. ",
+        {
+          "c": 3,
+          "v": 12
+        },
+        "And next to them, Shallum son of Hallohesh, ruler of the other half-district of Jerusalem, made repairs, with the help of his daughters."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 13
+        },
+        "The Valley Gate was repaired by Hanun and the residents of Zanoah. They rebuilt it, installed its doors, bolts, and bars, and repaired a thousand cubits",
+        {
+          "fn": "3-13"
+        },
+        " of the wall as far as the Dung Gate."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 14
+        },
+        "The Dung Gate was repaired by Malchijah son of Rechab, ruler of the district of Beth-haccherem. He rebuilt it and installed its doors, bolts, and bars."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 15
+        },
+        "The Fountain Gate was repaired by Shallun",
+        {
+          "fn": "3-15"
+        },
+        " son of Col-hozeh, ruler of the district of Mizpah. He rebuilt it, roofed it, and installed its doors, bolts, and bars. He also repaired the wall of the Pool of Shelah",
+        {
+          "fn": "3-15b"
+        },
+        " near the king’s garden, as far as the stairs that descend from the City of ",
+        {
+          "name": "David"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 16
+        },
+        "Beyond him, Nehemiah son of Azbuk, ruler of a half-district of Beth-zur, made repairs up to a point opposite the tombs of ",
+        {
+          "name": "David"
+        },
+        ", as far as the artificial pool and the House of the Mighty."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 17
+        },
+        "Next to him, the Levites made repairs under Rehum son of Bani, and next to him, Hashabiah, ruler of a half-district of Keilah, made repairs for his district. ",
+        {
+          "c": 3,
+          "v": 18
+        },
+        "Next to him, their countrymen made repairs under Binnui",
+        {
+          "fn": "3-18"
+        },
+        " son of Henadad, ruler of the other half-district of Keilah. ",
+        {
+          "c": 3,
+          "v": 19
+        },
+        "And next to him, Ezer son of ",
+        {
+          "name": "Jeshua"
+        },
+        ", ruler of Mizpah, repaired another section opposite the ascent to the armory, near the angle in the wall."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 20
+        },
+        "Next to him, Baruch son of Zabbai diligently repaired another section, from the angle to the doorway of the house of Eliashib the high priest. ",
+        {
+          "c": 3,
+          "v": 21
+        },
+        "Next to him, Meremoth son of ",
+        {
+          "name": "Uriah"
+        },
+        ", the son of Hakkoz, repaired another section, from the doorway of the house of Eliashib to the end of the house. ",
+        {
+          "c": 3,
+          "v": 22
+        },
+        "And next to him, the priests from the surrounding area made repairs."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 23
+        },
+        "Beyond them, ",
+        {
+          "name": "Benjamin"
+        },
+        " and Hasshub made repairs in front of their house, and next to them, Azariah son of Maaseiah, the son of Ananiah, made repairs beside his house. ",
+        {
+          "c": 3,
+          "v": 24
+        },
+        "After him, Binnui son of Henadad repaired another section, from the house of Azariah to the angle and the corner, ",
+        {
+          "c": 3,
+          "v": 25
+        },
+        "and Palal son of Uzai made repairs opposite the angle and the tower that juts out from the upper palace of the king near the courtyard of the guard. Next to him, Pedaiah son of Parosh ",
+        {
+          "c": 3,
+          "v": 26
+        },
+        "and the temple servants",
+        {
+          "fn": "3-26"
+        },
+        " living on the hill of Ophel made repairs opposite the Water Gate toward the east and the tower that juts out. ",
+        {
+          "c": 3,
+          "v": 27
+        },
+        "And next to them, the Tekoites repaired another section, from a point opposite the great tower that juts out to the wall of Ophel."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 28
+        },
+        "Above the Horse Gate, each of the priests made repairs in front of his own house. ",
+        {
+          "c": 3,
+          "v": 29
+        },
+        "Next to them, ",
+        {
+          "name": "Zadok"
+        },
+        " son of Immer made repairs opposite his house, and next to him, Shemaiah son of Shecaniah, the guard of the East Gate, made repairs."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 30
+        },
+        "Next to him, ",
+        {
+          "name": "Hananiah"
+        },
+        " son of Shelemiah, as well as Hanun the sixth son of Zalaph, repaired another section. Next to them, Meshullam son of ",
+        {
+          "name": "Berechiah"
+        },
+        " made repairs opposite his own quarters. ",
+        {
+          "c": 3,
+          "v": 31
+        },
+        "Next to him, Malchijah, one of the goldsmiths, made repairs as far as the house of the temple servants and the merchants, opposite the Inspection Gate, and as far as the upper room above the corner. ",
+        {
+          "c": 3,
+          "v": 32
+        },
+        "And between the upper room above the corner and the Sheep Gate, the goldsmiths and merchants made repairs."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "The Work Ridiculed",
+      "id": "chapter4",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c_marker": 4
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 1
+        },
+        "Now when Sanballat heard that we were rebuilding the wall, he was furious and filled with indignation. He ridiculed the •Judeans ",
+        {
+          "c": 4,
+          "v": 2
+        },
+        "before his associates and the army of Samaria, saying, “What are these feeble Judeans doing? Can they restore the wall by themselves?",
+        {
+          "fn": "4-2"
+        },
+        " Will they offer sacrifices? Will they complete it in a day? Can they bring these burnt stones back to life from the mounds of rubble?”"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 3
+        },
+        "Then Tobiah the Ammonite, who was beside him, said, “If even a fox were to climb up on what they are building, it would break down their wall of stones!”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 4
+        },
+        "Hear us, O God, for we are despised. Turn their scorn back upon their own heads, and let them be taken as plunder to a land of captivity. ",
+        {
+          "c": 4,
+          "v": 5
+        },
+        "Do not cover up their iniquity or let their sin be blotted out from your sight, for they have provoked the builders.",
+        {
+          "fn": "4-5"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 6
+        },
+        "So we rebuilt the wall until all of it was joined together up to half its height, for the people had a mind to work."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 7
+        },
+        "When Sanballat and Tobiah, together with the Arabs, Ammonites, and Ashdodites, heard that the repair to the walls of Jerusalem was progressing and that the gaps were being closed, they were furious, ",
+        {
+          "c": 4,
+          "v": 8
+        },
+        "and all of them conspired to come and fight against Jerusalem and create a hindrance."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Discouragement Overcome",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 9
+        },
+        "So we prayed to our God and posted a guard against them day and night."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 10
+        },
+        "Meanwhile, the people of ",
+        {
+          "name": "Judah"
+        },
+        " said:",
+        {
+          "fn": "4-10"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "“The strength of the laborer fails,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "and there is so much rubble"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "that we will never be able"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "to rebuild the wall.”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 11
+        },
+        "And our enemies said, “Before they know or see a thing, we will come into their midst, kill them, and put an end to the work.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 12
+        },
+        "At that time the Judeans who lived nearby came and told us ten times over, “Wherever you turn, they will attack us.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 13
+        },
+        "So I stationed men behind the lowest sections of the wall, at the vulnerable areas. I stationed them by families with their swords, spears, and bows."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 14
+        },
+        "After I had made an inspection, I stood up and said to the nobles, the officials, and the rest of the people, “Do not be afraid of them. Remember ",
+        {
+          "name": "HWHI"
+        },
+        ", who is great and awesome, and fight for your brothers, your sons and your daughters, your wives and your homes.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 15
+        },
+        "When our enemies heard that we were aware of their scheme and that God had frustrated it, each of us returned to his own work on the wall. ",
+        {
+          "c": 4,
+          "v": 16
+        },
+        "And from that day on, half of my servants did the work while the other half held spears, shields, bows, and armor."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "The officers stationed themselves behind all the people of ",
+        {
+          "name": "Judah"
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 17
+        },
+        "who were rebuilding the wall. The laborers who carried materials worked with one hand and held a weapon with the other. ",
+        {
+          "c": 4,
+          "v": 18
+        },
+        "And each of the builders worked with his sword strapped at his side. But the trumpeter stayed beside me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 19
+        },
+        "Then I said to the nobles, the officials, and the rest of the people: “The work is great and extensive, and we are spread out far from one another along the wall. ",
+        {
+          "c": 4,
+          "v": 20
+        },
+        "Wherever you hear the sound of the horn, rally to us there. Our God will fight for us!”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 21
+        },
+        "So we continued the work, while half of the men held spears from the break of dawn until the stars came out. ",
+        {
+          "c": 4,
+          "v": 22
+        },
+        "At that time I also said to the people, “Let every man and his servant spend the night inside Jerusalem, so that they can stand guard by night and work by day.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 23
+        },
+        "So neither I nor my brothers nor my servants nor the guards with me changed out of our clothes; each carried his weapon, even to go for water.",
+        {
+          "fn": "4-23"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Nehemiah Defends the Oppressed",
+      "id": "chapter5",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c_marker": 5
+        },
+        " ",
+        {
+          "c": 5,
+          "v": 1
+        },
+        "About that time there was a great outcry from the people and their wives against their fellow •Judeans."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 2
+        },
+        "Some were saying, “We and our sons and daughters are numerous. We must get grain in order to eat and stay alive.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 3
+        },
+        "Others were saying, “We are mortgaging our fields, our vineyards, and our homes to get grain during the famine.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 4
+        },
+        "Still others were saying, “We have borrowed money to pay the king’s tax on our fields and vineyards. ",
+        {
+          "c": 5,
+          "v": 5
+        },
+        "We and our children are just like our countrymen and their children, yet we are subjecting our sons and daughters to slavery. Some of our daughters are already enslaved, but we are powerless to redeem them because our fields and vineyards belong to others.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 6
+        },
+        "When I heard their outcry and these complaints, I became extremely angry, ",
+        {
+          "c": 5,
+          "v": 7
+        },
+        "and after serious thought I rebuked the nobles and officials, saying, “You are exacting usury from your own brothers!”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "So I called a large assembly against them ",
+        {
+          "c": 5,
+          "v": 8
+        },
+        "and said, “We have done our best to buy back our Judean brothers who were sold to foreigners, but now you are selling your own brothers, that they may be sold back to us!”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "But they remained silent, for they could find nothing to say."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 9
+        },
+        "So I continued, “What you are doing is not right. Shouldn’t you walk in the fear of our God to avoid the reproach of our foreign enemies? ",
+        {
+          "c": 5,
+          "v": 10
+        },
+        "I, as well as my brothers and my servants, have been lending the people money and grain. Please, let us stop this usury. ",
+        {
+          "c": 5,
+          "v": 11
+        },
+        "Please restore to them immediately their fields, vineyards, olive groves, and houses, along with the percentage of the money, grain, new wine, and oil that you have been assessing them.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 12
+        },
+        "“We will restore it,” they replied, “and will require nothing more from them. We will do as you say.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "So I summoned the priests and required of the nobles and officials an oath that they would do what they had promised. ",
+        {
+          "c": 5,
+          "v": 13
+        },
+        "I also shook out the folds of my robe and said, “May God likewise shake out of his house and possessions every man who does not keep this promise. May such a man be shaken out and have nothing!”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "The whole •community said, “Amen,” and they praised ",
+        {
+          "name": "HWHI"
+        },
+        ". And the people did as they had promised."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Nehemiah’s Generosity",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 14
+        },
+        "Furthermore, from the day King Artaxerxes appointed me to be their governor in the land of ",
+        {
+          "name": "Judah"
+        },
+        ", from his twentieth year until his thirty-second year (twelve years total), neither I nor my brothers ate the food allotted to the governor."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 15
+        },
+        "The governors before me had heavily burdened the people, taking from them bread and wine plus forty shekels of silver.",
+        {
+          "fn": "5-15"
+        },
+        " Their servants also oppressed the people. But I did not do this, because of my fear of God. ",
+        {
+          "c": 5,
+          "v": 16
+        },
+        "Instead, I devoted myself to the construction of the wall, and all my servants were gathered there for the work; we did not acquire any land."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 17
+        },
+        "There were 150 Judeans and officials at my table, besides the guests from the surrounding nations. ",
+        {
+          "c": 5,
+          "v": 18
+        },
+        "Each day one ox, six choice sheep, and some fowl were prepared for me, and once every ten days an abundance of all kinds of wine was provided. But I did not demand the food allotted to the governor, because the burden on the people was so heavy."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 19
+        },
+        "Remember me favorably, O my God, for all that I have done for this people."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "Sanballat’s Conspiracy",
+      "id": "chapter6",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c_marker": 6
+        },
+        " ",
+        {
+          "c": 6,
+          "v": 1
+        },
+        "When Sanballat, Tobiah, Geshem the Arab, and the rest of our enemies heard that I had rebuilt the wall and not a gap was left—though to that time I had not yet installed the doors in the gates— ",
+        {
+          "c": 6,
+          "v": 2
+        },
+        "Sanballat and Geshem sent me this message: “Come, let us meet together in one of the villages",
+        {
+          "fn": "6-2"
+        },
+        " on the plain",
+        {
+          "fn": "6-2b"
+        },
+        " of Ono.”"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        "But they were planning to harm me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 3
+        },
+        "So I sent messengers to them, saying, “I am doing a great work and cannot come down. Why should the work stop while I leave it to go down to you?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 4
+        },
+        "Four times they sent me the same message, and each time I gave the same reply."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 5
+        },
+        "The fifth time, Sanballat sent me this same message by his young servant, who had in his hand an unsealed letter ",
+        {
+          "c": 6,
+          "v": 6
+        },
+        "that read:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        "“It is reported among the nations—and Geshem",
+        {
+          "fn": "6-6"
+        },
+        " agrees—that you and the •Judeans are plotting to revolt, and this is why you are building the wall. According to these reports, you are to become their king, ",
+        {
+          "c": 6,
+          "v": 7
+        },
+        "and you have even appointed prophets in Jerusalem to proclaim on your behalf: ‘There is a king in ",
+        {
+          "name": "Judah"
+        },
+        ".’ Soon these rumors will reach the ears of the king. So come, let us confer together.”"
+      ],
+      "classes": [
+        "pmo",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 8
+        },
+        "Then I sent him this reply: “There is nothing to these rumors you are spreading; you are inventing them in your own mind.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 9
+        },
+        "For they were all trying to frighten us, saying, “Their hands will be weakened in the work, and it will never be finished.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        "But now, strengthen my hands."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 10
+        },
+        "Later, I went to the house of Shemaiah son of Delaiah, the son of Mehetabel, who was confined to his house. He said:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        "“Let us meet at the house of God"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        "inside the temple."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        "Let us shut the temple doors"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        "because they are coming to kill you—"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        "by night they are coming to kill you!”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 11
+        },
+        "But I replied, “Should a man like me run away? Should one like me go into the temple to save his own life? I will not go!”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 12
+        },
+        "I realized that God had not sent him, but that he had uttered this prophecy against me because Tobiah and Sanballat had hired him. ",
+        {
+          "c": 6,
+          "v": 13
+        },
+        "He had been hired to intimidate me so that I would sin by doing as he suggested, so they could give me a bad name in order to discredit me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 14
+        },
+        "O my God, remember Tobiah and Sanballat for what they have done, and also Noadiah the prophetess and the other prophets who tried to intimidate me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "Completion of the Wall",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 15
+        },
+        "So the wall was completed in fifty-two days, on the twenty-fifth of Elul.",
+        {
+          "fn": "6-15"
+        },
+        " ",
+        {
+          "c": 6,
+          "v": 16
+        },
+        "When all our enemies heard about this, all the surrounding nations were afraid and disheartened, for they realized that this task had been accomplished by our God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 17
+        },
+        "Also in those days, the nobles of ",
+        {
+          "name": "Judah"
+        },
+        " sent many letters to Tobiah, and Tobiah’s letters kept coming to them. ",
+        {
+          "c": 6,
+          "v": 18
+        },
+        "For many in ",
+        {
+          "name": "Judah"
+        },
+        " were bound by oath to him, since he was a son-in-law of Shecaniah son of Arah, and his son Jehohanan had married the daughter of Meshullam son of ",
+        {
+          "name": "Berechiah"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 19
+        },
+        "Moreover, these nobles kept reporting to me Tobiah’s good deeds, and they relayed my words to him. And Tobiah sent letters to intimidate me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 7,
+      "text": "Securing the City",
+      "id": "chapter7",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c_marker": 7
+        },
+        " ",
+        {
+          "c": 7,
+          "v": 1
+        },
+        "When the wall had been rebuilt and I had set the doors in place, the gatekeepers, singers, and Levites were appointed."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 2
+        },
+        "Then I put my brother Hanani in charge of Jerusalem, along with ",
+        {
+          "name": "Hananiah"
+        },
+        " the commander of the fortress, because he was a faithful man who feared God more than most. ",
+        {
+          "c": 7,
+          "v": 3
+        },
+        "And I told them, “Do not open the gates of Jerusalem until the sun is hot. While the guards are on duty, keep the doors shut and securely fastened. And appoint the residents of Jerusalem as guards, some at their posts and some at their own homes.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 7,
+      "text": "The List of Returning Exiles",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 7,
+      "html": "(<a href=\"Ezra.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:1–67</a>)"
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 4
+        },
+        "Now the city was large and spacious, but there were few people in it, and the houses had not yet been rebuilt. ",
+        {
+          "c": 7,
+          "v": 5
+        },
+        "Then my God put it into my heart to assemble the nobles, the officials, and the people to be enrolled by genealogy. I found the genealogical register of those who had first returned, and I found the following written in it:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 6
+        },
+        "These are the people of the province who came up from the captivity of the exiles carried away to Babylon by Nebuchadnezzar its king. They returned to Jerusalem and ",
+        {
+          "name": "Judah"
+        },
+        ", each to his own town, ",
+        {
+          "c": 7,
+          "v": 7
+        },
+        "accompanied by ",
+        {
+          "name": "Zerubbabel"
+        },
+        ", ",
+        {
+          "name": "Jeshua"
+        },
+        ", Nehemiah, Azariah, Raamiah, Nahamani, Mordecai, Bilshan, Mispereth, Bigvai, Nehum, and Baanah.",
+        {
+          "fn": "7-7"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "This is the count of the men of ",
+        {
+          "name": "Israel"
+        },
+        ":"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 8
+        },
+        "the descendants of Parosh, 2,172;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 9
+        },
+        "the descendants of Shephatiah, 372;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 10
+        },
+        "the descendants of Arah, 652;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 11
+        },
+        "the descendants of Pahath-moab (through the line of ",
+        {
+          "name": "Jeshua"
+        },
+        " and Joab), 2,818;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 12
+        },
+        "the descendants of Elam, 1,254;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 13
+        },
+        "the descendants of Zattu, 845;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 14
+        },
+        "the descendants of Zaccai, 760;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 15
+        },
+        "the descendants of Binnui,",
+        {
+          "fn": "7-15"
+        },
+        " 648;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 16
+        },
+        "the descendants of Bebai, 628;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 17
+        },
+        "the descendants of Azgad, 2,322;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 18
+        },
+        "the descendants of Adonikam, 667;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 19
+        },
+        "the descendants of Bigvai, 2,067;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 20
+        },
+        "the descendants of Adin, 655;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 21
+        },
+        "the descendants of Ater (through he zekiah), 98;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 22
+        },
+        "the descendants of Hashum, 328;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 23
+        },
+        "the descendants of Bezai, 324;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 24
+        },
+        "the descendants of Hariph,",
+        {
+          "fn": "7-24"
+        },
+        " 112;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 25
+        },
+        "the descendants of Gibeon,",
+        {
+          "fn": "7-25"
+        },
+        " 95;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 26
+        },
+        "the men of Bethlehem and Netophah, 188;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 27
+        },
+        "the men of Anathoth, 128;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 28
+        },
+        "the men of Beth-azmaveth,",
+        {
+          "fn": "7-28"
+        },
+        " 42;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 29
+        },
+        "the men of Kiriath-jearim, Chephirah, and Beeroth, 743;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 30
+        },
+        "the men of Ramah and Geba, 621;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 31
+        },
+        "the men of Michmash, 122;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 32
+        },
+        "the men of Bethel and Ai, 123;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 33
+        },
+        "the men of the other Nebo,",
+        {
+          "fn": "7-33"
+        },
+        " 52;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 34
+        },
+        "the descendants of the other Elam,",
+        {
+          "fn": "7-34"
+        },
+        " 1,254;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 35
+        },
+        "the descendants of Harim, 320;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 36
+        },
+        "the men",
+        {
+          "fn": "7-36"
+        },
+        " of Jericho, 345;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 37
+        },
+        "the men of Lod, Hadid, and Ono, 721;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 38
+        },
+        "and the descendants of Senaah, 3,930."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 39
+        },
+        "The priests:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Jedaiah (through the house of ",
+        {
+          "name": "Jeshua"
+        },
+        "), 973;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 40
+        },
+        "the descendants of Immer, 1,052;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 41
+        },
+        "the descendants of Pashhur, 1,247;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 42
+        },
+        "and the descendants of Harim, 1,017."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 43
+        },
+        "The Levites:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of ",
+        {
+          "name": "Jeshua"
+        },
+        " (through Kadmiel, through the line of Hodevah)",
+        {
+          "fn": "7-43"
+        },
+        ", 74."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 44
+        },
+        "The singers:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of ",
+        {
+          "name": "Asaph"
+        },
+        ", 148."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 45
+        },
+        "The gatekeepers:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Shallum,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Ater,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Talmon,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Akkub,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Hatita,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "and the descendants of Shobai,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "138 in all."
+      ],
+      "classes": [
+        "li2",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 46
+        },
+        "The temple servants:",
+        {
+          "fn": "7-46"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Ziha,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Hasupha,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Tabbaoth,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 47
+        },
+        "the descendants of Keros,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Sia,",
+        {
+          "fn": "7-47"
+        }
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Padon,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 48
+        },
+        "the descendants of Lebanah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Hagabah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Shalmai,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 49
+        },
+        "the descendants of Hanan,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Giddel,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Gahar,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 50
+        },
+        "the descendants of Reaiah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Rezin,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Nekoda,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 51
+        },
+        "the descendants of Gazzam,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Uzza,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Paseah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 52
+        },
+        "the descendants of Besai,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Meunim,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Nephushesim,",
+        {
+          "fn": "7-52"
+        }
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 53
+        },
+        "the descendants of Bakbuk,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Hakupha,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Harhur,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 54
+        },
+        "the descendants of Bazlith,",
+        {
+          "fn": "7-54"
+        }
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Mehida,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Harsha,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 55
+        },
+        "the descendants of Barkos,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Sisera,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Temah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 56
+        },
+        "the descendants of Neziah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "and the descendants of Hatipha."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 57
+        },
+        "The descendants of the servants of ",
+        {
+          "name": "Solomon"
+        },
+        ":"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Sotai,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Sophereth,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Perida,",
+        {
+          "fn": "7-57"
+        }
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 58
+        },
+        "the descendants of Jaala,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Darkon,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Giddel,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 59
+        },
+        "the descendants of Shephatiah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Hattil,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Pochereth-hazzebaim,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "and the descendants of ",
+        {
+          "name": "Amon"
+        },
+        ".",
+        {
+          "fn": "7-59"
+        }
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 60
+        },
+        "The temple servants and descendants of the servants of ",
+        {
+          "name": "Solomon"
+        },
+        " numbered 392 in all."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 61
+        },
+        "The following came up from Tel-melah, Tel-harsha, Cherub, Addon,",
+        {
+          "fn": "7-61"
+        },
+        " and Immer, but they could not prove that their families were descended from ",
+        {
+          "name": "Israel"
+        },
+        ":"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 62
+        },
+        "the descendants of Delaiah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Tobiah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "and the descendants of Nekoda,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "642 in all."
+      ],
+      "classes": [
+        "li2",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 63
+        },
+        "And from among the priests: the descendants of Hobaiah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "the descendants of Hakkoz,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "and the descendants of Barzillai (who had married a daughter of Barzillai the Gileadite and was called by their name)."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 64
+        },
+        "These men searched for their family records, but they could not find them and so were excluded from the priesthood as impure. ",
+        {
+          "c": 7,
+          "v": 65
+        },
+        "The governor ordered them not to eat the most holy things until there was a priest to consult the Urim and Thummim.",
+        {
+          "fn": "7-65"
+        }
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 66
+        },
+        "The whole •community numbered 42,360, ",
+        {
+          "c": 7,
+          "v": 67
+        },
+        "in addition to their 7,337 menservants and maidservants, as well as their 245 male and female singers. ",
+        {
+          "c": 7,
+          "v": 68
+        },
+        "They had 736 horses, 245 mules,",
+        {
+          "fn": "7-68"
+        },
+        " ",
+        {
+          "c": 7,
+          "v": 69
+        },
+        "435 camels, and 6,720 donkeys."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 7,
+      "text": "Offerings by the Exiles",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 7,
+      "html": "(<a href=\"Exodus.html#38-21\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 38:21–31</a>; <a href=\"Ezra.html#2-68\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:68–70</a>)"
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 70
+        },
+        "Some of the heads of the families contributed to the project. The governor gave to the treasury 1,000 darics of gold,",
+        {
+          "fn": "7-70"
+        },
+        " 50 bowls, and 530 priestly garments. ",
+        {
+          "c": 7,
+          "v": 71
+        },
+        "And some of the heads of the families gave to the treasury for the project 20,000 darics of gold",
+        {
+          "fn": "7-71"
+        },
+        " and 2,200 minas of silver.",
+        {
+          "fn": "7-71b"
+        },
+        " ",
+        {
+          "c": 7,
+          "v": 72
+        },
+        "The rest of the people gave a total of 20,000 darics of gold, 2,000 minas of silver,",
+        {
+          "fn": "7-72"
+        },
+        " and 67 priestly garments."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 73
+        },
+        "So the priests, Levites, gatekeepers, singers, and temple servants, along with some of the people and the rest of the Israelites, settled in their own towns. And by the seventh month the Israelites had settled in their towns."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 8,
+      "text": "Ezra Reads the Law",
+      "id": "chapter8",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 8,
+      "html": "(<a href=\"Deuteronomy.html#31-9\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 31:9–13</a>)"
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c_marker": 8
+        },
+        " ",
+        {
+          "c": 8,
+          "v": 1
+        },
+        "At that time all the people gathered together in the square before the Water Gate, and they asked Ezra the scribe to bring out the Book of the Law of Moses, which ",
+        {
+          "name": "HWHI"
+        },
+        " had commanded for ",
+        {
+          "name": "Israel"
+        },
+        "."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 2
+        },
+        "On the first day of the seventh month, Ezra the priest brought the Law before the •community, both men and women, all who could listen and understand. ",
+        {
+          "c": 8,
+          "v": 3
+        },
+        "So Ezra read it aloud from daybreak until noon as he faced the square before the Water Gate, in front of the men and women and those who could understand."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "And all the people listened attentively to the Book of the Law."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 4
+        },
+        "Ezra the scribe stood on a high wooden platform built for this occasion. At his right side stood ",
+        {
+          "name": "Mattithiah"
+        },
+        ", Shema, Anaiah, ",
+        {
+          "name": "Uriah"
+        },
+        ", Hilkiah, and Maaseiah, and at his left were Pedaiah, Mishael, Malchijah, Hashum, Hash-baddanah, ",
+        {
+          "name": "Zechariah"
+        },
+        ", and Meshullam."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 5
+        },
+        "Ezra opened the book in full view of all the people, since he was standing above them all, and as he opened it, all the people stood up. ",
+        {
+          "c": 8,
+          "v": 6
+        },
+        "Then Ezra blessed ",
+        {
+          "name": "HWHI"
+        },
+        ", the great God, and with their hands uplifted, all the people said, “Amen, Amen!” Then they bowed down and worshiped ",
+        {
+          "name": "HWHI"
+        },
+        " with their faces to the ground."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 7
+        },
+        "The Levites—",
+        {
+          "name": "Jeshua"
+        },
+        ", Bani, Sherebiah, Jamin, Akkub, Shabbethai, Hodiah, Maaseiah, Kelita, Azariah, Jozabad, Hanan, and Pelaiah—instructed the people in the Law as they stood in their places. ",
+        {
+          "c": 8,
+          "v": 8
+        },
+        "So they read from the Book of the Law of God, explaining it",
+        {
+          "fn": "8-8"
+        },
+        " and giving insight, so that the people could understand what was being read."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 9
+        },
+        "Nehemiah the governor, Ezra the priest and scribe, and the Levites who were instructing the people said to all of them, “This day is holy to ",
+        {
+          "name": "HWHI"
+        },
+        " your God. Do not mourn or weep.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "For all the people were weeping as they heard the words of the Law."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 10
+        },
+        "Then Nehemiah told them, “Go and eat what is rich, drink what is sweet, and send out portions to those who have nothing prepared, since today is holy to our Lord. Do not grieve, for the joy of ",
+        {
+          "name": "HWHI"
+        },
+        " is your strength.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 11
+        },
+        "And the Levites calmed all the people, saying, “Be still, since today is holy. Do not grieve.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 12
+        },
+        "Then all the people began to eat and drink, to send out portions, and to rejoice greatly, because they understood the words that had been made known to them."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 8,
+      "text": "The Feast of Tabernacles",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 8,
+      "html": "(<a href=\"Leviticus.html#23-33\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:33–44</a>; <a href=\"Zechariah.html#14-16\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 14:16–21</a>)"
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 13
+        },
+        "On the second day of the month, the heads of all the families, along with the priests and Levites, gathered around Ezra the scribe to study the words of the Law. ",
+        {
+          "c": 8,
+          "v": 14
+        },
+        "And they found written in the Law, which ",
+        {
+          "name": "HWHI"
+        },
+        " had commanded through Moses, that the Israelites were to dwell in booths",
+        {
+          "fn": "8-14"
+        },
+        " during the feast of the seventh month,"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 15
+        },
+        "and that they should proclaim this message and spread it throughout their towns and in Jerusalem, saying, “Go out to the hill country and bring back branches of olive, wild olive,",
+        {
+          "fn": "8-15"
+        },
+        " myrtle, palm, and other leafy trees, to make booths, as it is written.”",
+        {
+          "fn": "8-15b"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 16
+        },
+        "And the people went out, brought back branches, and made booths on their own rooftops, in their courtyards, in the courts of the house of God, and in the squares by the Water Gate and by the Gate of ",
+        {
+          "name": "Ephraim"
+        },
+        ". ",
+        {
+          "c": 8,
+          "v": 17
+        },
+        "The whole community that had returned from exile made booths and lived in them. From the days of ",
+        {
+          "name": "Joshua"
+        },
+        {
+          "fn": "8-17"
+        },
+        " son of Nun until that day, the Israelites had not celebrated like this. And there was great rejoicing."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 18
+        },
+        "Day after day, from the first day to the last, Ezra read from the Book of the Law of God. The Israelites kept the feast for seven days, and on the eighth day they held an assembly, according to the ordinance."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 9,
+      "text": "The People Confess Their Sins",
+      "id": "chapter9",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c_marker": 9
+        },
+        " ",
+        {
+          "c": 9,
+          "v": 1
+        },
+        "On the twenty-fourth day of the same month, the Israelites gathered together, fasting and wearing sackcloth, with dust on their heads. ",
+        {
+          "c": 9,
+          "v": 2
+        },
+        "Those of Israelite descent separated themselves from all the foreigners, and they stood and confessed their sins and the iniquities of their fathers."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 3
+        },
+        "While they stood in their places, they read from the Book of the Law of ",
+        {
+          "name": "HWHI"
+        },
+        " their God for a quarter of the day, and they spent another quarter of the day in confession and worship of ",
+        {
+          "name": "HWHI"
+        },
+        " their God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 4
+        },
+        "And the Levites—",
+        {
+          "name": "Jeshua"
+        },
+        ", Bani, Kadmiel, Shebaniah, Bunni, Sherebiah, Bani, and Chenani—stood on the raised platform and cried out in a loud voice to ",
+        {
+          "name": "HWHI"
+        },
+        " their God. ",
+        {
+          "c": 9,
+          "v": 5
+        },
+        "Then the Levites—",
+        {
+          "name": "Jeshua"
+        },
+        ", Kadmiel, Bani, Hashabneiah, Sherebiah, Hodiah, Shebaniah, and Pethahiah—said, “Stand up and bless ",
+        {
+          "name": "HWHI"
+        },
+        " your God from everlasting to everlasting:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "Blessed be your glorious name,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and may it be exalted"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "above all blessing and praise."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 6
+        },
+        "You alone are ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "You created the heavens,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "the highest heavens with all their host,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "the earth and all that is on it,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "the seas and all that is in them."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "You give life to all things,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and the host of heaven worships you."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 7
+        },
+        "You are ",
+        {
+          "name": "HWHI"
+        },
+        ","
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "the God who chose ",
+        {
+          "name": "Abram"
+        },
+        ","
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "who brought him out of Ur of the Chaldeans"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and gave him the name ",
+        {
+          "name": "Abraham"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 8
+        },
+        "You found his heart faithful before you,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and made a covenant with him"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "to give the land of the Canaanites and Hittites,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "of the Amorites and Perizzites,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "of the Jebusites and Girgashites—"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "to give it to his descendants."
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "You have kept your promise,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "because you are righteous."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 9
+        },
+        "You saw the affliction of our fathers in Egypt;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "you heard their cry at the Red Sea.",
+        {
+          "fn": "9-9"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 10
+        },
+        "You performed signs and wonders against Pharaoh,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "all his officials, and all the people of his land,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "for you knew they had acted with arrogance"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "against our fathers."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "You made a name for yourself"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "that endures to this day."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 11
+        },
+        "You divided the sea before them,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and they crossed through it on dry ground."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "You hurled their pursuers into the depths"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "like a stone into raging waters."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 12
+        },
+        "You led them with a pillar of cloud by day"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and a pillar of fire by night,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "to light for them the way"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "in which they should travel."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 13
+        },
+        "You came down on Mount Sinai"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and spoke with them from heaven."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "You gave them just ordinances, true laws,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and good statutes and commandments."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 14
+        },
+        "You revealed to them your holy Sabbath"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and gave them commandments and statutes and laws"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "through your servant Moses."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 15
+        },
+        "In their hunger you gave them bread from heaven;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "in their thirst you brought them water from the rock."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "You told them to go in and possess the land"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "that you had sworn to give them."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 16
+        },
+        "But they and our fathers became arrogant and stiff-necked"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and did not obey your commandments."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 17
+        },
+        "They refused to listen and failed to remember"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "the wonders you performed among them."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "They stiffened their necks and appointed a leader"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "to return them to their bondage in Egypt.",
+        {
+          "fn": "9-17"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "But you are a forgiving God,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "gracious and compassionate,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "slow to anger and rich in loving devotion,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and you did not forsake them."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 18
+        },
+        "Even when they cast for themselves"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "an image of a calf and said,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "‘This is your God who brought you up out of Egypt,’"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and when they committed terrible blasphemies,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 19
+        },
+        "you in your great compassion"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "did not forsake them in the wilderness."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "By day the pillar of cloud never turned away"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "from guiding them on their path;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and by the night the pillar of fire"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "illuminated the way they should go."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 20
+        },
+        "You gave your good Spirit to instruct them."
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "You did not withhold your manna from their mouths,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and you gave them water for their thirst."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 21
+        },
+        "For forty years you sustained them in the wilderness,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "so that they lacked nothing."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "Their clothes did not wear out"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and their feet did not swell."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 22
+        },
+        "You gave them kingdoms and peoples"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and allotted to them every corner of the land."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "So they took the land of Sihon",
+        {
+          "fn": "9-22"
+        },
+        " king of Heshbon"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and of Og king of Bashan."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 23
+        },
+        "You multiplied their descendants"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "like the stars of heaven"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and brought them to the land"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "you had told their fathers to enter and possess."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 24
+        },
+        "So their descendants went in and possessed the land;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "you subdued before them the Canaanites dwelling in the land."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "You delivered into their hands the kings and peoples of the land,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "to do with them as they wished."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 25
+        },
+        "They captured fortified cities and fertile land"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and took houses full of all goods,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "wells already dug,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "vineyards, olive groves, and fruit trees in abundance."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "So they ate and were filled;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "they grew fat and delighted in your great goodness."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 26
+        },
+        "But they were disobedient and rebelled against you;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "they flung your law behind their backs."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "They killed your prophets,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "who had admonished them to return to you."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "They committed terrible blasphemies."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 27
+        },
+        "So you delivered them into the hands"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "of enemies who oppressed them,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and in their time of distress they cried out to you."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "From heaven you heard them,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and in your great compassion you gave them deliverers"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "who saved them from the hands of their enemies."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 28
+        },
+        "But as soon as they had rest,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "they again did evil in your sight."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "So you abandoned them to the hands of their enemies,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "who had dominion over them."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "When they cried out to you again,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "you heard from heaven,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and you delivered them many times"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "in your compassion."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 29
+        },
+        "You admonished them to turn back to your law,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "but they were arrogant and disobeyed your commandments."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "They sinned against your ordinances,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "by which a man will live if he practices them."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "They turned a stubborn shoulder;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "they stiffened their necks and would not obey."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 30
+        },
+        "You were patient with them for many years,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and your Spirit admonished them through your prophets."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "Yet they would not listen,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "so you gave them into the hands of the neighboring peoples.",
+        {
+          "fn": "9-30"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 31
+        },
+        "But in your great compassion,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "you did not put an end to them;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "nor did you forsake them,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "for you are a gracious and compassionate God."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 32
+        },
+        "So now, our God, the great and mighty and awesome God"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "who keeps his gracious covenant,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "do not view lightly all the hardship"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "that has come upon us,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and upon our kings and leaders,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "our priests and prophets,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "our ancestors and all your people,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "from the days of the kings of Assyria until today."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 33
+        },
+        "You are just in all that has befallen us,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "because you have acted faithfully,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "while we have acted wickedly."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 34
+        },
+        "Our kings and leaders and priests and fathers"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "did not obey your law"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "or listen to your commandments"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and warnings that you gave them."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 35
+        },
+        "For even while they were in their kingdom,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "with the abundant goodness"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "that you had given them,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "and in the spacious and fertile land"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "that you had set before them,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "they would not serve you"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "or turn from their wicked ways."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 36
+        },
+        "So here we are today as slaves"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "in the land you gave our fathers to enjoy its fruit and goodness—"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "here we are as slaves!"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 37
+        },
+        "Its abundant harvest goes to the kings"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "you have set over us because of our sins."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "And they rule over our bodies and our livestock as they please."
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "We are in great distress."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 38
+        },
+        "In view of all this, we make a binding agreement, putting it in writing and sealing it with ",
+        {
+          "fmt": "add",
+          "text": "the names of"
+        },
+        " our leaders, Levites, and priests.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 10,
+      "text": "Signers of the Covenant",
+      "id": "chapter10",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c_marker": 10
+        },
+        " ",
+        {
+          "c": 10,
+          "v": 1
+        },
+        "Now these were the ones who sealed the document:"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "Nehemiah the governor, son of Hacaliah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and also Zedekiah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 2
+        },
+        "Seraiah, Azariah, ",
+        {
+          "name": "Jeremiah"
+        },
+        ","
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 3
+        },
+        "Pashhur, Amariah, Malchijah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 4
+        },
+        "Hattush, Shebaniah, Malluch,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 5
+        },
+        "Harim, Meremoth, Obadiah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 6
+        },
+        "Daniel, Ginnethon, Baruch,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 7
+        },
+        "Meshullam, ",
+        {
+          "name": "Abijah"
+        },
+        ", Mijamin,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 8
+        },
+        "Maaziah, Bilgai,",
+        {
+          "fn": "10-8"
+        },
+        " and Shemaiah."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "These were the priests."
+      ],
+      "classes": [
+        "li2",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 9
+        },
+        "The Levites:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "name": "Jeshua"
+        },
+        " son of Azaniah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "Binnui of the sons of Henadad, Kadmiel,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 10
+        },
+        "and their associates: Shebaniah, Hodiah, Kelita, Pelaiah, Hanan,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 11
+        },
+        "Mica, Rehob, Hashabiah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 12
+        },
+        "Zaccur, Sherebiah, Shebaniah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 13
+        },
+        "Hodiah, Bani, and Beninu."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 14
+        },
+        "And the leaders of the people:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "Parosh, Pahath-moab, Elam, Zattu, Bani,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 15
+        },
+        "Bunni, Azgad, Bebai,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 16
+        },
+        "Adonijah, Bigvai, Adin,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 17
+        },
+        "Ater, ",
+        {
+          "name": "Hezekiah"
+        },
+        ", Azzur,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 18
+        },
+        "Hodiah, Hashum, Bezai,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 19
+        },
+        "Hariph, Anathoth, Nebai,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 20
+        },
+        "Magpiash, Meshullam, Hezir,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 21
+        },
+        "Meshezabel, ",
+        {
+          "name": "Zadok"
+        },
+        ", Jaddua,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 22
+        },
+        "Pelatiah, Hanan, Anaiah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 23
+        },
+        {
+          "name": "Hoshea"
+        },
+        ", ",
+        {
+          "name": "Hananiah"
+        },
+        ", Hasshub,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 24
+        },
+        "Hallohesh, Pilha, Shobek,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 25
+        },
+        "Rehum, Hashabnah, Maaseiah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 26
+        },
+        "Ahijah, Hanan, Anan,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 27
+        },
+        "Malluch, Harim, and Baanah."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 10,
+      "text": "The Vows of the Covenant",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 28
+        },
+        "“The rest of the people—the priests, Levites, gatekeepers, singers, temple servants,",
+        {
+          "fn": "10-28"
+        },
+        " and all who had separated themselves from the people of the land to obey the Law of God—along with their wives and all their sons and daughters who are able to understand, ",
+        {
+          "c": 10,
+          "v": 29
+        },
+        "hereby join with their noble brothers and commit themselves with a sworn oath to follow the Law of God given through his servant Moses and to obey carefully all the commandments, ordinances, and statutes of ",
+        {
+          "name": "HWHI"
+        },
+        " our Lord."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 30
+        },
+        "We will not give our daughters in marriage to the people of the land, and we will not take their daughters for our sons."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 31
+        },
+        "When the people of the land bring merchandise or any kind of grain to sell on the Sabbath day, we will not buy from them on a Sabbath or holy day. Every seventh year we will let the fields lie fallow and will cancel every debt."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 32
+        },
+        "We also place ourselves under the obligation to contribute a third of a shekel",
+        {
+          "fn": "10-32"
+        },
+        " yearly for the service of the house of our God: ",
+        {
+          "c": 10,
+          "v": 33
+        },
+        "for the showbread, for the regular grain offerings and burnt offerings, for the Sabbath offerings, for the New Moons and appointed feasts, for the holy offerings, for the sin offerings to make atonement for ",
+        {
+          "name": "Israel"
+        },
+        ", and for all the duties of the house of our God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 34
+        },
+        "We have cast lots among the priests, Levites, and people for the donation of wood by our families at the appointed times each year. They are to bring it to the house of our God to burn on the altar of ",
+        {
+          "name": "HWHI"
+        },
+        " our God, as it is written in the Law."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 35
+        },
+        "We will also bring the firstfruits of our land and of every fruit tree to the house of ",
+        {
+          "name": "HWHI"
+        },
+        " year by year. ",
+        {
+          "c": 10,
+          "v": 36
+        },
+        "And we will bring the firstborn of our sons and our livestock, as it is written in the Law, and will bring the firstborn of our herds and flocks to the house of our God, to the priests who minister in the house of our God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 37
+        },
+        "Moreover, we will bring to the priests at the storerooms of the house of our God the firstfruits of our dough, of our grain offerings, of the fruit of all our trees, and of our new wine and oil. A tenth of our produce belongs to the Levites, so that they shall receive tithes in all the towns where we labor. ",
+        {
+          "c": 10,
+          "v": 38
+        },
+        "A priest of ",
+        {
+          "name": "Aaron"
+        },
+        "’s line is to accompany the Levites when they collect the tenth, and the Levites are to bring a tenth of these tithes to the storerooms of the treasury in the house of our God. ",
+        {
+          "c": 10,
+          "v": 39
+        },
+        "For the Israelites and the Levites are to bring the contributions of grain, new wine, and oil to the storerooms where the articles of the sanctuary are kept and where the ministering priests, the gatekeepers, and the singers stay."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "Thus we will not neglect the house of our God.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 11,
+      "text": "Jerusalem’s New Settlers",
+      "id": "chapter11",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c_marker": 11
+        },
+        " ",
+        {
+          "c": 11,
+          "v": 1
+        },
+        "Now the leaders of the people settled in Jerusalem, and the rest of the people cast lots to bring one out of ten to live in the holy city of Jerusalem, while the remaining nine",
+        {
+          "fn": "11-1"
+        },
+        " were to dwell in their own towns. ",
+        {
+          "c": 11,
+          "v": 2
+        },
+        "And the people blessed all the men who volunteered to live in Jerusalem."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 3
+        },
+        "These are the heads of the provinces who settled in Jerusalem. (In the villages of ",
+        {
+          "name": "Judah"
+        },
+        ", however, each lived on his own property in their towns—the Israelites, priests, Levites, temple servants,",
+        {
+          "fn": "11-3"
+        },
+        " and descendants of ",
+        {
+          "name": "Solomon"
+        },
+        "’s servants— ",
+        {
+          "c": 11,
+          "v": 4
+        },
+        "while some of the descendants of ",
+        {
+          "name": "Judah"
+        },
+        " and ",
+        {
+          "name": "Benjamin"
+        },
+        " settled in Jerusalem.)"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "From the descendants of ",
+        {
+          "name": "Judah"
+        },
+        ":"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "Athaiah son of ",
+        {
+          "name": "Uzziah"
+        },
+        ", the son of ",
+        {
+          "name": "Zechariah"
+        },
+        ", the son of Amariah, the son of Shephatiah, the son of ",
+        {
+          "name": "Mahalalel"
+        },
+        ", a descendant of ",
+        {
+          "name": "Perez"
+        },
+        "; ",
+        {
+          "c": 11,
+          "v": 5
+        },
+        "and Maaseiah son of Baruch, the son of Col-hozeh, the son of Hazaiah, the son of Adaiah, the son of Joiarib, the son of ",
+        {
+          "name": "Zechariah"
+        },
+        ", a descendant of Shelah.",
+        {
+          "fn": "11-5"
+        },
+        " ",
+        {
+          "c": 11,
+          "v": 6
+        },
+        "The descendants of ",
+        {
+          "name": "Perez"
+        },
+        " who settled in Jerusalem totaled 468 men of valor."
+      ],
+      "classes": [
+        "pmo",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 7
+        },
+        "From the descendants of ",
+        {
+          "name": "Benjamin"
+        },
+        ":"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "Sallu son of Meshullam, the son of Joed, the son of Pedaiah, the son of Kolaiah, the son of Maaseiah, the son of Ithiel, the son of Jeshaiah; ",
+        {
+          "c": 11,
+          "v": 8
+        },
+        "and his followers Gabbai and Sallai—928 men. ",
+        {
+          "c": 11,
+          "v": 9
+        },
+        "Joel son of Zichri was the officer over them, and ",
+        {
+          "name": "Judah"
+        },
+        " son of Hassenuah was over the Second District of the city.",
+        {
+          "fn": "11-9"
+        }
+      ],
+      "classes": [
+        "pmo",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 10
+        },
+        "From the priests:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "Jedaiah son of Joiarib;",
+        {
+          "fn": "11-10"
+        },
+        " Jachin; ",
+        {
+          "c": 11,
+          "v": 11
+        },
+        "Seraiah son of Hilkiah, the son of Meshullam, the son of ",
+        {
+          "name": "Zadok"
+        },
+        ", the son of Meraioth, the son of Ahitub, the chief official of the house of God; ",
+        {
+          "c": 11,
+          "v": 12
+        },
+        "and their associates who did the work at the temple—822 men;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "Adaiah son of Jeroham, the son of Pelaliah, the son of Amzi, the son of ",
+        {
+          "name": "Zechariah"
+        },
+        ", the son of Pashhur, the son of Malchijah; ",
+        {
+          "c": 11,
+          "v": 13
+        },
+        "and his associates, the leaders of families—242 men;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "Amashai son of Azarel, the son of Ahzai, the son of Meshillemoth, the son of Immer; ",
+        {
+          "c": 11,
+          "v": 14
+        },
+        "and his associates",
+        {
+          "fn": "11-14"
+        },
+        "—128 mighty men of valor. Zabdiel son of Haggedolim was their overseer."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 15
+        },
+        "From the Levites:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "Shemaiah son of Hasshub, the son of Azrikam, the son of Hashabiah, the son of Bunni; ",
+        {
+          "c": 11,
+          "v": 16
+        },
+        "Shabbethai and Jozabad, two leaders of the Levites, who supervised the work outside the house of God; ",
+        {
+          "c": 11,
+          "v": 17
+        },
+        "Mattaniah son of Mica, the son of Zabdi, the son of ",
+        {
+          "name": "Asaph"
+        },
+        ", who led in thanksgiving and prayer; Bakbukiah, second among his associates; and Abda son of Shammua, the son of Galal, the son of Jeduthun. ",
+        {
+          "c": 11,
+          "v": 18
+        },
+        "The Levites in the holy city totaled 284."
+      ],
+      "classes": [
+        "pmo",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 19
+        },
+        "And the gatekeepers:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        "Akkub, Talmon, and their associates, who kept watch at the gates—172 men."
+      ],
+      "classes": [
+        "pmo",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 11,
+      "text": "Residents Outside Jerusalem",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 20
+        },
+        "The rest of the Israelites, with the priests and Levites, were in all the villages of ",
+        {
+          "name": "Judah"
+        },
+        ", each on his own inheritance. ",
+        {
+          "c": 11,
+          "v": 21
+        },
+        "The temple servants lived on the hill of Ophel, with Ziha and Gishpa over them."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 22
+        },
+        "Now the overseer of the Levites in Jerusalem was Uzzi son of Bani, the son of Hashabiah, the son of Mattaniah, the son of Mica.",
+        {
+          "fn": "11-22"
+        },
+        " He was one of ",
+        {
+          "name": "Asaph"
+        },
+        "’s descendants, who were the singers in charge of the service of the house of God. ",
+        {
+          "c": 11,
+          "v": 23
+        },
+        "For there was a command from the king concerning the singers, an ordinance regulating their daily activities. ",
+        {
+          "c": 11,
+          "v": 24
+        },
+        "Pethahiah son of Meshezabel, a descendant of ",
+        {
+          "name": "Zerah"
+        },
+        " son of ",
+        {
+          "name": "Judah"
+        },
+        ", was the king’s agent",
+        {
+          "fn": "11-24"
+        },
+        " in every matter concerning the people."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 25
+        },
+        "As for the villages with their fields, some of the people of ",
+        {
+          "name": "Judah"
+        },
+        " lived in Kiriath-arba, Dibon, Jekabzeel, and their villages; ",
+        {
+          "c": 11,
+          "v": 26
+        },
+        "in ",
+        {
+          "name": "Jeshua"
+        },
+        ", Moladah, and Beth-pelet; ",
+        {
+          "c": 11,
+          "v": 27
+        },
+        "in Hazar-shual; in Beersheba and its villages; ",
+        {
+          "c": 11,
+          "v": 28
+        },
+        "in Ziklag; in Meconah and its villages; ",
+        {
+          "c": 11,
+          "v": 29
+        },
+        "in En-rimmon, Zorah, Jarmuth, ",
+        {
+          "c": 11,
+          "v": 30
+        },
+        "Zanoah, Adullam, and their villages; in Lachish and its fields; and in Azekah and its villages. So they settled from Beersheba all the way to the Valley of Hinnom."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 31
+        },
+        "The descendants of ",
+        {
+          "name": "Benjamin"
+        },
+        " from Geba lived in Michmash, Aija, and Bethel with its villages; ",
+        {
+          "c": 11,
+          "v": 32
+        },
+        "in Anathoth, Nob, Ananiah, ",
+        {
+          "c": 11,
+          "v": 33
+        },
+        "Hazor, Ramah, Gittaim, ",
+        {
+          "c": 11,
+          "v": 34
+        },
+        "Hadid, Zeboim, Neballat, ",
+        {
+          "c": 11,
+          "v": 35
+        },
+        "Lod, and Ono; and in the Valley of the Craftsmen.",
+        {
+          "fn": "11-35"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 36
+        },
+        "And some divisions of the Levites of ",
+        {
+          "name": "Judah"
+        },
+        " settled in ",
+        {
+          "name": "Benjamin"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 12,
+      "text": "The Priests and Levites Who Returned",
+      "id": "chapter12",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c_marker": 12
+        },
+        " ",
+        {
+          "c": 12,
+          "v": 1
+        },
+        "Now these are the priests and Levites who went up with ",
+        {
+          "name": "Zerubbabel"
+        },
+        " son of ",
+        {
+          "name": "Shealtiel"
+        },
+        " and with ",
+        {
+          "name": "Jeshua"
+        },
+        ":"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "Seraiah, ",
+        {
+          "name": "Jeremiah"
+        },
+        ", Ezra,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 2
+        },
+        "Amariah, Malluch,",
+        {
+          "fn": "12-2"
+        },
+        " Hattush,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 3
+        },
+        "Shecaniah, Rehum,",
+        {
+          "fn": "12-3"
+        },
+        " Meremoth,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 4
+        },
+        "Iddo, Ginnethon,",
+        {
+          "fn": "12-4"
+        },
+        " ",
+        {
+          "name": "Abijah"
+        },
+        ","
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 5
+        },
+        "Mijamin,",
+        {
+          "fn": "12-5"
+        },
+        " Maadiah,",
+        {
+          "fn": "12-5b"
+        },
+        " Bilgah,",
+        {
+          "fn": "12-5c"
+        }
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 6
+        },
+        "Shemaiah, Joiarib, Jedaiah,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 7
+        },
+        "Sallu, Amok, Hilkiah, and Jedaiah."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "These were the leaders of the priests and their associates in the days of ",
+        {
+          "name": "Jeshua"
+        },
+        "."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 8
+        },
+        "The Levites were ",
+        {
+          "name": "Jeshua"
+        },
+        ", Binnui, Kadmiel, Sherebiah, ",
+        {
+          "name": "Judah"
+        },
+        ", and Mattaniah, who, with his associates, led the songs of thanksgiving. ",
+        {
+          "c": 12,
+          "v": 9
+        },
+        "Bakbukiah and Unni, their associates, stood across from them in the services."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 10
+        },
+        {
+          "name": "Jeshua"
+        },
+        " was the father of Joiakim,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "Joiakim was the father of Eliashib,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "Eliashib was the father of Joiada,"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 11
+        },
+        "Joiada was the father of Jonathan,",
+        {
+          "fn": "12-11"
+        }
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "and Jonathan was the father of Jaddua."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 12
+        },
+        "In the days of Joiakim, these were the heads of the priestly families:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "of the family of Seraiah, Meraiah;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "of ",
+        {
+          "name": "Jeremiah"
+        },
+        ", ",
+        {
+          "name": "Hananiah"
+        },
+        ";"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 13
+        },
+        "of Ezra, Meshullam;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "of Amariah, Jehohanan;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 14
+        },
+        "of Malluchi,",
+        {
+          "fn": "12-14"
+        },
+        " Jonathan;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "of Shebaniah,",
+        {
+          "fn": "12-14b"
+        },
+        " ",
+        {
+          "name": "Joseph"
+        },
+        ";"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 15
+        },
+        "of Harim, Adna;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "of Meraioth,",
+        {
+          "fn": "12-15"
+        },
+        " Helkai;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 16
+        },
+        "of Iddo, ",
+        {
+          "name": "Zechariah"
+        },
+        ";"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "of Ginnethon, Meshullam;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 17
+        },
+        "of ",
+        {
+          "name": "Abijah"
+        },
+        ", Zichri;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "of Miniamin and of Moadiah,",
+        {
+          "fn": "12-17"
+        },
+        " Piltai;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 18
+        },
+        "of Bilgah, Shammua;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "of Shemaiah, Jonathan;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 19
+        },
+        "of Joiarib, Mattenai;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "of Jedaiah, Uzzi;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 20
+        },
+        "of Sallai,",
+        {
+          "fn": "12-20"
+        },
+        " Kallai;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "of Amok, ",
+        {
+          "name": "Eber"
+        },
+        ";"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 21
+        },
+        "of Hilkiah, Hashabiah;"
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "and of Jedaiah, Nethanel."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 22
+        },
+        "In the days of Eliashib, Joiada, Johanan,",
+        {
+          "fn": "12-22"
+        },
+        " and Jaddua, during the reign of Darius the Persian, the heads of the families of the Levites and priests were recorded."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 23
+        },
+        "As for the descendants of ",
+        {
+          "name": "Levi"
+        },
+        ", the family heads up to the days of Johanan son of Eliashib were recorded in the Book of the Chronicles.",
+        {
+          "fn": "12-23"
+        },
+        " ",
+        {
+          "c": 12,
+          "v": 24
+        },
+        "The leaders of the Levites were Hashabiah, Sherebiah, and ",
+        {
+          "name": "Jeshua"
+        },
+        " son of Kadmiel,",
+        {
+          "fn": "12-24"
+        },
+        " along with their associates, who stood across from them to give praise and thanksgiving as one section alternated with the other, as prescribed by ",
+        {
+          "name": "David"
+        },
+        " the man of God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 25
+        },
+        "Mattaniah, Bakbukiah, Obadiah, Meshullam, Talmon, and Akkub were gatekeepers who guarded the storerooms at the gates. ",
+        {
+          "c": 12,
+          "v": 26
+        },
+        "They served in the days of Joiakim son of ",
+        {
+          "name": "Jeshua"
+        },
+        ", the son of Jozadak,",
+        {
+          "fn": "12-26"
+        },
+        " and in the days of Nehemiah the governor and Ezra the priest and scribe."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 12,
+      "text": "The Dedication of the Wall",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 27
+        },
+        "At the dedication of the wall of Jerusalem, the Levites were sought out from all their homes and brought to Jerusalem to celebrate the joyous dedication with thanksgiving and singing, accompanied by cymbals, harps, and lyres. ",
+        {
+          "c": 12,
+          "v": 28
+        },
+        "The singers were also assembled from the region around Jerusalem, from the villages of the Netophathites, ",
+        {
+          "c": 12,
+          "v": 29
+        },
+        "from Beth-gilgal, and from the fields of Geba and Azmaveth, for they had built villages for themselves around Jerusalem. ",
+        {
+          "c": 12,
+          "v": 30
+        },
+        "After the priests and Levites had purified themselves, they purified the people, the gates, and the wall."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 31
+        },
+        "Then I brought the leaders of ",
+        {
+          "name": "Judah"
+        },
+        " up on the wall, and I appointed two great thanksgiving choirs. One was to proceed along the top of the wall",
+        {
+          "fn": "12-31"
+        },
+        " to the right, toward the Dung Gate. ",
+        {
+          "c": 12,
+          "v": 32
+        },
+        "Hoshaiah and half the leaders of ",
+        {
+          "name": "Judah"
+        },
+        " followed, ",
+        {
+          "c": 12,
+          "v": 33
+        },
+        "along with Azariah, Ezra, Meshullam, ",
+        {
+          "c": 12,
+          "v": 34
+        },
+        {
+          "name": "Judah"
+        },
+        ", ",
+        {
+          "name": "Benjamin"
+        },
+        ", Shemaiah, ",
+        {
+          "name": "Jeremiah"
+        },
+        ", ",
+        {
+          "c": 12,
+          "v": 35
+        },
+        "and some of the priests with trumpets, and also ",
+        {
+          "name": "Zechariah"
+        },
+        " son of Jonathan, the son of Shemaiah, the son of Mattaniah, the son of Micaiah,",
+        {
+          "fn": "12-35"
+        },
+        " the son of Zaccur, the son of ",
+        {
+          "name": "Asaph"
+        },
+        ", ",
+        {
+          "c": 12,
+          "v": 36
+        },
+        "and his associates—Shemaiah, Azarel, Milalai, Gilalai, Maai, Nethanel, ",
+        {
+          "name": "Judah"
+        },
+        ", and Hanani—with the musical instruments prescribed by ",
+        {
+          "name": "David"
+        },
+        " the man of God. Ezra the scribe led the procession. ",
+        {
+          "c": 12,
+          "v": 37
+        },
+        "At the Fountain Gate they went directly up the steps of the City of ",
+        {
+          "name": "David"
+        },
+        " on the ascent to the wall and passed above the house of ",
+        {
+          "name": "David"
+        },
+        " to the Water Gate on the east."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 38
+        },
+        "The second thanksgiving choir proceeded to the left, and I followed it with half the people along the top of the wall, past the Tower of the Ovens to the Broad Wall, ",
+        {
+          "c": 12,
+          "v": 39
+        },
+        "over the Gate of ",
+        {
+          "name": "Ephraim"
+        },
+        ", the Jeshanah Gate,",
+        {
+          "fn": "12-39"
+        },
+        " the Fish Gate, the Tower of Hananel, and the Tower of the Hundred, as far as the Sheep Gate. And they stopped at the Gate of the Guard."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 40
+        },
+        "The two thanksgiving choirs then stood in the house of God, as did I, along with the half of the officials accompanying me, ",
+        {
+          "c": 12,
+          "v": 41
+        },
+        "as well as the priests with their trumpets—",
+        {
+          "name": "Eliakim"
+        },
+        ", Maaseiah, Miniamin, Micaiah, Elioenai, ",
+        {
+          "name": "Zechariah"
+        },
+        ", and ",
+        {
+          "name": "Hananiah"
+        },
+        "— ",
+        {
+          "c": 12,
+          "v": 42
+        },
+        "and also Maaseiah, Shemaiah, ",
+        {
+          "name": "Eleazar"
+        },
+        ", Uzzi, Jehohanan, Malchijah, Elam, and Ezer. Then the choirs sang out under the direction of Jezrahiah."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 43
+        },
+        "On that day they offered great sacrifices, rejoicing because God had given them great joy. The women and children also rejoiced, so that the joy of Jerusalem was heard from afar."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 12,
+      "text": "Provisions for Temple Worship",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 44
+        },
+        "And on that same day men were appointed over the rooms that housed the supplies, contributions, firstfruits, and tithes. The portions specified by the Law for the priests and Levites were gathered into these storerooms from the fields of the villages, because ",
+        {
+          "name": "Judah"
+        },
+        " rejoiced over the priests and Levites who were serving."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 45
+        },
+        "They performed the service of their God and the service of purification, along with the singers and gatekeepers, as ",
+        {
+          "name": "David"
+        },
+        " and his son ",
+        {
+          "name": "Solomon"
+        },
+        " had prescribed. ",
+        {
+          "c": 12,
+          "v": 46
+        },
+        "For long ago, in the days of ",
+        {
+          "name": "David"
+        },
+        " and ",
+        {
+          "name": "Asaph"
+        },
+        ", there were directors for the singers and for the songs of praise and thanksgiving to God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 47
+        },
+        "So in the days of ",
+        {
+          "name": "Zerubbabel"
+        },
+        " and Nehemiah, all ",
+        {
+          "name": "Israel"
+        },
+        " contributed the daily portions for the singers and gatekeepers. They also set aside daily portions for the Levites, and the Levites set aside daily portions for the descendants of ",
+        {
+          "name": "Aaron"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 13,
+      "text": "Foreigners Excluded",
+      "id": "chapter13",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c_marker": 13
+        },
+        " ",
+        {
+          "c": 13,
+          "v": 1
+        },
+        "At that time the Book of Moses was read aloud in the hearing of the people, and in it they found the passage stating that no Ammonite or Moabite should ever enter God’s •community,",
+        {
+          "fn": "13-1"
+        },
+        " ",
+        {
+          "c": 13,
+          "v": 2
+        },
+        "because they had not met the Israelites with food and water, but had hired Balaam to call down a curse against them (although our God had turned the curse into a blessing)."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 3
+        },
+        "As soon as the people heard this law, they excluded from ",
+        {
+          "name": "Israel"
+        },
+        " all of foreign descent."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 13,
+      "text": "The Temple Purified",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 4
+        },
+        "Now before this, Eliashib the priest, a relative of Tobiah, had been put in charge of the storerooms of the house of our God ",
+        {
+          "c": 13,
+          "v": 5
+        },
+        "and had prepared for Tobiah a large room where they had previously stored the grain offerings, the frankincense, the temple articles, and the tithes of grain, new wine, and oil prescribed for the Levites, singers, and gatekeepers, along with the contributions for the priests."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 6
+        },
+        "While all this was happening, I was not in Jerusalem, because I had returned to Artaxerxes king of Babylon",
+        {
+          "fn": "13-6"
+        },
+        " in the thirty-second year of his reign. Some time later I obtained leave from the king ",
+        {
+          "c": 13,
+          "v": 7
+        },
+        "to return to Jerusalem. Then I discovered the evil that Eliashib had done on behalf of Tobiah by providing him a room in the courts of the house of God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 8
+        },
+        "And I was greatly displeased and threw all of Tobiah’s household goods out of the room. ",
+        {
+          "c": 13,
+          "v": 9
+        },
+        "Then I ordered that the rooms be purified, and I had the articles of the house of God restored to them, along with the grain offerings and frankincense."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 13,
+      "text": "Tithes Restored",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 13,
+      "html": "(<a href=\"Leviticus.html#27-30\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 27:30–34</a>; <a href=\"Deuteronomy.html#14-22\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 14:22–29</a>; <a href=\"Deuteronomy.html#26-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 26:1–15</a>)"
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 10
+        },
+        "I also learned that because the portions for the Levites had not been given to them, all the Levites and singers responsible for performing the service had gone back to their own fields. ",
+        {
+          "c": 13,
+          "v": 11
+        },
+        "So I rebuked the officials and asked, “Why has the house of God been neglected?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "Then I gathered the Levites and singers together and stationed them at their posts, ",
+        {
+          "c": 13,
+          "v": 12
+        },
+        "and all ",
+        {
+          "name": "Judah"
+        },
+        " brought a tenth of the grain, new wine, and oil into the storerooms. ",
+        {
+          "c": 13,
+          "v": 13
+        },
+        "I appointed as treasurers over the storerooms Shelemiah the priest, ",
+        {
+          "name": "Zadok"
+        },
+        " the scribe, and Pedaiah of the Levites, with Hanan son of Zaccur, the son of Mattaniah, to assist them, because they were considered trustworthy. They were responsible for distributing the supplies to their fellow Levites."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 14
+        },
+        "Remember me for this, O my God, and do not blot out my deeds of loving devotion for the house of my God and for its services."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 13,
+      "text": "The Sabbath Restored",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 13,
+      "html": "(<a href=\"Jeremiah.html#17-19\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 17:19–27</a>)"
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 15
+        },
+        "In those days I saw people in ",
+        {
+          "name": "Judah"
+        },
+        " treading winepresses on the Sabbath and bringing in grain and loading it on donkeys, along with wine, grapes, and figs. All kinds of goods were being brought into Jerusalem on the Sabbath day. So I warned them against selling food on that day. ",
+        {
+          "c": 13,
+          "v": 16
+        },
+        "Additionally, men of Tyre who lived there were importing fish and all kinds of merchandise and selling them on the Sabbath to the people of ",
+        {
+          "name": "Judah"
+        },
+        " in Jerusalem."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 17
+        },
+        "Then I rebuked the nobles of ",
+        {
+          "name": "Judah"
+        },
+        " and asked, “What is this evil you are doing—profaning the Sabbath day? ",
+        {
+          "c": 13,
+          "v": 18
+        },
+        "Did not your forefathers do the same things, so that our God brought all this disaster on us and on this city? And now you are rekindling his wrath against ",
+        {
+          "name": "Israel"
+        },
+        " by profaning the Sabbath!”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 19
+        },
+        "When the evening shadows began to fall on the gates of Jerusalem, just before the Sabbath, I ordered that the gates be shut and not opened until after the Sabbath. I posted some of my servants at the gates so that no load could enter on the Sabbath day."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 20
+        },
+        "Once or twice, the merchants and those who sell all kinds of goods camped outside Jerusalem, ",
+        {
+          "c": 13,
+          "v": 21
+        },
+        "but I warned them, “Why are you camping in front of the wall? If you do it again, I will lay hands on you.” From that time on, they did not return on the Sabbath. ",
+        {
+          "c": 13,
+          "v": 22
+        },
+        "Then I instructed the Levites to ",
+        {
+          "slot": "baptizo",
+          "form": "base"
+        },
+        " themselves and guard the gates in order to keep the Sabbath day holy."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "Remember me for this as well, O my God, and show me mercy according to your abundant loving devotion."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 13,
+      "text": "Intermarriage Forbidden",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 13,
+      "html": "(<a href=\"Ezra.html#9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 9:1–4</a>)"
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 23
+        },
+        "In those days I also saw •Judeans who had married women from Ashdod, Ammon, and Moab. ",
+        {
+          "c": 13,
+          "v": 24
+        },
+        "Half of their children spoke the language of Ashdod or of the other peoples, but could not speak Judean.",
+        {
+          "fn": "13-24"
+        },
+        " ",
+        {
+          "c": 13,
+          "v": 25
+        },
+        "I rebuked them and called down curses on them. I beat some of these men and pulled out their hair."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "Then I made them take an oath before God and said, “You must not give your daughters in marriage to their sons or take their daughters as wives for your sons or for yourselves! ",
+        {
+          "c": 13,
+          "v": 26
+        },
+        "Did not King ",
+        {
+          "name": "Solomon"
+        },
+        " of ",
+        {
+          "name": "Israel"
+        },
+        " sin in matters like this? There was not a king like him among many nations, and he was loved by his God, who made him king over all ",
+        {
+          "name": "Israel"
+        },
+        "—yet foreign women drew him into sin. ",
+        {
+          "c": 13,
+          "v": 27
+        },
+        "Must we now hear that you too are doing all this terrible evil and acting unfaithfully against our God by marrying foreign women?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 28
+        },
+        "Even one of the sons of Jehoiada son of Eliashib the high priest had become a son-in-law to Sanballat the Horonite. Therefore I drove him away from me."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 29
+        },
+        "Remember them, O my God, because they have defiled the priesthood and the covenant of the priesthood and of the Levites."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 30
+        },
+        "Thus I purified the priests and Levites from everything foreign, and I assigned specific duties to each of the priests and Levites. ",
+        {
+          "c": 13,
+          "v": 31
+        },
+        "I also arranged for contributions of wood at the appointed times, and for the firstfruits."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "Remember me, O my God, with favor."
+      ],
+      "classes": [
+        "m"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-1": "Chislev is the ninth month of the Hebrew lunar calendar, usually occurring within the months of November and December.",
+    "1-5": "Forms of the Hebrew <span class=\"tl\">chesed</span> are translated here and in most cases throughout the Scriptures as <span class=\"fq\">loving devotion</span>; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant.",
+    "1-9": "Or <span class=\"fqa\">to the extremity of the heavens</span>",
+    "1-9b": "<a href=\"Deuteronomy.html#30-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:1–4</a>",
+    "1-11": "More literally <span class=\"fqa\">to the prayer of your servant and to the prayer of your servants</span>",
+    "2-1": "Nisan is the first month of the Hebrew lunar calendar, usually occurring within the months of March and April.",
+    "2-7": "More literally <span class=\"fqa\">beyond the River</span>; also in verse 9",
+    "2-13": "Or <span class=\"fqa\">Dragon</span> or <span class=\"fqa\">Jackal</span>",
+    "3-5": "Or <span class=\"fqa\">their Lord</span> or <span class=\"fqa\">the governor</span>",
+    "3-6": "Or <span class=\"fqa\">The Old City Gate</span>",
+    "3-7": "More literally <span class=\"fqa\">the governor beyond the River</span>",
+    "3-13": "1,000 cubits is approximately 1,500 feet or 457.2 meters.",
+    "3-15": "Masoretic Hebrew; Syriac <span class=\"fqa\">Shallum</span>",
+    "3-15b": "<span class=\"fq\">Pool of Shelah</span> is another name for the Pool of Siloam.",
+    "3-18": "Two Hebrew manuscripts and Syriac (see also Septuagint Greek and <a href=\"Nehemiah.html#3-24\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 3:24</a>); most Hebrew manuscripts <span class=\"fqa\">Bavvai</span>",
+    "3-26": "Hebrew <span class=\"tl\">Nethinim</span>; also in verse 31",
+    "4-2": "Or <span class=\"fqa\">Will they commit themselves to God?</span>",
+    "4-5": "Or <span class=\"fqa\">have provoked you to anger before the builders</span>",
+    "4-10": "Or <span class=\"fqa\">Meanwhile, Judah said</span>",
+    "4-23": "Or <span class=\"fqa\">each carried his weapon in his right hand</span>",
+    "5-15": "40 shekels is approximately 1 pound or 453.6 grams of silver.",
+    "6-2": "Or <span class=\"fqa\">in Kephirim</span>",
+    "6-2b": "Or <span class=\"fqa\">in the valley</span>",
+    "6-6": "Hebrew <span class=\"tl\">Gashmu</span>, a variant of <span class=\"fqa\">Geshem</span>; see verse 1.",
+    "6-15": "Elul is the sixth month of the Hebrew lunar calendar, usually occurring within the months of August and September.",
+    "7-7": "Parallel text at <a href=\"Ezra.html#2-2\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:2</a> <span class=\"fq\">accompanied by Zerubbabel, Jeshua, Nehemiah, Seraiah, Reelaiah, Mordecai, Bilshan, Mispar, Bigvai, Rehum, and Baanah</span>",
+    "7-15": "<span class=\"fq\">Binnui</span> is a variant of <span class=\"fqa\">Bani</span>; see <a href=\"Ezra.html#2-10\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:10</a>.",
+    "7-24": "<span class=\"fq\">Hariph</span> is a variant of <span class=\"fqa\">Jorah</span>; see <a href=\"Ezra.html#2-18\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:18</a>.",
+    "7-25": "<span class=\"fq\">Gibeon</span> is a variant of <span class=\"fqa\">Gibbar</span>; see <a href=\"Ezra.html#2-20\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:20</a>.",
+    "7-28": "<span class=\"fq\">Beth-azmaveth</span> is a variant of <span class=\"fqa\">Azmaveth</span>; see <a href=\"Ezra.html#2-24\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:24</a>.",
+    "7-33": "Or <span class=\"fqa\">of West Nebo</span>",
+    "7-34": "Or <span class=\"fqa\">of West Elam</span>",
+    "7-36": "More literally <span class=\"fqa\">the sons</span>; here and in verse 37",
+    "7-43": "<span class=\"fq\">Hodevah</span> is a variant of <span class=\"fqa\">Hodaviah</span>; see <a href=\"Ezra.html#2-40\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:40</a>.",
+    "7-46": "Hebrew <span class=\"tl\">Nethinim</span>; also in verses 60 and 73",
+    "7-47": "<span class=\"fq\">Sia</span> is a variant of <span class=\"fqa\">Siaha</span>; see <a href=\"Ezra.html#2-44\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:44</a>.",
+    "7-52": "<span class=\"fq\">Nephushesim</span> is a variant of <span class=\"fqa\">Nephusim</span>; see <a href=\"Ezra.html#2-50\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:50</a>.",
+    "7-54": "<span class=\"fq\">Bazlith</span> is a variant of <span class=\"fqa\">Bazluth</span>; see <a href=\"Ezra.html#2-52\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:52</a>.",
+    "7-57": "<span class=\"fq\">Perida</span> is a variant of <span class=\"fqa\">Peruda</span>; see <a href=\"Ezra.html#2-55\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:55</a>.",
+    "7-59": "<span class=\"fq\">Amon</span> is a variant of <span class=\"fqa\">Ami</span>; see <a href=\"Ezra.html#2-57\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:57</a>.",
+    "7-61": "<span class=\"fq\">Addon</span> is a variant of <span class=\"fqa\">Addan</span>; see <a href=\"Ezra.html#2-59\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:59</a>.",
+    "7-65": "More literally <span class=\"fqa\">Lights and Perfections</span>",
+    "7-68": "Some Hebrew manuscripts (see also <a href=\"Ezra.html#2-66\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:66</a>); most Hebrew manuscripts do not include this verse.",
+    "7-70": "Or 1,000 gold drachmas; that is, approximately 18.5 pounds or 8.4 kilograms of gold coins",
+    "7-71": "Or 20,000 gold drachmas; that is, approximately 370.4 pounds or 168 kilograms of gold coins; also in verse 72",
+    "7-71b": "Or 2,200 silver minas; that is, approximately 1.38 tons or 1.25 metric tons of silver",
+    "7-72": "Or 2,000 silver minas; that is, approximately 1.26 tons or 1.14 metric tons of silver",
+    "8-8": "Or <span class=\"fqa\">translating it</span> or <span class=\"fqa\">paragraph by paragraph</span>",
+    "8-14": "Or <span class=\"fqa\">tabernacles</span> or <span class=\"fqa\">shelters</span>; also in verses 15, 16, and 17",
+    "8-15": "Or <span class=\"fqa\">pine</span>; more literally <span class=\"fqa\">oil tree</span>",
+    "8-15b": "See <a href=\"Leviticus.html#23-37\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:37–40</a>.",
+    "8-17": "Hebrew <span class=\"tl\">Jeshua</span>, a variant of <span class=\"fqa\">Joshua</span>",
+    "9-9": "Or <span class=\"fqa\">the Sea of Reeds</span>",
+    "9-17": "Septuagint Greek and a few Hebrew manuscripts; Masoretic Hebrew <span class=\"fqa\">to return them to their bondage in their rebellion</span>",
+    "9-22": "One Hebrew manuscript and Septuagint Greek; most Hebrew manuscripts <span class=\"fqa\">Sihon, the country of the</span>",
+    "9-30": "More literally <span class=\"fqa\">into the hands of the peoples of the lands</span>",
+    "10-8": "<span class=\"fq\">Bilgai</span> is a variant of <span class=\"fqa\">Bilgah</span>; see <a href=\"Nehemiah.html#12-5\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 12:5</a>.",
+    "10-28": "Hebrew <span class=\"tl\">Nethinim</span>",
+    "10-32": "A third of a shekel is approximately 0.13 ounces or 3.8 grams, probably of silver.",
+    "11-1": "More literally <span class=\"fqa\">nine hands</span>",
+    "11-3": "Hebrew <span class=\"tl\">Nethinim</span>; also in verse 21",
+    "11-5": "Or <span class=\"fqa\">of the Shilonite</span>",
+    "11-9": "Or <span class=\"fqa\">was over the Second Quarter of the city</span>, a newer section of Jerusalem; or <span class=\"fqa\">was second in command of the city</span>",
+    "11-10": "Or <span class=\"fqa\">Jedaiah; the son of Joiarib;</span>",
+    "11-14": "Most Septuagint Greek manuscripts; Masoretic Hebrew <span class=\"fqa\">their associates</span>",
+    "11-22": "<span class=\"fq\">Mica</span> is a variant of <span class=\"fqa\">Micaiah</span>; see <a href=\"Nehemiah.html#12-35\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 12:35</a>.",
+    "11-24": "More literally <span class=\"fqa\">hand</span>",
+    "11-35": "Hebrew <span class=\"tl\">Ge-harashim</span>",
+    "12-2": "<span class=\"fq\">Malluch</span> is a variant of <span class=\"fqa\">Malluchi</span>; see verse 14.",
+    "12-3": "<span class=\"fq\">Rehum</span> is a variant of <span class=\"fqa\">Harim</span>; see verse 15, <a href=\"Nehemiah.html#7-42\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:42</a>, and <a href=\"Ezra.html#2-39\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:39</a>.",
+    "12-4": "Many Hebrew manuscripts and Vulgate (see also verse 16); most Masoretic Hebrew manuscripts <span class=\"fqa\">Ginnethoi</span>",
+    "12-5": "<span class=\"fq\">Mijamin</span> is a variant of <span class=\"fqa\">Miniamin</span>; see verse 17.",
+    "12-5b": "<span class=\"fq\">Maadiah</span> is a variant of <span class=\"fqa\">Moadiah</span>; see verse 17.",
+    "12-5c": "<span class=\"fq\">Bilgah</span> is a variant of <span class=\"fqa\">Bilgai</span>; also in verse 18; see <a href=\"Nehemiah.html#10-8\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 10:8</a>.",
+    "12-11": "<span class=\"fq\">Jonathan</span> is a variant of <span class=\"fqa\">Johanan</span>; see verse 22.",
+    "12-14": "<span class=\"fq\">Malluchi</span> is a variant of <span class=\"fqa\">Malluch</span>; see verse 2.",
+    "12-14b": "<span class=\"fq\">Shebaniah</span> is a variant of <span class=\"fqa\">Shecaniah</span>; see verse 3; see also Syriac and some Hebrew and Septuagint Greek manuscripts.",
+    "12-15": "<span class=\"fq\">Meraioth</span> is a variant of <span class=\"fqa\">Meremoth</span>; see verse 3 and also some Septuagint Greek manuscripts.",
+    "12-17": "<span class=\"fq\">Moadiah</span> is a variant of <span class=\"fqa\">Maadiah</span>; see verse 5.",
+    "12-20": "<span class=\"fq\">Sallai</span> is a variant of <span class=\"fqa\">Sallu</span>; see verse 7.",
+    "12-22": "<span class=\"fq\">Johanan</span> is a variant of <span class=\"fqa\">Jonathan</span>; see verse 11.",
+    "12-23": "Or <span class=\"fqa\">the Book of the Annals</span> or <span class=\"fqa\">the Book of the Historical Events</span>",
+    "12-24": "Or <span class=\"fqa\">Sherebiah, Jeshua, Binnui, and Kadmiel</span>",
+    "12-26": "<span class=\"fq\">Jozadak</span> is a variant of <span class=\"fqa\">Jehozadak</span>; see <a href=\"1_Chronicles.html#6-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:14</a>.",
+    "12-31": "Or <span class=\"fqa\">alongside the wall</span>; also in verse 38",
+    "12-35": "<span class=\"fq\">Micaiah</span> is a variant of <span class=\"fqa\">Mica</span>; see <a href=\"Nehemiah.html#11-22\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 11:22</a>.",
+    "12-39": "Or <span class=\"fqa\">the Old City Gate</span>",
+    "13-1": "See <a href=\"Deuteronomy.html#23-3\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 23:3–6</a>.",
+    "13-6": "Artaxerxes king of Persia is identified here as the king of Babylon because Persia had conquered the Babylonian Empire.",
+    "13-24": "That is, Hebrew, or perhaps the dialect of Hebrew specific to the land of Judah (see •Judean)"
+  },
+  "title_parts": [
+    "Nehemiah"
+  ]
+}

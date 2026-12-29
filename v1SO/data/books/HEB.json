@@ -1,0 +1,5224 @@
+{
+  "book": "HEB",
+  "title": "To the Hebrews",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "The Supremacy of the Son",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"Colossians.html#1-15\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 1:15–23</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "On many past occasions and in many different ways, God spoke to our fathers through the prophets. ",
+        {
+          "c": 1,
+          "v": 2
+        },
+        "But in these last days he has spoken to us by his Son,",
+        {
+          "fn": "1-2"
+        },
+        " whom he appointed heir of all things, and through whom he made the universe.",
+        {
+          "fn": "1-2b"
+        }
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 3
+        },
+        "The Son is the radiance of God’s glory and the exact representation of his nature, upholding all things by his powerful word. After he had provided purification for sins, he sat down at the right hand of the Majesty on high. ",
+        {
+          "c": 1,
+          "v": 4
+        },
+        "So he became as far superior to the messengers as the name he has inherited is excellent beyond theirs. ",
+        {
+          "c": 1,
+          "v": 5
+        },
+        "For to which of the messengers did God ever say:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“You are my Son;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "today I have become your Father”?",
+        {
+          "fn": "1-5"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "Or again:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“I will be his Father,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and he will be my Son”?",
+        {
+          "fn": "1-5b"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 6
+        },
+        "And again, when God brings his firstborn into the world, he says:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“Let all God’s messengers worship him.”",
+        {
+          "fn": "1-6"
+        }
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 7
+        },
+        "Now about the messengers he says:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“He makes his messengers winds,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "his servants flames of fire.”",
+        {
+          "fn": "1-7"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 8
+        },
+        "But about the Son he says:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“Your throne, O God, endures forever and ever,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and justice is the scepter of your kingdom."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 9
+        },
+        "You have loved righteousness"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and hated wickedness;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "therefore God, your God, has anointed you"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "above your companions with the oil of joy.”",
+        {
+          "fn": "1-9"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 10
+        },
+        "And:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“In the beginning, O Lord, you laid the foundations of the earth,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and the heavens are the work of your hands."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 11
+        },
+        "They will perish, but you remain;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "they will all wear out like a garment."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 12
+        },
+        "You will roll them up like a robe;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "like a garment",
+        {
+          "fn": "1-12"
+        },
+        " they will be changed;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "but you remain the same,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and your years will never end.”",
+        {
+          "fn": "1-12b"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 13
+        },
+        "Yet to which of the messengers did God ever say:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“Sit at my right hand"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "until I make your enemies a footstool for your feet”?",
+        {
+          "fn": "1-13"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 14
+        },
+        "Are not the messengers",
+        {
+          "fn": "1-14"
+        },
+        " ministering spirits sent to serve those who will inherit salvation?"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Salvation Confirmed",
+      "id": "chapter2",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c_marker": 2
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 1
+        },
+        "We must pay closer attention, therefore, to what we have heard, so that we do not drift away. ",
+        {
+          "c": 2,
+          "v": 2
+        },
+        "For if the message spoken by messengers was binding, and every transgression and disobedience received its just punishment, ",
+        {
+          "c": 2,
+          "v": 3
+        },
+        "how shall we escape if we neglect such a great salvation?"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "This salvation was first announced by ",
+        {
+          "name": "HWHI"
+        },
+        ", was confirmed to us by those who heard him, ",
+        {
+          "c": 2,
+          "v": 4
+        },
+        "and was affirmed by God through signs, wonders, various miracles, and gifts of the Holy Spirit distributed according to his will."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Jesus like His Brothers",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 5
+        },
+        "For it is not to messengers that he has subjected the world to come, about which we are speaking. ",
+        {
+          "c": 2,
+          "v": 6
+        },
+        "But somewhere it is testified in these words:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“What is man that you are mindful of him,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "or the son of man that you care for him?"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 7
+        },
+        "You made him a little lower",
+        {
+          "fn": "2-7"
+        },
+        " than the messengers;"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "you crowned him with glory and honor",
+        {
+          "fn": "2-7b"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 8
+        },
+        "and placed everything under his feet.”",
+        {
+          "fn": "2-8"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "When God subjected all things to him, he left nothing outside of his control. Yet at present we do not see everything subject to him. ",
+        {
+          "c": 2,
+          "v": 9
+        },
+        "But we see ",
+        {
+          "name": "Jesus"
+        },
+        ", who was made a little lower than the messengers, now crowned with glory and honor because he suffered death, so that by the grace of God he might taste death for everyone."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 10
+        },
+        "In bringing many sons to glory, it was fitting for God, for whom and through whom all things exist, to make the author",
+        {
+          "fn": "2-10"
+        },
+        " of their salvation perfect through suffering. ",
+        {
+          "c": 2,
+          "v": 11
+        },
+        "For both the one who sanctifies and those who are sanctified are of the same family. So ",
+        {
+          "name": "Jesus"
+        },
+        " is not ashamed to call them brothers. ",
+        {
+          "c": 2,
+          "v": 12
+        },
+        "He says:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“I will proclaim your name to my brothers;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "I will sing your praises in the midst of the •community gathering.”",
+        {
+          "fn": "2-12"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 13
+        },
+        "And again:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“I will put my trust in him.”",
+        {
+          "fn": "2-13"
+        }
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "And once again:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“Here am I, and the children God has given me.”",
+        {
+          "fn": "2-13b"
+        }
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 14
+        },
+        "Now since the children have flesh and blood, he too shared in their humanity, so that by his death he might destroy him who holds the power of death, that is, the •Accuser, ",
+        {
+          "c": 2,
+          "v": 15
+        },
+        "and free those who all their lives were held in slavery by their fear of death."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 16
+        },
+        "For surely it is not the messengers he helps, but the descendants of ",
+        {
+          "name": "Abraham"
+        },
+        ". ",
+        {
+          "c": 2,
+          "v": 17
+        },
+        "For this reason he had to be made like his brothers in every way, so that he might become a merciful and faithful high priest in service to God, in order to make atonement",
+        {
+          "fn": "2-17"
+        },
+        " for the sins of the people. ",
+        {
+          "c": 2,
+          "v": 18
+        },
+        "Because he himself suffered when he was tempted, he is able to help those who are being tempted."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "Jesus Our Emissary and High Priest",
+      "id": "chapter3",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c_marker": 3
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 1
+        },
+        "Therefore, holy brothers, who share in the heavenly calling, set your focus on ",
+        {
+          "name": "Jesus"
+        },
+        ", the emissary and high priest whom we confess. ",
+        {
+          "c": 3,
+          "v": 2
+        },
+        "He was faithful to the One who appointed him, just as Moses was faithful in all God’s house.",
+        {
+          "fn": "3-2"
+        }
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 3
+        },
+        "For ",
+        {
+          "name": "Jesus"
+        },
+        " has been counted worthy of greater glory than Moses, just as the builder of a house has greater honor than the house itself. ",
+        {
+          "c": 3,
+          "v": 4
+        },
+        "And every house is built by someone, but God is the builder of everything."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 5
+        },
+        "Now Moses was faithful as a servant in all God’s house,",
+        {
+          "fn": "3-5"
+        },
+        " testifying to what would be spoken later. ",
+        {
+          "c": 3,
+          "v": 6
+        },
+        "But ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " is faithful as the Son over God’s house. And we are his house, if we hold firmly",
+        {
+          "fn": "3-6"
+        },
+        " to our confidence and the hope of which we boast."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "Do Not Harden Your Hearts",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 3,
+      "html": "(<a href=\"Psalms.html#95-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 95:1–11</a>)"
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 7
+        },
+        "Therefore, as the Holy Spirit says:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "“Today, if you hear his voice,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 8
+        },
+        "do not harden your hearts,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "as you did in the rebellion,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "in the day of testing in the wilderness,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 9
+        },
+        "where your fathers tested and tried me,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and for forty years saw my works."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 10
+        },
+        "Therefore I was angry with that generation,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and I said,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "‘Their hearts are always going astray,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "and they have not known my ways.’"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 11
+        },
+        "So I swore on oath in my anger,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "‘They shall never enter my rest.’”",
+        {
+          "fn": "3-11"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "The Peril of Unbelief",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 12
+        },
+        "See to it, brothers, that none of you has a wicked heart of unbelief that turns away from the living God. ",
+        {
+          "c": 3,
+          "v": 13
+        },
+        "But exhort one another daily, as long as it is called today, so that none of you may be hardened by sin’s deceitfulness."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 14
+        },
+        "We have come to share in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " if we hold firmly to the end the assurance we had at first. ",
+        {
+          "c": 3,
+          "v": 15
+        },
+        "As it has been said:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "“Today, if you hear his voice,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "do not harden your hearts,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "as you did in the rebellion.”",
+        {
+          "fn": "3-15"
+        }
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 16
+        },
+        "For who were the ones who heard and rebelled? Were they not all those Moses led out of Egypt? ",
+        {
+          "c": 3,
+          "v": 17
+        },
+        "And with whom was God angry for forty years? Was it not with those who sinned, whose bodies fell in the wilderness? ",
+        {
+          "c": 3,
+          "v": 18
+        },
+        "And to whom did he swear that they would never enter his rest? Was it not to those who disobeyed? ",
+        {
+          "c": 3,
+          "v": 19
+        },
+        "So we see that it was because of their unbelief that they were unable to enter."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "The Sabbath Rest",
+      "id": "chapter4",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 4,
+      "html": "(<a href=\"Genesis.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 2:1–3</a>; <a href=\"Exodus.html#16-22\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 16:22–30</a>)"
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c_marker": 4
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 1
+        },
+        "Therefore, while the promise of entering his rest still stands, let us be careful that none of you be deemed to have fallen short of it. ",
+        {
+          "c": 4,
+          "v": 2
+        },
+        "For we also received the good news just as they did; but the message they heard was of no value to them, since they did not share the faith of those who comprehended it.",
+        {
+          "fn": "4-2"
+        }
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 3
+        },
+        "Now we who have believed enter that rest. As for the others, it is just as God has said:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "“So I swore on oath in my anger,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "‘They shall never enter my rest.’”",
+        {
+          "fn": "4-3"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "And yet his works have been finished since the foundation of the world. ",
+        {
+          "c": 4,
+          "v": 4
+        },
+        "For somewhere he has spoken about the seventh day in this manner: “And on the seventh day God rested from all his works.”",
+        {
+          "fn": "4-4"
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 5
+        },
+        "And again, as he says in the passage above: “They shall never enter my rest.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 6
+        },
+        "Since, then, it remains for some to enter his rest, and since those who formerly heard the good news did not enter because of their disobedience, ",
+        {
+          "c": 4,
+          "v": 7
+        },
+        "God again designated a certain day as “Today,” when a long time later he spoke through ",
+        {
+          "name": "David"
+        },
+        " as was just stated: “Today, if you hear his voice, do not harden your hearts.”",
+        {
+          "fn": "4-7"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 8
+        },
+        "For if ",
+        {
+          "name": "Joshua"
+        },
+        " had given them rest, God would not have spoken later about another day. ",
+        {
+          "c": 4,
+          "v": 9
+        },
+        "There remains, then, a Sabbath rest for the people of God. ",
+        {
+          "c": 4,
+          "v": 10
+        },
+        "For whoever enters God’s rest also rests from his own work, just as God did from his. ",
+        {
+          "c": 4,
+          "v": 11
+        },
+        "Let us, therefore, make every effort to enter that rest, so that no one will fall by following the same pattern of disobedience."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "The Living Word",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 4,
+      "html": "(<a href=\"2_Timothy.html#3-10\" rel=\"noopener noreferrer\" target=\"_blank\">2 Timothy 3:10–17</a>)"
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 12
+        },
+        "For the word of God is living and active. Sharper than any double-edged sword, it pierces even to dividing soul and spirit, joints and marrow. It judges the thoughts and intentions of the heart. ",
+        {
+          "c": 4,
+          "v": 13
+        },
+        "Nothing in all creation is hidden from God’s sight; everything is uncovered and exposed before the eyes of him to whom we must give account."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 14
+        },
+        "Therefore, since we have a great high priest who has passed through the heavens, ",
+        {
+          "name": "Jesus"
+        },
+        " the Son of God, let us hold firmly to what we profess. ",
+        {
+          "c": 4,
+          "v": 15
+        },
+        "For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin. ",
+        {
+          "c": 4,
+          "v": 16
+        },
+        "Let us then approach the throne of grace with confidence, so that we may receive mercy and find grace to help us in our time of need."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "The Perfect High Priest",
+      "id": "chapter5",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 5,
+      "html": "(<a href=\"Psalms.html#110-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 110:1–7</a>)"
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c_marker": 5
+        },
+        " ",
+        {
+          "c": 5,
+          "v": 1
+        },
+        "Every high priest is appointed from among men to represent them in matters relating to God, to offer gifts and sacrifices for sins. ",
+        {
+          "c": 5,
+          "v": 2
+        },
+        "He is able to deal gently with those who are ignorant and misguided, since he himself is subject to weakness. ",
+        {
+          "c": 5,
+          "v": 3
+        },
+        "That is why he is obligated to offer sacrifices for his own sins, as well as for the sins of the people."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 4
+        },
+        "No one takes this honor upon himself; he must be called by God, just as ",
+        {
+          "name": "Aaron"
+        },
+        " was. ",
+        {
+          "c": 5,
+          "v": 5
+        },
+        "So also ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " did not take upon himself the glory of becoming a high priest, but he was called by the One who said to him:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "“You are my Son;"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "today I have become your Father.”",
+        {
+          "fn": "5-5"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 6
+        },
+        "And in another passage God says:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "“You are a priest forever"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "in the order of ",
+        {
+          "name": "Melchizedek"
+        },
+        ".”",
+        {
+          "fn": "5-6"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 7
+        },
+        "During the days of ",
+        {
+          "name": "Jesus"
+        },
+        "’ earthly life, he offered up prayers and petitions with loud cries and tears to the one who could save him from death, and he was heard because of his reverence. ",
+        {
+          "c": 5,
+          "v": 8
+        },
+        "Although he was a Son, he learned obedience from what he suffered. ",
+        {
+          "c": 5,
+          "v": 9
+        },
+        "And having been made perfect, he became the source of eternal salvation to all who obey him ",
+        {
+          "c": 5,
+          "v": 10
+        },
+        "and was designated by God as high priest in the order of ",
+        {
+          "name": "Melchizedek"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Milk and Solid Food",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 5,
+      "html": "(<a href=\"1_Corinthians.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 3:1–9</a>)"
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 11
+        },
+        "We have much to say about this, but it is hard to explain, because you are dull of hearing. ",
+        {
+          "c": 5,
+          "v": 12
+        },
+        "Although by this time you ought to be teachers, you need someone to reteach you the basic principles of God’s word.",
+        {
+          "fn": "5-12"
+        },
+        " You need milk, not solid food!"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 13
+        },
+        "For everyone who lives on milk is still an infant, inexperienced in the message of righteousness. ",
+        {
+          "c": 5,
+          "v": 14
+        },
+        "But solid food is for the mature, who by constant use have trained their senses to distinguish good from evil."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "A Call to Maturity",
+      "id": "chapter6",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c_marker": 6
+        },
+        " ",
+        {
+          "c": 6,
+          "v": 1
+        },
+        "Therefore let us leave the elementary teachings about ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " and go on to maturity, not laying again the foundation of repentance from dead works,",
+        {
+          "fn": "6-1"
+        },
+        " and of faith in God, ",
+        {
+          "c": 6,
+          "v": 2
+        },
+        "instruction about •cleansings, the laying on of hands, the resurrection of the dead, and eternal judgment. ",
+        {
+          "c": 6,
+          "v": 3
+        },
+        "And this we will do, if God permits."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 4
+        },
+        "It is impossible for those who have once been enlightened, who have tasted the heavenly gift, who have shared in the Holy Spirit, ",
+        {
+          "c": 6,
+          "v": 5
+        },
+        "who have tasted the goodness of the word of God and the powers of the coming age— ",
+        {
+          "c": 6,
+          "v": 6
+        },
+        "and then have fallen away—to be restored to repentance, because they themselves are crucifying the Son of God all over again and subjecting him to open shame."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 7
+        },
+        "For land that drinks in the rain often falling on it and that produces a crop useful to those for whom it is tended receives the blessing of God. ",
+        {
+          "c": 6,
+          "v": 8
+        },
+        "But land that produces thorns and thistles is worthless, and its curse is imminent. In the end it will be burned."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 9
+        },
+        "Even though we speak like this, beloved, we are convinced of better things in your case—things that accompany salvation. ",
+        {
+          "c": 6,
+          "v": 10
+        },
+        "For God is not unjust. He will not forget your work and the love you have shown for his name as you have ministered to his holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        " and continue to do so."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 11
+        },
+        "We want each of you to show this same diligence to the very end, in order to make your hope sure. ",
+        {
+          "c": 6,
+          "v": 12
+        },
+        "Then you will not be sluggish, but will imitate those who through faith and patience inherit what has been promised."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "God’s Unchangeable Promise",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 13
+        },
+        "When God made his promise to ",
+        {
+          "name": "Abraham"
+        },
+        ", since he had no one greater to swear by, he swore by himself, ",
+        {
+          "c": 6,
+          "v": 14
+        },
+        "saying, “I will surely bless you and multiply your descendants.”",
+        {
+          "fn": "6-14"
+        },
+        " ",
+        {
+          "c": 6,
+          "v": 15
+        },
+        "And so ",
+        {
+          "name": "Abraham"
+        },
+        ", after waiting patiently, obtained the promise."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 16
+        },
+        "Men swear by someone greater than themselves, and their oath serves as a confirmation to end all argument. ",
+        {
+          "c": 6,
+          "v": 17
+        },
+        "So when God wanted to make the unchanging nature of his purpose very clear to the heirs of the promise, he guaranteed it with an oath. ",
+        {
+          "c": 6,
+          "v": 18
+        },
+        "Thus by two unchangeable things in which it is impossible for God to lie, we who have fled to take hold of the hope set before us may be strongly encouraged."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 19
+        },
+        "We have this hope as an anchor for the soul, firm and secure. It enters the inner sanctuary behind the curtain, ",
+        {
+          "c": 6,
+          "v": 20
+        },
+        "where ",
+        {
+          "name": "Jesus"
+        },
+        " our forerunner has entered on our behalf. He has become a high priest forever in the order of ",
+        {
+          "name": "Melchizedek"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 7,
+      "text": "Melchizedek and Abraham",
+      "id": "chapter7",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 7,
+      "html": "(<a href=\"Genesis.html#14-17\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 14:17–24</a>)"
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c_marker": 7
+        },
+        " ",
+        {
+          "c": 7,
+          "v": 1
+        },
+        "This ",
+        {
+          "name": "Melchizedek"
+        },
+        " was king of Salem and priest of God Most High.",
+        {
+          "fn": "7-1"
+        },
+        " He met ",
+        {
+          "name": "Abraham"
+        },
+        " returning from the slaughter of the kings and blessed him, ",
+        {
+          "c": 7,
+          "v": 2
+        },
+        "and ",
+        {
+          "name": "Abraham"
+        },
+        " apportioned to him a tenth of everything. First, his name means “king of righteousness.” Then also, “king of Salem” means “king of peace.” ",
+        {
+          "c": 7,
+          "v": 3
+        },
+        "Without father or mother or genealogy, without beginning of days or end of life, like the Son of God, he remains a priest for all time."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 4
+        },
+        "Consider how great ",
+        {
+          "name": "Melchizedek"
+        },
+        " was: Even the patriarch ",
+        {
+          "name": "Abraham"
+        },
+        " gave him a tenth of the plunder. ",
+        {
+          "c": 7,
+          "v": 5
+        },
+        "Now the law commands the sons of ",
+        {
+          "name": "Levi"
+        },
+        " who become priests to collect a tenth from the people—that is, from their brothers—though they too are descended from ",
+        {
+          "name": "Abraham"
+        },
+        ". ",
+        {
+          "c": 7,
+          "v": 6
+        },
+        "But ",
+        {
+          "name": "Melchizedek"
+        },
+        ", who did not trace his descent from ",
+        {
+          "name": "Levi"
+        },
+        ", collected a tenth from ",
+        {
+          "name": "Abraham"
+        },
+        " and blessed him who had the promises. ",
+        {
+          "c": 7,
+          "v": 7
+        },
+        "And indisputably, the lesser is blessed by the greater."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 8
+        },
+        "In the case of the Levites, mortal men collect the tenth; but in the case of ",
+        {
+          "name": "Melchizedek"
+        },
+        ", it is affirmed that he lives on. ",
+        {
+          "c": 7,
+          "v": 9
+        },
+        "And so to speak, ",
+        {
+          "name": "Levi"
+        },
+        ", who collects the tenth, paid the tenth through ",
+        {
+          "name": "Abraham"
+        },
+        ". ",
+        {
+          "c": 7,
+          "v": 10
+        },
+        "For when ",
+        {
+          "name": "Melchizedek"
+        },
+        " met ",
+        {
+          "name": "Abraham"
+        },
+        ", ",
+        {
+          "name": "Levi"
+        },
+        " was still in the loin of his ancestor."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 7,
+      "text": "A Superior Priesthood",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 11
+        },
+        "Now if perfection could have been attained through the Levitical priesthood (for on this basis the people received the law), why was there still need for another priest to appear—one in the order of ",
+        {
+          "name": "Melchizedek"
+        },
+        " and not in the order of ",
+        {
+          "name": "Aaron"
+        },
+        "? ",
+        {
+          "c": 7,
+          "v": 12
+        },
+        "For when the priesthood is changed, the law must be changed as well."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 13
+        },
+        "He of whom these things are said belonged to a different tribe, from which no one has ever served at the altar. ",
+        {
+          "c": 7,
+          "v": 14
+        },
+        "For it is clear that our Lord descended from ",
+        {
+          "name": "Judah"
+        },
+        ", a tribe as to which Moses said nothing about priests."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 15
+        },
+        "And this point is even more clear if another priest like ",
+        {
+          "name": "Melchizedek"
+        },
+        " appears, ",
+        {
+          "c": 7,
+          "v": 16
+        },
+        "one who has become a priest not by a law of succession, but by the power of an indestructible life. ",
+        {
+          "c": 7,
+          "v": 17
+        },
+        "For it is testified:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "“You are a priest forever"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "in the order of ",
+        {
+          "name": "Melchizedek"
+        },
+        ".”",
+        {
+          "fn": "7-17"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 18
+        },
+        "So the former commandment is set aside because it was weak and useless ",
+        {
+          "c": 7,
+          "v": 19
+        },
+        "(for the law made nothing perfect), and a better hope is introduced, by which we draw near to God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 20
+        },
+        "And none of this happened without an oath. For others became priests without an oath, ",
+        {
+          "c": 7,
+          "v": 21
+        },
+        "but ",
+        {
+          "name": "Jesus"
+        },
+        " became a priest with an oath by the One who said to him:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "“",
+        {
+          "name": "HWHI"
+        },
+        " has sworn and will not change his mind:"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "‘You are a priest forever.’”",
+        {
+          "fn": "7-21"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 22
+        },
+        "Because of this oath, ",
+        {
+          "name": "Jesus"
+        },
+        " has become the guarantee of a better covenant."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 23
+        },
+        "Now there have been many other priests, since death prevented them from continuing in office. ",
+        {
+          "c": 7,
+          "v": 24
+        },
+        "But because ",
+        {
+          "name": "Jesus"
+        },
+        " lives forever, he has a permanent priesthood. ",
+        {
+          "c": 7,
+          "v": 25
+        },
+        "Therefore he is able to save completely",
+        {
+          "fn": "7-25"
+        },
+        " those who draw near to God through him, since he always lives to intercede for them."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 26
+        },
+        "Such a high priest truly befits us—one who is holy, innocent, undefiled, set apart from sinners, and exalted above the heavens. ",
+        {
+          "c": 7,
+          "v": 27
+        },
+        "Unlike the other high priests, he does not need to offer daily sacrifices, first for his own sins and then for the sins of the people; he sacrificed for sin once for all when he offered up himself. ",
+        {
+          "c": 7,
+          "v": 28
+        },
+        "For the law appoints as high priests men who are weak; but the oath, which came after the law, appointed the Son, who has been made perfect forever."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 8,
+      "text": "The Eternal Priesthood of the Anointed One",
+      "id": "chapter8",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c_marker": 8
+        },
+        " ",
+        {
+          "c": 8,
+          "v": 1
+        },
+        "The point of what we are saying is this: We do have such a high priest, who sat down at the right hand of the throne of the Majesty in heaven, ",
+        {
+          "c": 8,
+          "v": 2
+        },
+        "and who ministers in the sanctuary and true •home set up by ",
+        {
+          "name": "HWHI"
+        },
+        ", not by man. ",
+        {
+          "c": 8,
+          "v": 3
+        },
+        "And since every high priest is appointed to offer both gifts and sacrifices, it was necessary for this One also to have something to offer."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 4
+        },
+        "Now if he were on earth, he would not be a priest, since there are already priests who offer gifts according to the law. ",
+        {
+          "c": 8,
+          "v": 5
+        },
+        "The place where they serve is a copy and shadow of what is in heaven. This is why Moses was warned when he was about to build the home: “See to it that you make everything according to the pattern shown you on the mountain.”",
+        {
+          "fn": "8-5"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 8,
+      "text": "The New Covenant",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 8,
+      "html": "(<a href=\"Jeremiah.html#31-26\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 31:26–40</a>)"
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 6
+        },
+        "Now, however, ",
+        {
+          "name": "Jesus"
+        },
+        " has received a much more excellent ministry, just as the covenant he mediates is better and is founded on better promises. ",
+        {
+          "c": 8,
+          "v": 7
+        },
+        "For if that first covenant had been without fault, no place would have been sought for a second. ",
+        {
+          "c": 8,
+          "v": 8
+        },
+        "But God found fault with the people and said:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "“Behold, the days are coming, declares ",
+        {
+          "name": "HWHI"
+        },
+        ","
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "when I will make a new covenant"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "with the house of ",
+        {
+          "name": "Israel"
+        }
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "and with the house of ",
+        {
+          "name": "Judah"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 9
+        },
+        "It will not be like the covenant"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "I made with their fathers"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "when I took them by the hand"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "to lead them out of the land of Egypt,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "because they did not abide by my covenant,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "and I disregarded them,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "qr"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 10
+        },
+        "For this is the covenant I will make"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "with the house of ",
+        {
+          "name": "Israel"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "after those days,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "declares ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "I will put my laws in their minds"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "and inscribe them on their hearts."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "And I will be their God,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "and they will be my people."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 11
+        },
+        "No longer will each one teach his neighbor or his brother,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "saying, ‘Know ",
+        {
+          "name": "HWHI"
+        },
+        ",’"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "because they will all know me,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "from the least of them to the greatest."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 12
+        },
+        "For I will forgive their iniquities"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        "and will remember their sins no more.”",
+        {
+          "fn": "8-12"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 13
+        },
+        "By speaking of a new ",
+        {
+          "fmt": "add",
+          "text": "covenant"
+        },
+        ",",
+        {
+          "fn": "8-13"
+        },
+        " he has made the first one obsolete; and what is obsolete and aging will soon disappear."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 9,
+      "text": "The Earthly Tabernacle",
+      "id": "chapter9",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 9,
+      "html": "(<a href=\"Exodus.html#40-1\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 40:1–33</a>; <a href=\"Acts.html#7-44\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:44–47</a>)"
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c_marker": 9
+        },
+        " ",
+        {
+          "c": 9,
+          "v": 1
+        },
+        "Now the first covenant",
+        {
+          "fn": "9-1"
+        },
+        " had regulations for worship and also an earthly sanctuary. ",
+        {
+          "c": 9,
+          "v": 2
+        },
+        "A •home was prepared. In its first room were the lampstand, the table, and the consecrated bread.",
+        {
+          "fn": "9-2"
+        },
+        " This was called the Holy Place. ",
+        {
+          "c": 9,
+          "v": 3
+        },
+        "Behind the second curtain was a room called the Most Holy Place,",
+        {
+          "fn": "9-3"
+        },
+        " ",
+        {
+          "c": 9,
+          "v": 4
+        },
+        "containing the golden altar of incense and the gold-covered covenant box. Inside the box were the gold jar of manna, ",
+        {
+          "name": "Aaron"
+        },
+        "’s staff that had budded, and the stone tablets of the covenant. ",
+        {
+          "c": 9,
+          "v": 5
+        },
+        "Above it were the cherubim of glory, overshadowing the mercy seat.",
+        {
+          "fn": "9-5"
+        },
+        " But we cannot discuss these things in detail now."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 6
+        },
+        "When everything had been prepared in this way, the priests entered regularly into the first room to perform their sacred duties. ",
+        {
+          "c": 9,
+          "v": 7
+        },
+        "But only the high priest entered the second room, and then only once a year, and never without blood, which he offered for himself and for the sins the people had committed in ignorance."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 8
+        },
+        "By this arrangement the Holy Spirit was showing that the way into the Most Holy Place",
+        {
+          "fn": "9-8"
+        },
+        " had not yet been disclosed as long as the first home was still standing. ",
+        {
+          "c": 9,
+          "v": 9
+        },
+        "It is a parable",
+        {
+          "fn": "9-9"
+        },
+        " for the present time, because the gifts and sacrifices being offered were unable to clear the conscience of the worshiper. ",
+        {
+          "c": 9,
+          "v": 10
+        },
+        "They consist only in food and drink and special washings—external regulations imposed until the time of reform."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 9,
+      "text": "Redemption through His Blood",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 11
+        },
+        "But when ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " came as high priest of the good things that have come,",
+        {
+          "fn": "9-11"
+        },
+        " he went through the greater and more perfect home that is not made by hands and is not a part of this creation. ",
+        {
+          "c": 9,
+          "v": 12
+        },
+        "He did not enter by the blood of goats and calves, but he entered the Most Holy Place once for all by his own blood, thus securing eternal redemption."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 13
+        },
+        "For if the blood of goats and bulls and the ashes of a heifer sprinkled on those who are ",
+        {
+          "fmt": "add",
+          "text": "ceremonially"
+        },
+        " defiled sanctify them so that their bodies are pure, ",
+        {
+          "c": 9,
+          "v": 14
+        },
+        "how much more will the blood of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        ", who through the eternal Spirit offered himself unblemished to God, ",
+        {
+          "slot": "baptizo",
+          "form": "base"
+        },
+        " our",
+        {
+          "fn": "9-14"
+        },
+        " consciences from works of death, so that we may serve the living God!"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 15
+        },
+        "Therefore ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " is the mediator of a new covenant, so that those who are called may receive the promised eternal inheritance, now that he has died to redeem them from the transgressions committed under the first covenant."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 16
+        },
+        "In the case of a will,",
+        {
+          "fn": "9-16"
+        },
+        " it is necessary to establish the death of the one who made it, ",
+        {
+          "c": 9,
+          "v": 17
+        },
+        "because a will does not take effect until the one who made it has died; it cannot be executed while he is still alive."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 18
+        },
+        "That is why even the first covenant was not put into effect without blood. ",
+        {
+          "c": 9,
+          "v": 19
+        },
+        "For when Moses had proclaimed every commandment of the law to all the people, he took the blood of calves and goats,",
+        {
+          "fn": "9-19"
+        },
+        " along with water, scarlet wool, and hyssop, and sprinkled the scroll and all the people, ",
+        {
+          "c": 9,
+          "v": 20
+        },
+        "saying, “This is the blood of the covenant, which God has commanded you to keep.”",
+        {
+          "fn": "9-20"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 21
+        },
+        "In the same way, he sprinkled with blood the home and all the vessels used in worship. ",
+        {
+          "c": 9,
+          "v": 22
+        },
+        "According to the law, in fact, nearly everything must be purified with blood, and without the shedding of blood there is no forgiveness."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 23
+        },
+        "So it was necessary for the copies of the heavenly things to be purified with these sacrifices, but the heavenly things themselves with better sacrifices than these. ",
+        {
+          "c": 9,
+          "v": 24
+        },
+        "For ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " did not enter a man-made copy of the true sanctuary, but he entered heaven itself, now to appear on our behalf in the presence of God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 25
+        },
+        "Nor did he enter heaven to offer himself again and again, as the high priest enters the Most Holy Place every year with blood that is not his own. ",
+        {
+          "c": 9,
+          "v": 26
+        },
+        "Otherwise, ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " would have had to suffer repeatedly since the foundation of the world. But now he has appeared once for all at the end of the ages to do away with sin by the sacrifice of himself."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 27
+        },
+        "Just as man is appointed to die once, and after that to face judgment, ",
+        {
+          "c": 9,
+          "v": 28
+        },
+        "so also ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " was offered once to bear the sins of many; and he will appear a second time, not to bear sin, but to bring salvation to those who eagerly await him."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 10,
+      "text": "The Anointed One’s Perfect Sacrifice",
+      "id": "chapter10",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 10,
+      "html": "(<a href=\"Psalms.html#40-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 40:1–17</a>)"
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c_marker": 10
+        },
+        " ",
+        {
+          "c": 10,
+          "v": 1
+        },
+        "For the law is only a shadow of the good things to come, not the realities themselves. It can never, by the same sacrifices offered year after year, make perfect those who draw near to worship. ",
+        {
+          "c": 10,
+          "v": 2
+        },
+        "If it could, would not the offerings have ceased? For the worshipers would have been purified once for all, and would no longer have felt the guilt of their sins."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 3
+        },
+        "Instead, those sacrifices are an annual reminder of sins, ",
+        {
+          "c": 10,
+          "v": 4
+        },
+        "because it is impossible for the blood of bulls and goats to take away sins. ",
+        {
+          "c": 10,
+          "v": 5
+        },
+        "Therefore, when ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " came into the world, he said:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "“Sacrifice and offering you did not desire,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "but a body you prepared for me."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 6
+        },
+        "In burnt offerings and sin offerings"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "you took no delight."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 7
+        },
+        "Then I said, ‘Here I am, it is written about me in the scroll:"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "I have come to do your will, O God.’”",
+        {
+          "fn": "10-7"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 8
+        },
+        "In the passage above he says, “Sacrifices and offerings, burnt offerings and sin offerings you did not desire, nor did you delight in them” (although they are offered according to the law). ",
+        {
+          "c": 10,
+          "v": 9
+        },
+        "Then he adds, “Here I am, I have come to do your will.” He takes away the first to establish the second. ",
+        {
+          "c": 10,
+          "v": 10
+        },
+        "And by that will, we have been sanctified through the sacrifice of the body of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " once for all."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 11
+        },
+        "Day after day every priest stands to minister and to offer again and again the same sacrifices, which can never take away sins. ",
+        {
+          "c": 10,
+          "v": 12
+        },
+        "But when this Priest had offered for all time one sacrifice for sins, he sat down at the right hand of God. ",
+        {
+          "c": 10,
+          "v": 13
+        },
+        "Since that time, he waits for his enemies to be made a footstool for his feet, ",
+        {
+          "c": 10,
+          "v": 14
+        },
+        "because by a single offering he has made perfect for all time those who are being sanctified."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 15
+        },
+        "The Holy Spirit also testifies to us about this. First he says:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 16
+        },
+        "“This is the covenant I will make with them"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "after those days, declares ",
+        {
+          "name": "HWHI"
+        },
+        "."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "I will put my laws in their hearts"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and inscribe them on their minds.”",
+        {
+          "fn": "10-16"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 17
+        },
+        "Then he adds:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "“Their sins and lawless acts"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "I will remember no more.”",
+        {
+          "fn": "10-17"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 18
+        },
+        "And where these have been forgiven, an offering for sin is no longer needed."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 10,
+      "text": "A Call to Persevere",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 10,
+      "html": "(<a href=\"Jude.html#1-17\" rel=\"noopener noreferrer\" target=\"_blank\">Jude 1:17–23</a>)"
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 19
+        },
+        "Therefore, brothers, since we have confidence to enter the Most Holy Place",
+        {
+          "fn": "10-19"
+        },
+        " by the blood of ",
+        {
+          "name": "Jesus"
+        },
+        ", ",
+        {
+          "c": 10,
+          "v": 20
+        },
+        "by the new and living way opened for us through the curtain of his body,",
+        {
+          "fn": "10-20"
+        },
+        " ",
+        {
+          "c": 10,
+          "v": 21
+        },
+        "and since we have a great priest over the house of God, ",
+        {
+          "c": 10,
+          "v": 22
+        },
+        "let us draw near with a sincere heart in full assurance of faith, having our hearts sprinkled to ",
+        {
+          "slot": "baptizo",
+          "form": "base"
+        },
+        " us from a guilty conscience and our bodies washed with pure water."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 23
+        },
+        "Let us hold resolutely to the hope we profess, for he who promised is faithful. ",
+        {
+          "c": 10,
+          "v": 24
+        },
+        "And let us consider how to spur one another on to love and good deeds. ",
+        {
+          "c": 10,
+          "v": 25
+        },
+        "Let us not neglect meeting together, as some have made a habit, but let us encourage one another, and all the more as you see the Day approaching."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 26
+        },
+        "If we deliberately go on sinning after we have received the knowledge of the truth, no further sacrifice for sins remains, ",
+        {
+          "c": 10,
+          "v": 27
+        },
+        "but only a fearful expectation of judgment and of raging fire that will consume all adversaries. ",
+        {
+          "c": 10,
+          "v": 28
+        },
+        "Anyone who rejected the law of Moses died without mercy on the testimony of two or three witnesses. ",
+        {
+          "c": 10,
+          "v": 29
+        },
+        "How much more severely do you think one deserves to be punished who has trampled on the Son of God, profaned the blood of the covenant that sanctified him, and insulted the Spirit of grace?"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 30
+        },
+        "For we know him who said, “Vengeance is mine; I will repay,”",
+        {
+          "fn": "10-30"
+        },
+        " and again, “",
+        {
+          "name": "HWHI"
+        },
+        " will judge his people.”",
+        {
+          "fn": "10-30b"
+        },
+        " ",
+        {
+          "c": 10,
+          "v": 31
+        },
+        "It is a fearful thing to fall into the hands of the living God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 32
+        },
+        "Remember the early days that you were in the light.",
+        {
+          "fn": "10-32"
+        },
+        " In those days, you endured a great conflict in the face of suffering. ",
+        {
+          "c": 10,
+          "v": 33
+        },
+        "Sometimes you were publicly exposed to ridicule and persecution; at other times you were partners with those who were so treated. ",
+        {
+          "c": 10,
+          "v": 34
+        },
+        "You sympathized with those in prison and joyfully accepted the confiscation of your property, knowing that you yourselves had a better and permanent possession."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 35
+        },
+        "So do not throw away your confidence; it holds a great reward. ",
+        {
+          "c": 10,
+          "v": 36
+        },
+        "You need to persevere, so that after you have done the will of God, you will receive what he has promised. ",
+        {
+          "c": 10,
+          "v": 37
+        },
+        "For,"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "“In just a little while,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "he who is coming will come and will not delay."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 38
+        },
+        "But my righteous one will live by faith;",
+        {
+          "fn": "10-38"
+        }
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "and if he shrinks back,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        "I will take no pleasure in him.”",
+        {
+          "fn": "10-38b"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 39
+        },
+        "But we are not of those who shrink back and are destroyed, but of those who have faith and preserve their souls."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 11,
+      "text": "Faith and Assurance",
+      "id": "chapter11",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 11,
+      "html": "(<a href=\"Genesis.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 1:1–2</a>; <a href=\"John.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">John 1:1–5</a>)"
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c_marker": 11
+        },
+        " ",
+        {
+          "c": 11,
+          "v": 1
+        },
+        "Now faith is the assurance of what we hope for and the certainty of what we do not see. ",
+        {
+          "c": 11,
+          "v": 2
+        },
+        "This is why the ancients were commended."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 3
+        },
+        "By faith we understand that the universe was formed at God’s command, so that what is seen was not made out of what was visible."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 11,
+      "text": "The Faith of Abel, Enoch, Noah",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 11,
+      "html": "(<a href=\"Genesis.html#chapter4\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 4</a>—9)"
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 4
+        },
+        "By faith ",
+        {
+          "name": "Abel"
+        },
+        " offered God a better sacrifice than ",
+        {
+          "name": "Cain"
+        },
+        " did. By faith he was commended as righteous when God gave approval to his gifts. And by faith he still speaks, even though he is dead."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 5
+        },
+        "By faith ",
+        {
+          "name": "Enoch"
+        },
+        " was taken up",
+        {
+          "fn": "11-5"
+        },
+        " so that he did not see death: “He could not be found, because God had taken him away.”",
+        {
+          "fn": "11-5b"
+        },
+        " For before he was taken, he was commended as one who pleased God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 6
+        },
+        "And without faith it is impossible to please God. For anyone who approaches him must believe that he exists and that he rewards those who earnestly seek him."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 7
+        },
+        "By faith ",
+        {
+          "name": "Noah"
+        },
+        ", when warned about things not yet seen, in godly fear built a ",
+        {
+          "fmt": "add",
+          "text": "shrine"
+        },
+        " box",
+        {
+          "fn": "11-7"
+        },
+        " to save his family. By faith he condemned the world and became heir of the righteousness that comes by faith."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 11,
+      "text": "The Faith of Abraham and Sarah",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 11,
+      "html": "(Genesis 15—22; <a href=\"Romans.html#4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 4:1–12</a>)"
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 8
+        },
+        "By faith ",
+        {
+          "name": "Abraham"
+        },
+        ", when called to go to a place he would later receive as his inheritance, obeyed and went, without knowing where he was going. ",
+        {
+          "c": 11,
+          "v": 9
+        },
+        "By faith he dwelt in the promised land as a stranger in a foreign country. He lived in tents, as did ",
+        {
+          "name": "Isaac"
+        },
+        " and ",
+        {
+          "name": "Jacob"
+        },
+        ", who were heirs with him of the same promise. ",
+        {
+          "c": 11,
+          "v": 10
+        },
+        "For he was looking forward to the city with foundations, whose architect and builder is God."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 11
+        },
+        "By faith ",
+        {
+          "name": "Sarah"
+        },
+        ", even though she was barren and beyond the proper age, was enabled to conceive a child, because she considered him faithful who had promised. ",
+        {
+          "c": 11,
+          "v": 12
+        },
+        "And so from one man, and he as good as dead, came descendants as numerous as the stars in the sky and as countless as the sand on the seashore."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 13
+        },
+        "All these people died in faith, without having received the things they were promised. However, they saw them and welcomed them from afar. And they acknowledged that they were strangers and exiles on the earth."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 14
+        },
+        "Now those who say such things show that they are seeking a country of their own. ",
+        {
+          "c": 11,
+          "v": 15
+        },
+        "If they had been thinking of the country they had left, they would have had opportunity to return. ",
+        {
+          "c": 11,
+          "v": 16
+        },
+        "Instead, they were longing for a better country, a heavenly one. Therefore God is not ashamed to be called their God, for he has prepared a city for them."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 17
+        },
+        "By faith ",
+        {
+          "name": "Abraham"
+        },
+        ", when he was tested, offered up ",
+        {
+          "name": "Isaac"
+        },
+        " on the altar. He who had received the promises was ready to offer his one and only son,",
+        {
+          "fn": "11-17"
+        },
+        " ",
+        {
+          "c": 11,
+          "v": 18
+        },
+        "even though God had said to him, “Through ",
+        {
+          "name": "Isaac"
+        },
+        " your offspring will be reckoned.”",
+        {
+          "fn": "11-18"
+        },
+        " ",
+        {
+          "c": 11,
+          "v": 19
+        },
+        {
+          "name": "Abraham"
+        },
+        " reasoned that God could raise the dead, and as a •parable, he did receive ",
+        {
+          "name": "Isaac"
+        },
+        " back from death."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 11,
+      "text": "The Faith of Isaac, Jacob, and Joseph",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 11,
+      "html": "(<a href=\"Genesis.html#chapter27\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 27</a>—50)"
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 20
+        },
+        "By faith ",
+        {
+          "name": "Isaac"
+        },
+        " blessed ",
+        {
+          "name": "Jacob"
+        },
+        " and ",
+        {
+          "name": "Esau"
+        },
+        " concerning the future."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 21
+        },
+        "By faith ",
+        {
+          "name": "Jacob"
+        },
+        ", when he was dying, blessed each of ",
+        {
+          "name": "Joseph"
+        },
+        "’s sons and worshiped as he leaned on the top of his staff."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 22
+        },
+        "By faith ",
+        {
+          "name": "Joseph"
+        },
+        ", when his end was near, spoke about the exodus of the Israelites and gave instructions about his bones."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 11,
+      "text": "The Faith of Moses",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 11,
+      "html": "(Exodus 2—15; <a href=\"Acts.html#7-20\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:20–22</a>)"
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 23
+        },
+        "By faith Moses’ parents hid him for three months after his birth, because they saw that he was a beautiful child, and they were unafraid of the king’s edict."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 24
+        },
+        "By faith Moses, when he was grown, refused to be called the son of Pharaoh’s daughter. ",
+        {
+          "c": 11,
+          "v": 25
+        },
+        "He chose to suffer oppression with God’s people rather than to experience the fleeting enjoyment of sin. ",
+        {
+          "c": 11,
+          "v": 26
+        },
+        "He valued disgrace for ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " above the treasures of Egypt, for he was looking ahead to his reward."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 27
+        },
+        "By faith Moses left Egypt, not fearing the king’s anger; he persevered because he saw him who is invisible. ",
+        {
+          "c": 11,
+          "v": 28
+        },
+        "By faith he kept the Passover and the sprinkling of blood, so that the destroyer of the firstborn would not touch ",
+        {
+          "name": "Israel"
+        },
+        "’s own firstborn."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 29
+        },
+        "By faith the people passed through the Red Sea as on dry land; but when the Egyptians tried to follow,",
+        {
+          "fn": "11-29"
+        },
+        " they were drowned."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 11,
+      "text": "The Faith of Many",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 11,
+      "text": "(Joshua–Malachi)",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 30
+        },
+        "By faith the walls of Jericho fell, after the people had marched around them for seven days."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 31
+        },
+        "By faith the prostitute ",
+        {
+          "name": "Rahhab2"
+        },
+        ", because she welcomed the spies in peace, did not perish with those who were disobedient."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 32
+        },
+        "And what more shall I say? Time will not allow me to tell of Gideon, Barak, Samson, Jephthah, ",
+        {
+          "name": "David"
+        },
+        ", Samuel, and the prophets, ",
+        {
+          "c": 11,
+          "v": 33
+        },
+        "who through faith conquered kingdoms, administered justice, and gained what was promised; who shut the mouths of lions, ",
+        {
+          "c": 11,
+          "v": 34
+        },
+        "quenched the raging fire, and escaped the edge of the sword; who gained strength from weakness, became mighty in battle, and put foreign armies to flight."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 35
+        },
+        "Women received back their dead, raised to life again. Others were tortured and refused their release, so that they might gain a better resurrection. ",
+        {
+          "c": 11,
+          "v": 36
+        },
+        "Still others endured mocking and flogging, and even chains and imprisonment."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 37
+        },
+        "They were stoned, they were sawed in two,",
+        {
+          "fn": "11-37"
+        },
+        " they were put to death by the sword. They went around in sheepskins and goatskins, destitute, oppressed, and mistreated. ",
+        {
+          "c": 11,
+          "v": 38
+        },
+        "The world was not worthy of them. They wandered in deserts and mountains, and hid in caves and holes in the ground."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 11,
+      "parts": [
+        {
+          "c": 11,
+          "v": 39
+        },
+        "These were all commended for their faith, yet they did not receive what was promised. ",
+        {
+          "c": 11,
+          "v": 40
+        },
+        "God had planned something better for us, so that together with us they would be made perfect."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 12,
+      "text": "A Call to Endurance",
+      "id": "chapter12",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 12,
+      "html": "(<a href=\"2_Timothy.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Timothy 2:1–13</a>)"
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c_marker": 12
+        },
+        " ",
+        {
+          "c": 12,
+          "v": 1
+        },
+        "Therefore, since we are surrounded by such a great cloud of witnesses, let us throw off every encumbrance and the sin that so easily entangles, and let us run with endurance the race set out for us. ",
+        {
+          "c": 12,
+          "v": 2
+        },
+        "Let us fix our eyes on ",
+        {
+          "name": "Jesus"
+        },
+        ", the author",
+        {
+          "fn": "12-2"
+        },
+        " and perfecter of our faith, who for the joy set before him endured the cross, scorning its shame, and sat down at the right hand of the throne of God. ",
+        {
+          "c": 12,
+          "v": 3
+        },
+        "Consider him who endured such hostility from sinners, so that you will not grow weary and lose heart."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 12,
+      "text": "God Disciplines His Sons",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 4
+        },
+        "In your struggle against sin, you have not yet resisted to the point of shedding your blood. ",
+        {
+          "c": 12,
+          "v": 5
+        },
+        "And you have forgotten the exhortation that addresses you as sons:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "“My son, do not take lightly the discipline of ",
+        {
+          "name": "HWHI"
+        },
+        ","
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "and do not lose heart when he rebukes you."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 6
+        },
+        "For ",
+        {
+          "name": "HWHI"
+        },
+        " disciplines the one he loves,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        "and he chastises every son he receives.”",
+        {
+          "fn": "12-6"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 7
+        },
+        "Endure suffering as discipline; God is treating you as sons. For what son is not disciplined by his father? ",
+        {
+          "c": 12,
+          "v": 8
+        },
+        "If you do not experience discipline like everyone else, then you are illegitimate children and not true sons. ",
+        {
+          "c": 12,
+          "v": 9
+        },
+        "Furthermore, we have all had earthly fathers who disciplined us, and we respected them. Should we not much more submit to the Father of our spirits and live?"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 10
+        },
+        "Our fathers disciplined us for a short time as they thought best, but God disciplines us for our good, so that we may share in his holiness. ",
+        {
+          "c": 12,
+          "v": 11
+        },
+        "No discipline seems enjoyable at the time, but painful. Later on, however, it yields a harvest of righteousness and peace",
+        {
+          "fn": "12-11"
+        },
+        " to those who have been trained by it."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 12
+        },
+        "Therefore strengthen your limp hands and weak knees.",
+        {
+          "fn": "12-12"
+        },
+        " ",
+        {
+          "c": 12,
+          "v": 13
+        },
+        "Make straight paths for your feet,",
+        {
+          "fn": "12-13"
+        },
+        " so that the lame may not be disabled, but rather healed."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 12,
+      "text": "A Call to Holiness",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 12,
+      "html": "(<a href=\"1_Peter.html#1-13\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 1:13–21</a>)"
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 14
+        },
+        "Pursue peace with everyone, as well as holiness, without which no one will see ",
+        {
+          "name": "HWHI"
+        },
+        ". ",
+        {
+          "c": 12,
+          "v": 15
+        },
+        "See to it that no one falls short of the grace of God, and that no root of bitterness",
+        {
+          "fn": "12-15"
+        },
+        " springs up to cause trouble and defile many. ",
+        {
+          "c": 12,
+          "v": 16
+        },
+        "See to it that no one is sexually immoral, or is godless like ",
+        {
+          "name": "Esau"
+        },
+        ", who for a single meal sold his birthright. ",
+        {
+          "c": 12,
+          "v": 17
+        },
+        "For you know that afterward, when he wanted to inherit the blessing, he was rejected. He could find no ground for repentance, though he sought the blessing with tears."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 12,
+      "text": "An Unshakable Kingdom",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 12,
+      "html": "(<a href=\"Exodus.html#20-18\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:18–21</a>; <a href=\"Deuteronomy.html#5-22\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:22–33</a>)"
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 18
+        },
+        "For you have not come to a mountain that can be touched and that",
+        {
+          "fn": "12-18"
+        },
+        " is burning with fire; to darkness, gloom, and storm; ",
+        {
+          "c": 12,
+          "v": 19
+        },
+        "to a trumpet blast or to a voice that made its hearers beg that no further word be spoken. ",
+        {
+          "c": 12,
+          "v": 20
+        },
+        "For they could not bear what was commanded: “If even an animal touches the mountain, it must be stoned.”",
+        {
+          "fn": "12-20"
+        },
+        " ",
+        {
+          "c": 12,
+          "v": 21
+        },
+        "The sight was so terrifying that even Moses said, “I am trembling with fear.”",
+        {
+          "fn": "12-21"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 22
+        },
+        "Instead, you have come to Mount Zion, to the city of the living God, the heavenly Jerusalem. You have come to myriads of messengers ",
+        {
+          "c": 12,
+          "v": 23
+        },
+        "in joyful assembly, to the congregation of the firstborn, enrolled in heaven. You have come to God the Judge of all, to the spirits of the righteous made perfect, ",
+        {
+          "c": 12,
+          "v": 24
+        },
+        "to ",
+        {
+          "name": "Jesus"
+        },
+        " the mediator of a new covenant, and to the sprinkled blood that speaks a better word than the blood of ",
+        {
+          "name": "Abel"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 25
+        },
+        "See to it that you do not refuse him who speaks. For if the people did not escape when they refused him who warned them on earth, how much less will we escape if we reject him who warns us from heaven? ",
+        {
+          "c": 12,
+          "v": 26
+        },
+        "At that time his voice shook the earth, but now he has promised, “Once more I will shake not only the earth, but heaven as well.”",
+        {
+          "fn": "12-26"
+        },
+        " ",
+        {
+          "c": 12,
+          "v": 27
+        },
+        "The words “Once more” signify the removal of what can be shaken—that is, created things—so that the unshakable may remain."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 12,
+      "parts": [
+        {
+          "c": 12,
+          "v": 28
+        },
+        "Therefore, since we are receiving an unshakable kingdom, let us be filled with gratitude, and so worship God acceptably with reverence and awe. ",
+        {
+          "c": 12,
+          "v": 29
+        },
+        "“For our God is a consuming fire.”",
+        {
+          "fn": "12-29"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 13,
+      "text": "Brotherly Love",
+      "id": "chapter13",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c_marker": 13
+        },
+        " ",
+        {
+          "c": 13,
+          "v": 1
+        },
+        "Continue in brotherly love. ",
+        {
+          "c": 13,
+          "v": 2
+        },
+        "Do not neglect to show hospitality to strangers, for by so doing some people have entertained messengers without knowing it. ",
+        {
+          "c": 13,
+          "v": 3
+        },
+        "Remember those in prison as if you were bound with them, and those who are mistreated as if you were suffering with them."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 4
+        },
+        "Marriage should be honored by all and the marriage bed kept undefiled, for God will judge the sexually immoral and adulterers."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 13,
+      "text": "The Anointed One’s Unchanging Nature",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 5
+        },
+        "Keep your lives free from the love of money and be content with what you have, for God has said:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "“Never will I leave you,"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "never will I forsake you.”",
+        {
+          "fn": "13-5"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 6
+        },
+        "So we say with confidence:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "“",
+        {
+          "name": "HWHI"
+        },
+        " is my helper; I will not be afraid."
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "What can man do to me?”",
+        {
+          "fn": "13-6"
+        }
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 7
+        },
+        "Remember your leaders who spoke the word of God to you. Consider the outcome of their way of life and imitate their faith. ",
+        {
+          "c": 13,
+          "v": 8
+        },
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        " is the same yesterday and today and forever."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 9
+        },
+        "Do not be carried away by all kinds of strange teachings, for it is good for the heart to be strengthened by grace and not by foods of no value to those devoted to them. ",
+        {
+          "c": 13,
+          "v": 10
+        },
+        "We have an altar from which those who serve at the •home have no right to eat."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 11
+        },
+        "Although the high priest brings the blood of animals into the Holy Place as a sacrifice for sin, the bodies are burned outside the camp. ",
+        {
+          "c": 13,
+          "v": 12
+        },
+        "And so ",
+        {
+          "name": "Jesus"
+        },
+        " also suffered outside the city gate, to sanctify the people by his own blood. ",
+        {
+          "c": 13,
+          "v": 13
+        },
+        "Therefore let us go to him outside the camp, bearing the disgrace he bore. ",
+        {
+          "c": 13,
+          "v": 14
+        },
+        "For here we do not have a permanent city, but we are looking for the city that is to come."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 13,
+      "text": "Sacrifice, Obedience, and Prayer",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 15
+        },
+        "Through ",
+        {
+          "name": "Jesus"
+        },
+        ", therefore, let us continually offer to God a sacrifice of praise, the fruit of lips that confess his name. ",
+        {
+          "c": 13,
+          "v": 16
+        },
+        "And do not neglect to do good and to share with others, for with such sacrifices God is pleased."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 17
+        },
+        "Obey your leaders and submit to them, for they watch over your souls as those who must give an account. To this end, allow them to lead with joy and not with grief, for that would be of no advantage to you."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 18
+        },
+        "Pray for us; we are convinced that we have a clear conscience and desire to live honorably in every way. ",
+        {
+          "c": 13,
+          "v": 19
+        },
+        "And I especially urge you to pray that I may be restored to you soon."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 13,
+      "text": "Benediction and Farewell",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 20
+        },
+        "Now may the God of peace, who through the blood of the eternal covenant brought back from the dead our Lord ",
+        {
+          "name": "Jesus"
+        },
+        ", that great Shepherd of the sheep, ",
+        {
+          "c": 13,
+          "v": 21
+        },
+        "equip you with every good thing",
+        {
+          "fn": "13-21"
+        },
+        " to do his will. And may he accomplish in us",
+        {
+          "fn": "13-21b"
+        },
+        " what is pleasing in his sight through ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        },
+        ", to whom be glory forever and ever. Amen."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 22
+        },
+        "I urge you, brothers, to bear with my word of exhortation, for I have only written to you briefly."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 23
+        },
+        "Be aware that our brother Timothy has been released. If he arrives soon, I will come with him to see you."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 24
+        },
+        "Greet all your leaders and all ",
+        {
+          "fmt": "add",
+          "text": "God’s"
+        },
+        " holy ",
+        {
+          "fmt": "add",
+          "text": "people"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        "Those from Italy send you greetings."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 13,
+      "parts": [
+        {
+          "c": 13,
+          "v": 25
+        },
+        "Grace be with all of you.",
+        {
+          "fn": "13-25"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-2": "Or <span class=\"fqa\">in his Son</span>",
+    "1-2b": "Or <span class=\"fqa\">the world</span>; more literally <span class=\"fqa\">the ages</span>",
+    "1-5": "<a href=\"Psalms.html#2-7\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:7</a>; more literally <span class=\"fqa\">today I have begotten you</span>",
+    "1-5b": "<a href=\"2_Samuel.html#7-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 7:14</a>; <a href=\"1_Chronicles.html#17-13\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 17:13</a>",
+    "1-6": "<a href=\"Deuteronomy.html#32-43\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:43</a> (see Dead Sea Scrolls and Septuagint Greek)",
+    "1-7": "<a href=\"Psalms.html#104-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 104:4</a> (see also Septuagint Greek)",
+    "1-9": "<a href=\"Psalms.html#45-6\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 45:6–7</a>",
+    "1-12": "BYZ and TR do not include <span class=\"fq\">like a garment</span>.",
+    "1-12b": "<a href=\"Psalms.html#102-25\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 102:25–27</a>",
+    "1-13": "<a href=\"Psalms.html#110-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 110:1</a>",
+    "1-14": "More literally <span class=\"fqa\">Are they not all</span>",
+    "2-7": "Or <span class=\"fqa\">a little while lower</span>; also in verse 9",
+    "2-7b": "WH and TR include <span class=\"fqa\">and set him over the works of your hands</span>.",
+    "2-8": "<a href=\"Psalms.html#8-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 8:4–6</a> (see also Septuagint Greek)",
+    "2-10": "Or <span class=\"fqa\">pioneer</span> or <span class=\"fqa\">founder</span>",
+    "2-12": "<a href=\"Psalms.html#22-22\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:22</a> (see also Septuagint Greek)",
+    "2-13": "<a href=\"Isaiah.html#8-17\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:17</a>",
+    "2-13b": "<a href=\"Isaiah.html#8-18\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:18</a>",
+    "2-17": "Or <span class=\"fqa\">to make propitiation</span>",
+    "3-2": "More literally <span class=\"fqa\">just as Moses in all his house</span>; SBL <span class=\"fqa\">just as Moses in his house</span>",
+    "3-5": "<a href=\"Numbers.html#12-7\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 12:7</a>",
+    "3-6": "NE, WH, BYZ, and TR include <span class=\"fqa\">to the end</span>.",
+    "3-11": "<a href=\"Psalms.html#95-7\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 95:7–11</a> (see also Septuagint Greek)",
+    "3-15": "<a href=\"Psalms.html#95-7\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 95:7–8</a>",
+    "4-2": "More literally <span class=\"fqa\">not having been united in the faith of those who heard</span>",
+    "4-3": "<a href=\"Psalms.html#95-11\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 95:11</a>; also in verse 5",
+    "4-4": "<a href=\"Genesis.html#2-2\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 2:2</a>",
+    "4-7": "<a href=\"Psalms.html#95-7\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 95:7–8</a>",
+    "5-5": "<a href=\"Psalms.html#2-7\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:7</a>; more literally <span class=\"fqa\">today I have begotten you</span>",
+    "5-6": "<a href=\"Psalms.html#110-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 110:4</a>",
+    "5-12": "Or <span class=\"fqa\">of the oracles of God</span>",
+    "6-1": "Or <span class=\"fqa\">from acts that lead to death</span>",
+    "6-14": "<a href=\"Genesis.html#22-17\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 22:17</a>",
+    "7-1": "<a href=\"Genesis.html#14-18\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 14:18</a>",
+    "7-17": "<a href=\"Psalms.html#110-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 110:4</a>",
+    "7-21": "<a href=\"Psalms.html#110-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 110:4</a>",
+    "7-25": "Or <span class=\"fqa\">forever</span>",
+    "8-5": "<a href=\"Exodus.html#25-40\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 25:40</a>; see also <a href=\"Exodus.html#26-30\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 26:30</a>.",
+    "8-12": "<a href=\"Jeremiah.html#31-31\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 31:31–34</a> (see also Septuagint Greek)",
+    "8-13": "More literally <span class=\"fqa\">In saying new</span>; here and in <a href=\"Hebrews.html#9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 9:1</a>~and~18, <span class=\"fq\"><span class=\"add\">covenant</span></span> is included for clarity but is not contained in the Greek. A broader interpretation could also include <span class=\"fqa\"><span class=\"add\">priesthood</span></span> or <span class=\"fqa\"><span class=\"add\">tabernacle</span></span>.",
+    "9-1": "More literally <span class=\"fqa\">the first</span>; also in verse 18; see the footnote for <a href=\"Hebrews.html#8-13\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 8:13</a>.",
+    "9-2": "Or <span class=\"fqa\">the Bread of the Presence</span>",
+    "9-3": "Or <span class=\"fqa\">the Holy of Holies</span>",
+    "9-5": "Or <span class=\"fqa\">atonement cover</span>",
+    "9-8": "Or <span class=\"fqa\">the Holy Place</span>; also in verses 12 and 25",
+    "9-9": "A <span class=\"fq\">parable</span> or <span class=\"fqa\">proverb</span> (neither Greek nor Hebrew make a distinction between the two) is an example or illustration, intended to be pondered in order to gain wisdom. We might more colloquially call them “food for thought.” See •parable.",
+    "9-11": "BYZ and TR <span class=\"fqa\">that are to come</span>",
+    "9-14": "BYZ and TR <span class=\"fqa\">your</span>",
+    "9-16": "Greek <span class=\"tl\">diathēkē</span> is also translated as <span class=\"fq\">covenant</span> throughout this chapter.",
+    "9-19": "SBL does not include <span class=\"fq\">and goats</span>.",
+    "9-20": "<a href=\"Exodus.html#24-8\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 24:8</a>",
+    "10-7": "<a href=\"Psalms.html#40-6\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 40:6–8</a> (see also Septuagint Greek)",
+    "10-16": "<a href=\"Jeremiah.html#31-33\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 31:33</a>",
+    "10-17": "<a href=\"Jeremiah.html#31-34\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 31:34</a>",
+    "10-19": "Or <span class=\"fqa\">the Holy Place</span>",
+    "10-20": "More literally <span class=\"fqa\">through the veil that is his flesh</span>",
+    "10-30": "<a href=\"Deuteronomy.html#32-35\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:35</a> (see also Septuagint Greek)",
+    "10-30b": "<a href=\"Deuteronomy.html#32-36\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:36</a>; <a href=\"Psalms.html#135-14\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 135:14</a>",
+    "10-32": "Or <span class=\"fqa\">Remember when you were first enlightened.</span>",
+    "10-38": "BYZ and TR <span class=\"fqa\">But the righteous will live by faith</span>",
+    "10-38b": "<a href=\"Habakkuk.html#2-3\" rel=\"noopener noreferrer\" target=\"_blank\">Habakkuk 2:3–4</a> (see also Septuagint Greek)",
+    "11-5": "More literally <span class=\"fqa\">transferred</span> or <span class=\"fqa\">translated</span>",
+    "11-5b": "<a href=\"Genesis.html#5-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 5:24</a> (see also Septuagint Greek)",
+    "11-7": "<span class=\"fq\"><span class=\"add\">shrine</span> box:</span> Traditionally <span class=\"fqa\">ark</span>; see note at <a href=\"Genesis.html#6-14\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 6:14</a>.",
+    "11-17": "Or <span class=\"fqa\">unique son</span>",
+    "11-18": "<a href=\"Genesis.html#21-12\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 21:12</a>",
+    "11-29": "More literally <span class=\"fqa\">made an attempt</span>",
+    "11-37": "NE, WH, BYZ, and TR include <span class=\"fqa\">they were put to the test,</span>",
+    "12-2": "Or <span class=\"fqa\">pioneer</span> or <span class=\"fqa\">founder</span>",
+    "12-6": "More literally <span class=\"fqa\">and he flogs every son he receives</span>; <a href=\"Proverbs.html#3-11\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 3:11–12</a> (see also Septuagint Greek)",
+    "12-11": "Or <span class=\"fqa\">it yields the peaceful fruit of righteousness</span>",
+    "12-12": "<a href=\"Isaiah.html#35-3\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 35:3</a>",
+    "12-13": "<a href=\"Proverbs.html#4-26\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 4:26</a> (see also Septuagint Greek)",
+    "12-15": "See <a href=\"Deuteronomy.html#29-18\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 29:18</a>",
+    "12-18": "More literally <span class=\"fqa\">to what can be touched and</span>",
+    "12-20": "<a href=\"Exodus.html#19-12\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 19:12–13</a>",
+    "12-21": "<a href=\"Deuteronomy.html#9-19\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 9:19</a>",
+    "12-26": "<a href=\"Haggai.html#2-6\" rel=\"noopener noreferrer\" target=\"_blank\">Haggai 2:6</a>",
+    "12-29": "<a href=\"Deuteronomy.html#4-24\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 4:24</a>",
+    "13-5": "<a href=\"Deuteronomy.html#31-6\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 31:6</a>,~8; <a href=\"Joshua.html#1-5\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 1:5</a>",
+    "13-6": "<a href=\"Psalms.html#118-6\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:6</a> (see also Septuagint Greek)",
+    "13-21": "BYZ and TR <span class=\"fqa\">every good work</span>",
+    "13-21b": "BYZ and TR <span class=\"fqa\">you</span>",
+    "13-25": "BYZ and TR include <span class=\"fqa\">Amen.</span>"
+  },
+  "title_parts": [
+    "To the Hebrews"
+  ]
+}

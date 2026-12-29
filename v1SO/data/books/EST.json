@@ -1,0 +1,2282 @@
+{
+  "book": "EST",
+  "title": "Esther",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Xerxes’ Royal Feast",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "This is what happened in the days of Xerxes,",
+        {
+          "fn": "1-1"
+        },
+        " who reigned over 127 provinces from India to Cush.",
+        {
+          "fn": "1-1b"
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 2
+        },
+        "In those days King Xerxes sat on his royal throne in the citadel of Susa."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 3
+        },
+        "In the third year of his reign, Xerxes held a feast for all his officials and servants. The military leaders of Persia and Media were there, along with the nobles and princes of the provinces. ",
+        {
+          "c": 1,
+          "v": 4
+        },
+        "And for a full 180 days he displayed the glorious riches of his kingdom and the magnificent splendor of his greatness."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 5
+        },
+        "At the end of this time, in the garden court of the royal palace, the king held a seven-day feast for all the people in the citadel of Susa, from the least to the greatest. ",
+        {
+          "c": 1,
+          "v": 6
+        },
+        "Hangings of white and blue linen were fastened with cords of fine white and purple material to silver rings on the marble pillars. Gold and silver couches were arranged on a mosaic pavement of porphyry, marble, mother-of-pearl, and other costly stones."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 7
+        },
+        "Beverages were served in an array of goblets of gold, each with a different design, and the royal wine flowed freely, according to the king’s bounty. ",
+        {
+          "c": 1,
+          "v": 8
+        },
+        "By order of the king, no limit was placed on the drinking, and every official of his household was to serve each man whatever he desired."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Queen Vashti’s Refusal",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 9
+        },
+        "Queen Vashti also gave a banquet for the women in the royal palace of King Xerxes."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 10
+        },
+        "On the seventh day, when the king’s heart was merry with wine, he ordered the seven eunuchs who served him—Mehuman, Biztha, Harbona, Bigtha, Abagtha, Zethar, and Carkas— ",
+        {
+          "c": 1,
+          "v": 11
+        },
+        "to bring Queen Vashti before him, wearing her royal crown, to display her beauty to the people and officials. For she was beautiful to behold."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 12
+        },
+        "Queen Vashti, however, refused to come at the king’s command brought by his eunuchs. And the king became furious, and his anger burned within him."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Queen Vashti Deposed",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 13
+        },
+        "Then the king consulted the wise men who knew the times, for it was customary for him to confer with the experts in law and justice. ",
+        {
+          "c": 1,
+          "v": 14
+        },
+        "His closest advisors were Carshena, Shethar, Admatha, Tarshish, Meres, Marsena, and Memucan, the seven princes of Persia and Media who had personal access to the king and ranked highest in the kingdom."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 15
+        },
+        "“According to law,” he asked, “what should be done with Queen Vashti, since she refused to obey the command of King Xerxes delivered by the eunuchs?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 16
+        },
+        "And in the presence of the king and his princes, Memucan replied, “Queen Vashti has wronged not only the king, but all the princes and the peoples in all the provinces of King Xerxes. ",
+        {
+          "c": 1,
+          "v": 17
+        },
+        "For the conduct of the queen will become known to all women, causing them to despise their husbands",
+        {
+          "fn": "1-17"
+        },
+        " and say, ‘King Xerxes ordered Queen Vashti to be brought before him, but she did not come.’"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 18
+        },
+        "This very day the noble women of Persia and Media who have heard about the queen’s conduct will say the same thing to all the king’s officials, resulting in much contempt and wrath."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 19
+        },
+        "So if it pleases the king, let him issue a royal decree, and let it be recorded in the laws of Persia and Media so that it cannot be repealed, that Vashti shall never again enter the presence of King Xerxes, and that her royal position shall be given to a woman better than she. ",
+        {
+          "c": 1,
+          "v": 20
+        },
+        "The edict the king issues will be heard throughout his vast kingdom—and so all women, from the least to the greatest, will honor their husbands.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 21
+        },
+        "The king and his princes were pleased with this counsel; so the king did as Memucan advised. ",
+        {
+          "c": 1,
+          "v": 22
+        },
+        "He sent letters to all the provinces of the kingdom, to each province in its own script and to each people in their own language, proclaiming",
+        {
+          "fn": "1-22"
+        },
+        " that every man should be master of his own household."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Seeking Vashti’s Successor",
+      "id": "chapter2",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c_marker": 2
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 1
+        },
+        "Some time later, when the anger of King Xerxes had subsided, he remembered Vashti and what she had done, and what had been decreed against her."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 2
+        },
+        "Then the king’s attendants proposed, “Let a search be made for beautiful young virgins for the king, ",
+        {
+          "c": 2,
+          "v": 3
+        },
+        "and let the king appoint commissioners in each province of his kingdom to assemble all the beautiful young women into the harem at the citadel of Susa. Let them be placed under the care of Hegai, the king’s eunuch in charge of the women, and let them be given beauty treatments. ",
+        {
+          "c": 2,
+          "v": 4
+        },
+        "Then let the young woman who pleases the king become queen in place of Vashti.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "This suggestion pleased the king, and he acted accordingly."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Esther Finds Favor",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 5
+        },
+        "Now there was at the citadel of Susa a •Judean from the tribe of ",
+        {
+          "name": "Benjamin"
+        },
+        " named Mordecai son of ",
+        {
+          "name": "Jair"
+        },
+        ", the son of ",
+        {
+          "name": "Shimei"
+        },
+        ", the son of Kish. ",
+        {
+          "c": 2,
+          "v": 6
+        },
+        "He had been carried into exile from Jerusalem by Nebuchadnezzar king of Babylon among those taken captive with ",
+        {
+          "name": "Jeconiah"
+        },
+        {
+          "fn": "2-6"
+        },
+        " king of ",
+        {
+          "name": "Judah"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 7
+        },
+        "And Mordecai had brought up Hadassah (that is, Esther), the daughter of his uncle, because she did not have a father or mother. The young woman was lovely in form and appearance, and when her father and mother had died, Mordecai had taken her as his own daughter."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 8
+        },
+        "When the king’s command and edict had been proclaimed, many young women gathered at the citadel of Susa under the care of Hegai. Esther was also taken to the palace and placed under the care of Hegai, the custodian of the women. ",
+        {
+          "c": 2,
+          "v": 9
+        },
+        "And the young woman pleased him and obtained his favor, so he quickly provided her with beauty treatments and the special diet. He assigned to her seven select maidservants from the palace and transferred her with them to the best place in the harem."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 10
+        },
+        "Esther did not reveal her people or her lineage, because Mordecai had instructed her not to do so. ",
+        {
+          "c": 2,
+          "v": 11
+        },
+        "And every day Mordecai would walk back and forth in front of the court of the harem to learn about Esther’s welfare and what was happening to her."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 12
+        },
+        "In the twelve months before her turn to go to King Xerxes, the harem regulation required each young woman to receive beauty treatments with oil of myrrh for six months, and then with perfumes and cosmetics for another six months. ",
+        {
+          "c": 2,
+          "v": 13
+        },
+        "When the young woman would go to the king, she was given whatever she requested to take with her from the harem to the king’s palace. ",
+        {
+          "c": 2,
+          "v": 14
+        },
+        "She would go there in the evening, and in the morning she would return to a second harem",
+        {
+          "fn": "2-14"
+        },
+        " under the care of Shaashgaz, the king’s eunuch in charge of the concubines. She would not return to the king unless he delighted in her and summoned her by name."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 15
+        },
+        "Now Esther was the daughter of Abihail, the uncle from whom Mordecai had adopted her as his own daughter. And when it was her turn to go to the king, she did not ask for anything except what Hegai, the king’s trusted official in charge of the harem, had advised. And Esther found favor in the eyes of everyone who saw her."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 16
+        },
+        "She was taken to King Xerxes in the royal palace in the tenth month, the month of Tebeth,",
+        {
+          "fn": "2-16"
+        },
+        " in the seventh year of his reign."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Esther Becomes Queen",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 17
+        },
+        "And the king loved Esther more than all the other women, and she found grace and favor in his sight more than all of the other virgins. So he placed the royal crown upon her head and made her queen in place of Vashti."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 18
+        },
+        "Then the king held a great banquet, Esther’s banquet, for all his officials and servants. He proclaimed a tax holiday in the provinces and gave gifts worthy of the king’s bounty."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 19
+        },
+        "When the virgins were assembled a second time, Mordecai was sitting at the king’s gate.",
+        {
+          "fn": "2-19"
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 20
+        },
+        "Esther still had not revealed her lineage or her people, just as Mordecai had instructed. She obeyed Mordecai’s command, as she had done under his care."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Mordecai Uncovers a Conspiracy",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 21
+        },
+        "In those days, while Mordecai was sitting at the king’s gate, Bigthan",
+        {
+          "fn": "2-21"
+        },
+        " and Teresh, two of the king’s eunuchs who guarded the entrance, grew angry and conspired to assassinate King Xerxes."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 22
+        },
+        "When Mordecai learned of the plot, he reported it to Queen Esther, and she informed the king on Mordecai’s behalf."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 23
+        },
+        "After the report had been investigated and verified, both officials were hanged on the gallows. And all this was recorded in the Book of the Chronicles",
+        {
+          "fn": "2-23"
+        },
+        " in the presence of the king."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "Haman’s Plot against the Judeans",
+      "id": "chapter3",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c_marker": 3
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 1
+        },
+        "After these events, King Xerxes honored Haman son of Hammedatha, the Agagite, elevating him to a position above all the princes who were with him. ",
+        {
+          "c": 3,
+          "v": 2
+        },
+        "All the royal servants at the king’s gate bowed down and paid homage to Haman, because the king had commanded that this be done for him. But Mordecai would not bow down or pay homage."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 3
+        },
+        "Then the royal servants at the king’s gate asked Mordecai, “Why do you disobey the command of the king?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 4
+        },
+        "Day after day they warned him, but he would not comply. So they reported it to Haman to see whether Mordecai’s behavior would be tolerated, since he had told them he was a •Judean."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 5
+        },
+        "When Haman saw that Mordecai would not bow down or pay him homage, he was filled with rage. ",
+        {
+          "c": 3,
+          "v": 6
+        },
+        "And when he learned the identity of Mordecai’s people, he scorned the notion of",
+        {
+          "fn": "3-6"
+        },
+        " laying hands on Mordecai alone. Instead, he sought to destroy all of Mordecai’s people, the Judeans, throughout the kingdom of Xerxes."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 7
+        },
+        "In the twelfth year of King Xerxes, in the first month, the month of Nisan,",
+        {
+          "fn": "3-7"
+        },
+        " the Pur (that is, the ",
+        {
+          "name": "Lot"
+        },
+        ") was cast before Haman to determine a day and month. And the ",
+        {
+          "name": "Lot"
+        },
+        " fell on the twelfth month, the month of Adar.",
+        {
+          "fn": "3-7b"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 8
+        },
+        "Then Haman informed King Xerxes, “There is a certain people scattered and dispersed among the peoples of every province of your kingdom. Their laws are different from everyone else’s, and they do not obey the king’s laws. So it is not in the king’s best interest to tolerate them. ",
+        {
+          "c": 3,
+          "v": 9
+        },
+        "If it pleases the king, let a decree be issued to destroy them, and I will deposit ten thousand talents of silver",
+        {
+          "fn": "3-9"
+        },
+        " into the royal treasury to pay those who carry it out.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 10
+        },
+        "So the king removed the signet ring from his finger and gave it to Haman son of Hammedatha, the Agagite, the enemy of the Judeans. ",
+        {
+          "c": 3,
+          "v": 11
+        },
+        "“Keep your money,” said the king to Haman. “These people are given to you to do with them as you please.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 12
+        },
+        "On the thirteenth day of the first month, the royal scribes were summoned and the order was written exactly as Haman commanded the royal satraps, the governors of each province, and the officials of each people, in the script of each province and the language of every people. It was written in the name of King Xerxes and sealed with the royal signet ring."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 13
+        },
+        "And the letters were sent by couriers to each of the royal provinces with the order to destroy, kill, and annihilate all the Judeans—young and old, women and children—and to plunder their possessions on a single day, the thirteenth day of Adar, the twelfth month."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 14
+        },
+        "A copy of the text of the edict was to be issued in every province and published to all the people, so that they would be ready on that day. ",
+        {
+          "c": 3,
+          "v": 15
+        },
+        "The couriers left, spurred on by the king’s command, and the edict was issued in the citadel of Susa. Then the king and Haman sat down to drink, but the city of Susa was in confusion."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Mordecai Appeals to Esther",
+      "id": "chapter4",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c_marker": 4
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 1
+        },
+        "When Mordecai learned of all that had happened, he tore his clothes, put on sackcloth and ashes, and went out into the middle of the city, wailing loudly and bitterly. ",
+        {
+          "c": 4,
+          "v": 2
+        },
+        "But he went only as far as the king’s gate, because the law prohibited anyone wearing sackcloth from entering that gate."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 3
+        },
+        "In every province to which the king’s command and edict came, there was great mourning among the •Judeans. They fasted, wept, and lamented, and many lay in sackcloth and ashes."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 4
+        },
+        "When Esther’s maidens and eunuchs came and told her about Mordecai, the queen was overcome with distress. She sent clothes for Mordecai to wear instead of his sackcloth, but he would not accept them."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 5
+        },
+        "Then Esther summoned Hathach, one of the king’s eunuchs appointed to her, and she dispatched him to Mordecai to learn what was troubling him and why. ",
+        {
+          "c": 4,
+          "v": 6
+        },
+        "So Hathach went out to Mordecai in the city square in front of the king’s gate, ",
+        {
+          "c": 4,
+          "v": 7
+        },
+        "and Mordecai told him all that had happened to him, including the exact amount of money that Haman had promised to pay into the royal treasury in order to destroy the Judeans."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 8
+        },
+        "Mordecai also gave Hathach a copy of the written decree issued in Susa for the destruction of the Judeans, to show and explain to Esther, urging her to approach the king, implore his favor, and plead before him for her people."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 9
+        },
+        "So Hathach went back and relayed Mordecai’s response to Esther."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 10
+        },
+        "Then Esther spoke to Hathach and instructed him to tell Mordecai, ",
+        {
+          "c": 4,
+          "v": 11
+        },
+        "“All the royal officials and the people of the king’s provinces know that one law applies to every man or woman who approaches the king in the inner court without being summoned—that he be put to death. Only if the king extends the gold scepter may that person live. But I have not been summoned to appear before the king for the past thirty days.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 12
+        },
+        "When Esther’s words were relayed to Mordecai, ",
+        {
+          "c": 4,
+          "v": 13
+        },
+        "he sent back to her this reply: “Do not imagine that because you are in the king’s palace you alone will escape the fate of all the Judeans. ",
+        {
+          "c": 4,
+          "v": 14
+        },
+        "For if you remain silent at this time, relief and deliverance for the Judeans will arise from another place, but you and your father’s house will perish. And who knows if perhaps you have come to the kingdom for such a time as this?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 15
+        },
+        "Then Esther sent this reply to Mordecai: ",
+        {
+          "c": 4,
+          "v": 16
+        },
+        "“Go and assemble all the Judeans who can be found in Susa, and fast for me. Do not eat or drink for three days, night or day, and I and my maidens will fast as you do. After that, I will go to the king, even though it is against the law. And if I perish, I perish!”",
+        {
+          "fn": "4-16"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 17
+        },
+        "So Mordecai went and did all that Esther had instructed him."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Esther Approaches the King",
+      "id": "chapter5",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c_marker": 5
+        },
+        " ",
+        {
+          "c": 5,
+          "v": 1
+        },
+        "On the third day, Esther put on her royal robes and stood in the inner court of the palace across from the king’s quarters. The king was sitting on his royal throne in the royal courtroom, facing the entrance."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 2
+        },
+        "As soon as the king saw Queen Esther standing in the court, she found favor in his sight. The king extended the gold scepter in his hand toward Esther, and she approached and touched the tip of the scepter."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 3
+        },
+        "“What is it, Queen Esther?” the king inquired. “What is your request? Even up to half the kingdom, it will be given to you.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 4
+        },
+        "“If it pleases the king,” Esther replied, “may the king and Haman come today to the banquet I have prepared for the king.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 5
+        },
+        "“Hurry,” commanded the king, “and bring Haman, so we can do as Esther has requested.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "So the king and Haman went to the banquet that Esther had prepared. ",
+        {
+          "c": 5,
+          "v": 6
+        },
+        "And as they drank their wine, the king said to Esther, “What is your petition? It will be given to you. What is your request? Even up to half the kingdom, it will be fulfilled.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 7
+        },
+        "Esther replied, “This is my petition and my request: ",
+        {
+          "c": 5,
+          "v": 8
+        },
+        "If I have found favor in the sight of the king, and if it pleases the king to grant my petition and fulfill my request, may the king and Haman come tomorrow to the banquet I will prepare for them. Then I will answer the king’s question.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 5,
+      "text": "Haman’s Plot against Mordecai",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 9
+        },
+        "That day Haman went out full of joy and glad of heart. At the king’s gate, however, he saw Mordecai, who did not rise or tremble in fear at his presence. And Haman was filled with rage toward Mordecai."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 10
+        },
+        "Nevertheless, Haman restrained himself and went home. And calling for his friends and his wife Zeresh, ",
+        {
+          "c": 5,
+          "v": 11
+        },
+        "Haman recounted to them his glorious wealth, his many sons, and all the ways the king had honored and promoted him over the other officials and servants."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 12
+        },
+        "“What is more,” Haman added, “Queen Esther invited no one but me to join the king at the banquet she prepared, and I am invited back tomorrow along with the king. ",
+        {
+          "c": 5,
+          "v": 13
+        },
+        "Yet none of this satisfies me as long as I see Mordecai the •Judean sitting at the king’s gate.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        {
+          "c": 5,
+          "v": 14
+        },
+        "His wife Zeresh and all his friends told him, “Have them build a gallows fifty cubits high,",
+        {
+          "fn": "5-14"
+        },
+        " and ask the king in the morning to have Mordecai hanged on it. Then go to the banquet with the king and enjoy yourself.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 5,
+      "parts": [
+        "The advice pleased Haman, and he had the gallows constructed."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 6,
+      "text": "Mordecai Is Honored",
+      "id": "chapter6",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c_marker": 6
+        },
+        " ",
+        {
+          "c": 6,
+          "v": 1
+        },
+        "That night sleep escaped the king; so he ordered the Book of Records, the Chronicles,",
+        {
+          "fn": "6-1"
+        },
+        " to be brought in and read to him. ",
+        {
+          "c": 6,
+          "v": 2
+        },
+        "And there it was found recorded that Mordecai had exposed Bigthana",
+        {
+          "fn": "6-2"
+        },
+        " and Teresh, two of the eunuchs who guarded the king’s entrance, when they had conspired to assassinate King Xerxes."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 3
+        },
+        "The king inquired, “What honor or dignity has been bestowed on Mordecai for this act?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        "“Nothing has been done for him,” replied the king’s attendants."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 4
+        },
+        "“Who is in the court?” the king asked."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        "Now Haman had just entered the outer court of the palace to ask the king to hang Mordecai on the gallows he had prepared for him. ",
+        {
+          "c": 6,
+          "v": 5
+        },
+        "So the king’s attendants answered him, “Haman is there, standing in the court.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        "“Bring him in,” ordered the king."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 6
+        },
+        "Haman entered, and the king asked him, “What should be done for the man whom the king is delighted to honor?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        "Now Haman thought to himself, “Whom would the king be delighted to honor more than me?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 7
+        },
+        "And Haman told the king, “For the man whom the king is delighted to honor, ",
+        {
+          "c": 6,
+          "v": 8
+        },
+        "have them bring a royal robe that the king himself has worn and a horse on which the king himself has ridden—one with a royal crest placed on its head. ",
+        {
+          "c": 6,
+          "v": 9
+        },
+        "Let the robe and the horse be entrusted to one of the king’s most noble princes. Let them array the man the king wants to honor and parade him on the horse through the city square, proclaiming before him, ‘This is what is done for the man whom the king is delighted to honor!’”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 10
+        },
+        "“Hurry,” said the king to Haman, “and do just as you proposed. Take the robe and the horse to Mordecai the •Judean, who is sitting at the king’s gate. Do not neglect anything that you have suggested.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 11
+        },
+        "So Haman took the robe and the horse, arrayed Mordecai, and paraded him through the city square, crying out before him, “This is what is done for the man whom the king is delighted to honor!”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 12
+        },
+        "Then Mordecai returned to the king’s gate. But Haman rushed home, with his head covered in grief."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 13
+        },
+        "Haman told his wife Zeresh and all his friends everything that had happened. His advisers and his wife Zeresh said to him, “Since Mordecai, before whom your downfall has begun, is •Judean, you will not prevail against him—for surely you will fall before him.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 6,
+      "parts": [
+        {
+          "c": 6,
+          "v": 14
+        },
+        "While they were still speaking with Haman, the king’s eunuchs arrived and rushed him to the banquet that Esther had prepared."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 7,
+      "text": "Esther Pleads for Her People",
+      "id": "chapter7",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c_marker": 7
+        },
+        " ",
+        {
+          "c": 7,
+          "v": 1
+        },
+        "So the king and Haman went to dine with Esther the queen, ",
+        {
+          "c": 7,
+          "v": 2
+        },
+        "and as they drank their wine on that second day, the king asked once more, “Queen Esther, what is your petition? It will be given to you. What is your request? Even up to half the kingdom, it will be fulfilled.”"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 3
+        },
+        "Queen Esther replied, “If I have found favor in your sight, O king, and if it pleases the king, grant me my life as my petition, and the lives of my people as my request. ",
+        {
+          "c": 7,
+          "v": 4
+        },
+        "For my people and I have been sold out to destruction, death, and annihilation. If we had merely been sold as menservants and maidservants, I would have remained silent, because no such distress would justify burdening the king.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 5
+        },
+        "Then King Xerxes spoke up and asked Queen Esther, “Who is this, and where is the one who would devise",
+        {
+          "fn": "7-5"
+        },
+        " such a scheme?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 6
+        },
+        "Esther replied, “The adversary and enemy is this wicked man—Haman!”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "And Haman stood in terror before the king and queen."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 7,
+      "text": "The Hanging of Haman",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 7
+        },
+        "In his fury, the king arose from drinking his wine and went to the palace garden, while Haman stayed behind to beg Queen Esther for his life, for he realized that the king was planning a terrible fate for him."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 8
+        },
+        "Just as the king returned from the palace garden to the banquet hall, Haman was falling on the couch where Esther was reclining. The king exclaimed, “Would he actually assault the queen while I am in the palace?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "As soon as the words had left the king’s mouth, they covered Haman’s face."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 9
+        },
+        "Then Harbonah, one of the eunuchs attending the king, said: “There is a gallows fifty cubits high",
+        {
+          "fn": "7-9"
+        },
+        " at Haman’s house. He had it built for Mordecai, who gave the report that saved the king.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        "“Hang him on it!” declared the king."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 7,
+      "parts": [
+        {
+          "c": 7,
+          "v": 10
+        },
+        "So they hanged Haman on the gallows he had prepared for Mordecai. Then the fury of the king subsided."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 8,
+      "text": "Esther Appeals for the Judeans",
+      "id": "chapter8",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c_marker": 8
+        },
+        " ",
+        {
+          "c": 8,
+          "v": 1
+        },
+        "That same day King Xerxes awarded Queen Esther the estate of Haman, the enemy of the •Judeans. And Mordecai entered the king’s presence because Esther had revealed his relation to her. ",
+        {
+          "c": 8,
+          "v": 2
+        },
+        "The king removed the signet ring he had recovered from Haman and presented it to Mordecai. And Esther appointed Mordecai over the estate of Haman."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 3
+        },
+        "And once again, Esther addressed the king. She fell at his feet weeping and begged him to revoke the evil scheme of Haman the Agagite, which he had devised against the Judeans."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 4
+        },
+        "The king extended the gold scepter toward Esther, and she arose and stood before the king."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 5
+        },
+        "“If it pleases the king,” she said, “and if I have found favor in his sight, and the matter seems proper to the king, and I am pleasing in his sight, may an order be written to revoke the letters that the scheming Haman son of Hammedatha, the Agagite, wrote to destroy the Judeans in all the king’s provinces. ",
+        {
+          "c": 8,
+          "v": 6
+        },
+        "For how could I bear to see the disaster that would befall my people? How could I bear to see the destruction of my kindred?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 8,
+      "text": "The Decree of Xerxes",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 7
+        },
+        "So King Xerxes said to Esther the Queen and Mordecai the Judean, “Behold, I have given Haman’s estate to Esther, and he was hanged on the gallows because he attacked the Judeans. ",
+        {
+          "c": 8,
+          "v": 8
+        },
+        "Now you may write in the king’s name as you please regarding the Judeans, and seal it with the royal signet ring. For a decree that is written in the name of the king and sealed with the royal signet ring cannot be revoked.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 9
+        },
+        "At once the royal scribes were summoned, and on the twenty-third day of the third month (the month of Sivan)",
+        {
+          "fn": "8-9"
+        },
+        ", they recorded all of Mordecai’s orders to the Judeans and to the satraps, governors, and princes of the 127 provinces from India to Cush",
+        {
+          "fn": "8-9b"
+        },
+        "—writing to each province in its own script, to every people in their own language, and to the Judeans in their own script and language."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 10
+        },
+        "Mordecai wrote in the name of King Xerxes and sealed it with the royal signet ring. He sent the documents by mounted couriers riding on swift horses bred from the royal mares."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 11
+        },
+        "By these letters the king permitted the Judeans in each and every city the right to assemble and defend themselves, to destroy, kill, and annihilate all the forces of any people or province hostile to them, including women and children, and to plunder their possessions. ",
+        {
+          "c": 8,
+          "v": 12
+        },
+        "The single day appointed throughout all the provinces of King Xerxes was the thirteenth day of the twelfth month, the month of Adar.",
+        {
+          "fn": "8-12"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 13
+        },
+        "A copy of the text of the edict was to be issued in every province and published to all the people, so that the Judeans would be ready on that day to avenge themselves on their enemies. ",
+        {
+          "c": 8,
+          "v": 14
+        },
+        "The couriers rode out in haste on their royal horses, pressed on by the command of the king. And the edict was also issued in the citadel of Susa."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 15
+        },
+        "Mordecai went out from the presence of the king in royal garments of blue and white, with a large gold crown and a purple robe of fine linen. And the city of Susa shouted and rejoiced."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 8,
+      "parts": [
+        {
+          "c": 8,
+          "v": 16
+        },
+        "For the Judeans it was a time of light and gladness, of joy and honor. ",
+        {
+          "c": 8,
+          "v": 17
+        },
+        "In every province and every city, wherever the king’s edict and decree reached, there was joy and gladness among the Judeans, with feasting and celebrating. And many of the people of the land themselves became Judeans, because the fear of the Judeans had fallen upon them."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 9,
+      "text": "The Judeans Destroy Their Enemies",
+      "id": "chapter9",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c_marker": 9
+        },
+        " ",
+        {
+          "c": 9,
+          "v": 1
+        },
+        "On the thirteenth day of the twelfth month, the month of Adar,",
+        {
+          "fn": "9-1"
+        },
+        " the king’s command and edict were to be executed. On this day the enemies of the •Judeans had hoped to overpower them, but their plan was overturned and the Judeans overpowered those who hated them. ",
+        {
+          "c": 9,
+          "v": 2
+        },
+        "In each of the provinces of King Xerxes, the Judeans assembled in their cities to attack those who sought to harm them. No man could withstand them, because the fear of them had fallen upon all peoples."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 3
+        },
+        "And all the officials of the provinces, the satraps, the governors, and the king’s administrators helped the Judeans, because the fear of Mordecai had fallen upon them. ",
+        {
+          "c": 9,
+          "v": 4
+        },
+        "For Mordecai exercised great power in the palace, and his fame spread throughout the provinces as he became more and more powerful."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 5
+        },
+        "The Judeans put all their enemies to the sword, killing and destroying them, and they did as they pleased to those who hated them. ",
+        {
+          "c": 9,
+          "v": 6
+        },
+        "In the citadel of Susa, the Judeans killed and destroyed five hundred men, ",
+        {
+          "c": 9,
+          "v": 7
+        },
+        "including Parshandatha, Dalphon, Aspatha, ",
+        {
+          "c": 9,
+          "v": 8
+        },
+        "Poratha, Adalia, Aridatha, ",
+        {
+          "c": 9,
+          "v": 9
+        },
+        "Parmashta, Arisai, Aridai, and Vaizatha. ",
+        {
+          "c": 9,
+          "v": 10
+        },
+        "They killed these ten sons of Haman son of Hammedatha, the enemy of the Judeans, but they did not lay a hand on the plunder."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 9,
+      "text": "Haman’s Sons Hanged",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 11
+        },
+        "On that day the number of those killed in the citadel of Susa was reported to the king, ",
+        {
+          "c": 9,
+          "v": 12
+        },
+        "who said to Queen Esther, “In the citadel of Susa the Judeans have killed and destroyed five hundred men, including Haman’s ten sons. What have they done in the rest of the royal provinces? Now what is your petition? It will be given to you. And what further do you request? It will be fulfilled.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 13
+        },
+        "Esther replied, “If it pleases the king, may the Judeans in Susa also have tomorrow to carry out today’s edict, and may the bodies of Haman’s ten sons be hanged on the gallows.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 14
+        },
+        "So the king commanded that this be done. An edict was issued in Susa, and they hanged the ten sons of Haman. ",
+        {
+          "c": 9,
+          "v": 15
+        },
+        "On the fourteenth day of the month of Adar, the Judeans in Susa came together again and put to death three hundred men there, but they did not lay a hand on the plunder."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 16
+        },
+        "The rest of the Judeans in the royal provinces also assembled to defend themselves and rid themselves of their enemies. They killed 75,000 who hated them, but they did not lay a hand on the plunder. ",
+        {
+          "c": 9,
+          "v": 17
+        },
+        "This was done on the thirteenth day of the month of Adar, and on the fourteenth day they rested, making it a day of feasting and joy."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 9,
+      "text": "The Feast of Purim Instituted",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 18
+        },
+        "The Judeans in Susa, however, had assembled on the thirteenth and the fourteenth days of the month. So they rested on the fifteenth day, making it a day of feasting and joy. ",
+        {
+          "c": 9,
+          "v": 19
+        },
+        "This is why the rural Judeans, who live in the villages, observe the fourteenth day of the month of Adar as a day of joy and feasting. It is a holiday for sending gifts to one another."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 20
+        },
+        "Mordecai recorded these events and sent letters to all the Judeans in all the provinces of King Xerxes, both near and far, ",
+        {
+          "c": 9,
+          "v": 21
+        },
+        "to establish among them an annual celebration on the fourteenth and fifteenth days of the month of Adar ",
+        {
+          "c": 9,
+          "v": 22
+        },
+        "as the days on which the Judeans gained rest from their enemies and the month in which their sorrow turned to joy and their mourning into a holiday. He wrote that these were to be days of feasting and joy, of sending gifts to one another and to the poor."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 23
+        },
+        "So the Judeans agreed to continue the custom they had started, as Mordecai had written to them. ",
+        {
+          "c": 9,
+          "v": 24
+        },
+        "For Haman son of Hammedatha, the Agagite, the enemy of all the Judeans, had plotted against the Judeans to destroy them and had cast the Pur (that is, the ",
+        {
+          "name": "Lot"
+        },
+        ") to crush and destroy them. ",
+        {
+          "c": 9,
+          "v": 25
+        },
+        "But when it came before the king, he commanded by letter that the wicked scheme which Haman had devised against the Judeans should come back upon his own head, and that he and his sons should be hanged on the gallows."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 26
+        },
+        "Therefore these days are called Purim, from the word Pur."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        "Because of all the instructions in this letter, and because of all they had seen and experienced, ",
+        {
+          "c": 9,
+          "v": 27
+        },
+        "the Judeans bound themselves to establish the custom that they and their descendants and all who join them should not fail to celebrate these two days at the appointed time each and every year, according to their regulation. ",
+        {
+          "c": 9,
+          "v": 28
+        },
+        "These days should be remembered and celebrated by every generation, family, province, and city, so that these days of Purim should not fail to be observed among the Judeans, nor should the memory of them fade from their descendants."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 29
+        },
+        "So Queen Esther daughter of Abihail, along with Mordecai the Judean, wrote with full authority to confirm this second letter concerning Purim. ",
+        {
+          "c": 9,
+          "v": 30
+        },
+        "And Mordecai sent letters with words of peace and truth to all the Judeans in the 127 provinces of the kingdom of Xerxes, ",
+        {
+          "c": 9,
+          "v": 31
+        },
+        "in order to confirm these days of Purim at their appointed time, just as Mordecai the Judean and Queen Esther had established them and had committed themselves and their descendants to the times of fasting and lamentation."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 9,
+      "parts": [
+        {
+          "c": 9,
+          "v": 32
+        },
+        "So Esther’s decree confirmed these regulations about Purim, which were written into the record."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 10,
+      "text": "Tribute to Xerxes and Mordecai",
+      "id": "chapter10",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c_marker": 10
+        },
+        " ",
+        {
+          "c": 10,
+          "v": 1
+        },
+        "Now King Xerxes imposed tribute throughout the land, even to its farthest shores."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 10,
+      "parts": [
+        {
+          "c": 10,
+          "v": 2
+        },
+        "And all of Mordecai’s powerful and magnificent accomplishments, together with the full account of the greatness to which the king had raised him, are they not written in the Book of the Chronicles of the Kings of Media and Persia? ",
+        {
+          "c": 10,
+          "v": 3
+        },
+        "For Mordecai the •Judean was second only to King Xerxes, preeminent among the Judeans and highly favored by his many kinsmen, seeking the good of his people and speaking peace to all his countrymen."
+      ],
+      "classes": [
+        "m"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-1": "Hebrew <span class=\"tl\">Ahasuerus</span>; here and throughout Esther",
+    "1-1b": "That is, the upper Nile region",
+    "1-17": "Or <span class=\"fqa\">to disdain their husbands in their eyes</span>",
+    "1-22": "More literally <span class=\"fqa\">proclaiming in the language of his own people</span>",
+    "2-6": "<span class=\"fq\">Jeconiah</span> is a variant of <span class=\"fqa\">Jehoiachin</span>; see <a href=\"2_Kings.html#24-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>.",
+    "2-14": "Or <span class=\"fqa\">to another part of the harem</span>",
+    "2-16": "Tebeth is the tenth month of the Hebrew lunar calendar, usually occurring within the months of December and January.",
+    "2-19": "Or <span class=\"fqa\">Mordecai had become a palace official</span>",
+    "2-21": "<span class=\"fq\">Bigthan</span> is a variant of <span class=\"fqa\">Bigthana</span>; see <a href=\"Esther.html#6-2\" rel=\"noopener noreferrer\" target=\"_blank\">Esther 6:2</a>.",
+    "2-23": "Or <span class=\"fqa\">the Book of the Annals</span> or <span class=\"fqa\">the Book of the Historical Events</span>",
+    "3-6": "More literally <span class=\"fqa\">he disdained in his eyes</span>",
+    "3-7": "Nisan is the first month of the Hebrew lunar calendar, usually occurring within the months of March and April.",
+    "3-7b": "Septuagint Greek <span class=\"fqa\">was cast before Haman—a day and month—and the lot fell on the fourteenth of the month of Adar</span>; Masoretic Hebrew <span class=\"fqa\">was cast before Haman a day and month—the twelfth, Adar</span>; the month of Adar (also in verse 13) is the twelfth month of the Hebrew lunar calendar, usually occurring within the months of February and March.",
+    "3-9": "10,000 talents is approximately 377 tons or 342 metric tons of silver.",
+    "4-16": "Or <span class=\"fqa\">if I am destroyed, then I will be destroyed!</span>",
+    "5-14": "50 cubits is approximately 75 feet or 22.9 meters high.",
+    "6-1": "Or <span class=\"fqa\">the Book of Memorials, the Annals</span> or <span class=\"fqa\">the Book of Records of Historical Events</span>",
+    "6-2": "<span class=\"fq\">Bigthana</span> is a variant of <span class=\"fqa\">Bigthan</span>; see <a href=\"Esther.html#2-21\" rel=\"noopener noreferrer\" target=\"_blank\">Esther 2:21</a>.",
+    "7-5": "More literally <span class=\"fqa\">whose heart has filled him to do</span>",
+    "7-9": "50 cubits is approximately 75 feet or 22.9 meters high.",
+    "8-9": "Sivan is the third month of the Hebrew lunar calendar, usually occurring within the months of May and June.",
+    "8-9b": "That is, to the upper Nile region",
+    "8-12": "Adar is the twelfth month of the Hebrew lunar calendar, usually occurring within the months of February and March.",
+    "9-1": "Adar is the twelfth month of the Hebrew lunar calendar, usually occurring within the months of February and March; also in verses 15, 17, 19, and 21."
+  },
+  "title_parts": [
+    "Esther"
+  ]
+}

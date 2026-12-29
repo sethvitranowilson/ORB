@@ -1,0 +1,1884 @@
+{
+  "book": "RUT",
+  "title": "Ruth",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Naomi Becomes a Widow",
+      "id": "chapter1",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 1,
+      "html": "(<a href=\"1_Timothy.html#5-3\" rel=\"noopener noreferrer\" target=\"_blank\">1 Timothy 5:3–16</a>)"
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c_marker": 1
+        },
+        " ",
+        {
+          "c": 1,
+          "v": 1
+        },
+        "In the days when the judges ruled, there was a famine in the land. And a certain man from Bethlehem in ",
+        {
+          "name": "Judah"
+        },
+        ", with his wife and two sons, went to reside in the land of Moab. ",
+        {
+          "c": 1,
+          "v": 2
+        },
+        "The man’s name was Elimelech, his wife’s name was ",
+        {
+          "name": "Naomi"
+        },
+        ", and the names of his two sons were Mahlon and Chilion. They were Ephrathites from Bethlehem in ",
+        {
+          "name": "Judah"
+        },
+        ", and they entered the land of Moab and settled there."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 3
+        },
+        "Then ",
+        {
+          "name": "Naomi"
+        },
+        "’s husband Elimelech died, and she was left with her two sons, ",
+        {
+          "c": 1,
+          "v": 4
+        },
+        "who took Moabite women as their wives, one named Orpah and the other named ",
+        {
+          "name": "Ruth"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "And after they had lived in Moab about ten years, ",
+        {
+          "c": 1,
+          "v": 5
+        },
+        "both Mahlon and Chilion also died, and ",
+        {
+          "name": "Naomi"
+        },
+        " was left without her two sons and without her husband."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "Ruth’s Loyalty to Naomi",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 6
+        },
+        "When ",
+        {
+          "name": "Naomi"
+        },
+        " heard in Moab that ",
+        {
+          "name": "HWHI"
+        },
+        " had attended to his people by providing them with food, she and her daughters-in-law prepared to leave the land of Moab. ",
+        {
+          "c": 1,
+          "v": 7
+        },
+        "Accompanied by her two daughters-in-law, she left the place where she had been living and set out on the road leading back to the land of ",
+        {
+          "name": "Judah"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 8
+        },
+        "Then ",
+        {
+          "name": "Naomi"
+        },
+        " said to her two daughters-in-law, “Go back, each of you to your mother’s home. May ",
+        {
+          "name": "HWHI"
+        },
+        " show you loving devotion,",
+        {
+          "fn": "1-8"
+        },
+        " as you have shown to your dead and to me. ",
+        {
+          "c": 1,
+          "v": 9
+        },
+        "May ",
+        {
+          "name": "HWHI"
+        },
+        " enable each of you to find rest in the home of your new husband.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "And she kissed them as they wept aloud ",
+        {
+          "c": 1,
+          "v": 10
+        },
+        "and said, “Surely we will return with you to your people.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 11
+        },
+        "But ",
+        {
+          "name": "Naomi"
+        },
+        " replied, “Return home, my daughters. Why would you go with me? Are there still sons in my womb to become your husbands? ",
+        {
+          "c": 1,
+          "v": 12
+        },
+        "Return home, my daughters. Go on, for I am too old to have another husband. Even if I thought there was hope for me to have a husband tonight and to bear sons, ",
+        {
+          "c": 1,
+          "v": 13
+        },
+        "would you wait for them to grow up? Would you refrain from having husbands? No, my daughters, it is much more bitter for me than for you, because the hand of ",
+        {
+          "name": "HWHI"
+        },
+        " has gone out against me.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 14
+        },
+        "Again they wept aloud, and Orpah kissed her mother-in-law goodbye, but ",
+        {
+          "name": "Ruth"
+        },
+        " clung to her."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 15
+        },
+        "“Look,” said ",
+        {
+          "name": "Naomi"
+        },
+        ", “your sister-in-law has gone back to her people and her gods; follow her back home.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 16
+        },
+        "But ",
+        {
+          "name": "Ruth"
+        },
+        " replied:"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "“Do not urge me to leave you"
+      ],
+      "classes": [
+        "q1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "or to turn from following you."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "For wherever you go, I will go,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and wherever you live, I will live;"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "your people will be my people,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and your God will be my God."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 17
+        },
+        "Where you die, I will die,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and there I will be buried."
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "May ",
+        {
+          "name": "HWHI"
+        },
+        " punish me,"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "and ever so severely,"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "if anything but death"
+      ],
+      "classes": [
+        "q1"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        "separates you and me.”"
+      ],
+      "classes": [
+        "q2"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 18
+        },
+        "When ",
+        {
+          "name": "Naomi"
+        },
+        " saw that ",
+        {
+          "name": "Ruth"
+        },
+        " was determined to go with her, she stopped trying to persuade her."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 1,
+      "text": "The Return to Bethlehem",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 19
+        },
+        "So ",
+        {
+          "name": "Naomi"
+        },
+        " and ",
+        {
+          "name": "Ruth"
+        },
+        " traveled until they came to Bethlehem. When they entered Bethlehem, the whole town was stirred because of them, and the women of the town exclaimed, “Can this be ",
+        {
+          "name": "Naomi"
+        },
+        "?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 20
+        },
+        "“Do not call me ",
+        {
+          "name": "Naomi"
+        },
+        ",”",
+        {
+          "fn": "1-20"
+        },
+        " she replied. “Call me Mara,",
+        {
+          "fn": "1-20b"
+        },
+        " because the Almighty",
+        {
+          "fn": "1-20c"
+        },
+        " has dealt quite bitterly with me. ",
+        {
+          "c": 1,
+          "v": 21
+        },
+        "I went away full, but ",
+        {
+          "name": "HWHI"
+        },
+        " has brought me back empty. Why call me ",
+        {
+          "name": "Naomi"
+        },
+        "? After all, ",
+        {
+          "name": "HWHI"
+        },
+        " has testified against me, and the Almighty has afflicted me.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 1,
+      "parts": [
+        {
+          "c": 1,
+          "v": 22
+        },
+        "So ",
+        {
+          "name": "Naomi"
+        },
+        " returned from the land of Moab with her daughter-in-law ",
+        {
+          "name": "Ruth"
+        },
+        " the Moabitess. And they arrived in Bethlehem at the beginning of the barley harvest."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 2,
+      "text": "Boaz Meets Ruth",
+      "id": "chapter2",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c_marker": 2
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 1
+        },
+        "Now ",
+        {
+          "name": "Naomi"
+        },
+        " had a relative on her husband’s side, a prominent man of noble character from the clan of Elimelech, whose name was ",
+        {
+          "name": "Boaz"
+        },
+        "."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 2
+        },
+        "And ",
+        {
+          "name": "Ruth"
+        },
+        " the Moabitess said to ",
+        {
+          "name": "Naomi"
+        },
+        ", “Please let me go into the fields and glean heads of grain after someone in whose sight I may find favor.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“Go ahead, my daughter,” ",
+        {
+          "name": "Naomi"
+        },
+        " replied."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 3
+        },
+        "So ",
+        {
+          "name": "Ruth"
+        },
+        " departed and went out into the field and gleaned after the harvesters. And she happened to come to the part of the field belonging to ",
+        {
+          "name": "Boaz"
+        },
+        ", who was from the clan of Elimelech."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 4
+        },
+        "Just then ",
+        {
+          "name": "Boaz"
+        },
+        " arrived from Bethlehem and said to the harvesters, “",
+        {
+          "name": "HWHI"
+        },
+        " be with you.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "“",
+        {
+          "name": "HWHI"
+        },
+        " bless you,” they replied."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 5
+        },
+        "And ",
+        {
+          "name": "Boaz"
+        },
+        " asked the foreman of his harvesters, “Whose young woman is this?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 6
+        },
+        "The foreman answered, “She is the Moabitess who returned with ",
+        {
+          "name": "Naomi"
+        },
+        " from the land of Moab. ",
+        {
+          "c": 2,
+          "v": 7
+        },
+        "She has said, ‘Please let me glean and gather among the sheaves after the harvesters.’ So she came out and has continued from morning until now, except that she rested a short time in the shelter.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 8
+        },
+        "Then ",
+        {
+          "name": "Boaz"
+        },
+        " said to ",
+        {
+          "name": "Ruth"
+        },
+        ", “Listen, my daughter. Do not go and glean in another field, and do not go away from this place, but stay here close to my servant girls. ",
+        {
+          "c": 2,
+          "v": 9
+        },
+        "Let your eyes be on the field they are harvesting, and follow along after these girls. Indeed, I have ordered the young men not to touch you. And when you are thirsty, go and drink from the jars the young men have filled.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 10
+        },
+        "At this, she fell on her face, bowing low to the ground, and said to him, “Why have I found such favor in your eyes that you should take notice of me, even though I am a foreigner?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 11
+        },
+        {
+          "name": "Boaz"
+        },
+        " replied, “I have been made fully aware of all you have done for your mother-in-law since the death of your husband, how you left your father and mother and the land of your birth, and how you came to a people you did not know before. ",
+        {
+          "c": 2,
+          "v": 12
+        },
+        "May ",
+        {
+          "name": "HWHI"
+        },
+        " repay your work, and may you receive a rich reward from ",
+        {
+          "name": "HWHI"
+        },
+        ", the God of ",
+        {
+          "name": "Israel"
+        },
+        ", under whose wings you have taken refuge.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 13
+        },
+        "“My lord,” she said, “may I continue to find favor in your eyes, for you have comforted and spoken kindly to your maidservant, though I am not like one of your servant girls.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 14
+        },
+        "At mealtime ",
+        {
+          "name": "Boaz"
+        },
+        " said to her, “Come over here; have some bread and dip it into the vinegar sauce.” So she sat down beside the harvesters, and he offered her roasted grain, and she ate and was satisfied and had some left over."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 15
+        },
+        "When ",
+        {
+          "name": "Ruth"
+        },
+        " got up to glean, ",
+        {
+          "name": "Boaz"
+        },
+        " ordered his young men, “Even if she gathers among the sheaves, do not insult her. ",
+        {
+          "c": 2,
+          "v": 16
+        },
+        "Rather, pull out for her some stalks from the bundles and leave them for her to gather. Do not rebuke her.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 17
+        },
+        "So ",
+        {
+          "name": "Ruth"
+        },
+        " gathered grain in the field until evening. And when she beat out what she had gleaned, it was about an ephah of barley.",
+        {
+          "fn": "2-17"
+        },
+        " ",
+        {
+          "c": 2,
+          "v": 18
+        },
+        "She picked up the grain and went into the town, where her mother-in-law saw what she had gleaned. And she brought out what she had saved from her meal and gave it to ",
+        {
+          "name": "Naomi"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 19
+        },
+        "Then her mother-in-law asked her, “Where did you glean today, and where did you work? Blessed be the man who noticed you.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        "So she told her mother-in-law where she had worked. “The name of the man I worked with today is ",
+        {
+          "name": "Boaz"
+        },
+        ",” she said."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 20
+        },
+        "Then ",
+        {
+          "name": "Naomi"
+        },
+        " said to her daughter-in-law, “May he be blessed by ",
+        {
+          "name": "HWHI"
+        },
+        ", who has not withdrawn his kindness from the living or the dead.” ",
+        {
+          "name": "Naomi"
+        },
+        " continued, “The man is a close relative. He is one of our kinsman-redeemers.”",
+        {
+          "fn": "2-20"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 21
+        },
+        "Then ",
+        {
+          "name": "Ruth"
+        },
+        " the Moabitess said, “He also told me, ‘Stay with my young men until they have finished gathering all my harvest.’”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 22
+        },
+        "And ",
+        {
+          "name": "Naomi"
+        },
+        " said to her daughter-in-law ",
+        {
+          "name": "Ruth"
+        },
+        ", “My daughter, it is good for you to work with his young women, so that nothing will happen to you in another field.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 2,
+      "parts": [
+        {
+          "c": 2,
+          "v": 23
+        },
+        "So ",
+        {
+          "name": "Ruth"
+        },
+        " stayed close to the servant girls of ",
+        {
+          "name": "Boaz"
+        },
+        " to glean grain until the barley and wheat harvests were finished. And she lived with her mother-in-law."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 3,
+      "text": "Ruth’s Redemption Assured",
+      "id": "chapter3",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c_marker": 3
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 1
+        },
+        "One day ",
+        {
+          "name": "Ruth"
+        },
+        "’s mother-in-law ",
+        {
+          "name": "Naomi"
+        },
+        " said to her, “My daughter, should I not seek a resting place for you, that it may be well with you? ",
+        {
+          "c": 3,
+          "v": 2
+        },
+        "Now is not ",
+        {
+          "name": "Boaz"
+        },
+        ", with whose servant girls you have been working, a relative of ours? In fact, tonight he is winnowing barley on the threshing floor. ",
+        {
+          "c": 3,
+          "v": 3
+        },
+        "Therefore wash yourself, put on perfume, and wear your best clothes. Go down to the threshing floor, but do not let the man know you are there until he has finished eating and drinking. ",
+        {
+          "c": 3,
+          "v": 4
+        },
+        "When he lies down, note the place where he lies. Then go in and uncover his feet, and lie down, and he will explain to you what you should do.”"
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 5
+        },
+        "“I will do everything you say,” ",
+        {
+          "name": "Ruth"
+        },
+        " answered. ",
+        {
+          "c": 3,
+          "v": 6
+        },
+        "So she went down to the threshing floor and did everything her mother-in-law had instructed her to do."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 7
+        },
+        "After ",
+        {
+          "name": "Boaz"
+        },
+        " had finished eating and drinking and was in good spirits, he went to lie down at the end of the heap of grain. Then ",
+        {
+          "name": "Ruth"
+        },
+        " went in secretly, uncovered his feet, and lay down."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 8
+        },
+        "At midnight, ",
+        {
+          "name": "Boaz"
+        },
+        " was startled, turned over, and there lying at his feet was a woman!"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 9
+        },
+        "“Who are you?” he asked."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "“I am your servant ",
+        {
+          "name": "Ruth"
+        },
+        ",” she replied. “Spread the corner of your garment",
+        {
+          "fn": "3-9"
+        },
+        " over me, for you are a kinsman-redeemer.”",
+        {
+          "fn": "3-9b"
+        }
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 10
+        },
+        "Then ",
+        {
+          "name": "Boaz"
+        },
+        " said, “May ",
+        {
+          "name": "HWHI"
+        },
+        " bless you, my daughter. You have shown more kindness now than before, because you have not run after the younger men, whether rich or poor. ",
+        {
+          "c": 3,
+          "v": 11
+        },
+        "And now do not be afraid, my daughter. I will do for you whatever you request, since all my fellow townspeople know that you are a woman of noble character. ",
+        {
+          "c": 3,
+          "v": 12
+        },
+        "Yes, it is true that I am a kinsman-redeemer, but there is a redeemer nearer than I.",
+        {
+          "fn": "3-12"
+        },
+        " ",
+        {
+          "c": 3,
+          "v": 13
+        },
+        "Stay here tonight, and in the morning, if he wants to redeem you, good. Let him redeem you. But if he does not want to redeem you, as surely as ",
+        {
+          "name": "HWHI"
+        },
+        " lives, I will. Now lie here until morning.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 14
+        },
+        "So she lay down at his feet until morning, but she got up before anyone else could recognize her."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "Then ",
+        {
+          "name": "Boaz"
+        },
+        " said, “Do not let it be known that a woman came to the threshing floor.” ",
+        {
+          "c": 3,
+          "v": 15
+        },
+        "And he told her, “Bring the shawl you are wearing and hold it out.” When she did so, he poured in six measures of barley",
+        {
+          "fn": "3-15"
+        },
+        " and placed it on her. Then he went",
+        {
+          "fn": "3-15b"
+        },
+        " into the city."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 16
+        },
+        "When ",
+        {
+          "name": "Ruth"
+        },
+        " returned to her mother-in-law, ",
+        {
+          "name": "Naomi"
+        },
+        " asked her, “How did it go, my daughter?”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        "Then ",
+        {
+          "name": "Ruth"
+        },
+        " told her all that ",
+        {
+          "name": "Boaz"
+        },
+        " had done for her. ",
+        {
+          "c": 3,
+          "v": 17
+        },
+        "And she said, “He gave me these six measures of barley, for he said, ‘Do not go back to your mother-in-law empty-handed.’”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 3,
+      "parts": [
+        {
+          "c": 3,
+          "v": 18
+        },
+        "“Wait, my daughter,” said ",
+        {
+          "name": "Naomi"
+        },
+        ", “until you find out how things go, for he will not rest unless he has resolved the matter today.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Boaz Redeems Ruth",
+      "id": "chapter4",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c_marker": 4
+        },
+        " ",
+        {
+          "c": 4,
+          "v": 1
+        },
+        "Meanwhile, ",
+        {
+          "name": "Boaz"
+        },
+        " went to the gate and sat down there. Soon the kinsman-redeemer",
+        {
+          "fn": "4-1"
+        },
+        " of whom he had spoken came along, and ",
+        {
+          "name": "Boaz"
+        },
+        " said, “Come over here, my friend, and sit down.” So he went over and sat down."
+      ],
+      "classes": [
+        "m",
+        "no-indent"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 2
+        },
+        "Then ",
+        {
+          "name": "Boaz"
+        },
+        " took ten of the elders of the city and said, “Sit here,” and they did so."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 3
+        },
+        "And he said to the kinsman-redeemer, “",
+        {
+          "name": "Naomi"
+        },
+        ", who has returned from the land of Moab, is selling the piece of land that belonged to our brother Elimelech. ",
+        {
+          "c": 4,
+          "v": 4
+        },
+        "I thought I should inform you that you may buy it back in the presence of those seated here and in the presence of the elders of my people. If you want to redeem it, do so. But if you",
+        {
+          "fn": "4-4"
+        },
+        " will not redeem it, tell me so I may know, because there is no one but you to redeem it, and I am next after you.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "“I will redeem it,” he replied."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 5
+        },
+        "Then ",
+        {
+          "name": "Boaz"
+        },
+        " said, “On the day you buy the land from ",
+        {
+          "name": "Naomi"
+        },
+        " and also from ",
+        {
+          "name": "Ruth"
+        },
+        " the Moabitess, you must also acquire the widow of the deceased in order to raise up the name of the deceased on his inheritance.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 6
+        },
+        "The kinsman-redeemer replied, “I cannot redeem it myself, or I would jeopardize my own inheritance. Take my right of redemption, because I cannot redeem it.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 7
+        },
+        "Now in former times in ",
+        {
+          "name": "Israel"
+        },
+        ", concerning the redemption or exchange of property, to make any matter legally binding a man would remove his sandal and give it to the other party, and this was a confirmation in ",
+        {
+          "name": "Israel"
+        },
+        ". ",
+        {
+          "c": 4,
+          "v": 8
+        },
+        "So the kinsman-redeemer removed his sandal and said to ",
+        {
+          "name": "Boaz"
+        },
+        ", “Buy it for yourself.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 9
+        },
+        "At this, ",
+        {
+          "name": "Boaz"
+        },
+        " said to the elders and all the people, “You are witnesses today that I am buying from ",
+        {
+          "name": "Naomi"
+        },
+        " all that belonged to Elimelech, Chilion, and Mahlon. ",
+        {
+          "c": 4,
+          "v": 10
+        },
+        "Moreover, I have acquired ",
+        {
+          "name": "Ruth"
+        },
+        " the Moabitess, Mahlon’s widow, as my wife, to raise up the name of the deceased through his inheritance, so that his name will not disappear from among his brothers or from the gate of his home. You are witnesses today.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 11
+        },
+        "“We are witnesses,” said the elders and all the people at the gate. “May ",
+        {
+          "name": "HWHI"
+        },
+        " make the woman entering your home like ",
+        {
+          "name": "Rachel"
+        },
+        " and Leah, who together built up the house of ",
+        {
+          "name": "Israel"
+        },
+        ". May you be prosperous in Ephrathah and famous in Bethlehem. ",
+        {
+          "c": 4,
+          "v": 12
+        },
+        "And may your house become like the house of ",
+        {
+          "name": "Perez"
+        },
+        ", whom ",
+        {
+          "name": "Tamar"
+        },
+        " bore to ",
+        {
+          "name": "Judah"
+        },
+        ", because of the offspring ",
+        {
+          "name": "HWHI"
+        },
+        " will give you by this young woman.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "Boaz Marries Ruth",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 13
+        },
+        "So ",
+        {
+          "name": "Boaz"
+        },
+        " took ",
+        {
+          "name": "Ruth"
+        },
+        ", and she became his wife. And when he had relations with her, ",
+        {
+          "name": "HWHI"
+        },
+        " enabled her to conceive, and she gave birth to a son."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 14
+        },
+        "Then the women said to ",
+        {
+          "name": "Naomi"
+        },
+        ", “Blessed be ",
+        {
+          "name": "HWHI"
+        },
+        ", who has not left you this day without a kinsman-redeemer. May his name become famous in ",
+        {
+          "name": "Israel"
+        },
+        ". ",
+        {
+          "c": 4,
+          "v": 15
+        },
+        "He will renew your life and sustain you in your old age. For your daughter-in-law, who loves you and is better to you than seven sons, has given him birth.”"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 16
+        },
+        "And ",
+        {
+          "name": "Naomi"
+        },
+        " took the child, placed him on her lap, and became a nurse to him. ",
+        {
+          "c": 4,
+          "v": 17
+        },
+        "The neighbor women said, “A son has been born to ",
+        {
+          "name": "Naomi"
+        },
+        ",” and they named him ",
+        {
+          "name": "Obed"
+        },
+        ". He became the father of ",
+        {
+          "name": "Jesse"
+        },
+        ", the father of ",
+        {
+          "name": "David"
+        },
+        "."
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h4",
+      "c": 4,
+      "text": "The Line of David",
+      "classes": [
+        "center",
+        "add"
+      ]
+    },
+    {
+      "type": "ref",
+      "c": 4,
+      "html": "(<a href=\"Matthew.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 1:1–17</a>; <a href=\"Luke.html#3-23\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:23–38</a>)"
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 18
+        },
+        "Now these are the generations of ",
+        {
+          "name": "Perez"
+        },
+        ":"
+      ],
+      "classes": [
+        "m"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "name": "Perez"
+        },
+        " was the father of ",
+        {
+          "name": "Hezron"
+        },
+        ","
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 19
+        },
+        {
+          "name": "Hezron"
+        },
+        " was the father of ",
+        {
+          "name": "Ram"
+        },
+        ","
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "name": "Ram"
+        },
+        " was the father of ",
+        {
+          "name": "Amminadab"
+        },
+        ","
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 20
+        },
+        {
+          "name": "Amminadab"
+        },
+        " was the father of ",
+        {
+          "name": "Nahshon"
+        },
+        ","
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "name": "Nahshon"
+        },
+        " was the father of ",
+        {
+          "name": "Salmon"
+        },
+        ",",
+        {
+          "fn": "4-20"
+        }
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 21
+        },
+        {
+          "name": "Salmon"
+        },
+        " was the father of ",
+        {
+          "name": "Boaz"
+        },
+        ","
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "name": "Boaz"
+        },
+        " was the father of ",
+        {
+          "name": "Obed"
+        },
+        ","
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        {
+          "c": 4,
+          "v": 22
+        },
+        {
+          "name": "Obed"
+        },
+        " was the father of ",
+        {
+          "name": "Jesse"
+        },
+        ","
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    },
+    {
+      "type": "p",
+      "c": 4,
+      "parts": [
+        "and ",
+        {
+          "name": "Jesse"
+        },
+        " was the father of ",
+        {
+          "name": "David"
+        },
+        "."
+      ],
+      "classes": [
+        "li1",
+        "stanza-break"
+      ]
+    }
+  ],
+  "footnotes": {
+    "1-8": "Forms of the Hebrew <span class=\"tl\">chesed</span> are translated here and in most cases throughout the Scriptures as <span class=\"fq\">loving devotion</span>; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant.",
+    "1-20": "<span class=\"fq\">Naomi</span> means <span class=\"fqa\">pleasant</span>.",
+    "1-20b": "<span class=\"fq\">Mara</span> means <span class=\"fqa\">bitter</span>.",
+    "1-20c": "Hebrew <span class=\"tl\">Shaddai</span>; also in verse 21",
+    "2-17": "An ephah is approximately 20 dry quarts or 22 liters (probably about 29 pounds or 13.2 kilograms of barley).",
+    "2-20": "The Hebrew word for <span class=\"fq\">kinsman-redeemer</span> or <span class=\"fqa\">guardian-redeemer</span> is a legal term for the kinsman who redeems or vindicates a relative; see <a href=\"Leviticus.html#25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>.",
+    "3-9": "Or <span class=\"fqa\">Spread your wing</span>; the word for <span class=\"fq\">wing</span> can also mean the corner of a garment (see <a href=\"Ruth.html#2-12\" rel=\"noopener noreferrer\" target=\"_blank\">Ruth 2:12</a>).",
+    "3-9b": "The Hebrew word for <span class=\"fq\">kinsman-redeemer</span> or <span class=\"fqa\">guardian-redeemer</span> is a legal term for the kinsman who redeems or vindicates a relative; similarly in verses 12 and 13; see <a href=\"Leviticus.html#25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>.",
+    "3-12": "That is, more closely related",
+    "3-15": "Possibly six seahs (two ephahs), or approximately 39.6 dry quarts or 43.8 liters (about 58 pounds or 26.3 kilograms of barley)",
+    "3-15b": "Most Hebrew manuscripts; many Hebrew manuscripts, Vulgate, and Syriac <span class=\"fqa\">she went</span>",
+    "4-1": "The Hebrew word for <span class=\"fq\">kinsman-redeemer</span> or <span class=\"fqa\">guardian-redeemer</span> is a legal term for the kinsman who redeems or vindicates a relative; also in verses 3, 6, 8, and 14; see <a href=\"Leviticus.html#25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>.",
+    "4-4": "Many Hebrew manuscripts, Septuagint Greek, Vulgate, and Syriac; most Hebrew manuscripts <span class=\"fqa\">he</span>",
+    "4-20": "A few Hebrew manuscripts, some Septuagint Greek manuscripts, and Vulgate (see also verse 21 and Septuagint Greek of <a href=\"1_Chronicles.html#2-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:11</a>); most Hebrew manuscripts <span class=\"fqa\">Salma</span>"
+  },
+  "title_parts": [
+    "Ruth"
+  ]
+}
