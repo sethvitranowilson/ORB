@@ -121,8 +121,14 @@ async function init() {
       uiWired = true;
     }
 
-    await loadBook(getBookCode());
+    try {
+      await loadBook(getBookCode());
+    } catch (err) {
+      console.error(err);
+      showError(err.message || "Failed to load book.");
+    }
   } catch (err) {
+    console.error(err);
     showError(err.message || "Failed to initialize reader.");
   }
 }
@@ -265,7 +271,9 @@ function loadPrefs() {
         spellingConsistency:
           saved.spellingConsistency === "varying" ? "varying" : defaults.spellingConsistency,
         yahuPrefix:
-          saved.yahuPrefix === "yahu" ? "yahu" : defaults.yahuPrefix,
+          saved.yahuPrefix === "yahu" || saved.yahuPrefix === "yeho"
+            ? saved.yahuPrefix
+            : defaults.yahuPrefix,
         overrides: { ...defaults.overrides, ...(saved.overrides || {}) }
       };
     }
@@ -282,7 +290,9 @@ function ensureTranslitSuboptionsUI(nameSelect) {
   if (container) return container;
 
   const modal = document.getElementById("settingsModal");
-  const anchor = nameSelect?.closest(".slot-row, .setting-row, p, div") || nameSelect?.parentElement;
+  const anchor =
+    nameSelect?.closest(".slot-row, .setting-row, .settings-row, p, div") ||
+    nameSelect?.parentElement;
   if (!modal && !anchor) return null;
 
   container = document.createElement("div");
@@ -315,7 +325,7 @@ function ensureTranslitSuboptionsUI(nameSelect) {
   const yahuSelect = document.createElement("select");
   yahuSelect.id = "yahuPrefixSelect";
   for (const [val, text] of [
-    ["consistent", "Keep words starting with Yahu- consistent"],
+    ["yahu", "Keep words starting with Yahu- consistent"],
     ["yeho", "Follow Hebrew spelling (usually Yeho-)"]
   ]) {
     const opt = document.createElement("option");
