@@ -430,11 +430,21 @@ def normalize_inline_char_markers(text: str) -> str:
     cleaned = re.sub(r"\\\+?x\s+.*?\\\+?x\*", "", text)
     cleaned = re.sub(r"\\\+?fig\s+.*?\\\+?fig\*", "", cleaned)
 
+    # 1) Convert nested \nd ... \nd* first so inner spans remain intact inside \fqa.
     cleaned = re.sub(
-        r"\\\+?fqa\s+(.+?)(?=\\\+?(?:fqa\*|f\*|[a-z]+\d*\b)|$)",
+        r"\\\+?nd\s+(.*?)\\\+?nd\*",
+        lambda m: f'<span class="nd">{m.group(1).strip()}</span>',
+        cleaned,
+    )
+
+    # 2) Wrap \fqa ... \fqa* (or up to \f* / end) as a single span so trailing
+    #    words like "saves" stay inside <span class="fqa">...</span>.
+    cleaned = re.sub(
+        r"\\\+?fqa\s+(.+?)(?=\\\+?fqa\*|\\\+?f\*|$)",
         lambda m: f'<span class="fqa">{m.group(1).strip()}</span>',
         cleaned,
     )
+    cleaned = re.sub(r"\\\+?fqa\*", "", cleaned)
 
     def repl_char(m: re.Match) -> str:
         tag = m.group(1)
