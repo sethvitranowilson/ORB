@@ -66,7 +66,7 @@ NUMBERED_NAME_PATTERN = re.compile(
 )
 VARIANT_KEY_SUFFIX_RE = re.compile(r"\d+$")
 
-# Names that should not be auto-tagged from names.json variants (e.g., "Mary" in traditional footnotes).
+# Names that should not be auto-tagged from names.json keys (e.g., "Mary" in traditional footnotes).
 EXCLUDED_TAG_VARIANTS = {"mary"}
 
 BULLET_WORD_TO_ANCHOR: dict[str, str] = {}
@@ -1328,7 +1328,7 @@ def build_tag_rules(names_path: Path | None, lexicon_path: Path | None) -> list:
         names_data = json.loads(names_path.read_text(encoding="utf-8"))
         names_map = names_data.get("names") or {}
 
-  for key in names_map.keys():
+        for key in names_map.keys():
             if not isinstance(key, str) or not _is_usable_variant(key):
                 continue
             key_clean = key.strip()
