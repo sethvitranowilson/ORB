@@ -730,12 +730,15 @@ function renderParts(parts, container, fnState) {
       container.appendChild(a);
       continue;
     }
-    if (part.name) {
+if (part.name) {
       const span = document.createElement("span");
       span.textContent = resolveName(part.name);
+      const classes = [];
+      if (part.fmt) classes.push(part.fmt);
       if (prefs.nameStyle !== (namesData.defaultStyle || "transliterated")) {
-        span.className = "swapped";
+        classes.push("swapped");
       }
+      if (classes.length) span.className = classes.join(" ");
       container.appendChild(span);
       continue;
     }
