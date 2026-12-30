@@ -312,8 +312,18 @@ def clean_text(text: str) -> str:
 
 def _replace_outside_tags(html_or_text: str, pattern: re.Pattern, repl_fn) -> str:
     tokens = re.split(r"(<[^>]+>)", html_or_text)
+    in_anchor = False
     for i, tok in enumerate(tokens):
-        if tok and not tok.startswith("<"):
+        if not tok:
+            continue
+        if tok.startswith("<"):
+            lower = tok.lower()
+            if re.match(r"^<a\b", lower) and not lower.endswith("/>"):
+                in_anchor = True
+            elif lower.startswith("</a"):
+                in_anchor = False
+            continue
+        if not in_anchor:
             tokens[i] = pattern.sub(repl_fn, tok)
     return "".join(tokens)
 
@@ -424,15 +434,12 @@ def normalize_inline_char_markers(text: str, strip_names: bool = False) -> str:
     cleaned = re.sub(r"\\\+?x\s+.*?\\\+?x\*", "", text)
     cleaned = re.sub(r"\\\+?fig\s+.*?\\\+?fig\*", "", cleaned)
 
-    # 1) Convert nested \nd ... \nd* first so inner spans remain intact inside \fqa.
     cleaned = re.sub(
         r"\\\+?nd\s+(.*?)\\\+?nd\*",
         lambda m: f'<span class="nd">{m.group(1).strip()}</span>',
         cleaned,
     )
 
-    # 2) Wrap \fqa ... \fqa* (or up to \f* / end) as a single span so trailing
-    #    words like "saves" stay inside <span class="fqa">...</span>.
     cleaned = re.sub(
         r"\\\+?fqa\s+(.+?)(?=\\\+?fqa\*|\\\+?f\*|$)",
         lambda m: f'<span class="fqa">{m.group(1).strip()}</span>',
@@ -494,21 +501,21 @@ def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
                 if not book_file:
                     return m.group(0)
                 return f'<a href="{book_file}#{m.group(2)}-{m.group(3)}" target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
-            return SECTION_VERSE_RANGE_PATTERN.sub(repl_sec_verse, text)
+            return _replace_outside_tags(text, SECTION_VERSE_RANGE_PATTERN, repl_sec_verse)
 
         def repl_sec_chap(m: re.Match) -> str:
             book_file = resolve_book_file(m.group(1))
             if not book_file:
                 return m.group(0)
             return f'<a href="{book_file}#chapter{m.group(2)}" target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
-        return SECTION_CHAPTER_ONLY_PATTERN.sub(repl_sec_chap, text)
+        return _replace_outside_tags(text, SECTION_CHAPTER_ONLY_PATTERN, repl_sec_chap)
 
     def repl_fn_verse(m: re.Match) -> str:
         book_file = resolve_book_file(m.group(1))
         if not book_file:
             return m.group(0)
         return f'<a href="{book_file}#{m.group(2)}-{m.group(3)}" target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
-    return VERSE_REF_PATTERN.sub(repl_fn_verse, text)
+    return _replace_outside_tags(text, VERSE_REF_PATTERN, repl_fn_verse)
 
 
 def format_footnote_text(note_text: str) -> str:
@@ -1105,6 +1112,11 @@ def sanitize_note_html(li: Tag) -> str:
     ):
         first_child.decompose()
 
+    # Unwrap any accidentally nested <a> tags inside another <a> tag.
+    for outer_a in list(clone.find_all("a")):
+        for inner_a in list(outer_a.find_all("a")):
+            inner_a.unwrap()
+
     for tag in clone.find_all(True):
         if tag.name not in ALLOWED_NOTE_TAGS:
             tag.unwrap()
@@ -1117,8 +1129,6 @@ def sanitize_note_html(li: Tag) -> str:
 
     html_out = "".join(str(c) for c in clone.contents).replace("\u2060", "").strip()
     html_out = re.sub(r"\s*↩\s*$", "", html_out).strip()
-    # Guard against any stray broken <a href= fragment from upstream HTML.
-    html_out = re.sub(r'(?<!<a href=")(?=[A-Za-z0-9_]+\.html#[^"]*"\s+rel=)', '<a href="', html_out)
     return html_out
 
 
@@ -1337,7 +1347,6 @@ def build_tag_rules(names_path: Path | None, lexicon_path: Path | None) -> list:
             if key_clean.lower() in EXCLUDED_TAG_VARIANTS:
                 continue
 
-            # Numbered keys like "Joseph2" or "Miriam9" get higher priority so base names don't hijack them.
             has_variant_suffix = bool(VARIANT_KEY_SUFFIX_RE.search(key_clean))
             priority = 3 if has_variant_suffix else 2
             pattern = re.compile(rf"\b{re.escape(key_clean)}\b", re.IGNORECASE)
@@ -1431,9 +1440,12 @@ def tokenize_footnote_html(note_html: str, rules: list) -> list:
             parts.append({"note": href.split("#", 1)[1]})
             return
 
-        # Keep verse cross-reference links intact as raw HTML segments (never name-tagged).
         if node.name == "a" and href:
-            parts.append({"html": str(node)})
+            clean_a = BeautifulSoup(str(node), "html.parser").find("a")
+            if clean_a:
+                for nested in list(clean_a.find_all("a")):
+                    nested.unwrap()
+                parts.append({"html": str(clean_a)})
             return
 
         if node.name == "br":
@@ -1512,7 +1524,6 @@ def process_sfm_file(
         book_code = infer_book_code(usfm_text, input_path, html_name)
         display_title = probe_parsed.get("book_name") or book_code
 
-    # 1) v1 HTML (numbered name suffixes stripped)
     v1_parsed = parse_usfm(usfm_text, strip_names=True)
     if mapped:
         if not v1_parsed.get("book_name"):
@@ -1523,7 +1534,6 @@ def process_sfm_file(
     html_out_path = html_dir / html_name
     html_out_path.write_text(render_html(v1_parsed, output_filename=html_name, strip_numbers=True), encoding="utf-8")
 
-    # 2) v1SO JSON (preserve variant keys like Miriam9 for tagging and app.js resolution)
     so_parsed = parse_usfm(usfm_text, strip_names=False)
     if mapped:
         if not so_parsed.get("book_name"):
@@ -1541,7 +1551,6 @@ def process_sfm_file(
             parts = tokenize_footnote_html(note_html, rules)
             override_entry = overrides.get(f"{book_code}:{fn_id}") or overrides.get(fn_id)
             if isinstance(override_entry, dict):
-                # Store style-specific variants alongside default tokenized parts
                 variant_map = {"default": parts}
                 for style_key, style_val in override_entry.items():
                     if style_key == "default":
