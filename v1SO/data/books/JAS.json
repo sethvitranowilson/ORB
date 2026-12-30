@@ -1319,29 +1319,174 @@
     }
   ],
   "footnotes": {
-    "1-1": "Traditionally <span class=\"fqa\">James</span>; Greek <span class=\"tl\">Iakobos</span>, the Hellenized form of Jacob. See <a href=\"BulletNotes.html#Jacob\">•</a>Jacob.",
-    "1-1b": "More literally <span class=\"fqa\">To the twelve tribes in the Diaspora</span>. Originally referring to the Jewish people living outside the land of Israel, the Diaspora is applied here to the Jewish believers scattered abroad.",
-    "1-17": "Or <span class=\"fqa\">no change or shadow of turning.</span>",
-    "1-18": "Or <span class=\"fqa\">of his creatures.</span>",
-    "2-2": "Or <span class=\"fqa\">meeting</span> (Greek <span class=\"tl\">synagoge</span>)",
-    "2-7": "Or <span class=\"fqa\">the noble name invoked upon you or the noble name of him to whom you belong</span>",
-    "2-8": "<a href=\"Leviticus.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>",
-    "2-11": "<a href=\"Exodus.html#20-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:14</a>; <a href=\"Deuteronomy.html#5-18\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:18</a>",
-    "2-11b": "<a href=\"Exodus.html#20-13\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:13</a>; <a href=\"Deuteronomy.html#5-17\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:17</a>",
-    "2-17": "More literally <span class=\"fqa\">if it does not have works</span>",
-    "2-19": "Or <span class=\"fqa\">that there is one God</span>",
-    "2-20": "BYZ and TR <span class=\"fqa\">dead</span>",
-    "2-23": "<a href=\"Genesis.html#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>",
-    "2-23b": "See <a href=\"Isaiah.html#41-8\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 41:8</a>.",
-    "3-11": "More literally <span class=\"fqa\">Can both fresh and bitter</span>",
-    "3-12": "More literally <span class=\"fqa\">Neither can salt</span>",
-    "3-18": "More literally <span class=\"fqa\">But the fruit of righteousness is sown in peace by those making peace.</span>",
-    "4-1": "More literally <span class=\"fqa\">passions warring among your members?</span>",
-    "4-4": "See <a href=\"Hosea.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 3:1</a>.",
-    "4-4b": "Or <span class=\"fqa\">is appointed</span>",
-    "4-5": "Or <span class=\"fqa\">the spirit</span>",
-    "4-6": "<a href=\"Proverbs.html#3-34\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 3:34</a> (see also Septuagint Greek)",
-    "5-7": "More literally <span class=\"fqa\">for it until it receives the early and the late</span>"
+    "1-1": [
+      "Traditionally ",
+      {
+        "name": "Jacob9"
+      },
+      "; Greek ",
+      {
+        "fmt": "tl",
+        "text": "Iakobos"
+      },
+      ", the Hellenized form of ",
+      {
+        "name": "Jacob"
+      },
+      ". See ",
+      {
+        "note": "Jacob"
+      },
+      {
+        "name": "Jacob"
+      },
+      "."
+    ],
+    "1-1b": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "To the twelve tribes in the Diaspora"
+      },
+      ". Originally referring to the Jewish people living outside the land of ",
+      {
+        "name": "Israel"
+      },
+      ", the Diaspora is applied here to the Jewish believers scattered abroad."
+    ],
+    "1-17": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "no change or shadow of turning."
+      }
+    ],
+    "1-18": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "of his creatures."
+      }
+    ],
+    "2-2": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "meeting"
+      },
+      " (Greek ",
+      {
+        "fmt": "tl",
+        "text": "synagoge"
+      },
+      ")"
+    ],
+    "2-7": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the noble name invoked upon you or the noble name of him to whom you belong"
+      }
+    ],
+    "2-8": [
+      "<a href=\"Leviticus.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>"
+    ],
+    "2-11": [
+      "<a href=\"Exodus.html#20-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:14</a>; <a href=\"Deuteronomy.html#5-18\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:18</a>"
+    ],
+    "2-11b": [
+      "<a href=\"Exodus.html#20-13\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:13</a>; <a href=\"Deuteronomy.html#5-17\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:17</a>"
+    ],
+    "2-17": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "if it does not have works"
+      }
+    ],
+    "2-19": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "that there is one God"
+      }
+    ],
+    "2-20": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "dead"
+      }
+    ],
+    "2-23": [
+      "<a href=\"Genesis.html#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>"
+    ],
+    "2-23b": [
+      "See <a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#41-8\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 41:8</a>."
+    ],
+    "3-11": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "Can both fresh and bitter"
+      }
+    ],
+    "3-12": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "Neither can salt"
+      }
+    ],
+    "3-18": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "But the fruit of righteousness is sown in peace by those making peace."
+      }
+    ],
+    "4-1": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "passions warring among your members?"
+      }
+    ],
+    "4-4": [
+      "See <a href=\"Hosea.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 3:1</a>."
+    ],
+    "4-4b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "is appointed"
+      }
+    ],
+    "4-5": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the spirit"
+      }
+    ],
+    "4-6": [
+      "<a href=\"Proverbs.html#3-34\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 3:34</a> (see also Septuagint Greek)"
+    ],
+    "5-7": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "for it until it receives the early and the late"
+      }
+    ]
   },
   "title_parts": [
     "From Jacob9 (James)"

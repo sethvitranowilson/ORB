@@ -643,12 +643,49 @@
     }
   ],
   "footnotes": {
-    "1-2": "More literally <span class=\"fqa\">before times eternal</span>",
-    "1-6": "Or <span class=\"fqa\">faithful to his wife</span>",
-    "1-12": "This quote, also known as the Epimenides paradox, has been attributed to the Cretan philosopher Epimenides of Knossos.",
-    "2-3": "Or <span class=\"fqa\">accusers</span> (see <a href=\"BulletNotes.html#Accuser\">•</a>Accuser)",
-    "3-5": "Or <span class=\"fqa\">of regeneration</span>",
-    "3-15": "BYZ and TR include <span class=\"fqa\">Amen.</span>"
+    "1-2": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "before times eternal"
+      }
+    ],
+    "1-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "faithful to his wife"
+      }
+    ],
+    "1-12": [
+      "This quote, also known as the Epimenides paradox, has been attributed to the Cretan philosopher Epimenides of Knossos."
+    ],
+    "2-3": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "accusers"
+      },
+      " (see ",
+      {
+        "note": "Accuser"
+      },
+      "Accuser)"
+    ],
+    "3-5": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "of regeneration"
+      }
+    ],
+    "3-15": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "Amen."
+      }
+    ]
   },
   "title_parts": [
     "To Titus"

@@ -2165,23 +2165,143 @@
     }
   ],
   "footnotes": {
-    "1-1": "Some manuscripts do not include <span class=\"fq\">in Ephesus</span>.",
-    "1-18": "TR <span class=\"fqa\">the eyes of your understanding</span>",
-    "2-10": "More literally <span class=\"fqa\">which God prepared beforehand, that we should walk in them.</span>",
-    "3-1": "This train of thought is continued in verse 14.",
-    "3-9": "NE and WH <span class=\"fqa\">and to illuminate the stewardship</span>; TR <span class=\"fqa\">and to illuminate for everyone the fellowship</span>",
-    "3-12": "Or <span class=\"fqa\">through his faithfulness</span>",
-    "3-14": "BYZ and TR <span class=\"fqa\">before the Father of our Lord Jesus the Anointed,</span>",
-    "4-8": "Or <span class=\"fqa\">he says</span>",
-    "4-8b": "<a href=\"Psalms.html#68-18\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 68:18</a>",
-    "4-9": "BYZ and TR <span class=\"fqa\">except that he also descended first</span>",
-    "4-26": "Or <span class=\"fqa\">“In your anger do not sin.”</span> <a href=\"Psalms.html#4-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 4:4</a>",
-    "5-2": "NE and WH <span class=\"fqa\">the Anointed One loved you</span>",
-    "5-13": "SBL begins verse 14 after <span class=\"fq\">visible,</span>",
-    "5-21": "Or <span class=\"fqa\">in the fear of the Anointed One.</span>",
-    "5-30": "BYZ and TR include<span class=\"fqa\">—of his flesh and of his bones.</span>",
-    "5-31": "<a href=\"Genesis.html#2-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 2:24</a> (see also Septuagint Greek)",
-    "6-3": "<a href=\"Exodus.html#20-12\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:12</a>; <a href=\"Deuteronomy.html#5-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:16</a>"
+    "1-1": [
+      "Some manuscripts do not include ",
+      {
+        "fmt": "fq",
+        "text": "in Ephesus"
+      },
+      "."
+    ],
+    "1-18": [
+      "TR ",
+      {
+        "fmt": "fqa",
+        "text": "the eyes of your understanding"
+      }
+    ],
+    "2-10": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "which God prepared beforehand, that we should walk in them."
+      }
+    ],
+    "3-1": [
+      "This train of thought is continued in verse 14."
+    ],
+    "3-9": [
+      "NE and WH ",
+      {
+        "fmt": "fqa",
+        "text": "and to illuminate the stewardship"
+      },
+      "; TR ",
+      {
+        "fmt": "fqa",
+        "text": "and to illuminate for everyone the fellowship"
+      }
+    ],
+    "3-12": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "through his faithfulness"
+      }
+    ],
+    "3-14": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "before the Father of our Lord "
+      },
+      {
+        "name": "Jesus"
+      },
+      {
+        "fmt": "fqa",
+        "text": " "
+      },
+      {
+        "slot": "mashiach",
+        "form": "base"
+      },
+      {
+        "fmt": "fqa",
+        "text": ","
+      }
+    ],
+    "4-8": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "he says"
+      }
+    ],
+    "4-8b": [
+      "<a href=\"Psalms.html#68-18\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 68:18</a>"
+    ],
+    "4-9": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "except that he also descended first"
+      }
+    ],
+    "4-26": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "“In your anger do not sin.”"
+      },
+      " <a href=\"Psalms.html#4-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 4:4</a>"
+    ],
+    "5-2": [
+      "NE and WH ",
+      {
+        "slot": "mashiach",
+        "form": "with_one"
+      },
+      {
+        "fmt": "fqa",
+        "text": " loved you"
+      }
+    ],
+    "5-13": [
+      "SBL begins verse 14 after ",
+      {
+        "fmt": "fq",
+        "text": "visible,"
+      }
+    ],
+    "5-21": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "in the fear of "
+      },
+      {
+        "slot": "mashiach",
+        "form": "with_one"
+      },
+      {
+        "fmt": "fqa",
+        "text": "."
+      }
+    ],
+    "5-30": [
+      "BYZ and TR include",
+      {
+        "fmt": "fqa",
+        "text": "—of his flesh and of his bones."
+      }
+    ],
+    "5-31": [
+      "<a href=\"Genesis.html#2-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 2:24</a> (see also Septuagint Greek)"
+    ],
+    "6-3": [
+      "<a href=\"Exodus.html#20-12\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:12</a>; <a href=\"Deuteronomy.html#5-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:16</a>"
+    ]
   },
   "title_parts": [
     "To the Ephesians"

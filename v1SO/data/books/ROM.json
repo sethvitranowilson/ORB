@@ -6567,106 +6567,717 @@
     }
   ],
   "footnotes": {
-    "1-9": "Or <span class=\"fqa\">in my spirit</span>",
-    "1-14": "More literally <span class=\"fqa\">to Greeks and barbarians</span>",
-    "1-17": "More literally <span class=\"fqa\">For in it is revealed the righteousness of God from faith to faith</span>",
-    "1-17b": "<a href=\"Habakkuk.html#2-4\" rel=\"noopener noreferrer\" target=\"_blank\">Habakkuk 2:4</a>",
-    "1-25": "Or <span class=\"fqa\">forever blessed</span>",
-    "2-6": "<a href=\"Psalms.html#62-12\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 62:12</a>",
-    "2-16": "BYZ and TR <span class=\"fqa\">through Jesus the Anointed</span>",
-    "2-24": "<a href=\"Isaiah.html#52-5\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 52:5</a> (see also Septuagint Greek)",
-    "3-2": "Or <span class=\"fqa\">the oracles</span>",
-    "3-4": "Or <span class=\"fqa\">when you are judged</span>; <a href=\"Psalms.html#51-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 51:4</a> (see also Septuagint Greek)",
-    "3-12": "<a href=\"Psalms.html#14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 14:1–3</a> and <a href=\"Psalms.html#53-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 53:1–3</a> (see also Septuagint Greek)",
-    "3-13": "<a href=\"Psalms.html#5-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 5:9</a>",
-    "3-13b": "<a href=\"Psalms.html#140-3\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 140:3</a>",
-    "3-14": "<a href=\"Psalms.html#10-7\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 10:7</a> (see also Septuagint Greek)",
-    "3-17": "<a href=\"Isaiah.html#59-7\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 59:7–8</a> (see also Septuagint Greek)",
-    "3-18": "<a href=\"Psalms.html#36-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 36:1</a>",
-    "3-25": "Or <span class=\"fqa\">as a propitiation</span>",
-    "4-3": "<a href=\"Genesis.html#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>",
-    "4-8": "<a href=\"Psalms.html#32-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 32:1–2</a> (see also Septuagint Greek)",
-    "4-10": "More literally <span class=\"fqa\">How then was it reckoned—being in circumcision, or in uncircumcision? Not in circumcision, but in uncircumcision.</span>",
-    "4-17": "<a href=\"Genesis.html#17-5\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 17:5</a>",
-    "4-18": "<a href=\"Genesis.html#15-5\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:5</a>",
-    "4-22": "<a href=\"Genesis.html#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>",
-    "5-1": "Or <span class=\"fqa\">let us have</span>",
-    "5-2": "Or <span class=\"fqa\">exult</span>; also in verses 3 and 11",
-    "7-7": "<a href=\"Exodus.html#20-17\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:17</a>; <a href=\"Deuteronomy.html#5-21\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:21</a>",
-    "7-23": "More literally <span class=\"fqa\">captive to the law of sin being in my members.</span>",
-    "8-1": "BYZ and TR <span class=\"fqa\">in Jesus the Anointed, who do not walk according to the flesh but according to the Spirit.</span>",
-    "8-2": "BYZ and TR <span class=\"fqa\">me</span>",
-    "8-3": "More literally <span class=\"fqa\">in the likeness of sinful flesh and for sin</span>",
-    "8-8": "More literally <span class=\"fqa\">Those being in the flesh</span>; similarly in verse 9",
-    "8-10": "Or <span class=\"fqa\">yet the Spirit is life</span>",
-    "8-11": "NA, BYZ, and TR <span class=\"fqa\">raised the Anointed One from the dead</span>",
-    "8-36": "<a href=\"Psalms.html#44-22\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 44:22</a>",
-    "9-5": "Or <span class=\"fqa\">forever blessed</span>",
-    "9-7": "<a href=\"Genesis.html#21-12\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 21:12</a>",
-    "9-9": "<a href=\"Genesis.html#18-14\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 18:14</a>",
-    "9-12": "<a href=\"Genesis.html#25-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 25:23</a>",
-    "9-13": "<a href=\"Malachi.html#1-2\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 1:2–3</a>",
-    "9-15": "<a href=\"Exodus.html#33-19\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 33:19</a>",
-    "9-17": "<a href=\"Exodus.html#9-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 9:16</a> (see also Septuagint Greek)",
-    "9-20": "<a href=\"Isaiah.html#29-16\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 29:16</a>; <a href=\"Isaiah.html#45-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 45:9</a>",
-    "9-25": "<a href=\"Hosea.html#2-23\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 2:23</a>",
-    "9-26": "<a href=\"Hosea.html#1-10\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 1:10</a>",
-    "9-28": "<a href=\"Isaiah.html#10-22\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 10:22–23</a> (see also Septuagint Greek)",
-    "9-29": "<a href=\"Isaiah.html#1-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 1:9</a> (see also Septuagint Greek)",
-    "9-33": "<a href=\"Isaiah.html#8-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:14</a>",
-    "9-33b": "<a href=\"Isaiah.html#28-16\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 28:16</a> (see also Septuagint Greek)",
-    "10-5": "<a href=\"Leviticus.html#18-5\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:5</a>; see also <a href=\"Ezekiel.html#20-11\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 20:11</a>,~13,~and~21.",
-    "10-6": "<a href=\"Deuteronomy.html#30-12\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:12</a>",
-    "10-7": "See <a href=\"Deuteronomy.html#30-13\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:13</a>.",
-    "10-8": "<a href=\"Deuteronomy.html#30-14\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:14</a>",
-    "10-11": "<a href=\"Isaiah.html#28-16\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 28:16</a> (see also Septuagint Greek)",
-    "10-13": "<a href=\"Joel.html#2-32\" rel=\"noopener noreferrer\" target=\"_blank\">Joel 2:32</a>",
-    "10-15": "More literally <span class=\"fqa\">good news of good things</span>; BYZ and TR <span class=\"fqa\">How beautiful are the feet of those who bring good news of peace, who bring good news of good things</span>; <a href=\"Isaiah.html#52-7\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 52:7</a>",
-    "10-16": "<a href=\"Isaiah.html#53-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:1</a>",
-    "10-18": "<a href=\"Psalms.html#19-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 19:4</a> (see also Septuagint Greek)",
-    "10-19": "<a href=\"Deuteronomy.html#32-21\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:21</a> (see also Septuagint Greek)",
-    "10-20": "<a href=\"Isaiah.html#65-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 65:1</a>",
-    "10-21": "<a href=\"Isaiah.html#65-2\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 65:2</a> (see also Septuagint Greek)",
-    "11-3": "<a href=\"1_Kings.html#19-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 19:10</a>,~14",
-    "11-4": "<a href=\"1_Kings.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 19:18</a>",
-    "11-6": "BYZ and TR include <span class=\"fqa\">But if it is by works, then it is no longer grace; otherwise work is no longer work.</span>",
-    "11-8": "See <a href=\"Deuteronomy.html#29-4\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 29:4</a> and <a href=\"Isaiah.html#29-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 29:10</a>.",
-    "11-10": "<a href=\"Psalms.html#69-22\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 69:22–23</a> (see also Septuagint Greek)",
-    "11-11": "Or <span class=\"fqa\">did they stumble so as to lose their share?</span> More literally <span class=\"fqa\">did they stumble that they might fall?</span>",
-    "11-21": "Or <span class=\"fqa\">he will perhaps not</span>; SBL, NE, and WH <span class=\"fqa\">he will not</span>",
-    "11-27": "<a href=\"Isaiah.html#27-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 27:9</a> and <a href=\"Isaiah.html#59-20\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 59:20–21</a>; see also Septuagint Greek",
-    "11-31": "More literally<span class=\"fqa\">may now receive mercy through your mercy</span>; BYZ and TR <span class=\"fqa\">may receive mercy through your mercy</span>",
-    "11-34": "<a href=\"Isaiah.html#40-13\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:13</a> (see also Septuagint Greek)",
-    "11-35": "<a href=\"Job.html#41-11\" rel=\"noopener noreferrer\" target=\"_blank\">Job 41:11</a>",
-    "12-1": "Or <span class=\"fqa\">your reasonable service</span>",
-    "12-19": "<a href=\"Deuteronomy.html#32-35\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:35</a> (see also Septuagint Greek)",
-    "12-20": "<a href=\"Proverbs.html#25-21\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 25:21–22</a> (see also Septuagint Greek)",
-    "13-9": "<a href=\"Exodus.html#20-13\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:13–17</a>; <a href=\"Deuteronomy.html#5-17\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:17–21</a>",
-    "13-9b": "<a href=\"Leviticus.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>",
-    "13-14": "Or <span class=\"fqa\">put on</span>; see verse 12.",
-    "14-1": "Or <span class=\"fqa\">without quarreling over disputable matters</span>",
-    "14-6": "BYZ and TR include <span class=\"fqa\">he who does not regard the day, to the Lord he does not regard it;</span>",
-    "14-11": "Or <span class=\"fqa\">will give praise to God</span> or <span class=\"fqa\">will acknowledge God</span>; <a href=\"Isaiah.html#45-23\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 45:23</a> (see also Septuagint Greek)",
-    "14-21": "SBL, BYZ, and TR include <span class=\"fqa\">or to be hindered or weakened.</span>",
-    "14-22": "More literally <span class=\"fqa\">Keep the faith that you have to yourself before God</span>",
-    "14-23": "Some manuscripts place the text of <a href=\"Romans.html#16-25\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 16:25–27</a> here.",
-    "15-3": "<a href=\"Psalms.html#69-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 69:9</a>",
-    "15-9": "<a href=\"2_Samuel.html#22-50\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 22:50</a>; <a href=\"Psalms.html#18-49\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 18:49</a>",
-    "15-10": "<a href=\"Deuteronomy.html#32-43\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:43</a>",
-    "15-11": "<a href=\"Psalms.html#117-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 117:1</a>",
-    "15-12": "<a href=\"Isaiah.html#11-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 11:10</a> (see also Septuagint Greek)",
-    "15-19": "SBL <span class=\"fqa\">the power of the Spirit</span>; NE and WH the power of the Holy Spirit",
-    "15-21": "<a href=\"Isaiah.html#52-15\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 52:15</a> (see also Septuagint Greek)",
-    "15-29": "TR and BYZ include <span class=\"fqa\">of the good news</span>.",
-    "15-33": "Some manuscripts do not include <span class=\"fq\">Amen</span>. One early manuscript places the text of <a href=\"Romans.html#16-25\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 16:25–27</a> here.",
-    "16-1": "Or <span class=\"fqa\">deacon</span>",
-    "16-3": "<span class=\"fq\">Prisca</span> is a variant of <span class=\"fqa\">Priscilla</span>; see <a href=\"Acts.html#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 18:2</a>.",
-    "16-5": "Asia was a Roman province in what is now western Turkey.",
-    "16-7": "Some translators <span class=\"fqa\">Junias</span>",
-    "16-20": "NA, NE, and WH <span class=\"fqa\">Lord Jesus</span>",
-    "16-23": "SBL, BYZ, and TR include <span class=\"fqa\">²⁴May the grace of our Lord Jesus the Anointed be with you all. Amen.</span>",
-    "16-26": "More literally <span class=\"fqa\">the obedience of faith</span>",
-    "16-27": "Some manuscripts place the text of verses 25–27 after <a href=\"Romans.html#14-23\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 14:23</a> or after <a href=\"Romans.html#15-33\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 15:33</a>."
+    "1-9": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "in my spirit"
+      }
+    ],
+    "1-14": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "to Greeks and barbarians"
+      }
+    ],
+    "1-17": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "For in it is revealed the righteousness of God from faith to faith"
+      }
+    ],
+    "1-17b": [
+      "<a href=\"Habakkuk.html#2-4\" rel=\"noopener noreferrer\" target=\"_blank\">Habakkuk 2:4</a>"
+    ],
+    "1-25": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "forever blessed"
+      }
+    ],
+    "2-6": [
+      "<a href=\"Psalms.html#62-12\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 62:12</a>"
+    ],
+    "2-16": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "through "
+      },
+      {
+        "name": "Jesus"
+      },
+      {
+        "fmt": "fqa",
+        "text": " "
+      },
+      {
+        "slot": "mashiach",
+        "form": "base"
+      }
+    ],
+    "2-24": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#52-5\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 52:5</a> (see also Septuagint Greek)"
+    ],
+    "3-2": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the oracles"
+      }
+    ],
+    "3-4": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "when you are judged"
+      },
+      "; <a href=\"Psalms.html#51-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 51:4</a> (see also Septuagint Greek)"
+    ],
+    "3-12": [
+      "<a href=\"Psalms.html#14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 14:1–3</a> and <a href=\"Psalms.html#53-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 53:1–3</a> (see also Septuagint Greek)"
+    ],
+    "3-13": [
+      "<a href=\"Psalms.html#5-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 5:9</a>"
+    ],
+    "3-13b": [
+      "<a href=\"Psalms.html#140-3\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 140:3</a>"
+    ],
+    "3-14": [
+      "<a href=\"Psalms.html#10-7\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 10:7</a> (see also Septuagint Greek)"
+    ],
+    "3-17": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#59-7\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 59:7–8</a> (see also Septuagint Greek)"
+    ],
+    "3-18": [
+      "<a href=\"Psalms.html#36-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 36:1</a>"
+    ],
+    "3-25": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "as a propitiation"
+      }
+    ],
+    "4-3": [
+      "<a href=\"Genesis.html#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>"
+    ],
+    "4-8": [
+      "<a href=\"Psalms.html#32-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 32:1–2</a> (see also Septuagint Greek)"
+    ],
+    "4-10": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "How then was it reckoned—being in circumcision, or in uncircumcision? Not in circumcision, but in uncircumcision."
+      }
+    ],
+    "4-17": [
+      "<a href=\"Genesis.html#17-5\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 17:5</a>"
+    ],
+    "4-18": [
+      "<a href=\"Genesis.html#15-5\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:5</a>"
+    ],
+    "4-22": [
+      "<a href=\"Genesis.html#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>"
+    ],
+    "5-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "let us have"
+      }
+    ],
+    "5-2": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "exult"
+      },
+      "; also in verses 3 and 11"
+    ],
+    "7-7": [
+      "<a href=\"Exodus.html#20-17\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:17</a>; <a href=\"Deuteronomy.html#5-21\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:21</a>"
+    ],
+    "7-23": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "captive to the law of sin being in my members."
+      }
+    ],
+    "8-1": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "in "
+      },
+      {
+        "name": "Jesus"
+      },
+      {
+        "fmt": "fqa",
+        "text": " "
+      },
+      {
+        "slot": "mashiach",
+        "form": "base"
+      },
+      {
+        "fmt": "fqa",
+        "text": ", who do not walk according to the flesh but according to the Spirit."
+      }
+    ],
+    "8-2": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "me"
+      }
+    ],
+    "8-3": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "in the likeness of sinful flesh and for sin"
+      }
+    ],
+    "8-8": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "Those being in the flesh"
+      },
+      "; similarly in verse 9"
+    ],
+    "8-10": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "yet the Spirit is life"
+      }
+    ],
+    "8-11": [
+      "NA, BYZ, and TR ",
+      {
+        "fmt": "fqa",
+        "text": "raised "
+      },
+      {
+        "slot": "mashiach",
+        "form": "with_one"
+      },
+      {
+        "fmt": "fqa",
+        "text": " from the dead"
+      }
+    ],
+    "8-36": [
+      "<a href=\"Psalms.html#44-22\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 44:22</a>"
+    ],
+    "9-5": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "forever blessed"
+      }
+    ],
+    "9-7": [
+      "<a href=\"Genesis.html#21-12\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 21:12</a>"
+    ],
+    "9-9": [
+      "<a href=\"Genesis.html#18-14\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 18:14</a>"
+    ],
+    "9-12": [
+      "<a href=\"Genesis.html#25-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 25:23</a>"
+    ],
+    "9-13": [
+      "<a href=\"Malachi.html#1-2\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 1:2–3</a>"
+    ],
+    "9-15": [
+      "<a href=\"Exodus.html#33-19\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 33:19</a>"
+    ],
+    "9-17": [
+      "<a href=\"Exodus.html#9-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 9:16</a> (see also Septuagint Greek)"
+    ],
+    "9-20": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#29-16\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 29:16</a>; <a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#45-9\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 45:9</a>"
+    ],
+    "9-25": [
+      "<a href=\"Hosea.html#2-23\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 2:23</a>"
+    ],
+    "9-26": [
+      "<a href=\"Hosea.html#1-10\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 1:10</a>"
+    ],
+    "9-28": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#10-22\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 10:22–23</a> (see also Septuagint Greek)"
+    ],
+    "9-29": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#1-9\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 1:9</a> (see also Septuagint Greek)"
+    ],
+    "9-33": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#8-14\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 8:14</a>"
+    ],
+    "9-33b": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#28-16\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 28:16</a> (see also Septuagint Greek)"
+    ],
+    "10-5": [
+      "<a href=\"Leviticus.html#18-5\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:5</a>; see also <a href=\"Ezekiel.html#20-11\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 20:11</a>,~13,~and~21."
+    ],
+    "10-6": [
+      "<a href=\"Deuteronomy.html#30-12\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:12</a>"
+    ],
+    "10-7": [
+      "See <a href=\"Deuteronomy.html#30-13\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:13</a>."
+    ],
+    "10-8": [
+      "<a href=\"Deuteronomy.html#30-14\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:14</a>"
+    ],
+    "10-11": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#28-16\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 28:16</a> (see also Septuagint Greek)"
+    ],
+    "10-13": [
+      "<a href=\"Joel.html#2-32\" rel=\"noopener noreferrer\" target=\"_blank\">Joel 2:32</a>"
+    ],
+    "10-15": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "good news of good things"
+      },
+      "; BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "How beautiful are the feet of those who bring good news of peace, who bring good news of good things"
+      },
+      "; <a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#52-7\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 52:7</a>"
+    ],
+    "10-16": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#53-1\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 53:1</a>"
+    ],
+    "10-18": [
+      "<a href=\"Psalms.html#19-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 19:4</a> (see also Septuagint Greek)"
+    ],
+    "10-19": [
+      "<a href=\"Deuteronomy.html#32-21\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:21</a> (see also Septuagint Greek)"
+    ],
+    "10-20": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#65-1\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 65:1</a>"
+    ],
+    "10-21": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#65-2\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 65:2</a> (see also Septuagint Greek)"
+    ],
+    "11-3": [
+      "<a href=\"1_Kings.html#19-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 19:10</a>,~14"
+    ],
+    "11-4": [
+      "<a href=\"1_Kings.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 19:18</a>"
+    ],
+    "11-6": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "But if it is by works, then it is no longer grace; otherwise work is no longer work."
+      }
+    ],
+    "11-8": [
+      "See <a href=\"Deuteronomy.html#29-4\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 29:4</a> and <a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#29-10\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 29:10</a>."
+    ],
+    "11-10": [
+      "<a href=\"Psalms.html#69-22\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 69:22–23</a> (see also Septuagint Greek)"
+    ],
+    "11-11": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "did they stumble so as to lose their share?"
+      },
+      " More literally ",
+      {
+        "fmt": "fqa",
+        "text": "did they stumble that they might fall?"
+      }
+    ],
+    "11-21": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "he will perhaps not"
+      },
+      "; SBL, NE, and WH ",
+      {
+        "fmt": "fqa",
+        "text": "he will not"
+      }
+    ],
+    "11-27": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#27-9\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 27:9</a> and <a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#59-20\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 59:20–21</a>; see also Septuagint Greek"
+    ],
+    "11-31": [
+      "More literally",
+      {
+        "fmt": "fqa",
+        "text": "may now receive mercy through your mercy"
+      },
+      "; BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "may receive mercy through your mercy"
+      }
+    ],
+    "11-34": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#40-13\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 40:13</a> (see also Septuagint Greek)"
+    ],
+    "11-35": [
+      "<a href=\"Job.html#41-11\" rel=\"noopener noreferrer\" target=\"_blank\">Job 41:11</a>"
+    ],
+    "12-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "your reasonable service"
+      }
+    ],
+    "12-19": [
+      "<a href=\"Deuteronomy.html#32-35\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:35</a> (see also Septuagint Greek)"
+    ],
+    "12-20": [
+      "<a href=\"Proverbs.html#25-21\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 25:21–22</a> (see also Septuagint Greek)"
+    ],
+    "13-9": [
+      "<a href=\"Exodus.html#20-13\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:13–17</a>; <a href=\"Deuteronomy.html#5-17\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:17–21</a>"
+    ],
+    "13-9b": [
+      "<a href=\"Leviticus.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>"
+    ],
+    "13-14": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "put on"
+      },
+      "; see verse 12."
+    ],
+    "14-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "without quarreling over disputable matters"
+      }
+    ],
+    "14-6": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "he who does not regard the day, to the Lord he does not regard it;"
+      }
+    ],
+    "14-11": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "will give praise to God"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "will acknowledge God"
+      },
+      "; <a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#45-23\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 45:23</a> (see also Septuagint Greek)"
+    ],
+    "14-21": [
+      "SBL, BYZ, and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "or to be hindered or weakened."
+      }
+    ],
+    "14-22": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "Keep the faith that you have to yourself before God"
+      }
+    ],
+    "14-23": [
+      "Some manuscripts place the text of <a href=\"Romans.html#16-25\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 16:25–27</a> here."
+    ],
+    "15-3": [
+      "<a href=\"Psalms.html#69-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 69:9</a>"
+    ],
+    "15-9": [
+      "<a href=\"2_Samuel.html#22-50\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 22:50</a>; <a href=\"Psalms.html#18-49\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 18:49</a>"
+    ],
+    "15-10": [
+      "<a href=\"Deuteronomy.html#32-43\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:43</a>"
+    ],
+    "15-11": [
+      "<a href=\"Psalms.html#117-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 117:1</a>"
+    ],
+    "15-12": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#11-10\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 11:10</a> (see also Septuagint Greek)"
+    ],
+    "15-19": [
+      "SBL ",
+      {
+        "fmt": "fqa",
+        "text": "the power of the Spirit"
+      },
+      "; NE and WH the power of the Holy Spirit"
+    ],
+    "15-21": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#52-15\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 52:15</a> (see also Septuagint Greek)"
+    ],
+    "15-29": [
+      "TR and BYZ include ",
+      {
+        "fmt": "fqa",
+        "text": "of the good news"
+      },
+      "."
+    ],
+    "15-33": [
+      "Some manuscripts do not include ",
+      {
+        "fmt": "fq",
+        "text": "Amen"
+      },
+      ". One early manuscript places the text of <a href=\"Romans.html#16-25\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 16:25–27</a> here."
+    ],
+    "16-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "deacon"
+      }
+    ],
+    "16-3": [
+      {
+        "fmt": "fq",
+        "text": "Prisca"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Priscilla"
+      },
+      "; see <a href=\"Acts.html#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 18:2</a>."
+    ],
+    "16-5": [
+      "Asia was a Roman province in what is now western Turkey."
+    ],
+    "16-7": [
+      "Some translators ",
+      {
+        "fmt": "fqa",
+        "text": "Junias"
+      }
+    ],
+    "16-20": [
+      "NA, NE, and WH ",
+      {
+        "fmt": "fqa",
+        "text": "Lord "
+      },
+      {
+        "name": "Jesus"
+      }
+    ],
+    "16-23": [
+      "SBL, BYZ, and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "²⁴May the grace of our Lord "
+      },
+      {
+        "name": "Jesus"
+      },
+      {
+        "fmt": "fqa",
+        "text": " "
+      },
+      {
+        "slot": "mashiach",
+        "form": "base"
+      },
+      {
+        "fmt": "fqa",
+        "text": " be with you all. Amen."
+      }
+    ],
+    "16-26": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "the obedience of faith"
+      }
+    ],
+    "16-27": [
+      "Some manuscripts place the text of verses 25–27 after <a href=\"Romans.html#14-23\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 14:23</a> or after <a href=\"Romans.html#15-33\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 15:33</a>."
+    ]
   },
   "title_parts": [
     "To the Romans"

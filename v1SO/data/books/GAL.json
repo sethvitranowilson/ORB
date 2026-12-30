@@ -2008,27 +2008,128 @@
     }
   ],
   "footnotes": {
-    "1-3": "SBL, BYZ, and TR <span class=\"fqa\">God the Father and our Lord Jesus the Anointed</span>",
-    "1-11": "More literally <span class=\"fqa\">not according to man</span>",
-    "1-18": "That is, <a href=\"BulletNotes.html#Rock\">•</a>Rock (Peter)",
-    "2-6": "More literally <span class=\"fqa\">God does not accept the face of man</span>",
-    "2-9": "That is, <a href=\"BulletNotes.html#Rock\">•</a>Rock (Peter); also in verses 11 and 14",
-    "2-14": "Some translators close this quotation after verse 16 or 21.",
-    "3-6": "<a href=\"Genesis.html#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>",
-    "3-8": "See <a href=\"Genesis.html#12-3\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 12:3</a>, <a href=\"Genesis.html#18-18\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 18:18</a>, and <a href=\"Genesis.html#22-18\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 22:18</a>.",
-    "3-10": "<a href=\"Deuteronomy.html#27-26\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 27:26</a> (see also Septuagint Greek)",
-    "3-11": "<a href=\"Habakkuk.html#2-4\" rel=\"noopener noreferrer\" target=\"_blank\">Habakkuk 2:4</a>",
-    "3-12": "<a href=\"Leviticus.html#18-5\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:5</a>; see also <a href=\"Ezekiel.html#20-11\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 20:11</a>,~13,~and~21.",
-    "3-13": "<a href=\"Deuteronomy.html#21-23\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 21:23</a> (see also Septuagint Greek)",
-    "3-14": "More literally <span class=\"fqa\">the blessing of Abraham</span>",
-    "3-16": "<a href=\"Genesis.html#12-7\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 12:7</a>; <a href=\"Genesis.html#13-15\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 13:15</a>",
-    "4-3": "Or <span class=\"fqa\">elemental forces</span>; similarly in verse 9",
-    "4-22": "See <a href=\"Genesis.html#16-15\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 16:15</a> and <a href=\"Genesis.html#21-2\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 21:2–3</a>.",
-    "4-27": "<a href=\"Isaiah.html#54-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 54:1</a>",
-    "4-28": "WH, BYZ, and TR <span class=\"fqa\">we</span>",
-    "4-30": "<a href=\"Genesis.html#21-10\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 21:10</a>",
-    "5-14": "<a href=\"Leviticus.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>",
-    "6-14": "Or <span class=\"fqa\">through whom</span>"
+    "1-3": [
+      "SBL, BYZ, and TR ",
+      {
+        "fmt": "fqa",
+        "text": "God the Father and our Lord "
+      },
+      {
+        "name": "Jesus"
+      },
+      {
+        "fmt": "fqa",
+        "text": " "
+      },
+      {
+        "slot": "mashiach",
+        "form": "base"
+      }
+    ],
+    "1-11": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "not according to man"
+      }
+    ],
+    "1-18": [
+      "That is, ",
+      {
+        "note": "Rock"
+      },
+      "Rock (Peter)"
+    ],
+    "2-6": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "God does not accept the face of man"
+      }
+    ],
+    "2-9": [
+      "That is, ",
+      {
+        "note": "Rock"
+      },
+      "Rock (Peter); also in verses 11 and 14"
+    ],
+    "2-14": [
+      "Some translators close this quotation after verse 16 or 21."
+    ],
+    "3-6": [
+      "<a href=\"Genesis.html#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>"
+    ],
+    "3-8": [
+      "See <a href=\"Genesis.html#12-3\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 12:3</a>, <a href=\"Genesis.html#18-18\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 18:18</a>, and <a href=\"Genesis.html#22-18\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 22:18</a>."
+    ],
+    "3-10": [
+      "<a href=\"Deuteronomy.html#27-26\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 27:26</a> (see also Septuagint Greek)"
+    ],
+    "3-11": [
+      "<a href=\"Habakkuk.html#2-4\" rel=\"noopener noreferrer\" target=\"_blank\">Habakkuk 2:4</a>"
+    ],
+    "3-12": [
+      "<a href=\"Leviticus.html#18-5\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:5</a>; see also <a href=\"Ezekiel.html#20-11\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 20:11</a>,~13,~and~21."
+    ],
+    "3-13": [
+      "<a href=\"Deuteronomy.html#21-23\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 21:23</a> (see also Septuagint Greek)"
+    ],
+    "3-14": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "the blessing of "
+      },
+      {
+        "name": "Abraham"
+      }
+    ],
+    "3-16": [
+      "<a href=\"Genesis.html#12-7\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 12:7</a>; <a href=\"Genesis.html#13-15\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 13:15</a>"
+    ],
+    "4-3": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "elemental forces"
+      },
+      "; similarly in verse 9"
+    ],
+    "4-22": [
+      "See <a href=\"Genesis.html#16-15\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 16:15</a> and <a href=\"Genesis.html#21-2\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 21:2–3</a>."
+    ],
+    "4-27": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#54-1\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 54:1</a>"
+    ],
+    "4-28": [
+      "WH, BYZ, and TR ",
+      {
+        "fmt": "fqa",
+        "text": "we"
+      }
+    ],
+    "4-30": [
+      "<a href=\"Genesis.html#21-10\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 21:10</a>"
+    ],
+    "5-14": [
+      "<a href=\"Leviticus.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>"
+    ],
+    "6-14": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "through whom"
+      }
+    ]
   },
   "title_parts": [
     "To the Galatians"

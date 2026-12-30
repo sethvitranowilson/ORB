@@ -391,10 +391,54 @@
     }
   ],
   "footnotes": {
-    "1-2": "<span class=\"fq\">You</span> and <span class=\"fq\">your</span> are singular throughout this letter, except in verses 3, 22, and 25.",
-    "1-10": "<span class=\"fq\">Onesimus</span> means <span class=\"fqa\">useful</span> (see verse 11) or <span class=\"fqa\">beneficial</span> (see verse 20).",
-    "1-20": "Greek <span class=\"tl\">onaimēn</span>, a play on the name <span class=\"fq\">Onesimus</span>",
-    "1-25": "BYZ and TR include <span class=\"fqa\">Amen.</span>"
+    "1-2": [
+      {
+        "fmt": "fq",
+        "text": "You"
+      },
+      " and ",
+      {
+        "fmt": "fq",
+        "text": "your"
+      },
+      " are singular throughout this letter, except in verses 3, 22, and 25."
+    ],
+    "1-10": [
+      {
+        "fmt": "fq",
+        "text": "Onesimus"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "useful"
+      },
+      " (see verse 11) or ",
+      {
+        "fmt": "fqa",
+        "text": "beneficial"
+      },
+      " (see verse 20)."
+    ],
+    "1-20": [
+      "Greek ",
+      {
+        "fmt": "tl",
+        "text": "onaimēn"
+      },
+      ", a play on the name ",
+      {
+        "fmt": "fq",
+        "text": "Onesimus"
+      }
+    ],
+    "1-25": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "Amen."
+      }
+    ]
   },
   "title_parts": [
     "To Philemon"

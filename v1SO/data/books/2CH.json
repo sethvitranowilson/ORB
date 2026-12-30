@@ -16643,184 +16643,1476 @@
     }
   ],
   "footnotes": {
-    "1-5": "Septuagint Greek, Vulgate, and some Hebrew manuscripts <span class=\"fqa\">was there before</span>; Masoretic Hebrew <span class=\"fqa\">he placed before</span>",
-    "1-8": "Forms of the Hebrew <span class=\"tl\">chesed</span> are translated here and in most cases throughout the Scriptures as <span class=\"fq\">loving devotion</span>; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant.",
-    "1-10": "More literally <span class=\"fqa\">so that I may go out before this people and come in</span>",
-    "1-14": "See <a href=\"Deuteronomy.html#17-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 17:16</a>",
-    "1-14b": "Or <span class=\"fqa\">horsemen</span> or <span class=\"fqa\">charioteers</span>",
-    "1-15": "Hebrew <span class=\"tl\">Shephelah</span> or <span class=\"fqa\">lowlands</span>; that is, the western foothills of Judea",
-    "1-16": "Probably an area in Cilicia, a province in the southeast of Asia Minor",
-    "1-17": "600 shekels is approximately 15.1 pounds or 6.8 kilograms of silver.",
-    "1-17b": "150 shekels is approximately 3.8 pounds or 1.7 kilograms of silver.",
-    "2-3": "Hebrew <span class=\"tl\">Huram</span>, a variant of <span class=\"fqa\">Hiram</span>; also in verses 11 and 12",
-    "2-8": "Or <span class=\"fqa\">pine</span> or <span class=\"fqa\">juniper</span> or <span class=\"fqa\">fir</span>",
-    "2-8b": "<span class=\"fq\">Algum</span> is probably a variant of <span class=\"fqa\">almug</span>; see <a href=\"1_Kings.html#10-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:11</a>.",
-    "2-10": "20,000 cors is approximately 124,800 bushels or 4.4 million liters (probably about 3,800 tons or 3,400 metric tons of wheat).",
-    "2-10b": "20,000 cors is approximately 124,800 bushels or 4.4 million liters (probably about 2,910 tons or 2,700 metric tons of barley).",
-    "2-10c": "20,000 baths is approximately 116,000 gallons or 440,000 liters of wine.",
-    "2-10d": "Or 20,000 baths of oil; that is, approximately 116,000 gallons or 440,000 liters",
-    "2-13": "Or <span class=\"fqa\">understanding</span>",
-    "3-1": "See Septuagint Greek; Masoretic Hebrew <span class=\"fqa\">where he had appeared</span>",
-    "3-1b": "<span class=\"fq\">Ornan</span> is a variant of <span class=\"fqa\">Araunah</span>; see <a href=\"2_Samuel.html#24-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:16</a>.",
-    "3-3": "The foundation was approximately 90 feet long and 30 feet wide (27.4 meters long and 9.1 meters wide).",
-    "3-3b": "The old standard of measurement was a cubit equal to 18 inches or 45.7 centimeters. The new standard, a cubit of approximately 21 inches or 53.3 centimeters (the long cubit) is the basic unit of length throughout Ezekiel 40 to 48.",
-    "3-4": "20 cubits is approximately 30 feet or 9.1 meters; also in verses 8, 11, and 13.",
-    "3-4b": "Some Septuagint Greek and Syriac manuscripts; Masoretic Hebrew 120 cubits high (approximately 180 feet or 54.9 meters)",
-    "3-5": "Or <span class=\"fqa\">pine</span> or <span class=\"fqa\">juniper</span> or <span class=\"fqa\">fir</span>",
-    "3-8": "Or <span class=\"fqa\">the Holy of Holies</span>; also in verse 10",
-    "3-8b": "600 talents is approximately 22.6 tons or 20.5 metric tons of gold.",
-    "3-9": "50 shekels is approximately 1.26 pounds or 569.8 grams of gold.",
-    "3-11": "5 cubits is approximately 7.5 feet or 2.3 meters; also in verse 15.",
-    "3-15": "35 cubits is approximately 52.5 feet or 16 meters.",
-    "3-16": "Or <span class=\"fqa\">He made chains in the inner sanctuary</span>",
-    "3-17": "<span class=\"fq\">Jachin</span> probably means <span class=\"fqa\">he establishes</span>.",
-    "3-17b": "<span class=\"fq\">Boaz</span> probably means <span class=\"fqa\">in him is strength</span>.",
-    "4-1": "The altar was approximately 30 feet in length and width and 15 feet high (9.1 meters in length and width and 4.6 meters high).",
-    "4-2": "The Sea was approximately 15 feet from rim to rim, 7.5 feet in height, and 45 feet in circumference (4.6 meters from rim to rim, 2.3 meters in height, and 13.7 meters in circumference).",
-    "4-5": "A handbreadth is approximately 2.9 inches or 7.4 centimeters.",
-    "4-5b": "3,000 baths is approximately 17,400 gallons or 66,000 liters.",
-    "4-17": "<span class=\"fq\">Zeredah</span> is a variant of <span class=\"fqa\">Zarethan</span>; see <a href=\"1_Kings.html#7-46\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:46</a>.",
-    "4-22": "Or <span class=\"fqa\">the Holy of Holies</span>",
-    "5-3": "That is, the Feast of Tabernacles (or Booths or Shelters); see <a href=\"Leviticus.html#23-33\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:33–36</a>.",
-    "5-7": "Or <span class=\"fqa\">the Holy of Holies</span>",
-    "5-9": "Some Hebrew manuscripts and Septuagint Greek <span class=\"fqa\">The poles extended far enough that their ends were visible from the Holy Place in front of the inner sanctuary</span>; see <a href=\"1_Kings.html#8-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 8:8</a>.",
-    "5-10": "That is, Mount Sinai, or possibly a mountain in the range containing Mount Sinai",
-    "6-13": "The platform was approximately 7.5 feet in length and width, and 4.5 feet high (2.3 meters in length and width, and 1.4 meters high).",
-    "7-8": "That is, the Feast of Tabernacles (or Booths or Shelters); see <a href=\"Leviticus.html#23-33\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:33–36</a>.",
-    "7-20": "See <a href=\"BulletNotes.html#parable\">•</a>parable",
-    "7-21": "Some Septuagint Greek manuscripts, Syriac, and Arabic; Masoretic Hebrew <span class=\"fqa\">And though this temple is now exalted</span>; see also <a href=\"1_Kings.html#9-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 9:8</a>.",
-    "8-2": "Hebrew <span class=\"tl\">Huram</span>, a variant of <span class=\"fqa\">Hiram</span>; also in verse 18",
-    "8-6": "Or <span class=\"fqa\">horsemen</span> or <span class=\"fqa\">charioteers</span>",
-    "8-13": "That is, the seven-day period after the Passover during which no leaven may be eaten; see <a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>.",
-    "8-13b": "That is, Shavuot, the late spring feast of pilgrimage to Jerusalem; it is also known as the Feast of Harvest (see <a href=\"Exodus.html#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a>) or the Feast of Pentecost (see <a href=\"Acts.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:1</a>).",
-    "8-13c": "That is, Sukkot, the autumn feast of pilgrimage to Jerusalem; also translated as the Feast of Booths or the Feast of Shelters and originally called the Feast of Ingathering (see <a href=\"Exodus.html#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a> and <a href=\"Exodus.html#34-22\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 34:22</a>).",
-    "8-17": "<span class=\"fq\">Eloth</span> is a variant of <span class=\"fqa\">Elath</span>; see Septuagint Greek, <a href=\"2_Kings.html#14-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:22</a>, and <a href=\"2_Kings.html#16-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:6</a>.",
-    "8-17b": "That is, along the shore of the Red Sea in the land of Edom",
-    "8-18": "450 talents is approximately 17 tons or 15.4 metric tons of gold.",
-    "9-4": "Septuagint Greek and Syriac (see also <a href=\"1_Kings.html#10-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:5</a>); Masoretic Hebrew <span class=\"fqa\">and his stairway by which he went up</span>",
-    "9-5": "Or <span class=\"fqa\">your achievements</span>",
-    "9-9": "120 talents is approximately 4.52 tons or 4.1 metric tons of gold.",
-    "9-10": "<span class=\"fq\">Algum</span> is probably a variant of <span class=\"fqa\">almug</span>; also in verse 11; see <a href=\"1_Kings.html#10-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:11</a>.",
-    "9-11": "Or <span class=\"fqa\">gateways</span>",
-    "9-13": "666 talents is approximately 25.1 tons or 22.8 metric tons of gold.",
-    "9-15": "600 shekels is approximately 15.1 pounds or 6.8 kilograms of gold.",
-    "9-16": "300 shekels is approximately 7.5 pounds or 3.4 kilograms of gold.",
-    "9-21": "Or <span class=\"fqa\">a fleet of trading ships; twice in this verse</span>",
-    "9-21b": "Hebrew <span class=\"tl\">Huram</span>, a variant of <span class=\"fqa\">Hiram</span>",
-    "9-21c": "Or <span class=\"fqa\">baboons</span>",
-    "9-25": "Or <span class=\"fqa\">horsemen</span> or <span class=\"fqa\">charioteers</span>",
-    "9-26": "More literally <span class=\"fqa\">the River</span>",
-    "9-27": "Hebrew <span class=\"tl\">Shephelah</span> or <span class=\"fqa\">lowlands</span>; that is, the western foothills of Judea",
-    "10-14": "Septuagint Greek and many Hebrew manuscripts (see also <a href=\"1_Kings.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:14</a>); Masoretic Hebrew <span class=\"fqa\">Whereas I made your yoke heavy</span>",
-    "10-16": "Syriac, Vulgate, and many Hebrew manuscripts; Masoretic Hebrew <span class=\"fqa\">And all Israel, since the king had refused to listen to them, answered</span>",
-    "10-18": "<span class=\"fq\">Hadoram</span> is a variant of <span class=\"fqa\">Adoram</span> and <span class=\"fqa\">Adoniram</span>; see <a href=\"2_Samuel.html#20-24\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 20:24</a> and <a href=\"1_Kings.html#4-6\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 4:6</a>.",
-    "12-1": "That is, Judah; in 2 Chronicles, Judah is occasionally called Israel, as representative of the true Israel.",
-    "12-3": "Or <span class=\"fqa\">charioteers</span>",
-    "12-3b": "That is, people from the upper Nile region",
-    "12-16": "<span class=\"fq\">Abijah</span> is a variant of <span class=\"fqa\">Abijam</span>; see <a href=\"1_Kings.html#14-31\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 14:31</a>.",
-    "13-1": "<span class=\"fq\">Abijah</span> is a variant of <span class=\"fqa\">Abijam</span>; see <a href=\"1_Kings.html#14-31\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 14:31</a>.",
-    "13-2": "Masoretic Hebrew; most Septuagint Greek manuscripts and Syriac <span class=\"fqa\">Maacah</span>; see <a href=\"2_Chronicles.html#11-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 11:20</a> and <a href=\"1_Kings.html#15-2\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:2</a>.",
-    "13-2b": "Or <span class=\"fqa\">granddaughter</span>",
-    "13-5": "That is, a perpetual covenant",
-    "13-22": "Or <span class=\"fqa\">Exposition</span> or <span class=\"fqa\">Study</span>",
-    "14-9": "Or <span class=\"fqa\">an army of thousands and thousands</span>; more literally <span class=\"fqa\">an army of a thousand thousands</span>",
-    "14-10": "Or <span class=\"fqa\">the valley north of Mareshah</span>",
-    "15-8": "Vulgate and Syriac (see also verse 1 and Septuagint Greek); Masoretic Hebrew does not include <span class=\"fq\">Azariah son of</span>.",
-    "15-16": "More literally <span class=\"fqa\">his mother</span>",
-    "16-3": "Forms of the Hebrew <span class=\"tl\">berit</span> are translated in most passages as covenant; twice in this verse.",
-    "16-4": "<span class=\"fq\">Abel-maim</span> was also known as <span class=\"fqa\">Abel-beth-maacah</span>; see <a href=\"1_Kings.html#15-20\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:20</a>.",
-    "16-8": "That is, people from the upper Nile region",
-    "17-3": "Or <span class=\"fqa\">in his early years he walked in the ways</span>",
-    "17-6": "Or <span class=\"fqa\">was exalted or was courageous</span>",
-    "18-33": "More literally <span class=\"fqa\">Turn your hand</span>",
-    "20-1": "Some Septuagint Greek manuscripts (see also <a href=\"2_Chronicles.html#26-7\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 26:7</a>); Masoretic Hebrew <span class=\"fqa\">together with some other Ammonites</span> or <span class=\"fqa\">together with some besides the Ammonites</span>",
-    "20-2": "One Hebrew manuscript; most Hebrew manuscripts, Septuagint Greek, and Vulgate <span class=\"fqa\">Aram</span>",
-    "20-2b": "That is, the Dead Sea",
-    "20-9": "Or <span class=\"fqa\">the sword of judgment</span>",
-    "20-23": "Forms of the Hebrew <span class=\"tl\">cherem</span> refer to the giving over of things or persons to <span class=\"nd\">the LORD</span>, either by destroying them or by giving them as an offering.",
-    "20-25": "Some Hebrew manuscripts and Vulgate <span class=\"fqa\">they found among them an abundance of goods and clothing and valuables</span>",
-    "20-26": "<span class=\"fq\">Beracah</span> means <span class=\"fqa\">blessing</span>.",
-    "20-35": "Or <span class=\"fqa\">who made him act wickedly</span> or by which he acted wickedly",
-    "20-36": "Or <span class=\"fqa\">a fleet of trading ships</span>",
-    "20-37": "Or <span class=\"fqa\">set sail to trade</span>",
-    "21-2": "That is, Judah; in 2 Chronicles, Judah is occasionally called Israel, as representative of the true Israel.",
-    "21-9": "Or <span class=\"fqa\">he went out and escaped</span>",
-    "21-17": "<span class=\"fq\">Jehoahaz</span> is a variant of <span class=\"fqa\">Ahaziah</span>; see <a href=\"2_Chronicles.html#22-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 22:1</a>.",
-    "22-1": "Or <span class=\"fqa\">since the marauding bands of Arabs</span>",
-    "22-2": "Some Septuagint Greek manuscripts and Syriac (see also <a href=\"2_Kings.html#8-26\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 8:26</a>); Masoretic Hebrew <span class=\"fqa\">forty-two</span>",
-    "22-5": "Some Septuagint Greek manuscripts <span class=\"fqa\">the archers</span>",
-    "22-5b": "Hebrew <span class=\"tl\">Jehoram</span>, a variant of <span class=\"fqa\">Joram</span>; also in verses 6 and 7",
-    "22-6": "<span class=\"fq\">Ramah</span> is a variant of <span class=\"fqa\">Ramoth</span>; see verse 5.",
-    "22-6b": "Some Hebrew manuscripts, Septuagint Greek, Vulgate, and Syriac (see also <a href=\"2_Kings.html#8-29\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 8:29</a>); most Hebrew manuscripts <span class=\"fqa\">Azariah</span>",
-    "22-7": "Or <span class=\"fqa\">grandson</span>; see <a href=\"2_Kings.html#9-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 9:14</a>.",
-    "22-11": "<span class=\"fq\">Jehoshabeath</span> is a variant of <span class=\"fqa\">Jehosheba</span>; twice in this verse; see <a href=\"2_Kings.html#11-2\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 11:2</a>.",
-    "23-14": "Or <span class=\"fqa\">out from the precincts</span>",
-    "24-23": "More literally <span class=\"fqa\">At the turn of the year</span>",
-    "24-25": "Septuagint Greek and Vulgate; Masoretic Hebrew <span class=\"fqa\">of the sons</span>",
-    "24-26": "<span class=\"fq\">Zabad</span> is a variant of <span class=\"fqa\">Jozabad</span>; see <a href=\"2_Kings.html#12-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 12:21</a>.",
-    "24-26b": "<span class=\"fq\">Shimrith</span> is a variant of <span class=\"fqa\">Shomer</span>; see <a href=\"2_Kings.html#12-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 12:21</a>.",
-    "24-27": "Or <span class=\"fqa\">founding</span>",
-    "24-27b": "Or <span class=\"fqa\">Exposition</span> or <span class=\"fqa\">Study</span>",
-    "25-4": "<a href=\"Deuteronomy.html#24-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:16</a>",
-    "25-6": "100 talents is approximately 3.77 tons or 3.42 metric tons of silver; also in verse 9.",
-    "25-17": "<span class=\"fq\">Jehoash</span> is a variant of <span class=\"fqa\">Joash</span>; also in verses 18, 21, 23, and 25.",
-    "25-23": "<span class=\"fq\">Jehoahaz</span> is a variant of <span class=\"fqa\">Ahaziah</span>.",
-    "25-23b": "400 cubits is approximately 600 feet or 182.9 meters.",
-    "25-28": "Most Hebrew manuscripts; some Hebrew manuscripts, Septuagint Greek, Vulgate, and Syriac <span class=\"fqa\">City of David</span>; see <a href=\"2_Kings.html#14-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:20</a>.",
-    "26-1": "<span class=\"fq\">Uzziah</span> is also called <span class=\"fqa\">Azariah</span>; throughout this chapter; see <a href=\"2_Kings.html#14-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:21</a>.",
-    "26-2": "<span class=\"fq\">Eloth</span> is a variant of <span class=\"fqa\">Elath</span>; see Septuagint Greek, <a href=\"2_Kings.html#14-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:22</a>, and <a href=\"2_Kings.html#16-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:6</a>.",
-    "26-5": "Many Hebrew manuscripts, Septuagint Greek, and Syriac; other Hebrew manuscripts <span class=\"fqa\">through the vision</span>",
-    "26-10": "Hebrew <span class=\"tl\">Shephelah</span> or <span class=\"fqa\">lowlands</span>; that is, the western foothills of Judea",
-    "26-15": "Or <span class=\"fqa\">to protect those who shoot</span>",
-    "26-19": "<span class=\"fq\">Leprosy</span> was a term used for various skin diseases; see Leviticus 13.",
-    "26-23": "More literally <span class=\"fqa\">with his fathers</span>",
-    "27-1": "<span class=\"fq\">Jerushah</span> is a variant of <span class=\"fqa\">Jerusha</span>; see <a href=\"2_Kings.html#15-33\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 15:33</a>.",
-    "27-2": "<span class=\"fq\">Uzziah</span> is also called <span class=\"fqa\">Azariah</span>; see <a href=\"2_Kings.html#14-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:21</a>.",
-    "27-5": "100 talents is approximately 3.77 tons or 3.42 metric tons of silver.",
-    "27-5b": "10,000 cors is approximately 62,400 bushels or 2.2 million liters (probably about 1,920 tons or 1,740 metric tons of wheat).",
-    "27-5c": "10,000 cors is approximately 62,400 bushels or 2.2 million liters (probably about 1,450 tons or 1,315 metric tons of barley).",
-    "28-3": "More literally <span class=\"fqa\">passed his sons through the fire</span>",
-    "28-12": "That is, the leaders of the northern kingdom of Israel",
-    "28-12b": "<span class=\"fq\">Meshillemoth</span> is a variant of <span class=\"fqa\">Meshillemith</span>; see <a href=\"1_Chronicles.html#9-12\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:12</a>.",
-    "28-16": "Septuagint Greek, Syriac, and Vulgate (see also <a href=\"2_Kings.html#16-7\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:7</a>); Masoretic Hebrew <span class=\"fqa\">kings</span>",
-    "28-18": "Hebrew <span class=\"tl\">Shephelah</span> or <span class=\"fqa\">lowlands</span>; that is, the western foothills of Judea",
-    "28-19": "That is, Judah; in 2 Chronicles, Judah is occasionally called Israel, as representative of the true Israel.",
-    "28-20": "Hebrew <span class=\"tl\">Tilgath-pilneser</span>, a variant spelling of <span class=\"fqa\">Tiglath-pileser</span>",
-    "29-1": "<span class=\"fq\">Abijah</span> is a variant of <span class=\"fqa\">Abi</span>; see <a href=\"2_Kings.html#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:2</a>.",
-    "29-31": "Or <span class=\"fqa\">filled your hand for <span class=\"nd\">the LORD</span></span>",
-    "30-2": "See <a href=\"Numbers.html#9-9\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 9:9–12</a>.",
-    "30-13": "That is, the seven-day period after the Passover during which no leaven may be eaten; see <a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>.",
-    "30-21": "Or <span class=\"fqa\">day after day, with all their strength to <span class=\"nd\">the LORD</span></span>. More literally <span class=\"fqa\">day after day, with loud instruments to <span class=\"nd\">the LORD</span></span>.",
-    "31-15": "Or <span class=\"fqa\">whether large or small</span>",
-    "32-4": "Masoretic Hebrew; Septuagint Greek and Syriac <span class=\"fqa\">king</span>",
-    "32-5": "Hebrew <span class=\"tl\">Millo</span>",
-    "32-8": "Or <span class=\"fqa\">He has only the strength of his own flesh</span>",
-    "32-14": "Forms of the Hebrew <span class=\"tl\">cherem</span> refer to the giving over of things or persons to <span class=\"nd\">the LORD</span>, either by destroying them or by giving them as an offering.",
-    "32-18": "That is, Hebrew, or perhaps the dialect of Hebrew specific to the land of Judah (see <a href=\"BulletNotes.html#Jews\">•</a>Judean)",
-    "33-6": "More literally <span class=\"fqa\">made his sons pass through the fire</span>",
-    "33-18": "That is, Judah; in 2 Chronicles, Judah is occasionally called Israel, as representative of the true Israel.",
-    "33-19": "Or <span class=\"fqa\">the Records of the Hozai</span> or <span class=\"fqa\">the Annals of the Prophets</span>",
-    "34-6": "Or <span class=\"fqa\">in the regions</span>",
-    "34-14": "More literally <span class=\"fqa\">the Law of <span class=\"nd\">the LORD</span> by the hand of</span>",
-    "34-20": "<span class=\"fq\">Abdon</span> is a variant of <span class=\"fqa\">Achbor</span>; see <a href=\"2_Kings.html#22-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:12</a>.",
-    "34-20b": "<span class=\"fq\">Micah</span> is a variant of <span class=\"fqa\">Micaiah</span>; see <a href=\"2_Kings.html#22-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:12</a>.",
-    "34-22": "One Hebrew manuscript, Vulgate, and Syriac; most Hebrew manuscripts <span class=\"fqa\">and those the king had told went to Huldah</span>",
-    "34-22b": "<span class=\"fq\">Tokhath</span> is a variant of <span class=\"fqa\">Tikvah</span>; see <a href=\"2_Kings.html#22-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:14</a>.",
-    "34-22c": "<span class=\"fq\">Hasrah</span> is a variant of <span class=\"fqa\">Harhas</span>; see <a href=\"2_Kings.html#22-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:14</a>.",
-    "34-22d": "Or <span class=\"fqa\">the Second Quarter</span>, a newer section of Jerusalem; Hebrew <span class=\"tl\">Mishneh</span>",
-    "35-6": "More literally <span class=\"fqa\">the word of <span class=\"nd\">the LORD</span> by the hand of</span>",
-    "35-17": "That is, the seven-day period after the Passover during which no leaven may be eaten; see <a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>.",
-    "36-2": "Hebrew <span class=\"tl\">Joahaz</span>, a variant of <span class=\"fq\">Jehoahaz</span>; also in verse 4",
-    "36-3": "100 talents is approximately 3.77 tons or 3.42 metric tons of silver.",
-    "36-3b": "A talent is approximately 75.4 pounds or 34.2 kilograms of gold.",
-    "36-7": "Or <span class=\"fqa\">palace</span>",
-    "36-9": "One Hebrew manuscript, some Septuagint Greek manuscripts, and Syriac (see also <a href=\"2_Kings.html#24-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:8</a>); most Hebrew manuscripts <span class=\"fqa\">eight</span>",
-    "36-10": "More literally <span class=\"fqa\">At the turn of the year</span>",
-    "36-10b": "Or <span class=\"fqa\">brother</span> or <span class=\"fqa\">uncle</span>",
-    "36-13": "Or <span class=\"fqa\">made strong</span> or <span class=\"fqa\">made courageous</span>",
-    "36-15": "More literally <span class=\"fqa\">Rising up early and sending (it),</span>",
-    "36-17": "That is, the Babylonians; also clarified in verse 19",
-    "36-21": "See <a href=\"Jeremiah.html#25-12\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 25:12</a> and <a href=\"Jeremiah.html#29-10\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 29:10</a>."
+    "1-5": [
+      "Septuagint Greek, Vulgate, and some Hebrew manuscripts ",
+      {
+        "fmt": "fqa",
+        "text": "was there before"
+      },
+      "; Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "he placed before"
+      }
+    ],
+    "1-8": [
+      "Forms of the Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "chesed"
+      },
+      " are translated here and in most cases throughout the Scriptures as ",
+      {
+        "fmt": "fq",
+        "text": "loving devotion"
+      },
+      "; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant."
+    ],
+    "1-10": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "so that I may go out before this people and come in"
+      }
+    ],
+    "1-14": [
+      "See <a href=\"Deuteronomy.html#17-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 17:16</a>"
+    ],
+    "1-14b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "horsemen"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "charioteers"
+      }
+    ],
+    "1-15": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Shephelah"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "lowlands"
+      },
+      "; that is, the western foothills of Judea"
+    ],
+    "1-16": [
+      "Probably an area in Cilicia, a province in the southeast of Asia Minor"
+    ],
+    "1-17": [
+      "600 shekels is approximately 15.1 pounds or 6.8 kilograms of silver."
+    ],
+    "1-17b": [
+      "150 shekels is approximately 3.8 pounds or 1.7 kilograms of silver."
+    ],
+    "2-3": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Huram"
+      },
+      ", a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Hiram"
+      },
+      "; also in verses 11 and 12"
+    ],
+    "2-8": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "pine"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "juniper"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "fir"
+      }
+    ],
+    "2-8b": [
+      {
+        "fmt": "fq",
+        "text": "Algum"
+      },
+      " is probably a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "almug"
+      },
+      "; see <a href=\"1_Kings.html#10-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:11</a>."
+    ],
+    "2-10": [
+      "20,000 cors is approximately 124,800 bushels or 4.4 million liters (probably about 3,800 tons or 3,400 metric tons of wheat)."
+    ],
+    "2-10b": [
+      "20,000 cors is approximately 124,800 bushels or 4.4 million liters (probably about 2,910 tons or 2,700 metric tons of barley)."
+    ],
+    "2-10c": [
+      "20,000 baths is approximately 116,000 gallons or 440,000 liters of wine."
+    ],
+    "2-10d": [
+      "Or 20,000 baths of oil; that is, approximately 116,000 gallons or 440,000 liters"
+    ],
+    "2-13": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "understanding"
+      }
+    ],
+    "3-1": [
+      "See Septuagint Greek; Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "where he had appeared"
+      }
+    ],
+    "3-1b": [
+      {
+        "fmt": "fq",
+        "text": "Ornan"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Araunah"
+      },
+      "; see <a href=\"2_Samuel.html#24-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:16</a>."
+    ],
+    "3-3": [
+      "The foundation was approximately 90 feet long and 30 feet wide (27.4 meters long and 9.1 meters wide)."
+    ],
+    "3-3b": [
+      "The old standard of measurement was a cubit equal to 18 inches or 45.7 centimeters. The new standard, a cubit of approximately 21 inches or 53.3 centimeters (the long cubit) is the basic unit of length throughout Ezekiel 40 to 48."
+    ],
+    "3-4": [
+      "20 cubits is approximately 30 feet or 9.1 meters; also in verses 8, 11, and 13."
+    ],
+    "3-4b": [
+      "Some Septuagint Greek and Syriac manuscripts; Masoretic Hebrew 120 cubits high (approximately 180 feet or 54.9 meters)"
+    ],
+    "3-5": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "pine"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "juniper"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "fir"
+      }
+    ],
+    "3-8": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the Holy of Holies"
+      },
+      "; also in verse 10"
+    ],
+    "3-8b": [
+      "600 talents is approximately 22.6 tons or 20.5 metric tons of gold."
+    ],
+    "3-9": [
+      "50 shekels is approximately 1.26 pounds or 569.8 grams of gold."
+    ],
+    "3-11": [
+      "5 cubits is approximately 7.5 feet or 2.3 meters; also in verse 15."
+    ],
+    "3-15": [
+      "35 cubits is approximately 52.5 feet or 16 meters."
+    ],
+    "3-16": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "He made chains in the inner sanctuary"
+      }
+    ],
+    "3-17": [
+      {
+        "fmt": "fq",
+        "text": "Jachin"
+      },
+      " probably means ",
+      {
+        "fmt": "fqa",
+        "text": "he establishes"
+      },
+      "."
+    ],
+    "3-17b": [
+      {
+        "name": "Boaz"
+      },
+      " probably means ",
+      {
+        "fmt": "fqa",
+        "text": "in him is strength"
+      },
+      "."
+    ],
+    "4-1": [
+      "The altar was approximately 30 feet in length and width and 15 feet high (9.1 meters in length and width and 4.6 meters high)."
+    ],
+    "4-2": [
+      "The Sea was approximately 15 feet from rim to rim, 7.5 feet in height, and 45 feet in circumference (4.6 meters from rim to rim, 2.3 meters in height, and 13.7 meters in circumference)."
+    ],
+    "4-5": [
+      "A handbreadth is approximately 2.9 inches or 7.4 centimeters."
+    ],
+    "4-5b": [
+      "3,000 baths is approximately 17,400 gallons or 66,000 liters."
+    ],
+    "4-17": [
+      {
+        "fmt": "fq",
+        "text": "Zeredah"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Zarethan"
+      },
+      "; see <a href=\"1_Kings.html#7-46\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:46</a>."
+    ],
+    "4-22": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the Holy of Holies"
+      }
+    ],
+    "5-3": [
+      "That is, the Feast of Tabernacles (or Booths or Shelters); see <a href=\"Leviticus.html#23-33\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:33–36</a>."
+    ],
+    "5-7": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the Holy of Holies"
+      }
+    ],
+    "5-9": [
+      "Some Hebrew manuscripts and Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "The poles extended far enough that their ends were visible from the Holy Place in front of the inner sanctuary"
+      },
+      "; see <a href=\"1_Kings.html#8-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 8:8</a>."
+    ],
+    "5-10": [
+      "That is, Mount Sinai, or possibly a mountain in the range containing Mount Sinai"
+    ],
+    "6-13": [
+      "The platform was approximately 7.5 feet in length and width, and 4.5 feet high (2.3 meters in length and width, and 1.4 meters high)."
+    ],
+    "7-8": [
+      "That is, the Feast of Tabernacles (or Booths or Shelters); see <a href=\"Leviticus.html#23-33\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:33–36</a>."
+    ],
+    "7-20": [
+      "See ",
+      {
+        "note": "parable"
+      },
+      "parable"
+    ],
+    "7-21": [
+      "Some Septuagint Greek manuscripts, Syriac, and Arabic; Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "And though this temple is now exalted"
+      },
+      "; see also <a href=\"1_Kings.html#9-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 9:8</a>."
+    ],
+    "8-2": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Huram"
+      },
+      ", a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Hiram"
+      },
+      "; also in verse 18"
+    ],
+    "8-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "horsemen"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "charioteers"
+      }
+    ],
+    "8-13": [
+      "That is, the seven-day period after the Passover during which no leaven may be eaten; see <a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>."
+    ],
+    "8-13b": [
+      "That is, Shavuot, the late spring feast of pilgrimage to Jerusalem; it is also known as the Feast of Harvest (see <a href=\"Exodus.html#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a>) or the Feast of Pentecost (see <a href=\"Acts.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:1</a>)."
+    ],
+    "8-13c": [
+      "That is, Sukkot, the autumn feast of pilgrimage to Jerusalem; also translated as the Feast of Booths or the Feast of Shelters and originally called the Feast of Ingathering (see <a href=\"Exodus.html#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a> and <a href=\"Exodus.html#34-22\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 34:22</a>)."
+    ],
+    "8-17": [
+      {
+        "fmt": "fq",
+        "text": "Eloth"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Elath"
+      },
+      "; see Septuagint Greek, <a href=\"2_Kings.html#14-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:22</a>, and <a href=\"2_Kings.html#16-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:6</a>."
+    ],
+    "8-17b": [
+      "That is, along the shore of the Red Sea in the land of Edom"
+    ],
+    "8-18": [
+      "450 talents is approximately 17 tons or 15.4 metric tons of gold."
+    ],
+    "9-4": [
+      "Septuagint Greek and Syriac (see also <a href=\"1_Kings.html#10-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:5</a>); Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "and his stairway by which he went up"
+      }
+    ],
+    "9-5": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "your achievements"
+      }
+    ],
+    "9-9": [
+      "120 talents is approximately 4.52 tons or 4.1 metric tons of gold."
+    ],
+    "9-10": [
+      {
+        "fmt": "fq",
+        "text": "Algum"
+      },
+      " is probably a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "almug"
+      },
+      "; also in verse 11; see <a href=\"1_Kings.html#10-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:11</a>."
+    ],
+    "9-11": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "gateways"
+      }
+    ],
+    "9-13": [
+      "666 talents is approximately 25.1 tons or 22.8 metric tons of gold."
+    ],
+    "9-15": [
+      "600 shekels is approximately 15.1 pounds or 6.8 kilograms of gold."
+    ],
+    "9-16": [
+      "300 shekels is approximately 7.5 pounds or 3.4 kilograms of gold."
+    ],
+    "9-21": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "a fleet of trading ships; twice in this verse"
+      }
+    ],
+    "9-21b": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Huram"
+      },
+      ", a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Hiram"
+      }
+    ],
+    "9-21c": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "baboons"
+      }
+    ],
+    "9-25": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "horsemen"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "charioteers"
+      }
+    ],
+    "9-26": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "the River"
+      }
+    ],
+    "9-27": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Shephelah"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "lowlands"
+      },
+      "; that is, the western foothills of Judea"
+    ],
+    "10-14": [
+      "Septuagint Greek and many Hebrew manuscripts (see also <a href=\"1_Kings.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:14</a>); Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "Whereas I made your yoke heavy"
+      }
+    ],
+    "10-16": [
+      "Syriac, Vulgate, and many Hebrew manuscripts; Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "And all "
+      },
+      {
+        "name": "Israel"
+      },
+      {
+        "fmt": "fqa",
+        "text": ", since the king had refused to listen to them, answered"
+      }
+    ],
+    "10-18": [
+      {
+        "fmt": "fq",
+        "text": "Hadoram"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Adoram"
+      },
+      " and ",
+      {
+        "fmt": "fqa",
+        "text": "Adoniram"
+      },
+      "; see <a href=\"2_Samuel.html#20-24\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 20:24</a> and <a href=\"1_Kings.html#4-6\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 4:6</a>."
+    ],
+    "12-1": [
+      "That is, ",
+      {
+        "name": "Judah"
+      },
+      "; in 2 Chronicles, ",
+      {
+        "name": "Judah"
+      },
+      " is occasionally called ",
+      {
+        "name": "Israel"
+      },
+      ", as representative of the true ",
+      {
+        "name": "Israel"
+      },
+      "."
+    ],
+    "12-3": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "charioteers"
+      }
+    ],
+    "12-3b": [
+      "That is, people from the upper Nile region"
+    ],
+    "12-16": [
+      {
+        "name": "Abijah"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Abijam"
+      },
+      "; see <a href=\"1_Kings.html#14-31\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 14:31</a>."
+    ],
+    "13-1": [
+      {
+        "name": "Abijah"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Abijam"
+      },
+      "; see <a href=\"1_Kings.html#14-31\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 14:31</a>."
+    ],
+    "13-2": [
+      "Masoretic Hebrew; most Septuagint Greek manuscripts and Syriac ",
+      {
+        "fmt": "fqa",
+        "text": "Maacah"
+      },
+      "; see <a href=\"2_Chronicles.html#11-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 11:20</a> and <a href=\"1_Kings.html#15-2\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:2</a>."
+    ],
+    "13-2b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "granddaughter"
+      }
+    ],
+    "13-5": [
+      "That is, a perpetual covenant"
+    ],
+    "13-22": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Exposition"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "Study"
+      }
+    ],
+    "14-9": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "an army of thousands and thousands"
+      },
+      "; more literally ",
+      {
+        "fmt": "fqa",
+        "text": "an army of a thousand thousands"
+      }
+    ],
+    "14-10": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the valley north of Mareshah"
+      }
+    ],
+    "15-8": [
+      "Vulgate and Syriac (see also verse 1 and Septuagint Greek); Masoretic Hebrew does not include ",
+      {
+        "fmt": "fq",
+        "text": "Azariah son of"
+      },
+      "."
+    ],
+    "15-16": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "his mother"
+      }
+    ],
+    "16-3": [
+      "Forms of the Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "berit"
+      },
+      " are translated in most passages as covenant; twice in this verse."
+    ],
+    "16-4": [
+      {
+        "name": "Abel"
+      },
+      {
+        "fmt": "fq",
+        "text": "-maim"
+      },
+      " was also known as ",
+      {
+        "name": "Abel"
+      },
+      {
+        "fmt": "fqa",
+        "text": "-beth-maacah"
+      },
+      "; see <a href=\"1_Kings.html#15-20\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:20</a>."
+    ],
+    "16-8": [
+      "That is, people from the upper Nile region"
+    ],
+    "17-3": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "in his early years he walked in the ways"
+      }
+    ],
+    "17-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "was exalted or was courageous"
+      }
+    ],
+    "18-33": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "Turn your hand"
+      }
+    ],
+    "20-1": [
+      "Some Septuagint Greek manuscripts (see also <a href=\"2_Chronicles.html#26-7\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 26:7</a>); Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "together with some other Ammonites"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "together with some besides the Ammonites"
+      }
+    ],
+    "20-2": [
+      "One Hebrew manuscript; most Hebrew manuscripts, Septuagint Greek, and Vulgate ",
+      {
+        "fmt": "fqa",
+        "text": "Aram"
+      }
+    ],
+    "20-2b": [
+      "That is, the Dead Sea"
+    ],
+    "20-9": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the sword of judgment"
+      }
+    ],
+    "20-23": [
+      "Forms of the Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "cherem"
+      },
+      " refer to the giving over of things or persons to ",
+      {
+        "fmt": "nd",
+        "text": "the LORD"
+      },
+      ", either by destroying them or by giving them as an offering."
+    ],
+    "20-25": [
+      "Some Hebrew manuscripts and Vulgate ",
+      {
+        "fmt": "fqa",
+        "text": "they found among them an abundance of goods and clothing and valuables"
+      }
+    ],
+    "20-26": [
+      {
+        "fmt": "fq",
+        "text": "Beracah"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "blessing"
+      },
+      "."
+    ],
+    "20-35": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "who made him act wickedly"
+      },
+      " or by which he acted wickedly"
+    ],
+    "20-36": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "a fleet of trading ships"
+      }
+    ],
+    "20-37": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "set sail to trade"
+      }
+    ],
+    "21-2": [
+      "That is, ",
+      {
+        "name": "Judah"
+      },
+      "; in 2 Chronicles, ",
+      {
+        "name": "Judah"
+      },
+      " is occasionally called ",
+      {
+        "name": "Israel"
+      },
+      ", as representative of the true ",
+      {
+        "name": "Israel"
+      },
+      "."
+    ],
+    "21-9": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "he went out and escaped"
+      }
+    ],
+    "21-17": [
+      {
+        "fmt": "fq",
+        "text": "Jehoahaz"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Ahaziah"
+      },
+      "; see <a href=\"2_Chronicles.html#22-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 22:1</a>."
+    ],
+    "22-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "since the marauding bands of Arabs"
+      }
+    ],
+    "22-2": [
+      "Some Septuagint Greek manuscripts and Syriac (see also <a href=\"2_Kings.html#8-26\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 8:26</a>); Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "forty-two"
+      }
+    ],
+    "22-5": [
+      "Some Septuagint Greek manuscripts ",
+      {
+        "fmt": "fqa",
+        "text": "the archers"
+      }
+    ],
+    "22-5b": [
+      "Hebrew ",
+      {
+        "name": "Jehoram"
+      },
+      ", a variant of ",
+      {
+        "name": "Joram"
+      },
+      "; also in verses 6 and 7"
+    ],
+    "22-6": [
+      {
+        "fmt": "fq",
+        "text": "Ramah"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Ramoth"
+      },
+      "; see verse 5."
+    ],
+    "22-6b": [
+      "Some Hebrew manuscripts, Septuagint Greek, Vulgate, and Syriac (see also <a href=\"2_Kings.html#8-29\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 8:29</a>); most Hebrew manuscripts ",
+      {
+        "fmt": "fqa",
+        "text": "Azariah"
+      }
+    ],
+    "22-7": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "grandson"
+      },
+      "; see <a href=\"2_Kings.html#9-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 9:14</a>."
+    ],
+    "22-11": [
+      {
+        "fmt": "fq",
+        "text": "Jehoshabeath"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Jehosheba"
+      },
+      "; twice in this verse; see <a href=\"2_Kings.html#11-2\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 11:2</a>."
+    ],
+    "23-14": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "out from the precincts"
+      }
+    ],
+    "24-23": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "At the turn of the year"
+      }
+    ],
+    "24-25": [
+      "Septuagint Greek and Vulgate; Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "of the sons"
+      }
+    ],
+    "24-26": [
+      {
+        "fmt": "fq",
+        "text": "Zabad"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Jozabad"
+      },
+      "; see <a href=\"2_Kings.html#12-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 12:21</a>."
+    ],
+    "24-26b": [
+      {
+        "fmt": "fq",
+        "text": "Shimrith"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Shomer"
+      },
+      "; see <a href=\"2_Kings.html#12-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 12:21</a>."
+    ],
+    "24-27": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "founding"
+      }
+    ],
+    "24-27b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Exposition"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "Study"
+      }
+    ],
+    "25-4": [
+      "<a href=\"Deuteronomy.html#24-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:16</a>"
+    ],
+    "25-6": [
+      "100 talents is approximately 3.77 tons or 3.42 metric tons of silver; also in verse 9."
+    ],
+    "25-17": [
+      {
+        "fmt": "fq",
+        "text": "Jehoash"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Joash"
+      },
+      "; also in verses 18, 21, 23, and 25."
+    ],
+    "25-23": [
+      {
+        "fmt": "fq",
+        "text": "Jehoahaz"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Ahaziah"
+      },
+      "."
+    ],
+    "25-23b": [
+      "400 cubits is approximately 600 feet or 182.9 meters."
+    ],
+    "25-28": [
+      "Most Hebrew manuscripts; some Hebrew manuscripts, Septuagint Greek, Vulgate, and Syriac ",
+      {
+        "fmt": "fqa",
+        "text": "City of "
+      },
+      {
+        "name": "David"
+      },
+      "; see <a href=\"2_Kings.html#14-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:20</a>."
+    ],
+    "26-1": [
+      {
+        "name": "Uzziah"
+      },
+      " is also called ",
+      {
+        "fmt": "fqa",
+        "text": "Azariah"
+      },
+      "; throughout this chapter; see <a href=\"2_Kings.html#14-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:21</a>."
+    ],
+    "26-2": [
+      {
+        "fmt": "fq",
+        "text": "Eloth"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Elath"
+      },
+      "; see Septuagint Greek, <a href=\"2_Kings.html#14-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:22</a>, and <a href=\"2_Kings.html#16-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:6</a>."
+    ],
+    "26-5": [
+      "Many Hebrew manuscripts, Septuagint Greek, and Syriac; other Hebrew manuscripts ",
+      {
+        "fmt": "fqa",
+        "text": "through the vision"
+      }
+    ],
+    "26-10": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Shephelah"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "lowlands"
+      },
+      "; that is, the western foothills of Judea"
+    ],
+    "26-15": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "to protect those who shoot"
+      }
+    ],
+    "26-19": [
+      {
+        "fmt": "fq",
+        "text": "Leprosy"
+      },
+      " was a term used for various skin diseases; see Leviticus 13."
+    ],
+    "26-23": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "with his fathers"
+      }
+    ],
+    "27-1": [
+      {
+        "fmt": "fq",
+        "text": "Jerushah"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Jerusha"
+      },
+      "; see <a href=\"2_Kings.html#15-33\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 15:33</a>."
+    ],
+    "27-2": [
+      {
+        "name": "Uzziah"
+      },
+      " is also called ",
+      {
+        "fmt": "fqa",
+        "text": "Azariah"
+      },
+      "; see <a href=\"2_Kings.html#14-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:21</a>."
+    ],
+    "27-5": [
+      "100 talents is approximately 3.77 tons or 3.42 metric tons of silver."
+    ],
+    "27-5b": [
+      "10,000 cors is approximately 62,400 bushels or 2.2 million liters (probably about 1,920 tons or 1,740 metric tons of wheat)."
+    ],
+    "27-5c": [
+      "10,000 cors is approximately 62,400 bushels or 2.2 million liters (probably about 1,450 tons or 1,315 metric tons of barley)."
+    ],
+    "28-3": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "passed his sons through the fire"
+      }
+    ],
+    "28-12": [
+      "That is, the leaders of the northern kingdom of ",
+      {
+        "name": "Israel"
+      }
+    ],
+    "28-12b": [
+      {
+        "fmt": "fq",
+        "text": "Meshillemoth"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Meshillemith"
+      },
+      "; see <a href=\"1_Chronicles.html#9-12\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:12</a>."
+    ],
+    "28-16": [
+      "Septuagint Greek, Syriac, and Vulgate (see also <a href=\"2_Kings.html#16-7\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:7</a>); Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "kings"
+      }
+    ],
+    "28-18": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Shephelah"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "lowlands"
+      },
+      "; that is, the western foothills of Judea"
+    ],
+    "28-19": [
+      "That is, ",
+      {
+        "name": "Judah"
+      },
+      "; in 2 Chronicles, ",
+      {
+        "name": "Judah"
+      },
+      " is occasionally called ",
+      {
+        "name": "Israel"
+      },
+      ", as representative of the true ",
+      {
+        "name": "Israel"
+      },
+      "."
+    ],
+    "28-20": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Tilgath-pilneser"
+      },
+      ", a variant spelling of ",
+      {
+        "fmt": "fqa",
+        "text": "Tiglath-pileser"
+      }
+    ],
+    "29-1": [
+      {
+        "name": "Abijah"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Abi"
+      },
+      "; see <a href=\"2_Kings.html#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:2</a>."
+    ],
+    "29-31": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "filled your hand for "
+      },
+      {
+        "fmt": "nd",
+        "text": "the LORD"
+      }
+    ],
+    "30-2": [
+      "See <a href=\"Numbers.html#9-9\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 9:9–12</a>."
+    ],
+    "30-13": [
+      "That is, the seven-day period after the Passover during which no leaven may be eaten; see <a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>."
+    ],
+    "30-21": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "day after day, with all their strength to "
+      },
+      {
+        "fmt": "nd",
+        "text": "the LORD"
+      },
+      ". More literally ",
+      {
+        "fmt": "fqa",
+        "text": "day after day, with loud instruments to "
+      },
+      {
+        "fmt": "nd",
+        "text": "the LORD"
+      },
+      "."
+    ],
+    "31-15": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "whether large or small"
+      }
+    ],
+    "32-4": [
+      "Masoretic Hebrew; Septuagint Greek and Syriac ",
+      {
+        "fmt": "fqa",
+        "text": "king"
+      }
+    ],
+    "32-5": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Millo"
+      }
+    ],
+    "32-8": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "He has only the strength of his own flesh"
+      }
+    ],
+    "32-14": [
+      "Forms of the Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "cherem"
+      },
+      " refer to the giving over of things or persons to ",
+      {
+        "fmt": "nd",
+        "text": "the LORD"
+      },
+      ", either by destroying them or by giving them as an offering."
+    ],
+    "32-18": [
+      "That is, Hebrew, or perhaps the dialect of Hebrew specific to the land of ",
+      {
+        "name": "Judah"
+      },
+      " (see ",
+      {
+        "note": "Jews"
+      },
+      "Judean)"
+    ],
+    "33-6": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "made his sons pass through the fire"
+      }
+    ],
+    "33-18": [
+      "That is, ",
+      {
+        "name": "Judah"
+      },
+      "; in 2 Chronicles, ",
+      {
+        "name": "Judah"
+      },
+      " is occasionally called ",
+      {
+        "name": "Israel"
+      },
+      ", as representative of the true ",
+      {
+        "name": "Israel"
+      },
+      "."
+    ],
+    "33-19": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the Records of the Hozai"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "the Annals of the Prophets"
+      }
+    ],
+    "34-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "in the regions"
+      }
+    ],
+    "34-14": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "the Law of "
+      },
+      {
+        "fmt": "nd",
+        "text": "the LORD"
+      },
+      {
+        "fmt": "fqa",
+        "text": " by the hand of"
+      }
+    ],
+    "34-20": [
+      {
+        "fmt": "fq",
+        "text": "Abdon"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Achbor"
+      },
+      "; see <a href=\"2_Kings.html#22-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:12</a>."
+    ],
+    "34-20b": [
+      {
+        "fmt": "fq",
+        "text": "Micah"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Micaiah"
+      },
+      "; see <a href=\"2_Kings.html#22-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:12</a>."
+    ],
+    "34-22": [
+      "One Hebrew manuscript, Vulgate, and Syriac; most Hebrew manuscripts ",
+      {
+        "fmt": "fqa",
+        "text": "and those the king had told went to Huldah"
+      }
+    ],
+    "34-22b": [
+      {
+        "fmt": "fq",
+        "text": "Tokhath"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Tikvah"
+      },
+      "; see <a href=\"2_Kings.html#22-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:14</a>."
+    ],
+    "34-22c": [
+      {
+        "fmt": "fq",
+        "text": "Hasrah"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Harhas"
+      },
+      "; see <a href=\"2_Kings.html#22-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:14</a>."
+    ],
+    "34-22d": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the Second Quarter"
+      },
+      ", a newer section of Jerusalem; Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Mishneh"
+      }
+    ],
+    "35-6": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "the word of "
+      },
+      {
+        "fmt": "nd",
+        "text": "the LORD"
+      },
+      {
+        "fmt": "fqa",
+        "text": " by the hand of"
+      }
+    ],
+    "35-17": [
+      "That is, the seven-day period after the Passover during which no leaven may be eaten; see <a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>."
+    ],
+    "36-2": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Joahaz"
+      },
+      ", a variant of ",
+      {
+        "fmt": "fq",
+        "text": "Jehoahaz"
+      },
+      "; also in verse 4"
+    ],
+    "36-3": [
+      "100 talents is approximately 3.77 tons or 3.42 metric tons of silver."
+    ],
+    "36-3b": [
+      "A talent is approximately 75.4 pounds or 34.2 kilograms of gold."
+    ],
+    "36-7": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "palace"
+      }
+    ],
+    "36-9": [
+      "One Hebrew manuscript, some Septuagint Greek manuscripts, and Syriac (see also <a href=\"2_Kings.html#24-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:8</a>); most Hebrew manuscripts ",
+      {
+        "fmt": "fqa",
+        "text": "eight"
+      }
+    ],
+    "36-10": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "At the turn of the year"
+      }
+    ],
+    "36-10b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "brother"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "uncle"
+      }
+    ],
+    "36-13": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "made strong"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "made courageous"
+      }
+    ],
+    "36-15": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "Rising up early and sending (it),"
+      }
+    ],
+    "36-17": [
+      "That is, the Babylonians; also clarified in verse 19"
+    ],
+    "36-21": [
+      "See <a href=\"",
+      {
+        "name": "Jeremiah"
+      },
+      ".html#25-12\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Jeremiah"
+      },
+      " 25:12</a> and <a href=\"",
+      {
+        "name": "Jeremiah"
+      },
+      ".html#29-10\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Jeremiah"
+      },
+      " 29:10</a>."
+    ]
   },
   "title_parts": [
     "2 Chronicles"

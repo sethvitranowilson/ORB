@@ -2393,13 +2393,55 @@
     }
   ],
   "footnotes": {
-    "1-8": "More literally <span class=\"fqa\">of her place</span>",
-    "2-1": "More literally <span class=\"fqa\">Strengthen your loins!</span>",
-    "2-3": "Masoretic Hebrew; alternately, the spears may be of pine or juniper or fir; Septuagint Greek and Syriac <span class=\"fqa\">they are prepared, and the horsemen rush to and fro</span>.",
-    "3-8": "Hebrew <span class=\"tl\">No-amon</span>",
-    "3-9": "That is, the upper Nile region",
-    "3-17": "Or <span class=\"fqa\">princes</span>",
-    "3-17b": "Or <span class=\"fqa\">marshals</span>"
+    "1-8": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "of her place"
+      }
+    ],
+    "2-1": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "Strengthen your loins!"
+      }
+    ],
+    "2-3": [
+      "Masoretic Hebrew; alternately, the spears may be of pine or juniper or fir; Septuagint Greek and Syriac ",
+      {
+        "fmt": "fqa",
+        "text": "they are prepared, and the horsemen rush to and fro"
+      },
+      "."
+    ],
+    "3-8": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "No-"
+      },
+      {
+        "name": "Amon"
+      }
+    ],
+    "3-9": [
+      "That is, the upper Nile region"
+    ],
+    "3-17": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "princes"
+      }
+    ],
+    "3-17b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "marshals"
+      }
+    ]
   },
   "title_parts": [
     "Nahum"

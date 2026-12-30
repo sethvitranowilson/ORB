@@ -1898,44 +1898,346 @@
     }
   ],
   "footnotes": {
-    "1-1": "More literally <span class=\"fqa\">To the elect sojourners of the Diaspora of Pontus, Galatia, Cappadocia, Asia, and Bithynia</span>. These provinces were located in what is now Turkey.",
-    "1-3": "Or <span class=\"fqa\">has caused us to be born again</span> or <span class=\"fqa\">has begotten us again</span>",
-    "1-13": "More literally <span class=\"fqa\">Wherefore gird up the loins of your mind</span>",
-    "1-16": "<a href=\"Leviticus.html#11-44\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 11:44–45</a>; <a href=\"Leviticus.html#19-2\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:2</a>",
-    "1-22": "SBL, NE, and WH <span class=\"fqa\">from the heart</span>",
-    "1-25": "<a href=\"Isaiah.html#40-6\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:6–8</a>",
-    "2-6": "<a href=\"Isaiah.html#28-16\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 28:16</a> (see also Septuagint Greek)",
-    "2-7": "<a href=\"Psalms.html#118-22\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:22</a>",
-    "2-8": "<a href=\"Isaiah.html#8-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:14</a>",
-    "2-10": "<a href=\"Hosea.html#2-23\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 2:23</a>",
-    "2-17": "More literally <span class=\"fqa\">Love the brotherhood</span>",
-    "2-18": "Or <span class=\"fqa\">in all fear</span>",
-    "2-22": "<a href=\"Isaiah.html#53-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:9</a>",
-    "2-24": "<a href=\"Isaiah.html#53-4\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:4</a> (see also Septuagint Greek)",
-    "2-24b": "<a href=\"Isaiah.html#53-5\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:5</a>",
-    "2-25": "<a href=\"Isaiah.html#53-6\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:6</a>",
-    "3-12": "<a href=\"Psalms.html#34-12\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 34:12–16</a> (see also Septuagint Greek)",
-    "3-14": "Or <span class=\"fqa\">“Do not fear their threats; do not be shaken.”</span> <a href=\"Isaiah.html#8-12\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:12</a>",
-    "3-15": "BYZ and TR <span class=\"fqa\">But sanctify the Lord God in your hearts</span>. This sentence may also be included with the quotation from the previous verse; see <a href=\"Isaiah.html#8-13\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:13</a>.",
-    "3-18": "NE and WH <span class=\"fqa\">died</span>",
-    "3-19": "Or <span class=\"fqa\">in the spirit, ¹⁹in which</span>",
-    "3-20": "<span class=\"fq\"><span class=\"add\">shrine</span> box:</span> Traditionally <span class=\"fqa\">ark</span>; see note at <a href=\"Genesis.html#6-14\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 6:14</a>.",
-    "3-21": "Or <span class=\"fqa\">appeal for</span>",
-    "4-1": "BYZ and TR include <span class=\"fqa\">for us</span>.",
-    "4-6": "Or <span class=\"fqa\">to those who are dead</span>",
-    "4-8": "See <a href=\"Proverbs.html#10-12\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 10:12</a>",
-    "4-14": "BYZ and TR include <span class=\"fqa\">On their part he is spoken of as evil, but on your part he is glorified.</span>",
-    "4-16": "Or <span class=\"fqa\">suffer as a “Christianus”</span>. This Greek word comes from the Latin <span class=\"tl\">Christianus</span>, from Latin <span class=\"tl\">Christus</span> (a borrowing of the Greek word <span class=\"tl\">Christos</span> “Anointed One” as if it were a name), plus the Latin suffix <span class=\"tl\">-ianus</span> that turns it into an adjective. This was a scornful Roman way of referring to someone who followed this strange “Christus” character, but Peter is telling his readers to glorify God that we bear the name of the Anointed One.",
-    "4-16b": "More literally <span class=\"fqa\">glorify God in that name</span>; NA <span class=\"fqa\">glorify God in this matter</span>",
-    "4-18": "<a href=\"Proverbs.html#11-31\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 11:31</a> (see also Septuagint Greek)",
-    "5-1": "SBL, NE, and WH <span class=\"fqa\">I appeal therefore to the elders</span>",
-    "5-2": "NE and WH do not include <span class=\"fq\">watching over them</span>.",
-    "5-2b": "WH, BYZ, and TR <span class=\"fqa\">but willingly</span>",
-    "5-5": "<a href=\"Proverbs.html#3-34\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 3:34</a> (see also Septuagint Greek)",
-    "5-10": "BYZ and TR <span class=\"fqa\">in Jesus the Anointed</span>",
-    "5-12": "That is, Silas",
-    "5-13": "More literally <span class=\"fqa\">She in Babylon</span>",
-    "5-14": "BYZ and TR include <span class=\"fqa\">Amen</span>."
+    "1-1": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "To the elect sojourners of the Diaspora of Pontus, Galatia, Cappadocia, Asia, and Bithynia"
+      },
+      ". These provinces were located in what is now Turkey."
+    ],
+    "1-3": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "has caused us to be born again"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "has begotten us again"
+      }
+    ],
+    "1-13": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "Wherefore gird up the loins of your mind"
+      }
+    ],
+    "1-16": [
+      "<a href=\"Leviticus.html#11-44\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 11:44–45</a>; <a href=\"Leviticus.html#19-2\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:2</a>"
+    ],
+    "1-22": [
+      "SBL, NE, and WH ",
+      {
+        "fmt": "fqa",
+        "text": "from the heart"
+      }
+    ],
+    "1-25": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#40-6\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 40:6–8</a>"
+    ],
+    "2-6": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#28-16\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 28:16</a> (see also Septuagint Greek)"
+    ],
+    "2-7": [
+      "<a href=\"Psalms.html#118-22\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:22</a>"
+    ],
+    "2-8": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#8-14\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 8:14</a>"
+    ],
+    "2-10": [
+      "<a href=\"Hosea.html#2-23\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 2:23</a>"
+    ],
+    "2-17": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "Love the brotherhood"
+      }
+    ],
+    "2-18": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "in all fear"
+      }
+    ],
+    "2-22": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#53-9\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 53:9</a>"
+    ],
+    "2-24": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#53-4\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 53:4</a> (see also Septuagint Greek)"
+    ],
+    "2-24b": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#53-5\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 53:5</a>"
+    ],
+    "2-25": [
+      "<a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#53-6\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 53:6</a>"
+    ],
+    "3-12": [
+      "<a href=\"Psalms.html#34-12\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 34:12–16</a> (see also Septuagint Greek)"
+    ],
+    "3-14": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "“Do not fear their threats; do not be shaken.”"
+      },
+      " <a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#8-12\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 8:12</a>"
+    ],
+    "3-15": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "But sanctify the Lord God in your hearts"
+      },
+      ". This sentence may also be included with the quotation from the previous verse; see <a href=\"",
+      {
+        "name": "Isaiah"
+      },
+      ".html#8-13\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Isaiah"
+      },
+      " 8:13</a>."
+    ],
+    "3-18": [
+      "NE and WH ",
+      {
+        "fmt": "fqa",
+        "text": "died"
+      }
+    ],
+    "3-19": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "in the spirit, ¹⁹in which"
+      }
+    ],
+    "3-20": [
+      {
+        "fmt": "add",
+        "text": "shrine"
+      },
+      {
+        "fmt": "fq",
+        "text": " box:"
+      },
+      " Traditionally ",
+      {
+        "fmt": "fqa",
+        "text": "ark"
+      },
+      "; see note at <a href=\"Genesis.html#6-14\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 6:14</a>."
+    ],
+    "3-21": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "appeal for"
+      }
+    ],
+    "4-1": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "for us"
+      },
+      "."
+    ],
+    "4-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "to those who are dead"
+      }
+    ],
+    "4-8": [
+      "See <a href=\"Proverbs.html#10-12\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 10:12</a>"
+    ],
+    "4-14": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "On their part he is spoken of as evil, but on your part he is glorified."
+      }
+    ],
+    "4-16": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "suffer as a “Christianus”"
+      },
+      ". This Greek word comes from the Latin ",
+      {
+        "fmt": "tl",
+        "text": "Christianus"
+      },
+      ", from Latin ",
+      {
+        "fmt": "tl",
+        "text": "Christus"
+      },
+      " (a borrowing of the Greek word ",
+      {
+        "fmt": "tl",
+        "text": "Christos"
+      },
+      " “Anointed One” as if it were a name), plus the Latin suffix ",
+      {
+        "fmt": "tl",
+        "text": "-ianus"
+      },
+      " that turns it into an adjective. This was a scornful Roman way of referring to someone who followed this strange “Christus” character, but Peter is telling his readers to glorify God that we bear the name of ",
+      {
+        "slot": "mashiach",
+        "form": "with_one"
+      },
+      "."
+    ],
+    "4-16b": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "glorify God in that name"
+      },
+      "; NA ",
+      {
+        "fmt": "fqa",
+        "text": "glorify God in this matter"
+      }
+    ],
+    "4-18": [
+      "<a href=\"Proverbs.html#11-31\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 11:31</a> (see also Septuagint Greek)"
+    ],
+    "5-1": [
+      "SBL, NE, and WH ",
+      {
+        "fmt": "fqa",
+        "text": "I appeal therefore to the elders"
+      }
+    ],
+    "5-2": [
+      "NE and WH do not include ",
+      {
+        "fmt": "fq",
+        "text": "watching over them"
+      },
+      "."
+    ],
+    "5-2b": [
+      "WH, BYZ, and TR ",
+      {
+        "fmt": "fqa",
+        "text": "but willingly"
+      }
+    ],
+    "5-5": [
+      "<a href=\"Proverbs.html#3-34\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 3:34</a> (see also Septuagint Greek)"
+    ],
+    "5-10": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "in "
+      },
+      {
+        "name": "Jesus"
+      },
+      {
+        "fmt": "fqa",
+        "text": " "
+      },
+      {
+        "slot": "mashiach",
+        "form": "base"
+      }
+    ],
+    "5-12": [
+      "That is, Silas"
+    ],
+    "5-13": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "She in Babylon"
+      }
+    ],
+    "5-14": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "Amen"
+      },
+      "."
+    ]
   },
   "title_parts": [
     "1",

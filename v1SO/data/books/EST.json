@@ -2287,30 +2287,172 @@
     }
   ],
   "footnotes": {
-    "1-1": "Hebrew <span class=\"tl\">Ahasuerus</span>; here and throughout Esther",
-    "1-1b": "That is, the upper Nile region",
-    "1-17": "Or <span class=\"fqa\">to disdain their husbands in their eyes</span>",
-    "1-22": "More literally <span class=\"fqa\">proclaiming in the language of his own people</span>",
-    "2-6": "<span class=\"fq\">Jeconiah</span> is a variant of <span class=\"fqa\">Jehoiachin</span>; see <a href=\"2_Kings.html#24-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>.",
-    "2-14": "Or <span class=\"fqa\">to another part of the harem</span>",
-    "2-16": "Tebeth is the tenth month of the Hebrew lunar calendar, usually occurring within the months of December and January.",
-    "2-19": "Or <span class=\"fqa\">Mordecai had become a palace official</span>",
-    "2-21": "<span class=\"fq\">Bigthan</span> is a variant of <span class=\"fqa\">Bigthana</span>; see <a href=\"Esther.html#6-2\" rel=\"noopener noreferrer\" target=\"_blank\">Esther 6:2</a>.",
-    "2-23": "Or <span class=\"fqa\">the Book of the Annals</span> or <span class=\"fqa\">the Book of the Historical Events</span>",
-    "3-6": "More literally <span class=\"fqa\">he disdained in his eyes</span>",
-    "3-7": "Nisan is the first month of the Hebrew lunar calendar, usually occurring within the months of March and April.",
-    "3-7b": "Septuagint Greek <span class=\"fqa\">was cast before Haman—a day and month—and the lot fell on the fourteenth of the month of Adar</span>; Masoretic Hebrew <span class=\"fqa\">was cast before Haman a day and month—the twelfth, Adar</span>; the month of Adar (also in verse 13) is the twelfth month of the Hebrew lunar calendar, usually occurring within the months of February and March.",
-    "3-9": "10,000 talents is approximately 377 tons or 342 metric tons of silver.",
-    "4-16": "Or <span class=\"fqa\">if I am destroyed, then I will be destroyed!</span>",
-    "5-14": "50 cubits is approximately 75 feet or 22.9 meters high.",
-    "6-1": "Or <span class=\"fqa\">the Book of Memorials, the Annals</span> or <span class=\"fqa\">the Book of Records of Historical Events</span>",
-    "6-2": "<span class=\"fq\">Bigthana</span> is a variant of <span class=\"fqa\">Bigthan</span>; see <a href=\"Esther.html#2-21\" rel=\"noopener noreferrer\" target=\"_blank\">Esther 2:21</a>.",
-    "7-5": "More literally <span class=\"fqa\">whose heart has filled him to do</span>",
-    "7-9": "50 cubits is approximately 75 feet or 22.9 meters high.",
-    "8-9": "Sivan is the third month of the Hebrew lunar calendar, usually occurring within the months of May and June.",
-    "8-9b": "That is, to the upper Nile region",
-    "8-12": "Adar is the twelfth month of the Hebrew lunar calendar, usually occurring within the months of February and March.",
-    "9-1": "Adar is the twelfth month of the Hebrew lunar calendar, usually occurring within the months of February and March; also in verses 15, 17, 19, and 21."
+    "1-1": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Ahasuerus"
+      },
+      "; here and throughout Esther"
+    ],
+    "1-1b": [
+      "That is, the upper Nile region"
+    ],
+    "1-17": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "to disdain their husbands in their eyes"
+      }
+    ],
+    "1-22": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "proclaiming in the language of his own people"
+      }
+    ],
+    "2-6": [
+      {
+        "name": "Jeconiah"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Jehoiachin"
+      },
+      "; see <a href=\"2_Kings.html#24-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>."
+    ],
+    "2-14": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "to another part of the harem"
+      }
+    ],
+    "2-16": [
+      "Tebeth is the tenth month of the Hebrew lunar calendar, usually occurring within the months of December and January."
+    ],
+    "2-19": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Mordecai had become a palace official"
+      }
+    ],
+    "2-21": [
+      {
+        "fmt": "fq",
+        "text": "Bigthan"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Bigthana"
+      },
+      "; see <a href=\"Esther.html#6-2\" rel=\"noopener noreferrer\" target=\"_blank\">Esther 6:2</a>."
+    ],
+    "2-23": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the Book of the Annals"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "the Book of the Historical Events"
+      }
+    ],
+    "3-6": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "he disdained in his eyes"
+      }
+    ],
+    "3-7": [
+      "Nisan is the first month of the Hebrew lunar calendar, usually occurring within the months of March and April."
+    ],
+    "3-7b": [
+      "Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "was cast before Haman—a day and month—and the "
+      },
+      {
+        "name": "Lot"
+      },
+      {
+        "fmt": "fqa",
+        "text": " fell on the fourteenth of the month of Adar"
+      },
+      "; Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "was cast before Haman a day and month—the twelfth, Adar"
+      },
+      "; the month of Adar (also in verse 13) is the twelfth month of the Hebrew lunar calendar, usually occurring within the months of February and March."
+    ],
+    "3-9": [
+      "10,000 talents is approximately 377 tons or 342 metric tons of silver."
+    ],
+    "4-16": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "if I am destroyed, then I will be destroyed!"
+      }
+    ],
+    "5-14": [
+      "50 cubits is approximately 75 feet or 22.9 meters high."
+    ],
+    "6-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the Book of Memorials, the Annals"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "the Book of Records of Historical Events"
+      }
+    ],
+    "6-2": [
+      {
+        "fmt": "fq",
+        "text": "Bigthana"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Bigthan"
+      },
+      "; see <a href=\"Esther.html#2-21\" rel=\"noopener noreferrer\" target=\"_blank\">Esther 2:21</a>."
+    ],
+    "7-5": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "whose heart has filled him to do"
+      }
+    ],
+    "7-9": [
+      "50 cubits is approximately 75 feet or 22.9 meters high."
+    ],
+    "8-9": [
+      "Sivan is the third month of the Hebrew lunar calendar, usually occurring within the months of May and June."
+    ],
+    "8-9b": [
+      "That is, to the upper Nile region"
+    ],
+    "8-12": [
+      "Adar is the twelfth month of the Hebrew lunar calendar, usually occurring within the months of February and March."
+    ],
+    "9-1": [
+      "Adar is the twelfth month of the Hebrew lunar calendar, usually occurring within the months of February and March; also in verses 15, 17, 19, and 21."
+    ]
   },
   "title_parts": [
     "Esther"

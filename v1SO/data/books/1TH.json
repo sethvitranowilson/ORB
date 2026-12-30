@@ -1090,17 +1090,117 @@
     }
   ],
   "footnotes": {
-    "1-1": "That is, Silas",
-    "1-1b": "BYZ and TR include <span class=\"fqa\">from God our Father and the Lord Jesus the Anointed.</span>",
-    "2-6": "Or <span class=\"fqa\">although as emissaries of the Anointed One we could have been a burden to you</span>; SBL, NE, and WH include this phrase with verse 7.",
-    "2-7": "WH and NA <span class=\"fqa\">we were like young children among you</span>",
-    "2-16": "Or <span class=\"fqa\">at last the wrath <span class=\"add\">of God</span> has come upon them.</span>",
-    "3-2": "Or <span class=\"fqa\">our brother and God’s fellow worker</span>; NE, WH, BYZ, and TR <span class=\"fqa\">our brother and minister of God</span>",
-    "4-4": "More literally <span class=\"fqa\">know how to possess his own vessel</span>",
-    "4-6": "Or <span class=\"fqa\">no one should ever harm or cheat his brother in this matter</span>",
-    "4-13": "More literally <span class=\"fqa\">those who have fallen asleep</span>, as in verses 14 and 15",
-    "5-23": "Or <span class=\"fqa\">may your spirit, soul, and body be kept entirely blameless</span>",
-    "5-28": "BYZ and TR include <span class=\"fqa\">Amen.</span>"
+    "1-1": [
+      "That is, Silas"
+    ],
+    "1-1b": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "from God our Father and the Lord "
+      },
+      {
+        "name": "Jesus"
+      },
+      {
+        "fmt": "fqa",
+        "text": " "
+      },
+      {
+        "slot": "mashiach",
+        "form": "base"
+      },
+      {
+        "fmt": "fqa",
+        "text": "."
+      }
+    ],
+    "2-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "although as emissaries of "
+      },
+      {
+        "slot": "mashiach",
+        "form": "with_one"
+      },
+      {
+        "fmt": "fqa",
+        "text": " we could have been a burden to you"
+      },
+      "; SBL, NE, and WH include this phrase with verse 7."
+    ],
+    "2-7": [
+      "WH and NA ",
+      {
+        "fmt": "fqa",
+        "text": "we were like young children among you"
+      }
+    ],
+    "2-16": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "at last the wrath "
+      },
+      {
+        "fmt": "add",
+        "text": "of God"
+      },
+      {
+        "fmt": "fqa",
+        "text": " has come upon them."
+      }
+    ],
+    "3-2": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "our brother and God’s fellow worker"
+      },
+      "; NE, WH, BYZ, and TR ",
+      {
+        "fmt": "fqa",
+        "text": "our brother and minister of God"
+      }
+    ],
+    "4-4": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "know how to possess his own vessel"
+      }
+    ],
+    "4-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "no one should ever harm or cheat his brother in this matter"
+      }
+    ],
+    "4-13": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "those who have fallen asleep"
+      },
+      ", as in verses 14 and 15"
+    ],
+    "5-23": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "may your spirit, soul, and body be kept entirely blameless"
+      }
+    ],
+    "5-28": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "Amen."
+      }
+    ]
   },
   "title_parts": [
     "1",

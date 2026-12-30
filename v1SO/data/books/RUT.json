@@ -1881,20 +1881,140 @@
     }
   ],
   "footnotes": {
-    "1-8": "Forms of the Hebrew <span class=\"tl\">chesed</span> are translated here and in most cases throughout the Scriptures as <span class=\"fq\">loving devotion</span>; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant.",
-    "1-20": "<span class=\"fq\">Naomi</span> means <span class=\"fqa\">pleasant</span>.",
-    "1-20b": "<span class=\"fq\">Mara</span> means <span class=\"fqa\">bitter</span>.",
-    "1-20c": "Hebrew <span class=\"tl\">Shaddai</span>; also in verse 21",
-    "2-17": "An ephah is approximately 20 dry quarts or 22 liters (probably about 29 pounds or 13.2 kilograms of barley).",
-    "2-20": "The Hebrew word for <span class=\"fq\">kinsman-redeemer</span> or <span class=\"fqa\">guardian-redeemer</span> is a legal term for the kinsman who redeems or vindicates a relative; see <a href=\"Leviticus.html#25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>.",
-    "3-9": "Or <span class=\"fqa\">Spread your wing</span>; the word for <span class=\"fq\">wing</span> can also mean the corner of a garment (see <a href=\"Ruth.html#2-12\" rel=\"noopener noreferrer\" target=\"_blank\">Ruth 2:12</a>).",
-    "3-9b": "The Hebrew word for <span class=\"fq\">kinsman-redeemer</span> or <span class=\"fqa\">guardian-redeemer</span> is a legal term for the kinsman who redeems or vindicates a relative; similarly in verses 12 and 13; see <a href=\"Leviticus.html#25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>.",
-    "3-12": "That is, more closely related",
-    "3-15": "Possibly six seahs (two ephahs), or approximately 39.6 dry quarts or 43.8 liters (about 58 pounds or 26.3 kilograms of barley)",
-    "3-15b": "Most Hebrew manuscripts; many Hebrew manuscripts, Vulgate, and Syriac <span class=\"fqa\">she went</span>",
-    "4-1": "The Hebrew word for <span class=\"fq\">kinsman-redeemer</span> or <span class=\"fqa\">guardian-redeemer</span> is a legal term for the kinsman who redeems or vindicates a relative; also in verses 3, 6, 8, and 14; see <a href=\"Leviticus.html#25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>.",
-    "4-4": "Many Hebrew manuscripts, Septuagint Greek, Vulgate, and Syriac; most Hebrew manuscripts <span class=\"fqa\">he</span>",
-    "4-20": "A few Hebrew manuscripts, some Septuagint Greek manuscripts, and Vulgate (see also verse 21 and Septuagint Greek of <a href=\"1_Chronicles.html#2-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:11</a>); most Hebrew manuscripts <span class=\"fqa\">Salma</span>"
+    "1-8": [
+      "Forms of the Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "chesed"
+      },
+      " are translated here and in most cases throughout the Scriptures as ",
+      {
+        "fmt": "fq",
+        "text": "loving devotion"
+      },
+      "; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant."
+    ],
+    "1-20": [
+      {
+        "name": "Naomi"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "pleasant"
+      },
+      "."
+    ],
+    "1-20b": [
+      {
+        "fmt": "fq",
+        "text": "Mara"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "bitter"
+      },
+      "."
+    ],
+    "1-20c": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Shaddai"
+      },
+      "; also in verse 21"
+    ],
+    "2-17": [
+      "An ephah is approximately 20 dry quarts or 22 liters (probably about 29 pounds or 13.2 kilograms of barley)."
+    ],
+    "2-20": [
+      "The Hebrew word for ",
+      {
+        "fmt": "fq",
+        "text": "kinsman-redeemer"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "guardian-redeemer"
+      },
+      " is a legal term for the kinsman who redeems or vindicates a relative; see <a href=\"Leviticus.html#25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>."
+    ],
+    "3-9": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Spread your wing"
+      },
+      "; the word for ",
+      {
+        "fmt": "fq",
+        "text": "wing"
+      },
+      " can also mean the corner of a garment (see <a href=\"",
+      {
+        "name": "Ruth"
+      },
+      ".html#2-12\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Ruth"
+      },
+      " 2:12</a>)."
+    ],
+    "3-9b": [
+      "The Hebrew word for ",
+      {
+        "fmt": "fq",
+        "text": "kinsman-redeemer"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "guardian-redeemer"
+      },
+      " is a legal term for the kinsman who redeems or vindicates a relative; similarly in verses 12 and 13; see <a href=\"Leviticus.html#25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>."
+    ],
+    "3-12": [
+      "That is, more closely related"
+    ],
+    "3-15": [
+      "Possibly six seahs (two ephahs), or approximately 39.6 dry quarts or 43.8 liters (about 58 pounds or 26.3 kilograms of barley)"
+    ],
+    "3-15b": [
+      "Most Hebrew manuscripts; many Hebrew manuscripts, Vulgate, and Syriac ",
+      {
+        "fmt": "fqa",
+        "text": "she went"
+      }
+    ],
+    "4-1": [
+      "The Hebrew word for ",
+      {
+        "fmt": "fq",
+        "text": "kinsman-redeemer"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "guardian-redeemer"
+      },
+      " is a legal term for the kinsman who redeems or vindicates a relative; also in verses 3, 6, 8, and 14; see <a href=\"Leviticus.html#25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>."
+    ],
+    "4-4": [
+      "Many Hebrew manuscripts, Septuagint Greek, Vulgate, and Syriac; most Hebrew manuscripts ",
+      {
+        "fmt": "fqa",
+        "text": "he"
+      }
+    ],
+    "4-20": [
+      "A few Hebrew manuscripts, some Septuagint Greek manuscripts, and Vulgate (see also verse 21 and Septuagint Greek of <a href=\"1_Chronicles.html#2-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:11</a>); most Hebrew manuscripts ",
+      {
+        "fmt": "fqa",
+        "text": "Salma"
+      }
+    ]
   },
   "title_parts": [
     "Ruth"

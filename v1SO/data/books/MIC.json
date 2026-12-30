@@ -5532,34 +5532,305 @@
     }
   ],
   "footnotes": {
-    "1-8": "Or <span class=\"fqa\">a serpent</span> or <span class=\"fqa\">a dragon</span>",
-    "1-8b": "More literally <span class=\"fqa\">like daughters of an ostrich</span> or <span class=\"fqa\">like daughters of an owl</span>",
-    "1-10": "<span class=\"fq\">Gath</span> sounds like the Hebrew for <span class=\"fq\">tell</span>.",
-    "1-10b": "<span class=\"fq\">Beth-leaphrah</span> means <span class=\"fqa\">house of dust</span>.",
-    "1-11": "<span class=\"fq\">Shaphir</span> means <span class=\"fqa\">pleasant</span>.",
-    "1-11b": "<span class=\"fq\">Zaanan</span> sounds like the Hebrew for <span class=\"fq\">come out</span>.",
-    "1-11c": "<span class=\"fq\">Beth-ezel</span> means <span class=\"fqa\">adjoining house</span>.",
-    "1-12": "<span class=\"fq\">Maroth</span> sounds like the Hebrew for “bitter.”",
-    "1-13": "<span class=\"fq\">Lachish</span> sounds like the Hebrew term for <span class=\"fq\">horses</span> here.",
-    "1-14": "Or <span class=\"fqa\">give dowry</span>",
-    "1-14b": "Moresheth sounds like the Hebrew for <span class=\"fq\">gift</span> or <span class=\"fqa\">dowry</span>.",
-    "1-14c": "<span class=\"fq\">Achzib</span> means <span class=\"fqa\">deception</span>.",
-    "1-15": "<span class=\"fq\">Mareshah</span> sounds like the Hebrew for <span class=\"fq\">conqueror</span>.",
-    "2-4": "Or <span class=\"fqa\">lift up a <a href=\"BulletNotes.html#parable\">•</a>parable</span>",
-    "2-11": "Or <span class=\"fqa\">for wine and strong drink</span>, meaning in exchange for, in payment for. The verb for <span class=\"fq\">prattle on</span> can also mean <span class=\"fqa\">to drip</span>, and the word <span class=\"fq\">falsely</span> and <span class=\"fq\">strong drink</span> are nearly identical in sound.",
-    "4-8": "Or <span class=\"fqa\">hill</span>; Hebrew <span class=\"fqa\">And you, Migdal-eder, the Ophel</span>",
-    "4-13": "Or <span class=\"fqa\">devote to destruction</span>",
-    "5-2": "Or <span class=\"fqa\">thousands</span>",
-    "5-2b": "Cited in <a href=\"Matthew.html#2-6\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 2:6</a>",
-    "5-5": "Or <span class=\"fqa\">their peace</span>",
-    "6-5": "Or <span class=\"fqa\">Acacia Grove</span>",
-    "6-16": "Septuagint Greek; Masoretic Hebrew <span class=\"fqa\">scorn of my people</span>",
-    "7-4": "Or <span class=\"fqa\">your punishment</span>",
-    "7-5": "More literally <span class=\"fqa\">in your bosom</span>",
-    "7-6": "Cited in <a href=\"Matthew.html#10-35\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 10:35–36</a>; see also <a href=\"Luke.html#12-53\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:53</a>.",
-    "7-12": "More literally <span class=\"fqa\">the River</span>",
-    "7-14": "Or <span class=\"fqa\">in a woodland, in the midst of Carmel</span>",
-    "7-18": "Forms of the Hebrew <span class=\"tl\">chesed</span> are translated here and in most cases throughout the Scriptures as <span class=\"fq\">loving devotion</span>; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant."
+    "1-8": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "a serpent"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "a dragon"
+      }
+    ],
+    "1-8b": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "like daughters of an ostrich"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "like daughters of an owl"
+      }
+    ],
+    "1-10": [
+      {
+        "fmt": "fq",
+        "text": "Gath"
+      },
+      " sounds like the Hebrew for ",
+      {
+        "fmt": "fq",
+        "text": "tell"
+      },
+      "."
+    ],
+    "1-10b": [
+      {
+        "fmt": "fq",
+        "text": "Beth-leaphrah"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "house of dust"
+      },
+      "."
+    ],
+    "1-11": [
+      {
+        "fmt": "fq",
+        "text": "Shaphir"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "pleasant"
+      },
+      "."
+    ],
+    "1-11b": [
+      {
+        "fmt": "fq",
+        "text": "Zaanan"
+      },
+      " sounds like the Hebrew for ",
+      {
+        "fmt": "fq",
+        "text": "come out"
+      },
+      "."
+    ],
+    "1-11c": [
+      {
+        "fmt": "fq",
+        "text": "Beth-ezel"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "adjoining house"
+      },
+      "."
+    ],
+    "1-12": [
+      {
+        "fmt": "fq",
+        "text": "Maroth"
+      },
+      " sounds like the Hebrew for “bitter.”"
+    ],
+    "1-13": [
+      {
+        "fmt": "fq",
+        "text": "Lachish"
+      },
+      " sounds like the Hebrew term for ",
+      {
+        "fmt": "fq",
+        "text": "horses"
+      },
+      " here."
+    ],
+    "1-14": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "give dowry"
+      }
+    ],
+    "1-14b": [
+      "Moresheth sounds like the Hebrew for ",
+      {
+        "fmt": "fq",
+        "text": "gift"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "dowry"
+      },
+      "."
+    ],
+    "1-14c": [
+      {
+        "fmt": "fq",
+        "text": "Achzib"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "deception"
+      },
+      "."
+    ],
+    "1-15": [
+      {
+        "fmt": "fq",
+        "text": "Mareshah"
+      },
+      " sounds like the Hebrew for ",
+      {
+        "fmt": "fq",
+        "text": "conqueror"
+      },
+      "."
+    ],
+    "2-4": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "lift up a "
+      },
+      {
+        "note": "parable"
+      },
+      {
+        "fmt": "fqa",
+        "text": "parable"
+      }
+    ],
+    "2-11": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "for wine and strong drink"
+      },
+      ", meaning in exchange for, in payment for. The verb for ",
+      {
+        "fmt": "fq",
+        "text": "prattle on"
+      },
+      " can also mean ",
+      {
+        "fmt": "fqa",
+        "text": "to drip"
+      },
+      ", and the word ",
+      {
+        "fmt": "fq",
+        "text": "falsely"
+      },
+      " and ",
+      {
+        "fmt": "fq",
+        "text": "strong drink"
+      },
+      " are nearly identical in sound."
+    ],
+    "4-8": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "hill"
+      },
+      "; Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "And you, Migdal-eder, the Ophel"
+      }
+    ],
+    "4-13": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "devote to destruction"
+      }
+    ],
+    "5-2": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "thousands"
+      }
+    ],
+    "5-2b": [
+      "Cited in <a href=\"",
+      {
+        "name": "Matthew"
+      },
+      ".html#2-6\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Matthew"
+      },
+      " 2:6</a>"
+    ],
+    "5-5": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "their peace"
+      }
+    ],
+    "6-5": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Acacia Grove"
+      }
+    ],
+    "6-16": [
+      "Septuagint Greek; Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "scorn of my people"
+      }
+    ],
+    "7-4": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "your punishment"
+      }
+    ],
+    "7-5": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "in your bosom"
+      }
+    ],
+    "7-6": [
+      "Cited in <a href=\"",
+      {
+        "name": "Matthew"
+      },
+      ".html#10-35\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Matthew"
+      },
+      " 10:35–36</a>; see also <a href=\"Luke.html#12-53\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:53</a>."
+    ],
+    "7-12": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "the River"
+      }
+    ],
+    "7-14": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "in a woodland, in the midst of Carmel"
+      }
+    ],
+    "7-18": [
+      "Forms of the Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "chesed"
+      },
+      " are translated here and in most cases throughout the Scriptures as ",
+      {
+        "fmt": "fq",
+        "text": "loving devotion"
+      },
+      "; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant."
+    ]
   },
   "title_parts": [
     "Micah"

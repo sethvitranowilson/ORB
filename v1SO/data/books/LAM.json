@@ -6437,23 +6437,116 @@
     }
   ],
   "footnotes": {
-    "1-1": "This chapter is an acrostic poem, each verse beginning with the successive letters of the Hebrew alphabet.",
-    "1-8": "Or <span class=\"fqa\">her shame</span>",
-    "1-14": "Most Hebrew manuscripts; other Hebrew manuscripts and Septuagint Greek <span class=\"fqa\">He kept watch over my sins</span>",
-    "1-15": "Or <span class=\"fqa\">has set a time for me</span>",
-    "2-1": "This chapter is an acrostic poem, each verse beginning with the successive letters of the Hebrew alphabet.",
-    "2-3": "Or <span class=\"fqa\">all the strength</span>",
-    "2-17": "Or <span class=\"fqa\">the strength</span>",
-    "2-18": "More literally <span class=\"fqa\">Their heart cries out to the Lord.</span>",
-    "2-19": "That is, between six and nine at night",
-    "3-1": "This chapter is an acrostic poem, each 3–verse stanza beginning with the successive letters of the Hebrew alphabet.",
-    "3-22": "Forms of the Hebrew <span class=\"tl\">chesed</span> are translated here and in most cases throughout the Scriptures as <span class=\"fq\">loving devotion</span>; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant.",
-    "4-1": "This chapter is an acrostic poem, each verse beginning with the successive letters of the Hebrew alphabet.",
-    "4-3": "Or <span class=\"fqa\">serpents</span> or <span class=\"fqa\">dragons</span>",
-    "4-6": "Or <span class=\"fqa\">iniquity</span>",
-    "4-7": "Or <span class=\"fqa\">their polishing or their hair</span>",
-    "4-7b": "More literally <span class=\"fqa\">lapis lazuli</span>",
-    "4-22": "Or <span class=\"fqa\">he will not exile you again</span>"
+    "1-1": [
+      "This chapter is an acrostic poem, each verse beginning with the successive letters of the Hebrew alphabet."
+    ],
+    "1-8": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "her shame"
+      }
+    ],
+    "1-14": [
+      "Most Hebrew manuscripts; other Hebrew manuscripts and Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "He kept watch over my sins"
+      }
+    ],
+    "1-15": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "has set a time for me"
+      }
+    ],
+    "2-1": [
+      "This chapter is an acrostic poem, each verse beginning with the successive letters of the Hebrew alphabet."
+    ],
+    "2-3": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "all the strength"
+      }
+    ],
+    "2-17": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the strength"
+      }
+    ],
+    "2-18": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "Their heart cries out to the Lord."
+      }
+    ],
+    "2-19": [
+      "That is, between six and nine at night"
+    ],
+    "3-1": [
+      "This chapter is an acrostic poem, each 3–verse stanza beginning with the successive letters of the Hebrew alphabet."
+    ],
+    "3-22": [
+      "Forms of the Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "chesed"
+      },
+      " are translated here and in most cases throughout the Scriptures as ",
+      {
+        "fmt": "fq",
+        "text": "loving devotion"
+      },
+      "; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant."
+    ],
+    "4-1": [
+      "This chapter is an acrostic poem, each verse beginning with the successive letters of the Hebrew alphabet."
+    ],
+    "4-3": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "serpents"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "dragons"
+      }
+    ],
+    "4-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "iniquity"
+      }
+    ],
+    "4-7": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "their polishing or their hair"
+      }
+    ],
+    "4-7b": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "lapis lazuli"
+      }
+    ],
+    "4-22": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "he will not exile you again"
+      }
+    ]
   },
   "title_parts": [
     "Lamentations"

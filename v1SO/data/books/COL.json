@@ -1382,19 +1382,137 @@
     }
   ],
   "footnotes": {
-    "1-2": "BYZ and TR <span class=\"fqa\">God our Father and the Lord Jesus the Anointed</span>",
-    "1-7": "NE, NA, BYZ, and TR <span class=\"fqa\">your</span>",
-    "1-12": "BYZ and TR <span class=\"fqa\">us</span>",
-    "1-14": "TR <span class=\"fqa\">redemption through his blood,</span>",
-    "1-23": "Or <span class=\"fqa\">in all creation</span>",
-    "1-28": "Or <span class=\"fqa\">fully mature</span>",
-    "2-2": "Several manuscripts have <span class=\"fqa\">of God the Father—the Anointed One</span>, which can also be understood as <span class=\"fqa\">of God, the Father of the Anointed One</span>",
-    "2-11": "More literally <span class=\"fqa\">in the cutting away of the body of the flesh, by the circumcision of the Anointed One</span>",
-    "2-17": "More literally <span class=\"fqa\">but the body is of the Anointed One</span>",
-    "3-4": "NE, WH, BYZ, and TR <span class=\"fqa\">our</span>",
-    "3-6": "NE, WH, and Tischendorf do not include <span class=\"fq\">on the sons of disobedience.</span>",
-    "3-24": "Or <span class=\"fqa\">the Lord, the Anointed One,</span>",
-    "4-18": "BYZ and TR include <span class=\"fqa\">Amen.</span>"
+    "1-2": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "God our Father and the Lord "
+      },
+      {
+        "name": "Jesus"
+      },
+      {
+        "fmt": "fqa",
+        "text": " "
+      },
+      {
+        "slot": "mashiach",
+        "form": "base"
+      }
+    ],
+    "1-7": [
+      "NE, NA, BYZ, and TR ",
+      {
+        "fmt": "fqa",
+        "text": "your"
+      }
+    ],
+    "1-12": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "us"
+      }
+    ],
+    "1-14": [
+      "TR ",
+      {
+        "fmt": "fqa",
+        "text": "redemption through his blood,"
+      }
+    ],
+    "1-23": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "in all creation"
+      }
+    ],
+    "1-28": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "fully mature"
+      }
+    ],
+    "2-2": [
+      "Several manuscripts have ",
+      {
+        "fmt": "fqa",
+        "text": "of God the Father—"
+      },
+      {
+        "slot": "mashiach",
+        "form": "with_one"
+      },
+      ", which can also be understood as ",
+      {
+        "fmt": "fqa",
+        "text": "of God, the Father of "
+      },
+      {
+        "slot": "mashiach",
+        "form": "with_one"
+      }
+    ],
+    "2-11": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "in the cutting away of the body of the flesh, by the circumcision of "
+      },
+      {
+        "slot": "mashiach",
+        "form": "with_one"
+      }
+    ],
+    "2-17": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "but the body is of "
+      },
+      {
+        "slot": "mashiach",
+        "form": "with_one"
+      }
+    ],
+    "3-4": [
+      "NE, WH, BYZ, and TR ",
+      {
+        "fmt": "fqa",
+        "text": "our"
+      }
+    ],
+    "3-6": [
+      "NE, WH, and Tischendorf do not include ",
+      {
+        "fmt": "fq",
+        "text": "on the sons of disobedience."
+      }
+    ],
+    "3-24": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the Lord, "
+      },
+      {
+        "slot": "mashiach",
+        "form": "with_one"
+      },
+      {
+        "fmt": "fqa",
+        "text": ","
+      }
+    ],
+    "4-18": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "Amen."
+      }
+    ]
   },
   "title_parts": [
     "To the Colossians"

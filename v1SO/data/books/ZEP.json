@@ -3044,25 +3044,154 @@
     }
   ],
   "footnotes": {
-    "1-3": "Or <span class=\"fqa\">and the idols that cause the wicked to stumble</span>",
-    "1-5": "Or <span class=\"fqa\">by their king</span>; <span class=\"fq\">Milcom</span> is a variant of <span class=\"fqa\">Molech</span>; see <a href=\"Leviticus.html#18-21\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:21</a> and <a href=\"1_Kings.html#11-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 11:7</a>.",
-    "1-9": "See <a href=\"1_Samuel.html#5-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 5:5</a>.",
-    "1-9b": "Or <span class=\"fqa\">the temple of their gods</span>",
-    "1-10": "Or <span class=\"fqa\">the Second Quarter</span>, a newer section of Jerusalem; Hebrew <span class=\"tl\">Mishneh</span>",
-    "1-11": "Or <span class=\"fqa\">the market district</span> or <span class=\"fqa\">the Mortar</span>",
-    "1-11b": "Or <span class=\"fqa\">all the people of Canaan</span>",
-    "1-12": "Or <span class=\"fqa\">thickening on the dregs</span>",
-    "1-18": "Or <span class=\"fqa\">of all the people living in the land</span>",
-    "2-2": "More literally <span class=\"fqa\">is given birth</span>",
-    "2-6": "Or <span class=\"fqa\">caves</span> or <span class=\"fqa\">camps</span>",
-    "2-7": "Or <span class=\"fqa\">their fortunes</span>",
-    "2-12": "That is, people from the upper Nile region",
-    "2-14": "More literally <span class=\"fqa\">beasts of every nation</span>",
-    "2-14b": "The precise identification of the animals rendered desert owl and screech owl is uncertain.",
-    "3-8": "Septuagint Greek and Syriac; Masoretic Hebrew <span class=\"fqa\">rise up to plunder</span>",
-    "3-10": "That is, the upper Nile region",
-    "3-17": "Or <span class=\"fqa\">he will be silent in his love</span>; Septuagint Greek and Syriac <span class=\"fqa\">he will renew you with his love</span>",
-    "3-20": "Or <span class=\"fqa\">your fortunes</span>"
+    "1-3": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "and the idols that cause the wicked to stumble"
+      }
+    ],
+    "1-5": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "by their king"
+      },
+      "; ",
+      {
+        "fmt": "fq",
+        "text": "Milcom"
+      },
+      " is a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Molech"
+      },
+      "; see <a href=\"Leviticus.html#18-21\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:21</a> and <a href=\"1_Kings.html#11-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 11:7</a>."
+    ],
+    "1-9": [
+      "See <a href=\"1_Samuel.html#5-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 5:5</a>."
+    ],
+    "1-9b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the temple of their gods"
+      }
+    ],
+    "1-10": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the Second Quarter"
+      },
+      ", a newer section of Jerusalem; Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Mishneh"
+      }
+    ],
+    "1-11": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the market district"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "the Mortar"
+      }
+    ],
+    "1-11b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "all the people of Canaan"
+      }
+    ],
+    "1-12": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "thickening on the dregs"
+      }
+    ],
+    "1-18": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "of all the people living in the land"
+      }
+    ],
+    "2-2": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "is given birth"
+      }
+    ],
+    "2-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "caves"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "camps"
+      }
+    ],
+    "2-7": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "their fortunes"
+      }
+    ],
+    "2-12": [
+      "That is, people from the upper Nile region"
+    ],
+    "2-14": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "beasts of every nation"
+      }
+    ],
+    "2-14b": [
+      "The precise identification of the animals rendered desert owl and screech owl is uncertain."
+    ],
+    "3-8": [
+      "Septuagint Greek and Syriac; Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "rise up to plunder"
+      }
+    ],
+    "3-10": [
+      "That is, the upper Nile region"
+    ],
+    "3-17": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "he will be silent in his love"
+      },
+      "; Septuagint Greek and Syriac ",
+      {
+        "fmt": "fqa",
+        "text": "he will renew you with his love"
+      }
+    ],
+    "3-20": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "your fortunes"
+      }
+    ]
   },
   "title_parts": [
     "Zephaniah"

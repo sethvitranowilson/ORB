@@ -24872,95 +24872,781 @@
     }
   ],
   "footnotes": {
-    "1-1": "Or <span class=\"fqa\">proverbs</span> (see <a href=\"BulletNotes.html#parable\">•</a>parable), also in verse 6. The Hebrew term here is usually translated <span class=\"tl\">parabole</span> in Greek, from which we get the word <span class=\"fq\">parable</span>, as it is frequently translated in the New Testament for Jesus’s parables. While in English many would think of a <span class=\"fq\">proverb</span> as a short, pithy saying and a <span class=\"fq\">parable</span> as a longer example story, the biblical languages do not make this distinction, putting both into the category of thought-provoking examples or lessons that give us wisdom when we meditate upon them with the help of God’s Spirit. The use of <span class=\"fq\">parable</span> here reinforces the idea that, like Solomon, Jesus imparts wisdom through illustrations and picture lessons that require contemplation.",
-    "1-4": "The Hebrew word rendered <span class=\"fq\">simple</span> in Proverbs refers to one who is naive, without moral direction, or inclined to evil.",
-    "1-7": "The Hebrew word rendered as <span class=\"fq\">fool</span> in Proverbs denote one who is morally deficient.",
-    "1-21": "Or <span class=\"fqa\">from the top of the wall</span>",
-    "2-16": "Or <span class=\"fqa\">wayward wife</span>",
-    "2-16b": "Or <span class=\"fqa\">adulteress</span>",
-    "2-18": "Hebrew <span class=\"tl\">Rephaim</span>",
-    "3-3": "Forms of the Hebrew <span class=\"tl\">chesed</span> are translated here and in most cases throughout the Scriptures as <span class=\"fq\">loving devotion</span>; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant.",
-    "3-8": "More literally <span class=\"fqa\">navel</span>",
-    "3-8b": "Or <span class=\"fqa\">medicine</span>",
-    "3-11": "Septuagint Greek <span class=\"fqa\">and do not lose heart when he rebukes</span>; cited in <a href=\"Hebrews.html#12-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:5</a>",
-    "3-12": "Septuagint Greek <span class=\"fqa\">and he flogs every son he receives</span>; cited in <a href=\"Hebrews.html#12-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:6</a>",
-    "3-27": "Or <span class=\"fqa\">from its owners</span>",
-    "3-34": "Septuagint Greek <span class=\"fqa\">The Lord opposes the proud, but gives grace to the humble</span>; cited in <a href=\"James.html#4-6\" rel=\"noopener noreferrer\" target=\"_blank\">James 4:6</a> and <a href=\"1_Peter.html#5-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 5:5</a>",
-    "4-7": "Or <span class=\"fqa\">And whatever else you acquire</span>",
-    "4-26": "Or <span class=\"fqa\">Ponder the path for your feet</span>; Septuagint Greek <span class=\"fqa\">Make straight paths for your feet</span>; cited in <a href=\"Hebrews.html#12-13\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:13</a>",
-    "5-3": "Or <span class=\"fqa\">the adulteress</span>",
-    "5-3b": "Or <span class=\"fqa\">her palate</span>",
-    "5-5": "Or <span class=\"fqa\">lay hold of Sheol</span>",
-    "5-19": "Or <span class=\"fqa\">be led astray</span>; also in verse 20",
-    "5-20": "Or <span class=\"fqa\">a foreign woman</span> or <span class=\"fqa\">another man’s wife</span>",
-    "5-21": "Or <span class=\"fqa\">ponders</span> or <span class=\"fqa\">makes level</span>",
-    "6-3": "Or <span class=\"fqa\">hasten</span>",
-    "6-24": "Or <span class=\"fqa\">the stranger</span>",
-    "6-25": "Or <span class=\"fqa\">eyelids</span> or <span class=\"fqa\">eyelashes</span>",
-    "6-26": "More literally <span class=\"fqa\">a crust of bread</span>",
-    "7-2": "More literally <span class=\"fqa\">the pupil</span>",
-    "7-22": "Probable reading (see Septuagint Greek, Vulgate, Syriac); Masoretic Hebrew <span class=\"fqa\">like fetters to discipline a fool</span>",
-    "8-5": "Or <span class=\"fqa\">instruct your minds</span>",
-    "8-16": "Some Hebrew manuscripts and Septuagint Greek <span class=\"fqa\">who govern the earth</span>",
-    "8-22": "Or <span class=\"fqa\"><span class=\"nd\">The LORD</span> possessed me at the beginning of his way</span>",
-    "8-30": "Or <span class=\"fqa\">filled with his delight</span>",
-    "9-1": "Masoretic Hebrew; Septuagint Greek, Syriac, and Aramaic Targum <span class=\"fqa\">has set up</span>",
-    "9-11": "Septuagint Greek, Syriac, and Aramaic Targum; Masoretic Hebrew <span class=\"fqa\">through me</span>",
-    "9-18": "Hebrew <span class=\"tl\">Rephaim</span>",
-    "10-1": "Or <span class=\"fqa\">proverbs</span>; see <a href=\"BulletNotes.html#parable\">•</a>parable and footnote at <a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>",
-    "10-6": "Or <span class=\"fqa\">but violence covers the mouth of the wicked</span>; also in verse 11",
-    "10-10": "Or <span class=\"fqa\">babbling fools will fall</span>",
-    "10-12": "See <a href=\"1_Peter.html#4-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:8</a>",
-    "11-31": "Septuagint Greek <span class=\"fqa\">If it is hard for the righteous to be saved, what will become of the ungodly and the sinner?</span> Cited in <a href=\"1_Peter.html#4-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:18</a>",
-    "13-14": "Or <span class=\"fqa\">law</span>",
-    "14-16": "Or <span class=\"fqa\">fears <span class=\"nd\">the LORD</span></span>",
-    "14-22": "Or <span class=\"fqa\">show</span>",
-    "14-33": "Masoretic Hebrew; Septuagint Greek and Syriac <span class=\"fqa\">but among fools she is not known</span>",
-    "15-11": "Or <span class=\"fqa\">Sheol and Abaddon</span> (for <span class=\"fqa\">Sheol</span>, see <a href=\"BulletNotes.html#Underworld\">•</a>Underworld)",
-    "16-20": "Or <span class=\"fqa\">Whoever speaks prudently will find what is good</span>",
-    "16-27": "Or <span class=\"fqa\">and what is on his lips</span>",
-    "17-1": "Or <span class=\"fqa\">sacrifices</span>",
-    "17-23": "More literally <span class=\"fqa\">a bribe from the bosom</span>",
-    "18-5": "More literally <span class=\"fqa\">Lifting the face</span>",
-    "18-10": "Or <span class=\"fqa\">to him</span>",
-    "20-2": "More literally <span class=\"fqa\">sins against his own soul</span>",
-    "20-10": "More literally <span class=\"fqa\">A stone and a stone, an ephah and an ephah</span>",
-    "20-16": "Or <span class=\"fqa\">a wayward woman</span>",
-    "20-19": "Or <span class=\"fqa\">the one who is simple</span>",
-    "20-27": "Or <span class=\"fqa\">breath</span> or <span class=\"fqa\">speech</span>",
-    "21-12": "Or <span class=\"fqa\">The righteous one</span>",
-    "21-14": "More literally <span class=\"fqa\">a bribe in the bosom</span>",
-    "21-29": "Or <span class=\"fqa\">puts up a bold front</span>",
-    "22-8": "Septuagint Greek includes <span class=\"fqa\">God blesses a cheerful and generous man, but foolish works will come to an end</span>; see also <a href=\"2_Corinthians.html#9-7\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 9:7</a>.",
-    "22-9": "More literally <span class=\"fqa\">He whose eye is good</span>",
-    "22-20": "Or <span class=\"fqa\">written for you excellent sayings</span> or <span class=\"fqa\">written for you three times</span>",
-    "23-1": "Or <span class=\"fqa\">who is before you</span>",
-    "23-6": "More literally <span class=\"fqa\">of him whose eye is evil</span>",
-    "23-7": "Or <span class=\"fqa\">for as he calculates in his soul, so is he</span>",
-    "23-16": "More literally <span class=\"fqa\">My kidneys</span>",
-    "23-27": "Or <span class=\"fqa\">a foreign woman or a wayward wife</span>",
-    "24-5": "Septuagint Greek <span class=\"fqa\">The wise are mightier than the strong</span>",
-    "25-1": "Or <span class=\"fqa\">proverbs</span>; see <a href=\"BulletNotes.html#parable\">•</a>parable and footnote at <a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>",
-    "25-7": "Or <span class=\"fqa\">Even the one</span>",
-    "25-20": "Or <span class=\"fqa\">on soda</span>",
-    "25-22": "Septuagint Greek; Masoretic Hebrew <span class=\"fqa\">For you will heap burning coals on his head</span>; cited in <a href=\"Romans.html#12-20\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 12:20</a>",
-    "26-11": "Cited in <a href=\"2_Peter.html#2-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 2:22</a>",
-    "26-23": "Masoretic Hebrew; Septuagint Greek <span class=\"fqa\">smooth</span>",
-    "27-13": "Or <span class=\"fqa\">a wayward woman</span>",
-    "27-17": "More literally <span class=\"fqa\">sharpens the face of another</span> or <span class=\"fqa\">sharpens the countenance of a friend</span>",
-    "27-20": "Or <span class=\"fqa\">Sheol and Abaddon</span> (for <span class=\"fqa\">Sheol</span>, see <a href=\"BulletNotes.html#Underworld\">•</a>Underworld)",
-    "28-14": "Or <span class=\"fqa\">always fears <span class=\"add\"><span class=\"nd\">the LORD</span></span></span>",
-    "28-17": "Or <span class=\"fqa\">will be a fugitive until death</span>",
-    "28-22": "More literally <span class=\"fqa\">A man whose eye is evil</span>",
-    "29-4": "Or <span class=\"fqa\">who taxes heavily</span> or <span class=\"fqa\">who takes bribes</span>",
-    "29-10": "Or <span class=\"fqa\">but the upright seek his soul</span>",
-    "30-1": "Or <span class=\"fqa\">declared to Ithiel: “I am weary, O God, but I can prevail.</span> (revocalizations); Masoretic Hebrew <span class=\"fqa\">declared to Ithiel—to Ithiel and Ucal:</span>",
-    "30-26": "Or <span class=\"fqa\">the coneys</span> or <span class=\"fqa\">the hyraxes</span>",
-    "30-31": "Or <span class=\"fqa\">a king against whom there is no rising up</span>",
-    "31-2": "Or <span class=\"fqa\">What</span> or <span class=\"fqa\">What are you doing</span>",
-    "31-10": "Verses 10–31 are an acrostic poem, each verse beginning with the successive letters of the Hebrew alphabet.",
-    "31-17": "More literally <span class=\"fqa\">She girds her loins</span>",
-    "31-21": "Or <span class=\"fqa\">doubly clothed</span>"
+    "1-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "proverbs"
+      },
+      " (see ",
+      {
+        "note": "parable"
+      },
+      "parable), also in verse 6. The Hebrew term here is usually translated ",
+      {
+        "fmt": "tl",
+        "text": "parabole"
+      },
+      " in Greek, from which we get the word ",
+      {
+        "fmt": "fq",
+        "text": "parable"
+      },
+      ", as it is frequently translated in the New Testament for ",
+      {
+        "name": "Jesus"
+      },
+      "’s parables. While in English many would think of a ",
+      {
+        "fmt": "fq",
+        "text": "proverb"
+      },
+      " as a short, pithy saying and a ",
+      {
+        "fmt": "fq",
+        "text": "parable"
+      },
+      " as a longer example story, the biblical languages do not make this distinction, putting both into the category of thought-provoking examples or lessons that give us wisdom when we meditate upon them with the help of God’s Spirit. The use of ",
+      {
+        "fmt": "fq",
+        "text": "parable"
+      },
+      " here reinforces the idea that, like ",
+      {
+        "name": "Solomon"
+      },
+      ", ",
+      {
+        "name": "Jesus"
+      },
+      " imparts wisdom through illustrations and picture lessons that require contemplation."
+    ],
+    "1-4": [
+      "The Hebrew word rendered ",
+      {
+        "fmt": "fq",
+        "text": "simple"
+      },
+      " in Proverbs refers to one who is naive, without moral direction, or inclined to evil."
+    ],
+    "1-7": [
+      "The Hebrew word rendered as ",
+      {
+        "fmt": "fq",
+        "text": "fool"
+      },
+      " in Proverbs denote one who is morally deficient."
+    ],
+    "1-21": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "from the top of the wall"
+      }
+    ],
+    "2-16": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "wayward wife"
+      }
+    ],
+    "2-16b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "adulteress"
+      }
+    ],
+    "2-18": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Rephaim"
+      }
+    ],
+    "3-3": [
+      "Forms of the Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "chesed"
+      },
+      " are translated here and in most cases throughout the Scriptures as ",
+      {
+        "fmt": "fq",
+        "text": "loving devotion"
+      },
+      "; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant."
+    ],
+    "3-8": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "navel"
+      }
+    ],
+    "3-8b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "medicine"
+      }
+    ],
+    "3-11": [
+      "Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "and do not lose heart when he rebukes"
+      },
+      "; cited in <a href=\"Hebrews.html#12-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:5</a>"
+    ],
+    "3-12": [
+      "Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "and he flogs every son he receives"
+      },
+      "; cited in <a href=\"Hebrews.html#12-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:6</a>"
+    ],
+    "3-27": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "from its owners"
+      }
+    ],
+    "3-34": [
+      "Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "The Lord opposes the proud, but gives grace to the humble"
+      },
+      "; cited in <a href=\"",
+      {
+        "name": "Jacob9"
+      },
+      ".html#4-6\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Jacob9"
+      },
+      " 4:6</a> and <a href=\"1_Peter.html#5-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 5:5</a>"
+    ],
+    "4-7": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "And whatever else you acquire"
+      }
+    ],
+    "4-26": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Ponder the path for your feet"
+      },
+      "; Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "Make straight paths for your feet"
+      },
+      "; cited in <a href=\"Hebrews.html#12-13\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:13</a>"
+    ],
+    "5-3": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the adulteress"
+      }
+    ],
+    "5-3b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "her palate"
+      }
+    ],
+    "5-5": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "lay hold of Sheol"
+      }
+    ],
+    "5-19": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "be led astray"
+      },
+      "; also in verse 20"
+    ],
+    "5-20": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "a foreign woman"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "another man’s wife"
+      }
+    ],
+    "5-21": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "ponders"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "makes level"
+      }
+    ],
+    "6-3": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "hasten"
+      }
+    ],
+    "6-24": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the stranger"
+      }
+    ],
+    "6-25": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "eyelids"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "eyelashes"
+      }
+    ],
+    "6-26": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "a crust of bread"
+      }
+    ],
+    "7-2": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "the pupil"
+      }
+    ],
+    "7-22": [
+      "Probable reading (see Septuagint Greek, Vulgate, Syriac); Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "like fetters to discipline a fool"
+      }
+    ],
+    "8-5": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "instruct your minds"
+      }
+    ],
+    "8-16": [
+      "Some Hebrew manuscripts and Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "who govern the earth"
+      }
+    ],
+    "8-22": [
+      "Or ",
+      {
+        "fmt": "nd",
+        "text": "The LORD"
+      },
+      {
+        "fmt": "fqa",
+        "text": " possessed me at the beginning of his way"
+      }
+    ],
+    "8-30": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "filled with his delight"
+      }
+    ],
+    "9-1": [
+      "Masoretic Hebrew; Septuagint Greek, Syriac, and Aramaic Targum ",
+      {
+        "fmt": "fqa",
+        "text": "has set up"
+      }
+    ],
+    "9-11": [
+      "Septuagint Greek, Syriac, and Aramaic Targum; Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "through me"
+      }
+    ],
+    "9-18": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Rephaim"
+      }
+    ],
+    "10-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "proverbs"
+      },
+      "; see ",
+      {
+        "note": "parable"
+      },
+      "parable and footnote at <a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>"
+    ],
+    "10-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "but violence covers the mouth of the wicked"
+      },
+      "; also in verse 11"
+    ],
+    "10-10": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "babbling fools will fall"
+      }
+    ],
+    "10-12": [
+      "See <a href=\"1_Peter.html#4-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:8</a>"
+    ],
+    "11-31": [
+      "Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "If it is hard for the righteous to be saved, what will become of the ungodly and the sinner?"
+      },
+      " Cited in <a href=\"1_Peter.html#4-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:18</a>"
+    ],
+    "13-14": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "law"
+      }
+    ],
+    "14-16": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "fears "
+      },
+      {
+        "fmt": "nd",
+        "text": "the LORD"
+      }
+    ],
+    "14-22": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "show"
+      }
+    ],
+    "14-33": [
+      "Masoretic Hebrew; Septuagint Greek and Syriac ",
+      {
+        "fmt": "fqa",
+        "text": "but among fools she is not known"
+      }
+    ],
+    "15-11": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Sheol and Abaddon"
+      },
+      " (for ",
+      {
+        "fmt": "fqa",
+        "text": "Sheol"
+      },
+      ", see ",
+      {
+        "note": "Underworld"
+      },
+      "Underworld)"
+    ],
+    "16-20": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Whoever speaks prudently will find what is good"
+      }
+    ],
+    "16-27": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "and what is on his lips"
+      }
+    ],
+    "17-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "sacrifices"
+      }
+    ],
+    "17-23": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "a bribe from the bosom"
+      }
+    ],
+    "18-5": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "Lifting the face"
+      }
+    ],
+    "18-10": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "to him"
+      }
+    ],
+    "20-2": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "sins against his own soul"
+      }
+    ],
+    "20-10": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "A stone and a stone, an ephah and an ephah"
+      }
+    ],
+    "20-16": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "a wayward woman"
+      }
+    ],
+    "20-19": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the one who is simple"
+      }
+    ],
+    "20-27": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "breath"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "speech"
+      }
+    ],
+    "21-12": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "The righteous one"
+      }
+    ],
+    "21-14": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "a bribe in the bosom"
+      }
+    ],
+    "21-29": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "puts up a bold front"
+      }
+    ],
+    "22-8": [
+      "Septuagint Greek includes ",
+      {
+        "fmt": "fqa",
+        "text": "God blesses a cheerful and generous man, but foolish works will come to an end"
+      },
+      "; see also <a href=\"2_Corinthians.html#9-7\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 9:7</a>."
+    ],
+    "22-9": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "He whose eye is good"
+      }
+    ],
+    "22-20": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "written for you excellent sayings"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "written for you three times"
+      }
+    ],
+    "23-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "who is before you"
+      }
+    ],
+    "23-6": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "of him whose eye is evil"
+      }
+    ],
+    "23-7": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "for as he calculates in his soul, so is he"
+      }
+    ],
+    "23-16": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "My kidneys"
+      }
+    ],
+    "23-27": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "a foreign woman or a wayward wife"
+      }
+    ],
+    "24-5": [
+      "Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "The wise are mightier than the strong"
+      }
+    ],
+    "25-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "proverbs"
+      },
+      "; see ",
+      {
+        "note": "parable"
+      },
+      "parable and footnote at <a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>"
+    ],
+    "25-7": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Even the one"
+      }
+    ],
+    "25-20": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "on soda"
+      }
+    ],
+    "25-22": [
+      "Septuagint Greek; Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "For you will heap burning coals on his head"
+      },
+      "; cited in <a href=\"Romans.html#12-20\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 12:20</a>"
+    ],
+    "26-11": [
+      "Cited in <a href=\"2_Peter.html#2-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 2:22</a>"
+    ],
+    "26-23": [
+      "Masoretic Hebrew; Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "smooth"
+      }
+    ],
+    "27-13": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "a wayward woman"
+      }
+    ],
+    "27-17": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "sharpens the face of another"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "sharpens the countenance of a friend"
+      }
+    ],
+    "27-20": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Sheol and Abaddon"
+      },
+      " (for ",
+      {
+        "fmt": "fqa",
+        "text": "Sheol"
+      },
+      ", see ",
+      {
+        "note": "Underworld"
+      },
+      "Underworld)"
+    ],
+    "28-14": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "always fears "
+      },
+      {
+        "fmt": "nd",
+        "text": "the LORD"
+      }
+    ],
+    "28-17": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "will be a fugitive until death"
+      }
+    ],
+    "28-22": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "A man whose eye is evil"
+      }
+    ],
+    "29-4": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "who taxes heavily"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "who takes bribes"
+      }
+    ],
+    "29-10": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "but the upright seek his soul"
+      }
+    ],
+    "30-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "declared to Ithiel: “I am weary, O God, but I can prevail."
+      },
+      " (revocalizations); Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "declared to Ithiel—to Ithiel and Ucal:"
+      }
+    ],
+    "30-26": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the coneys"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "the hyraxes"
+      }
+    ],
+    "30-31": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "a king against whom there is no rising up"
+      }
+    ],
+    "31-2": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "What"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "What are you doing"
+      }
+    ],
+    "31-10": [
+      "Verses 10–31 are an acrostic poem, each verse beginning with the successive letters of the Hebrew alphabet."
+    ],
+    "31-17": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "She girds her loins"
+      }
+    ],
+    "31-21": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "doubly clothed"
+      }
+    ]
   },
   "title_parts": [
     "Parables (Proverbs)"

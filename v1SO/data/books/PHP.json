@@ -1663,17 +1663,92 @@
     }
   ],
   "footnotes": {
-    "1-13": "Or <span class=\"fqa\">all the Praetorium</span>",
-    "1-14": "NE and WH <span class=\"fqa\">the word of God</span>",
-    "1-16": "BYZ and TR reverse the order of verses 16 and 17.",
-    "1-18": "More literally <span class=\"fqa\">What then?</span>",
-    "1-27": "Or <span class=\"fqa\">striving together with one mind</span>",
-    "2-6": "Or <span class=\"fqa\">something to be exploited</span>",
-    "2-15": "<a href=\"Deuteronomy.html#32-5\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:5</a>",
-    "3-9": "Or <span class=\"fqa\">through the faithfulness of the Anointed One</span>",
-    "4-3": "Or <span class=\"fqa\">I ask you, loyal Syzygus</span>",
-    "4-13": "NA, SBL, NE, and WH <span class=\"fqa\">in the One who gives me strength.</span> BYZ and TR <span class=\"fqa\">in the Anointed One who gives me strength.</span>",
-    "4-23": "BYZ and TR include <span class=\"fqa\">Amen.</span>"
+    "1-13": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "all the Praetorium"
+      }
+    ],
+    "1-14": [
+      "NE and WH ",
+      {
+        "fmt": "fqa",
+        "text": "the word of God"
+      }
+    ],
+    "1-16": [
+      "BYZ and TR reverse the order of verses 16 and 17."
+    ],
+    "1-18": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "What then?"
+      }
+    ],
+    "1-27": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "striving together with one mind"
+      }
+    ],
+    "2-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "something to be exploited"
+      }
+    ],
+    "2-15": [
+      "<a href=\"Deuteronomy.html#32-5\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:5</a>"
+    ],
+    "3-9": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "through the faithfulness of "
+      },
+      {
+        "slot": "mashiach",
+        "form": "with_one"
+      }
+    ],
+    "4-3": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "I ask you, loyal Syzygus"
+      }
+    ],
+    "4-13": [
+      "NA, SBL, NE, and WH ",
+      {
+        "fmt": "fqa",
+        "text": "in the One who gives me strength."
+      },
+      " BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "in "
+      },
+      {
+        "slot": "mashiach",
+        "form": "with_one"
+      },
+      {
+        "fmt": "fqa",
+        "text": " who gives me strength."
+      }
+    ],
+    "4-23": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "Amen."
+      }
+    ]
   },
   "title_parts": [
     "To the Philippians"

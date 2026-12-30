@@ -4307,23 +4307,212 @@
     }
   ],
   "footnotes": {
-    "1-1": "Or <span class=\"fqa\">the Convener</span> or <span class=\"fqa\">the leader of the community</span>; Hebrew <span class=\"tl\">Qoheleth</span> is rendered as <span class=\"fq\">the Teacher</span> throughout Ecclesiastes.",
-    "1-2": "More literally <span class=\"fqa\">vapor</span> or <span class=\"fqa\">breath</span>; the Hebrew words translated in Ecclesiastes as forms of <span class=\"fq\">futile</span> or <span class=\"fqa\">fleeting</span> can also be translated as <span class=\"fqa\">vanity</span> or <span class=\"fqa\">meaningless</span>.",
-    "2-25": "Some Hebrew manuscripts, Septuagint Greek, Syriac; most Hebrew manuscripts <span class=\"fqa\">apart from me</span> or <span class=\"fqa\">more than I</span>",
-    "3-19": "Or <span class=\"fqa\">spirit</span>",
-    "5-6": "Or <span class=\"fqa\">messenger</span>",
-    "6-7": "More literally <span class=\"fqa\">filled</span>",
-    "7-9": "More literally <span class=\"fqa\">in the bosom of fools</span>",
-    "7-18": "Or <span class=\"fqa\">will avoid all extremes</span>",
-    "8-10": "Some Hebrew manuscripts, Septuagint Greek, and Vulgate; most Hebrew manuscripts <span class=\"fqa\">were soon forgotten</span>",
-    "9-2": "Septuagint Greek, Syriac, and Vulgate; Masoretic Hebrew does not include <span class=\"fq\">and the bad</span>.",
-    "9-9": "Or <span class=\"fqa\">futile</span>; twice in this verse",
-    "10-16": "Or <span class=\"fqa\">a servant</span>",
-    "11-5": "Or <span class=\"fqa\">As you do not know the way the spirit comes to the bones</span>",
-    "11-10": "Or <span class=\"fqa\">futile</span>",
-    "12-9": "Or <span class=\"fqa\">proverbs</span> (see <a href=\"BulletNotes.html#parable\">•</a>parable), also in verse 6. The Hebrew term here is usually translated <span class=\"tl\">parabole</span> in Greek, from which we get the word <span class=\"fq\">parable</span>, as it is frequently translated in the New Testament for Jesus’s parables. While in English many would think of a <span class=\"fq\">proverb</span> as a short, pithy saying and a <span class=\"fq\">parable</span> as a longer example story, the biblical languages do not make this distinction, putting both into the category of thought-provoking examples or lessons that give us wisdom when we meditate upon them with the help of God’s Spirit. The use of <span class=\"fq\">parable</span> here reinforces the idea that, like the Teacher, Jesus imparts wisdom through illustrations and picture lessons that require contemplation.",
-    "12-10": "Or <span class=\"fqa\">and sought to write what was upright and true</span>",
-    "12-11": "Or <span class=\"fqa\">shepherd</span>"
+    "1-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the Convener"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "the leader of the community"
+      },
+      "; Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Qoheleth"
+      },
+      " is rendered as ",
+      {
+        "fmt": "fq",
+        "text": "the Teacher"
+      },
+      " throughout Ecclesiastes."
+    ],
+    "1-2": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "vapor"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "breath"
+      },
+      "; the Hebrew words translated in Ecclesiastes as forms of ",
+      {
+        "fmt": "fq",
+        "text": "futile"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "fleeting"
+      },
+      " can also be translated as ",
+      {
+        "fmt": "fqa",
+        "text": "vanity"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "meaningless"
+      },
+      "."
+    ],
+    "2-25": [
+      "Some Hebrew manuscripts, Septuagint Greek, Syriac; most Hebrew manuscripts ",
+      {
+        "fmt": "fqa",
+        "text": "apart from me"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "more than I"
+      }
+    ],
+    "3-19": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "spirit"
+      }
+    ],
+    "5-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "messenger"
+      }
+    ],
+    "6-7": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "filled"
+      }
+    ],
+    "7-9": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "in the bosom of fools"
+      }
+    ],
+    "7-18": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "will avoid all extremes"
+      }
+    ],
+    "8-10": [
+      "Some Hebrew manuscripts, Septuagint Greek, and Vulgate; most Hebrew manuscripts ",
+      {
+        "fmt": "fqa",
+        "text": "were soon forgotten"
+      }
+    ],
+    "9-2": [
+      "Septuagint Greek, Syriac, and Vulgate; Masoretic Hebrew does not include ",
+      {
+        "fmt": "fq",
+        "text": "and the bad"
+      },
+      "."
+    ],
+    "9-9": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "futile"
+      },
+      "; twice in this verse"
+    ],
+    "10-16": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "a servant"
+      }
+    ],
+    "11-5": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "As you do not know the way the spirit comes to the bones"
+      }
+    ],
+    "11-10": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "futile"
+      }
+    ],
+    "12-9": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "proverbs"
+      },
+      " (see ",
+      {
+        "note": "parable"
+      },
+      "parable), also in verse 6. The Hebrew term here is usually translated ",
+      {
+        "fmt": "tl",
+        "text": "parabole"
+      },
+      " in Greek, from which we get the word ",
+      {
+        "fmt": "fq",
+        "text": "parable"
+      },
+      ", as it is frequently translated in the New Testament for ",
+      {
+        "name": "Jesus"
+      },
+      "’s parables. While in English many would think of a ",
+      {
+        "fmt": "fq",
+        "text": "proverb"
+      },
+      " as a short, pithy saying and a ",
+      {
+        "fmt": "fq",
+        "text": "parable"
+      },
+      " as a longer example story, the biblical languages do not make this distinction, putting both into the category of thought-provoking examples or lessons that give us wisdom when we meditate upon them with the help of God’s Spirit. The use of ",
+      {
+        "fmt": "fq",
+        "text": "parable"
+      },
+      " here reinforces the idea that, like the Teacher, ",
+      {
+        "name": "Jesus"
+      },
+      " imparts wisdom through illustrations and picture lessons that require contemplation."
+    ],
+    "12-10": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "and sought to write what was upright and true"
+      }
+    ],
+    "12-11": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "shepherd"
+      }
+    ]
   },
   "title_parts": [
     "Ecclesiastes"

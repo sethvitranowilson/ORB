@@ -247,9 +247,28 @@
     }
   ],
   "footnotes": {
-    "1-8": "NE and WH <span class=\"fqa\">what you have worked for</span>",
-    "1-12": "More literally <span class=\"fqa\">mouth to mouth</span>",
-    "1-13": "BYZ and TR include <span class=\"fqa\">Amen</span>."
+    "1-8": [
+      "NE and WH ",
+      {
+        "fmt": "fqa",
+        "text": "what you have worked for"
+      }
+    ],
+    "1-12": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "mouth to mouth"
+      }
+    ],
+    "1-13": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "Amen"
+      },
+      "."
+    ]
   },
   "title_parts": [
     "2",

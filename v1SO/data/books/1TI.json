@@ -1636,26 +1636,165 @@
     }
   ],
   "footnotes": {
-    "1-4": "More literally <span class=\"fqa\">rather than the stewardship of God in faith</span>",
-    "1-10": "Or <span class=\"fqa\">for kidnappers</span>",
-    "2-8": "Or <span class=\"fqa\">in every place <span class=\"add\">of worship</span></span>",
-    "2-11": "Or <span class=\"fqa\">wife</span>; also in verse 12",
-    "2-12": "Or <span class=\"fqa\">over her husband</span>",
-    "2-15": "More literally <span class=\"fqa\">She, however, will be saved</span>",
-    "3-2": "Or <span class=\"fqa\">faithful to his wife</span>; also in verse 12",
-    "3-8": "Or <span class=\"fqa\">Deacons</span>; similarly in verse 12",
-    "3-9": "<span class=\"fq\">declassified truth:</span> Greek <span class=\"tl\">mysterion</span>; see <a href=\"BulletNotes.html#secret\">•</a>secret. Also in verse 16.",
-    "3-11": "Or <span class=\"fqa\">their wives</span>",
-    "3-11b": "Or <span class=\"fqa\">accusers</span>; this is the same word translated <span class=\"fq\">Accuser</span> above (see <a href=\"BulletNotes.html#Accuser\">•</a>Accuser)",
-    "3-16": "More literally <span class=\"fqa\">He who appeared</span>; BYZ and TR <span class=\"fqa\">God appeared</span>",
-    "3-16b": "Or <span class=\"fqa\">vindicated in spirit</span>",
-    "4-10": "SBL, BYZ, and TR <span class=\"fqa\">and suffer reproach</span>",
-    "5-17": "More literally at the word and teaching",
-    "5-18": "<a href=\"Deuteronomy.html#25-4\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 25:4</a>",
-    "5-18b": "<a href=\"Luke.html#10-7\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 10:7</a>; see also <a href=\"Leviticus.html#19-13\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:13</a> and <a href=\"Deuteronomy.html#24-14\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:14–15</a>.",
-    "6-5": "BYZ and TR include <span class=\"fqa\">Withdraw yourself from such.</span>",
-    "6-7": "BYZ and TR <span class=\"fqa\">so certainly</span>",
-    "6-21": "BYZ and TR include <span class=\"fqa\">Amen.</span>"
+    "1-4": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "rather than the stewardship of God in faith"
+      }
+    ],
+    "1-10": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "for kidnappers"
+      }
+    ],
+    "2-8": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "in every place "
+      },
+      {
+        "fmt": "add",
+        "text": "of worship"
+      }
+    ],
+    "2-11": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "wife"
+      },
+      "; also in verse 12"
+    ],
+    "2-12": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "over her husband"
+      }
+    ],
+    "2-15": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "She, however, will be saved"
+      }
+    ],
+    "3-2": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "faithful to his wife"
+      },
+      "; also in verse 12"
+    ],
+    "3-8": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Deacons"
+      },
+      "; similarly in verse 12"
+    ],
+    "3-9": [
+      {
+        "fmt": "fq",
+        "text": "declassified truth:"
+      },
+      " Greek ",
+      {
+        "fmt": "tl",
+        "text": "mysterion"
+      },
+      "; see ",
+      {
+        "note": "secret"
+      },
+      "secret. Also in verse 16."
+    ],
+    "3-11": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "their wives"
+      }
+    ],
+    "3-11b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "accusers"
+      },
+      "; this is the same word translated ",
+      {
+        "fmt": "fq",
+        "text": "Accuser"
+      },
+      " above (see ",
+      {
+        "note": "Accuser"
+      },
+      "Accuser)"
+    ],
+    "3-16": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "He who appeared"
+      },
+      "; BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "God appeared"
+      }
+    ],
+    "3-16b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "vindicated in spirit"
+      }
+    ],
+    "4-10": [
+      "SBL, BYZ, and TR ",
+      {
+        "fmt": "fqa",
+        "text": "and suffer reproach"
+      }
+    ],
+    "5-17": [
+      "More literally at the word and teaching"
+    ],
+    "5-18": [
+      "<a href=\"Deuteronomy.html#25-4\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 25:4</a>"
+    ],
+    "5-18b": [
+      "<a href=\"Luke.html#10-7\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 10:7</a>; see also <a href=\"Leviticus.html#19-13\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:13</a> and <a href=\"Deuteronomy.html#24-14\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:14–15</a>."
+    ],
+    "6-5": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "Withdraw yourself from such."
+      }
+    ],
+    "6-7": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "so certainly"
+      }
+    ],
+    "6-21": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "Amen."
+      }
+    ]
   },
   "title_parts": [
     "1",

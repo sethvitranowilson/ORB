@@ -645,13 +645,66 @@
     }
   ],
   "footnotes": {
-    "1-1": "That is, Silas",
-    "1-2": "SBL, NE, and WH <span class=\"fqa\">God the Father</span>",
-    "1-12": "Or <span class=\"fqa\">the grace of our God and Lord, Jesus the Anointed.</span>",
-    "2-13": "Or <span class=\"fqa\">God has chosen you as the firstfruits</span>",
-    "3-3": "Or <span class=\"fqa\">from evil</span>",
-    "3-6": "Or <span class=\"fqa\">they received</span>",
-    "3-18": "BYZ and TR include <span class=\"fqa\">Amen.</span>"
+    "1-1": [
+      "That is, Silas"
+    ],
+    "1-2": [
+      "SBL, NE, and WH ",
+      {
+        "fmt": "fqa",
+        "text": "God the Father"
+      }
+    ],
+    "1-12": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the grace of our God and Lord, "
+      },
+      {
+        "name": "Jesus"
+      },
+      {
+        "fmt": "fqa",
+        "text": " "
+      },
+      {
+        "slot": "mashiach",
+        "form": "base"
+      },
+      {
+        "fmt": "fqa",
+        "text": "."
+      }
+    ],
+    "2-13": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "God has chosen you as the firstfruits"
+      }
+    ],
+    "3-3": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "from evil"
+      }
+    ],
+    "3-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "they received"
+      }
+    ],
+    "3-18": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "Amen."
+      }
+    ]
   },
   "title_parts": [
     "2",

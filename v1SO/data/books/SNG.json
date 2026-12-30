@@ -5208,22 +5208,129 @@
     }
   ],
   "footnotes": {
-    "1-1": "Most translators add subheadings for speaker identifications such as <span class=\"fq\">The Bride</span>, <span class=\"fq\">The Groom</span>, and <span class=\"fq\">The Friends</span> based on the gender and number of the Hebrew words.",
-    "2-1": "Sharon Plain is a region in the coastal plain of Israel",
-    "2-4": "That is, the banquet hall",
-    "2-12": "Or <span class=\"fqa\">pruning</span>",
-    "2-17": "Or <span class=\"fqa\">the rugged mountains</span>",
-    "3-7": "That is, the couch on which servants carry a king",
-    "4-8": "Or <span class=\"fqa\">Look down</span>",
-    "4-15": "Or <span class=\"fqa\">flowing water</span> or <span class=\"fqa\">living water</span>",
-    "5-16": "More literally <span class=\"fqa\">palate</span>",
-    "6-12": "Or <span class=\"fqa\">among the chariots of Amminadab</span>",
-    "6-13": "Or <span class=\"fqa\">the dance of the two camps</span>",
-    "7-9": "More literally <span class=\"fqa\">palate</span>",
-    "7-9b": "Septuagint Greek, Syriac, and Vulgate; Masoretic Hebrew <span class=\"fqa\">gliding gently over lips as we sleep</span>",
-    "7-11": "Or <span class=\"fqa\">among the henna blossoms or in the villages</span>",
-    "8-6": "Or <span class=\"fqa\">passion</span>",
-    "8-11": "More literally <span class=\"fqa\">a thousand of silver</span>; that is, approximately 25.1 pounds or 11.4 kilograms of silver"
+    "1-1": [
+      "Most translators add subheadings for speaker identifications such as ",
+      {
+        "fmt": "fq",
+        "text": "The Bride"
+      },
+      ", ",
+      {
+        "fmt": "fq",
+        "text": "The Groom"
+      },
+      ", and ",
+      {
+        "fmt": "fq",
+        "text": "The Friends"
+      },
+      " based on the gender and number of the Hebrew words."
+    ],
+    "2-1": [
+      "Sharon Plain is a region in the coastal plain of ",
+      {
+        "name": "Israel"
+      }
+    ],
+    "2-4": [
+      "That is, the banquet hall"
+    ],
+    "2-12": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "pruning"
+      }
+    ],
+    "2-17": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the rugged mountains"
+      }
+    ],
+    "3-7": [
+      "That is, the couch on which servants carry a king"
+    ],
+    "4-8": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Look down"
+      }
+    ],
+    "4-15": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "flowing water"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "living water"
+      }
+    ],
+    "5-16": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "palate"
+      }
+    ],
+    "6-12": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "among the chariots of "
+      },
+      {
+        "name": "Amminadab"
+      }
+    ],
+    "6-13": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the dance of the two camps"
+      }
+    ],
+    "7-9": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "palate"
+      }
+    ],
+    "7-9b": [
+      "Septuagint Greek, Syriac, and Vulgate; Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "gliding gently over lips as we sleep"
+      }
+    ],
+    "7-11": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "among the henna blossoms or in the villages"
+      }
+    ],
+    "8-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "passion"
+      }
+    ],
+    "8-11": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "a thousand of silver"
+      },
+      "; that is, approximately 25.1 pounds or 11.4 kilograms of silver"
+    ]
   },
   "title_parts": [
     "Song of Solomon"

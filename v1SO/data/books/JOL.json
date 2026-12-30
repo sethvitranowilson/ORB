@@ -3511,24 +3511,149 @@
     }
   ],
   "footnotes": {
-    "1-4": "The precise identification of the four kinds of locusts mentioned here is uncertain.",
-    "1-15": "Hebrew <span class=\"tl\">Shaddai</span>",
-    "2-4": "Or <span class=\"fqa\">like charioteers</span> or <span class=\"fqa\">like cavalry</span>",
-    "2-13": "Forms of the Hebrew <span class=\"tl\">chesed</span> are translated here and in most cases throughout the Scriptures as <span class=\"fq\">loving devotion</span>; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant.",
-    "2-20": "That is, the Dead Sea",
-    "2-20b": "That is, the Mediterranean Sea, also called the Great Sea",
-    "2-22": "More literally <span class=\"fqa\">their strength</span>",
-    "2-25": "The precise identification of the four kinds of insects mentioned here is uncertain.",
-    "2-30": "Septuagint Greek <span class=\"fqa\">clouds</span> or <span class=\"fqa\">billows</span>",
-    "2-31": "Or <span class=\"fqa\">dreadful</span>; Septuagint Greek <span class=\"fqa\">glorious</span>",
-    "2-32": "Cited in <a href=\"Acts.html#2-17\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:17–21</a> and <a href=\"Romans.html#10-13\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 10:13</a>",
-    "3-1": "Or <span class=\"fqa\">restore the fortunes of Judah and Jerusalem</span>",
-    "3-2": "<span class=\"fq\">Jehoshaphat</span> means <span class=\"fqa\"><span class=\"nd\">the LORD</span> judges</span>; also in verse 12.",
-    "3-5": "Or <span class=\"fqa\">palaces</span>",
-    "3-6": "Or <span class=\"fqa\">to the peoples of Javan</span>",
-    "3-13": "Septuagint Greek <span class=\"fqa\">the harvest has come</span>; see also <a href=\"Mark.html#4-29\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:29</a>.",
-    "3-18": "Or <span class=\"fqa\">Valley of Shittim</span>",
-    "3-21": "Or <span class=\"fqa\">For I will pardon their bloodguilt, which I have not yet pardoned.</span>"
+    "1-4": [
+      "The precise identification of the four kinds of locusts mentioned here is uncertain."
+    ],
+    "1-15": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Shaddai"
+      }
+    ],
+    "2-4": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "like charioteers"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "like cavalry"
+      }
+    ],
+    "2-13": [
+      "Forms of the Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "chesed"
+      },
+      " are translated here and in most cases throughout the Scriptures as ",
+      {
+        "fmt": "fq",
+        "text": "loving devotion"
+      },
+      "; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant."
+    ],
+    "2-20": [
+      "That is, the Dead Sea"
+    ],
+    "2-20b": [
+      "That is, the Mediterranean Sea, also called the Great Sea"
+    ],
+    "2-22": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "their strength"
+      }
+    ],
+    "2-25": [
+      "The precise identification of the four kinds of insects mentioned here is uncertain."
+    ],
+    "2-30": [
+      "Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "clouds"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "billows"
+      }
+    ],
+    "2-31": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "dreadful"
+      },
+      "; Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "glorious"
+      }
+    ],
+    "2-32": [
+      "Cited in <a href=\"Acts.html#2-17\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:17–21</a> and <a href=\"Romans.html#10-13\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 10:13</a>"
+    ],
+    "3-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "restore the fortunes of "
+      },
+      {
+        "name": "Judah"
+      },
+      {
+        "fmt": "fqa",
+        "text": " and Jerusalem"
+      }
+    ],
+    "3-2": [
+      {
+        "name": "Jehoshaphat"
+      },
+      " means ",
+      {
+        "fmt": "nd",
+        "text": "the LORD"
+      },
+      {
+        "fmt": "fqa",
+        "text": " judges"
+      },
+      "; also in verse 12."
+    ],
+    "3-5": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "palaces"
+      }
+    ],
+    "3-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "to the peoples of Javan"
+      }
+    ],
+    "3-13": [
+      "Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "the harvest has come"
+      },
+      "; see also <a href=\"Mark.html#4-29\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:29</a>."
+    ],
+    "3-18": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Valley of Shittim"
+      }
+    ],
+    "3-21": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "For I will pardon their bloodguilt, which I have not yet pardoned."
+      }
+    ]
   },
   "title_parts": [
     "Joel"

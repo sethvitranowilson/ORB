@@ -490,12 +490,57 @@
     }
   ],
   "footnotes": {
-    "1-1": "Traditionally <span class=\"fqa\">Jude</span>; the name of Jesus’s brother who wrote this epistle is identical to the name of Judah the ancestor of David, and to the name of “Judas” the two apostles.",
-    "1-5": "NE, WH, BYZ, and TR <span class=\"fqa\">the Lord</span>",
-    "1-9": "This account is attributed by Origen to the Testament of Moses, also called the Assumption of Moses.",
-    "1-12": "Or <span class=\"fqa\">are blemishes</span>",
-    "1-15": "See the First Book of Enoch (1 Enoch 1:9).",
-    "1-18": "See <a href=\"2_Peter.html#3-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:3</a>."
+    "1-1": [
+      "Traditionally ",
+      {
+        "fmt": "fqa",
+        "text": "Jude"
+      },
+      "; the name of ",
+      {
+        "name": "Jesus"
+      },
+      "’s brother who wrote this epistle is identical to the name of ",
+      {
+        "name": "Judah"
+      },
+      " the ancestor of ",
+      {
+        "name": "David"
+      },
+      ", and to the name of “Judas” the two apostles."
+    ],
+    "1-5": [
+      "NE, WH, BYZ, and TR ",
+      {
+        "fmt": "fqa",
+        "text": "the Lord"
+      }
+    ],
+    "1-9": [
+      "This account is attributed by Origen to the Testament of Moses, also called the Assumption of Moses."
+    ],
+    "1-12": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "are blemishes"
+      }
+    ],
+    "1-15": [
+      "See the First Book of ",
+      {
+        "name": "Enoch"
+      },
+      " (1 ",
+      {
+        "name": "Enoch"
+      },
+      " 1:9)."
+    ],
+    "1-18": [
+      "See <a href=\"2_Peter.html#3-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:3</a>."
+    ]
   },
   "title_parts": [
     "From Judah (Jude)"

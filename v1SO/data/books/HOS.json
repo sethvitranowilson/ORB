@@ -9227,74 +9227,639 @@
     }
   ],
   "footnotes": {
-    "1-1": "Hebrew <span class=\"tl\">Joash</span>, a variant of <span class=\"fqa\">Jehoash</span>",
-    "1-4": "<span class=\"fq\">Jezreel</span> means <span class=\"fqa\">God sows</span>; also in verse 11.",
-    "1-6": "<span class=\"fq\">Lo-ruhamah</span> means <span class=\"fqa\">she has not received mercy</span>.",
-    "1-9": "<span class=\"fq\">Lo-ammi</span> means <span class=\"fqa\">not my people</span>.",
-    "1-10": "Cited in <a href=\"Romans.html#9-26\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:26</a>",
-    "2-1": "Hebrew <span class=\"tl\">Ammi</span>",
-    "2-1b": "Or <span class=\"fqa\">Mercy is shown</span>; Hebrew <span class=\"tl\">Ruhamah</span>, which means <span class=\"fqa\">she has received mercy</span>",
-    "2-6": "More literally <span class=\"fqa\">your path</span>",
-    "2-15": "<span class=\"fq\">Achor</span> means <span class=\"fqa\">trouble</span>.",
-    "2-16": "Hebrew <span class=\"tl\">Ish</span>",
-    "2-16b": "Hebrew <span class=\"tl\">Baal</span>",
-    "2-19": "Forms of the Hebrew <span class=\"tl\">chesed</span> are translated here and in most cases throughout the Scriptures as <span class=\"fq\">loving devotion</span>; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant.",
-    "2-22": "<span class=\"fq\">Jezreel</span> means <span class=\"fqa\">God sows</span>.",
-    "2-23": "Hebrew <span class=\"tl\">Lo-ruhamah</span>; Septuagint Greek <span class=\"fqa\">I will love her who was not loved</span>",
-    "2-23b": "Hebrew <span class=\"tl\">Lo-ammi</span>",
-    "2-23c": "Cited in <a href=\"Romans.html#9-25\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:25</a> and <a href=\"1_Peter.html#2-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:10</a>",
-    "3-1": "Or <span class=\"fqa\">Go show love to a woman who is loved by another</span>",
-    "3-2": "15 shekels is approximately 6 ounces or 171 grams of silver.",
-    "3-2b": "Or <span class=\"fqa\">a homer and a half of barley</span>; that is, a total of approximately 9.36 bushels or 330 liters (probably about 436 pounds or 198 kilograms of barley); Septuagint Greek <span class=\"fqa\">a homer of barley and a wineskin full of wine</span>",
-    "4-4": "Or <span class=\"fqa\">for my case is against you, O priests</span>",
-    "4-7": "Or <span class=\"fqa\">they exchanged their glorious God</span> (Syriac); Masoretic Hebrew <span class=\"fqa\">I will exchange their glory</span>",
-    "4-8": "Or <span class=\"fqa\">the sin offerings</span>",
-    "4-15": "<span class=\"fq\">Beth-aven</span> means <span class=\"fqa\">house of wickedness</span>. This is a derogatory term for Bethel, which means <span class=\"fqa\">house of God</span>; see <a href=\"1_Kings.html#12-28\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:28–29</a>.",
-    "4-17": "That is, the northern kingdom of Israel",
-    "4-18": "More literally <span class=\"fqa\">her shields</span>",
-    "4-19": "More literally <span class=\"fqa\">has wrapped her</span>",
-    "5-3": "That is, the northern kingdom of Israel; also in verses 5, 9, 11, 12, 13, and 14",
-    "5-7": "Or <span class=\"fqa\">their New Moon feast</span> or <span class=\"fqa\">the coming month</span>",
-    "5-8": "<span class=\"fq\">Beth-aven</span> means <span class=\"fqa\">house of wickedness</span>. This is a derogatory term for Bethel, which means <span class=\"fqa\">house of God</span>; see <a href=\"1_Kings.html#12-28\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:28–29</a>.",
-    "5-10": "See <a href=\"Proverbs.html#22-28\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 22:28</a> and <a href=\"Proverbs.html#23-10\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 23:10</a>.",
-    "5-11": "Or <span class=\"fqa\">to follow human precepts</span>",
-    "5-13": "Or <span class=\"fqa\">to King Jareb</span>",
-    "6-4": "That is, the northern kingdom of Israel; also in verse 10",
-    "6-6": "Cited in <a href=\"Matthew.html#9-13\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 9:13</a> and <a href=\"Matthew.html#12-7\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 12:7</a>",
-    "6-7": "Or <span class=\"fqa\">As at Adam, they have transgressed</span>",
-    "6-11": "Or <span class=\"fqa\">restore the fortunes of my people</span>",
-    "7-1": "That is, the northern kingdom of Israel; also in verses 8 and 11",
-    "7-6": "More literally <span class=\"fqa\">their baker sleeps</span>",
-    "7-12": "Or <span class=\"fqa\">I will chastise them according to what was reported against them in the congregation.</span>",
-    "7-14": "Some Hebrew manuscripts and Septuagint Greek; see <a href=\"1_Kings.html#18-28\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 18:28</a>. Most Hebrew manuscripts <span class=\"fqa\">They gather together</span>",
-    "8-5": "Or <span class=\"fqa\">calf idol</span>; see <a href=\"1_Kings.html#12-29\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:29</a>.",
-    "8-9": "That is, the northern kingdom of Israel; also in verse 11",
-    "9-3": "That is, the northern kingdom of Israel; similarly in verses 8, 11, 13, and 16",
-    "9-8": "Or <span class=\"fqa\">The prophet is the watchman over Ephraim, the people of my God</span>",
-    "10-5": "<span class=\"fq\">Beth-aven</span> means <span class=\"fqa\">house of wickedness</span>. This is a derogatory term for Bethel, which means <span class=\"fqa\">house of God</span>; see <a href=\"1_Kings.html#12-28\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:28–29</a>.",
-    "10-6": "Or <span class=\"fqa\">to King Jareb</span>",
-    "10-6b": "That is, the northern kingdom of Israel; also in verse 11",
-    "10-6c": "Or <span class=\"fqa\">of its own counsel</span>",
-    "10-8": "Or <span class=\"fqa\">of wickedness</span>; <span class=\"fq\">Aven</span> is a reference to Beth-aven (a derogatory term for Bethel); see verse 5.",
-    "10-8b": "Cited in <a href=\"Luke.html#23-30\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:30</a>; see also <a href=\"Revelation.html#6-16\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 6:16</a>.",
-    "10-9": "Or <span class=\"fqa\">Did not the battle overtake the sons of iniquity in Gibeah?</span>",
-    "11-1": "Cited in <a href=\"Matthew.html#2-15\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 2:15</a>",
-    "11-2": "Septuagint Greek; Masoretic Hebrew <span class=\"fqa\">The more they called them, the more they went from them.</span>",
-    "11-3": "That is, the northern kingdom of Israel; also in verses 8, 9, and 12",
-    "11-12": "Or <span class=\"fqa\">and Judah is unruly against God, the faithful Holy One</span>",
-    "12-1": "That is, the northern kingdom of Israel; also in verses 8 and 14",
-    "12-2": "<span class=\"fq\">Jacob</span> means <span class=\"fqa\">he grasps the heel</span> or <span class=\"fqa\">he deceives</span>.",
-    "12-4": "Or <span class=\"fqa\">Messenger</span>",
-    "12-4b": "Septuagint Greek and Syriac; Masoretic Hebrew <span class=\"fqa\">and there he spoke with us</span>",
-    "12-12": "That is, northwest Mesopotamia",
-    "13-1": "That is, the northern kingdom of Israel; also in verse 12",
-    "13-2": "Or <span class=\"fqa\">“The men who sacrifice kiss the calves!”</span> See <a href=\"1_Kings.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 19:18</a>.",
-    "13-10": "Or <span class=\"fqa\">Shall I be your King now</span>",
-    "13-14": "Or <span class=\"fqa\">Shall I ransom them from the power of <span class=\"add\">the</span> <a href=\"BulletNotes.html#Underworld\">•</a>Underworld? Shall I redeem them from Death?</span>",
-    "13-14b": "Septuagint Greek <span class=\"fqa\">Where, O Death, is your penalty? Where, O <a href=\"BulletNotes.html#Underworld\">•</a>Underworld, is your sting?</span> Cited in <a href=\"1_Corinthians.html#15-55\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 15:55</a>",
-    "14-2": "Septuagint Greek and Syriac; Masoretic Hebrew <span class=\"fqa\">that we may present our lips as sacrificial bulls</span>",
-    "14-8": "That is, the northern kingdom of Israel",
-    "14-8b": "Or <span class=\"fqa\">pine</span> or <span class=\"fqa\">juniper</span> or <span class=\"fqa\">fir</span>"
+    "1-1": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Joash"
+      },
+      ", a variant of ",
+      {
+        "fmt": "fqa",
+        "text": "Jehoash"
+      }
+    ],
+    "1-4": [
+      {
+        "fmt": "fq",
+        "text": "Jezreel"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "God sows"
+      },
+      "; also in verse 11."
+    ],
+    "1-6": [
+      {
+        "fmt": "fq",
+        "text": "Lo-ruhamah"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "she has not received mercy"
+      },
+      "."
+    ],
+    "1-9": [
+      {
+        "fmt": "fq",
+        "text": "Lo-ammi"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "not my people"
+      },
+      "."
+    ],
+    "1-10": [
+      "Cited in <a href=\"Romans.html#9-26\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:26</a>"
+    ],
+    "2-1": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Ammi"
+      }
+    ],
+    "2-1b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Mercy is shown"
+      },
+      "; Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Ruhamah"
+      },
+      ", which means ",
+      {
+        "fmt": "fqa",
+        "text": "she has received mercy"
+      }
+    ],
+    "2-6": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "your path"
+      }
+    ],
+    "2-15": [
+      {
+        "fmt": "fq",
+        "text": "Achor"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "trouble"
+      },
+      "."
+    ],
+    "2-16": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Ish"
+      }
+    ],
+    "2-16b": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Baal"
+      }
+    ],
+    "2-19": [
+      "Forms of the Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "chesed"
+      },
+      " are translated here and in most cases throughout the Scriptures as ",
+      {
+        "fmt": "fq",
+        "text": "loving devotion"
+      },
+      "; the range of meaning includes love, goodness, kindness, faithfulness, and mercy, as well as loyalty to a covenant."
+    ],
+    "2-22": [
+      {
+        "fmt": "fq",
+        "text": "Jezreel"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "God sows"
+      },
+      "."
+    ],
+    "2-23": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Lo-ruhamah"
+      },
+      "; Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "I will love her who was not loved"
+      }
+    ],
+    "2-23b": [
+      "Hebrew ",
+      {
+        "fmt": "tl",
+        "text": "Lo-ammi"
+      }
+    ],
+    "2-23c": [
+      "Cited in <a href=\"Romans.html#9-25\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:25</a> and <a href=\"1_Peter.html#2-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:10</a>"
+    ],
+    "3-1": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Go show love to a woman who is loved by another"
+      }
+    ],
+    "3-2": [
+      "15 shekels is approximately 6 ounces or 171 grams of silver."
+    ],
+    "3-2b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "a homer and a half of barley"
+      },
+      "; that is, a total of approximately 9.36 bushels or 330 liters (probably about 436 pounds or 198 kilograms of barley); Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "a homer of barley and a wineskin full of wine"
+      }
+    ],
+    "4-4": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "for my case is against you, O priests"
+      }
+    ],
+    "4-7": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "they exchanged their glorious God"
+      },
+      " (Syriac); Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "I will exchange their glory"
+      }
+    ],
+    "4-8": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the sin offerings"
+      }
+    ],
+    "4-15": [
+      {
+        "fmt": "fq",
+        "text": "Beth-aven"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "house of wickedness"
+      },
+      ". This is a derogatory term for Bethel, which means ",
+      {
+        "fmt": "fqa",
+        "text": "house of God"
+      },
+      "; see <a href=\"1_Kings.html#12-28\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:28–29</a>."
+    ],
+    "4-17": [
+      "That is, the northern kingdom of ",
+      {
+        "name": "Israel"
+      }
+    ],
+    "4-18": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "her shields"
+      }
+    ],
+    "4-19": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "has wrapped her"
+      }
+    ],
+    "5-3": [
+      "That is, the northern kingdom of ",
+      {
+        "name": "Israel"
+      },
+      "; also in verses 5, 9, 11, 12, 13, and 14"
+    ],
+    "5-7": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "their New Moon feast"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "the coming month"
+      }
+    ],
+    "5-8": [
+      {
+        "fmt": "fq",
+        "text": "Beth-aven"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "house of wickedness"
+      },
+      ". This is a derogatory term for Bethel, which means ",
+      {
+        "fmt": "fqa",
+        "text": "house of God"
+      },
+      "; see <a href=\"1_Kings.html#12-28\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:28–29</a>."
+    ],
+    "5-10": [
+      "See <a href=\"Proverbs.html#22-28\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 22:28</a> and <a href=\"Proverbs.html#23-10\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 23:10</a>."
+    ],
+    "5-11": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "to follow human precepts"
+      }
+    ],
+    "5-13": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "to King Jareb"
+      }
+    ],
+    "6-4": [
+      "That is, the northern kingdom of ",
+      {
+        "name": "Israel"
+      },
+      "; also in verse 10"
+    ],
+    "6-6": [
+      "Cited in <a href=\"",
+      {
+        "name": "Matthew"
+      },
+      ".html#9-13\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Matthew"
+      },
+      " 9:13</a> and <a href=\"",
+      {
+        "name": "Matthew"
+      },
+      ".html#12-7\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Matthew"
+      },
+      " 12:7</a>"
+    ],
+    "6-7": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "As at "
+      },
+      {
+        "name": "Adam"
+      },
+      {
+        "fmt": "fqa",
+        "text": ", they have transgressed"
+      }
+    ],
+    "6-11": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "restore the fortunes of my people"
+      }
+    ],
+    "7-1": [
+      "That is, the northern kingdom of ",
+      {
+        "name": "Israel"
+      },
+      "; also in verses 8 and 11"
+    ],
+    "7-6": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "their baker sleeps"
+      }
+    ],
+    "7-12": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "I will chastise them according to what was reported against them in the congregation."
+      }
+    ],
+    "7-14": [
+      "Some Hebrew manuscripts and Septuagint Greek; see <a href=\"1_Kings.html#18-28\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 18:28</a>. Most Hebrew manuscripts ",
+      {
+        "fmt": "fqa",
+        "text": "They gather together"
+      }
+    ],
+    "8-5": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "calf idol"
+      },
+      "; see <a href=\"1_Kings.html#12-29\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:29</a>."
+    ],
+    "8-9": [
+      "That is, the northern kingdom of ",
+      {
+        "name": "Israel"
+      },
+      "; also in verse 11"
+    ],
+    "9-3": [
+      "That is, the northern kingdom of ",
+      {
+        "name": "Israel"
+      },
+      "; similarly in verses 8, 11, 13, and 16"
+    ],
+    "9-8": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "The prophet is the watchman over "
+      },
+      {
+        "name": "Ephraim"
+      },
+      {
+        "fmt": "fqa",
+        "text": ", the people of my God"
+      }
+    ],
+    "10-5": [
+      {
+        "fmt": "fq",
+        "text": "Beth-aven"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "house of wickedness"
+      },
+      ". This is a derogatory term for Bethel, which means ",
+      {
+        "fmt": "fqa",
+        "text": "house of God"
+      },
+      "; see <a href=\"1_Kings.html#12-28\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:28–29</a>."
+    ],
+    "10-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "to King Jareb"
+      }
+    ],
+    "10-6b": [
+      "That is, the northern kingdom of ",
+      {
+        "name": "Israel"
+      },
+      "; also in verse 11"
+    ],
+    "10-6c": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "of its own counsel"
+      }
+    ],
+    "10-8": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "of wickedness"
+      },
+      "; ",
+      {
+        "fmt": "fq",
+        "text": "Aven"
+      },
+      " is a reference to Beth-aven (a derogatory term for Bethel); see verse 5."
+    ],
+    "10-8b": [
+      "Cited in <a href=\"Luke.html#23-30\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:30</a>; see also <a href=\"Revelation.html#6-16\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 6:16</a>."
+    ],
+    "10-9": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Did not the battle overtake the sons of iniquity in Gibeah?"
+      }
+    ],
+    "11-1": [
+      "Cited in <a href=\"",
+      {
+        "name": "Matthew"
+      },
+      ".html#2-15\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      {
+        "name": "Matthew"
+      },
+      " 2:15</a>"
+    ],
+    "11-2": [
+      "Septuagint Greek; Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "The more they called them, the more they went from them."
+      }
+    ],
+    "11-3": [
+      "That is, the northern kingdom of ",
+      {
+        "name": "Israel"
+      },
+      "; also in verses 8, 9, and 12"
+    ],
+    "11-12": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "and "
+      },
+      {
+        "name": "Judah"
+      },
+      {
+        "fmt": "fqa",
+        "text": " is unruly against God, the faithful Holy One"
+      }
+    ],
+    "12-1": [
+      "That is, the northern kingdom of ",
+      {
+        "name": "Israel"
+      },
+      "; also in verses 8 and 14"
+    ],
+    "12-2": [
+      {
+        "name": "Jacob"
+      },
+      " means ",
+      {
+        "fmt": "fqa",
+        "text": "he grasps the heel"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "he deceives"
+      },
+      "."
+    ],
+    "12-4": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Messenger"
+      }
+    ],
+    "12-4b": [
+      "Septuagint Greek and Syriac; Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "and there he spoke with us"
+      }
+    ],
+    "12-12": [
+      "That is, northwest Mesopotamia"
+    ],
+    "13-1": [
+      "That is, the northern kingdom of ",
+      {
+        "name": "Israel"
+      },
+      "; also in verse 12"
+    ],
+    "13-2": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "“The men who sacrifice kiss the calves!”"
+      },
+      " See <a href=\"1_Kings.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 19:18</a>."
+    ],
+    "13-10": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Shall I be your King now"
+      }
+    ],
+    "13-14": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "Shall I ransom them from the power of "
+      },
+      {
+        "fmt": "add",
+        "text": "the"
+      },
+      {
+        "fmt": "fqa",
+        "text": " "
+      },
+      {
+        "note": "Underworld"
+      },
+      {
+        "fmt": "fqa",
+        "text": "Underworld? Shall I redeem them from Death?"
+      }
+    ],
+    "13-14b": [
+      "Septuagint Greek ",
+      {
+        "fmt": "fqa",
+        "text": "Where, O Death, is your penalty? Where, O "
+      },
+      {
+        "note": "Underworld"
+      },
+      {
+        "fmt": "fqa",
+        "text": "Underworld, is your sting?"
+      },
+      " Cited in <a href=\"1_Corinthians.html#15-55\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 15:55</a>"
+    ],
+    "14-2": [
+      "Septuagint Greek and Syriac; Masoretic Hebrew ",
+      {
+        "fmt": "fqa",
+        "text": "that we may present our lips as sacrificial bulls"
+      }
+    ],
+    "14-8": [
+      "That is, the northern kingdom of ",
+      {
+        "name": "Israel"
+      }
+    ],
+    "14-8b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "pine"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "juniper"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "fir"
+      }
+    ]
   },
   "title_parts": [
     "Hosea"

@@ -1383,28 +1383,190 @@
     }
   ],
   "footnotes": {
-    "1-4": "BYZ and TR <span class=\"fqa\">your</span>",
-    "1-7": "NA does not include <span class=\"fq\">But</span>.",
-    "2-2": "Or <span class=\"fqa\">the propitiation</span>",
-    "2-13": "Or <span class=\"fqa\">you have overcome evil</span>; also in verse 14",
-    "2-20": "BYZ and TR <span class=\"fqa\">and you know all things</span>",
-    "2-28": "More literally <span class=\"fqa\">remain in him</span>",
-    "3-2": "More literally <span class=\"fqa\">when he appears</span> or <span class=\"fqa\">when it appears</span>",
-    "3-3": "More literally <span class=\"fqa\">just as he is pure</span>",
-    "3-4": "Or <span class=\"fqa\">is violation of the Law</span>",
-    "3-7": "NA <span class=\"fqa\">Young children in training</span>",
-    "3-7b": "More literally <span class=\"fqa\">just as that one is righteous</span>",
-    "4-3": "BYZ and TR <span class=\"fqa\">that Jesus the Anointed has come in the flesh</span>",
-    "4-6": "Or <span class=\"fqa\">spirit</span>",
-    "4-9": "Or <span class=\"fqa\">unique</span>",
-    "4-10": "Or <span class=\"fqa\">as a propitiation</span>",
-    "4-19": "BYZ and TR <span class=\"fqa\">We love him</span>",
-    "5-1": "More literally <span class=\"fqa\">and everyone loving the begetter also loves the one having been begotten from him.</span>",
-    "5-7": "TR and GOC <span class=\"fqa\">three that testify in heaven: The Father, the Word, and the Holy Spirit; and these three are one. ⁸And there are three that testify on earth:</span>",
-    "5-13": "BYZ and TR include <span class=\"fqa\">and that you may believe in the name of the Son of God</span>.",
-    "5-18": "Or <span class=\"fqa\">the one who was born of God protects himself</span> or <span class=\"fqa\">God protects the one born of him</span>",
-    "5-18b": "Or <span class=\"fqa\">evil</span>; similarly in verse 19",
-    "5-21": "BYZ and TR include <span class=\"fqa\">Amen</span>."
+    "1-4": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "your"
+      }
+    ],
+    "1-7": [
+      "NA does not include ",
+      {
+        "fmt": "fq",
+        "text": "But"
+      },
+      "."
+    ],
+    "2-2": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the propitiation"
+      }
+    ],
+    "2-13": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "you have overcome evil"
+      },
+      "; also in verse 14"
+    ],
+    "2-20": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "and you know all things"
+      }
+    ],
+    "2-28": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "remain in him"
+      }
+    ],
+    "3-2": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "when he appears"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "when it appears"
+      }
+    ],
+    "3-3": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "just as he is pure"
+      }
+    ],
+    "3-4": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "is violation of the Law"
+      }
+    ],
+    "3-7": [
+      "NA ",
+      {
+        "fmt": "fqa",
+        "text": "Young children in training"
+      }
+    ],
+    "3-7b": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "just as that one is righteous"
+      }
+    ],
+    "4-3": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "that "
+      },
+      {
+        "name": "Jesus"
+      },
+      {
+        "fmt": "fqa",
+        "text": " "
+      },
+      {
+        "slot": "mashiach",
+        "form": "base"
+      },
+      {
+        "fmt": "fqa",
+        "text": " has come in the flesh"
+      }
+    ],
+    "4-6": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "spirit"
+      }
+    ],
+    "4-9": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "unique"
+      }
+    ],
+    "4-10": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "as a propitiation"
+      }
+    ],
+    "4-19": [
+      "BYZ and TR ",
+      {
+        "fmt": "fqa",
+        "text": "We love him"
+      }
+    ],
+    "5-1": [
+      "More literally ",
+      {
+        "fmt": "fqa",
+        "text": "and everyone loving the begetter also loves the one having been begotten from him."
+      }
+    ],
+    "5-7": [
+      "TR and GOC ",
+      {
+        "fmt": "fqa",
+        "text": "three that testify in heaven: The Father, the Word, and the Holy Spirit; and these three are one. ⁸And there are three that testify on earth:"
+      }
+    ],
+    "5-13": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "and that you may believe in the name of the Son of God"
+      },
+      "."
+    ],
+    "5-18": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "the one who was born of God protects himself"
+      },
+      " or ",
+      {
+        "fmt": "fqa",
+        "text": "God protects the one born of him"
+      }
+    ],
+    "5-18b": [
+      "Or ",
+      {
+        "fmt": "fqa",
+        "text": "evil"
+      },
+      "; similarly in verse 19"
+    ],
+    "5-21": [
+      "BYZ and TR include ",
+      {
+        "fmt": "fqa",
+        "text": "Amen"
+      },
+      "."
+    ]
   },
   "title_parts": [
     "1",
