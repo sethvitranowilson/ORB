@@ -62,7 +62,7 @@ CHAR_MARKER_ALT = "|".join(CHAR_MARKERS)
 
 # Strip trailing disambiguation numbers from specific names while preserving the name.
 NUMBERED_NAME_PATTERN = re.compile(
-    r"\b(Jacob)\d+\b|\b(Judah)\d+\b|\b(Joseph)\d+\b|\b(Rahhab)\d+\b|\b(Hebrew)\d+\b|\b(Nazareth)\d+\b|\b(Nazarene)\d+\b|\b(Egypt)\d+\b|\b(Jew)\d+\b|\b(Thomas)\d+\b|\b(Immanuel)\d+\b|\b(Cainite)\d+\b|\b(Shiloah)\d+\b"
+    r"\b(Miriam)\d+\b|\b(Jacob)\d+\b|\b(Judah)\d+\b|\b(Joseph)\d+\b|\b(Rahhab)\d+\b|\b(Hebrew)\d+\b|\b(Nazareth)\d+\b|\b(Nazarene)\d+\b|\b(Egypt)\d+\b|\b(Jew)\d+\b|\b(Thomas)\d+\b|\b(Immanuel)\d+\b|\b(Cainite)\d+\b|\b(Shiloah)\d+\b"
 )
 
 BULLET_WORD_TO_ANCHOR: dict[str, str] = {}
