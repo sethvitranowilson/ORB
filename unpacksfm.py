@@ -1413,6 +1413,45 @@ def tag_parts(parts: list, rules: list) -> list:
     return clean_parts(out)
 
 
+def tokenize_footnote_html(note_html: str, rules: list) -> list:
+    """Convert sanitized footnote HTML into structured parts and tag names/slots."""
+    soup = BeautifulSoup(note_html, "html.parser")
+    parts: list = []
+
+    def walk(node, active_fmt: str | None = None) -> None:
+        if isinstance(node, NavigableString):
+            text = str(node).replace("\u2060", "")
+            if text:
+                parts.append({"fmt": active_fmt, "text": text} if active_fmt else text)
+            return
+        if not isinstance(node, Tag):
+            return
+
+        href = node.get("href", "")
+        if node.name == "a" and "BulletNotes.html#" in href:
+            parts.append({"note": href.split("#", 1)[1]})
+            return
+
+        # Keep verse cross-reference links intact as raw HTML segments.
+        if node.name == "a" and href:
+            parts.append(str(node))
+            return
+
+        if node.name == "br":
+            parts.append({"fmt": "br", "text": ""})
+            return
+
+        next_fmt = detect_inline_format(node) or active_fmt
+        for child in node.children:
+            walk(child, next_fmt)
+
+    for child in soup.contents:
+        walk(child)
+
+    cleaned = clean_parts(parts)
+    return tag_parts(cleaned, rules) if rules else cleaned
+
+
 def tag_book_data(data: dict, rules: list) -> dict:
     for block in data.get("blocks", []):
         if "parts" in block:
@@ -1482,6 +1521,12 @@ def process_sfm_file(
     numbered_html = render_html(so_parsed, output_filename=html_name, strip_numbers=False)
     book_json = parse_html_to_book_json(numbered_html, book_code)
     final_json = book_json if no_tag else tag_book_data(book_json, rules)
+
+    if not no_tag and rules and isinstance(final_json.get("footnotes"), dict):
+        final_json["footnotes"] = {
+            fn_id: tokenize_footnote_html(note_html, rules)
+            for fn_id, note_html in final_json["footnotes"].items()
+        }
 
     books_dir = data_dir / "books"
     books_dir.mkdir(parents=True, exist_ok=True)
