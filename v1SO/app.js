@@ -695,6 +695,10 @@ function renderParts(parts, container, fnState) {
       renderParts(part.parts, container, fnState);
       continue;
     }
+    if (typeof part.html === "string") {
+      appendSanitizedHtmlFragment(container, part.html);
+      continue;
+    }
 
     if (part.c_marker !== undefined) {
       fnState.count = 0;
@@ -730,7 +734,7 @@ function renderParts(parts, container, fnState) {
       container.appendChild(a);
       continue;
     }
-if (part.name) {
+    if (part.name) {
       const span = document.createElement("span");
       span.textContent = resolveName(part.name);
       const classes = [];
