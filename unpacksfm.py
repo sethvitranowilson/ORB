@@ -66,6 +66,9 @@ NUMBERED_NAME_PATTERN = re.compile(
 )
 VARIANT_KEY_SUFFIX_RE = re.compile(r"\d+$")
 
+# Names that should not be auto-tagged from names.json variants (e.g., "Mary" in traditional footnotes).
+EXCLUDED_TAG_VARIANTS = {"mary"}
+
 BULLET_WORD_TO_ANCHOR: dict[str, str] = {}
 _BULLET_TERMS_SORTED: list[str] = []
 _BULLET_TERMS_ALT = ""
@@ -1338,6 +1341,8 @@ def build_tag_rules(names_path: Path | None, lexicon_path: Path | None) -> list:
             key_prio = 3 if has_variant_suffix else 2
             candidates = [(key, key_prio)]
             for variant in entry_variants:
+                if variant.lower() in EXCLUDED_TAG_VARIANTS:
+                    continue
                 if (
                     has_variant_suffix
                     and variant.lower() in all_keys_lower
@@ -1348,6 +1353,8 @@ def build_tag_rules(names_path: Path | None, lexicon_path: Path | None) -> list:
 
             for variant, priority in candidates:
                 if not _is_usable_variant(variant):
+                    continue
+                if variant.lower() in EXCLUDED_TAG_VARIANTS:
                     continue
                 pattern = re.compile(rf"\b{re.escape(variant)}\b", re.IGNORECASE)
                 name_rules.append((len(variant), priority, pattern, {"name": key}))
@@ -1452,8 +1459,20 @@ def tokenize_footnote_html(note_html: str, rules: list) -> list:
     return tag_parts(cleaned, rules) if rules else cleaned
 
 
+def load_footnote_overrides(data_dir: Path) -> dict:
+    path = data_dir / "footnote_overrides.json"
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return data if isinstance(data, dict) else {}
+
+
 def tag_book_data(data: dict, rules: list) -> dict:
     for block in data.get("blocks", []):
+        if block.get("type") == "heading" and isinstance(block.get("text"), str) and rules:
+            tagged_heading = _tag_string_with_rules(block["text"], rules)
+            if any(isinstance(x, dict) for x in tagged_heading):
+                block["text_parts"] = clean_parts(tagged_heading)
         if "parts" in block:
             block["parts"] = tag_parts(block["parts"], rules)
         if block.get("type") == "list":
@@ -1485,6 +1504,7 @@ def process_sfm_file(
     rules: list,
     bullet_notes_path: Path | None = None,
     no_tag: bool = False,
+    footnote_overrides: dict | None = None,
 ) -> tuple[Path, Path]:
     resolved_bullet_path = resolve_bullet_notes_path(bullet_notes_path, html_dir)
     set_bullet_word_map(load_bullet_notes(resolved_bullet_path))
@@ -1523,10 +1543,25 @@ def process_sfm_file(
     final_json = book_json if no_tag else tag_book_data(book_json, rules)
 
     if not no_tag and rules and isinstance(final_json.get("footnotes"), dict):
-        final_json["footnotes"] = {
-            fn_id: tokenize_footnote_html(note_html, rules)
-            for fn_id, note_html in final_json["footnotes"].items()
-        }
+        overrides = footnote_overrides or {}
+        tokenized_notes = {}
+        for fn_id, note_html in final_json["footnotes"].items():
+            parts = tokenize_footnote_html(note_html, rules)
+            override_entry = overrides.get(f"{book_code}:{fn_id}") or overrides.get(fn_id)
+            if isinstance(override_entry, dict):
+                # Store style-specific variants alongside default tokenized parts
+                variant_map = {"default": parts}
+                for style_key, style_val in override_entry.items():
+                    if style_key == "default":
+                        continue
+                    if isinstance(style_val, str):
+                        variant_map[style_key] = tokenize_footnote_html(style_val, rules)
+                    elif isinstance(style_val, list):
+                        variant_map[style_key] = style_val
+                tokenized_notes[fn_id] = variant_map
+            else:
+                tokenized_notes[fn_id] = parts
+        final_json["footnotes"] = tokenized_notes
 
     books_dir = data_dir / "books"
     books_dir.mkdir(parents=True, exist_ok=True)
@@ -1578,6 +1613,7 @@ def main() -> None:
         set_bullet_word_map(load_bullet_notes(bullet_path))
 
         rules = [] if args.no_tag else build_tag_rules(data_dir / "names.json", data_dir / "lexicon.json")
+        footnote_overrides = {} if args.no_tag else load_footnote_overrides(data_dir)
 
         files = discover_sfm_inputs(target)
         if not files:
@@ -1585,7 +1621,15 @@ def main() -> None:
             continue
 
         for sfm_path in files:
-            html_p, json_p = process_sfm_file(sfm_path, html_dir, data_dir, rules, bullet_path, no_tag=args.no_tag)
+            html_p, json_p = process_sfm_file(
+                sfm_path,
+                html_dir,
+                data_dir,
+                rules,
+                bullet_path,
+                no_tag=args.no_tag,
+                footnote_overrides=footnote_overrides,
+            )
             print(f"Wrote {html_p} and {json_p}")
 
 
