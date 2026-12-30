@@ -69,7 +69,7 @@ const BOOKS = [
   { code: "REV", title: "Revelation", chapters: 22 }
 ];
 
-const TRANSLIT_STYLES = new Set(["transliterated", "hyper"]);
+const TRANSLIT_STYLES = new Set(["transliterated", "hyper", "hyper_transliterated"]);
 
 let lexicon = null;
 let namesData = null;
@@ -102,13 +102,23 @@ function isUsableVariant(val) {
 function parseNameKey(key) {
   const raw = String(key ?? "").trim();
   const asteriskIdx = raw.indexOf("*");
-  if (asteriskIdx === -1) {
-    return { raw, base: raw, hasAsterisk: false };
+  const withoutAsterisk = asteriskIdx === -1 ? raw : raw.slice(0, asteriskIdx);
+  const match = withoutAsterisk.match(/^(.*?)(\d+)$/);
+  if (!match) {
+    return {
+      raw,
+      base: withoutAsterisk,
+      variantNum: null,
+      hasNumberSuffix: false,
+      hasAsterisk: asteriskIdx !== -1
+    };
   }
   return {
     raw,
-    base: raw.slice(0, asteriskIdx),
-    hasAsterisk: true
+    base: match[1],
+    variantNum: Number(match[2]),
+    hasNumberSuffix: true,
+    hasAsterisk: asteriskIdx !== -1
   };
 }
 
@@ -181,6 +191,7 @@ function getChapterNumbers(data, fallbackCount) {
   for (const block of data?.blocks || []) {
     if (typeof block.c === "number") found.add(block.c);
     scanParts(block.parts);
+    scanParts(block.text_parts);
     for (const item of block.items || []) scanParts(item);
   }
 
@@ -536,16 +547,25 @@ function getNameEntry(key) {
   return namesByLower.get(String(key).toLowerCase());
 }
 
+function pickStyleValue(entry, style) {
+  if (!entry || typeof entry !== "object") return null;
+  if (isUsableVariant(entry[style])) return entry[style];
+  if (style === "hyper_transliterated" && isUsableVariant(entry.hyper)) return entry.hyper;
+  if (style === "hyper" && isUsableVariant(entry.hyper_transliterated)) return entry.hyper_transliterated;
+  return null;
+}
+
 function resolveName(key) {
   const parsed = parseNameKey(key);
-  const isTranslit = TRANSLIT_STYLES.has(prefs.nameStyle);
+  const style = prefs.nameStyle || "transliterated";
+  const isTranslit = TRANSLIT_STYLES.has(style);
 
   // Non-transliterated styles (e.g. traditional, ot_aligned) always use the exact entry's own row.
   if (!isTranslit) {
     const entry = getNameEntry(parsed.raw);
     if (!entry) return "(blank)";
-    const val = entry[prefs.nameStyle];
-    return isUsableVariant(val) ? val : "(blank)";
+    const val = pickStyleValue(entry, style);
+    return val || "(blank)";
   }
 
   // Transliterated / hypertransliterated:
@@ -555,21 +575,30 @@ function resolveName(key) {
       lookupKey = "Joshua";
     } else if (parsed.hasAsterisk) {
       lookupKey = parsed.base;
+    } else if (parsed.hasNumberSuffix && !getNameEntry(parsed.raw)) {
+      lookupKey = parsed.base;
     }
   }
 
-  const entry = getNameEntry(lookupKey);
-  if (!entry) return "(blank)";
+  const entry = getNameEntry(lookupKey) || getNameEntry(parsed.raw);
+  if (!entry) return parsed.base || "(blank)";
 
   if (prefs.yahuPrefix === "yahu") {
-    const yahuVal = prefs.nameStyle === "hyper"
-      ? entry.hyper_yahu_cons
+    const yahuVal = (style === "hyper" || style === "hyper_transliterated")
+      ? (entry.hyper_yahu_cons ?? entry.hyper_transliterated_yahu_cons)
       : entry.transliterated_yahu_cons;
     if (isUsableVariant(yahuVal)) return yahuVal;
   }
 
-  const val = entry[prefs.nameStyle];
-  return isUsableVariant(val) ? val : "(blank)";
+  const val = pickStyleValue(entry, style);
+  if (val) return val;
+
+  if (parsed.hasNumberSuffix) {
+    const baseEntry = getNameEntry(parsed.base);
+    const baseVal = pickStyleValue(baseEntry, style);
+    if (baseVal) return baseVal;
+  }
+  return "(blank)";
 }
 
 function resolveSlot(part) {
@@ -588,48 +617,85 @@ function resolveSlot(part) {
   return chosenKey;
 }
 
-function getFootnoteEntry(fnId) {
+function getFootnoteParts(fnId) {
   const raw = bookData?.footnotes?.[fnId] ?? bookData?.notes?.[fnId];
   if (!raw) return null;
-  if (typeof raw === "string") return { html: raw };
-  if (typeof raw === "object") return { html: raw.html || raw.text || "" };
+
+  if (typeof raw === "string") {
+    return [raw];
+  }
+  if (Array.isArray(raw)) {
+    return raw;
+  }
+  if (typeof raw === "object") {
+    if (Array.isArray(raw[prefs.nameStyle])) return raw[prefs.nameStyle];
+    if (Array.isArray(raw.default)) return raw.default;
+    const html = raw.html || raw.text;
+    if (typeof html === "string") return [html];
+  }
   return null;
 }
 
+function appendSanitizedHtmlFragment(container, htmlStr) {
+  const doc = new DOMParser().parseFromString(`<span>${htmlStr}</span>`, "text/html");
+  const wrapper = doc.body.firstElementChild;
+  if (!wrapper) return;
+
+  wrapper.querySelectorAll("script, style, iframe, object, embed").forEach((el) => el.remove());
+  wrapper.querySelectorAll("*").forEach((el) => {
+    for (const attr of [...el.attributes]) {
+      const attrName = attr.name.toLowerCase();
+      const val = String(attr.value || "").trim().toLowerCase();
+      if (
+        attrName.startsWith("on") ||
+        (attrName === "href" && (val.startsWith("javascript:") || val.startsWith("data:")))
+      ) {
+        el.removeAttribute(attr.name);
+      }
+    }
+  });
+
+  for (const node of [...wrapper.childNodes]) {
+    container.appendChild(document.importNode(node, true));
+  }
+}
+
 function appendFootnoteBody(li, fnId) {
-  const entry = getFootnoteEntry(fnId);
-  if (!entry || !entry.html) {
+  const parts = getFootnoteParts(fnId);
+  if (!parts || parts.length === 0) {
     li.append(" (Note text not yet exported in JSON) ");
     return;
   }
 
-  const doc = new DOMParser().parseFromString(`<span>${entry.html}</span>`, "text/html");
-  const wrapper = doc.body.firstElementChild;
-  if (wrapper) {
-    wrapper.querySelectorAll("script, style, iframe, object, embed").forEach((el) => el.remove());
-    wrapper.querySelectorAll("*").forEach((el) => {
-      for (const attr of [...el.attributes]) {
-        if (attr.name.toLowerCase().startsWith("on")) {
-          el.removeAttribute(attr.name);
-        }
-      }
-    });
-    li.append(" ");
-    for (const node of [...wrapper.childNodes]) {
-      li.appendChild(document.importNode(node, true));
-    }
-    li.append(" ");
-  } else {
-    li.append(` ${entry.html} `);
-  }
+  const bodySpan = document.createElement("span");
+  bodySpan.className = "fn-body";
+  renderParts(parts, bodySpan, { count: 0 });
+  li.append(" ", bodySpan, " ");
 }
 
 function renderParts(parts, container, fnState) {
   for (const part of parts || []) {
+    if (part == null) continue;
+
     if (typeof part === "string") {
-      container.appendChild(document.createTextNode(part));
+      if (part.includes("<a ") || part.includes("</a>") || part.includes("<span")) {
+        appendSanitizedHtmlFragment(container, part);
+      } else {
+        container.appendChild(document.createTextNode(part));
+      }
       continue;
     }
+
+    if (typeof part !== "object") continue;
+
+    if (part.when_style_not && part.when_style_not === prefs.nameStyle) {
+      continue;
+    }
+    if (Array.isArray(part.parts)) {
+      renderParts(part.parts, container, fnState);
+      continue;
+    }
+
     if (part.c_marker !== undefined) {
       fnState.count = 0;
       const b = document.createElement("b");
@@ -685,10 +751,19 @@ function renderParts(parts, container, fnState) {
       container.appendChild(span);
       continue;
     }
-    if (part.fmt && part.text !== undefined) {
+    if (part.fmt !== undefined) {
+      if (part.fmt === "br") {
+        container.appendChild(document.createElement("br"));
+        continue;
+      }
       const span = document.createElement("span");
       span.className = part.fmt;
-      span.textContent = part.text;
+      const text = part.text || "";
+      if (text.includes("<")) {
+        appendSanitizedHtmlFragment(span, text);
+      } else {
+        span.textContent = text;
+      }
       container.appendChild(span);
     }
   }
@@ -748,7 +823,11 @@ function renderBook() {
       const h = document.createElement(block.tag || "h4");
       if (block.id) h.id = block.id;
       if (block.classes) h.className = block.classes.join(" ");
-      h.textContent = block.text || "";
+      if (Array.isArray(block.text_parts) && block.text_parts.length) {
+        renderParts(block.text_parts, h, { count: 0 });
+      } else {
+        h.textContent = block.text || "";
+      }
       reader.appendChild(h);
       continue;
     }
