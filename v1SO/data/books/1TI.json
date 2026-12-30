@@ -856,6 +856,17 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Good Servant of ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
+        }
       ]
     },
     {

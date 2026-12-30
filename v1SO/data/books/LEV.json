@@ -2284,6 +2284,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Moses Consecrates ",
+        {
+          "name": "Aaron"
+        },
+        " and His Sons"
       ]
     },
     {
@@ -2597,6 +2604,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The ",
+        {
+          "name": "Ram"
+        },
+        " of Ordination"
       ]
     },
     {
@@ -2847,6 +2861,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Aaron"
+        },
+        "’s First Offerings"
       ]
     },
     {

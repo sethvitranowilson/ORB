@@ -11,6 +11,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Call of ",
+        {
+          "name": "Jeremiah"
+        }
       ]
     },
     {
@@ -641,6 +647,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        " Has Forsaken God"
       ]
     },
     {
@@ -1301,6 +1313,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Consequence of ",
+        {
+          "name": "Israel"
+        },
+        "’s Sin"
       ]
     },
     {
@@ -1763,6 +1782,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Unfaithfulness"
       ]
     },
     {
@@ -2813,6 +2838,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Judah"
+        },
+        " Follows ",
+        {
+          "name": "Israel"
+        },
+        "’s Example"
       ]
     },
     {
@@ -4345,6 +4380,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Lamentation for ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -7895,6 +7936,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        "’s Message at the Temple Gate"
       ]
     },
     {
@@ -8130,6 +8177,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Judah"
+        },
+        "’s Idolatry Persists"
       ]
     },
     {
@@ -8373,6 +8426,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Judah"
+        },
+        "’s Sin and Punishment"
       ]
     },
     {
@@ -9241,6 +9300,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        " Weeps for His People"
       ]
     },
     {
@@ -11253,6 +11318,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Coming Captivity of ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -12026,6 +12097,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Plot against ",
+        {
+          "name": "Jeremiah"
+        }
       ]
     },
     {
@@ -12464,6 +12541,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God’s Answer to ",
+        {
+          "name": "Jeremiah"
+        }
       ]
     },
     {
@@ -12938,6 +13021,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Message for ",
+        {
+          "name": "Israel"
+        },
+        "’s Neighbors"
       ]
     },
     {
@@ -15263,6 +15353,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        "’s Woe"
       ]
     },
     {
@@ -16101,6 +16197,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God Will Restore ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -16338,6 +16440,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Sin and Punishment of ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -16870,6 +16978,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        "’s Prayer for Deliverance"
       ]
     },
     {
@@ -17763,6 +17877,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Another Plot against ",
+        {
+          "name": "Jeremiah"
+        }
       ]
     },
     {
@@ -18276,6 +18396,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Pashhur Persecutes ",
+        {
+          "name": "Jeremiah"
+        }
       ]
     },
     {
@@ -18391,6 +18517,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        "’s Complaint"
       ]
     },
     {
@@ -19144,6 +19276,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Message to the House of ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -19362,6 +19500,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Warning to ",
+        {
+          "name": "Judah"
+        },
+        "’s Kings"
       ]
     },
     {
@@ -20448,6 +20593,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Righteous Branch"
       ]
     },
     {
@@ -22852,6 +23003,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Warning to the Cities of ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -22951,6 +23108,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        " Threatened with Death"
       ]
     },
     {
@@ -23108,6 +23271,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        " Spared from Death"
       ]
     },
     {
@@ -23251,6 +23420,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Prophet ",
+        {
+          "name": "Uriah"
+        }
       ]
     },
     {
@@ -23699,6 +23874,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Hananiah"
+        },
+        "’s False Prophecy"
       ]
     },
     {
@@ -24035,6 +24216,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        "’s Letter to the Exiles"
       ]
     },
     {
@@ -24525,6 +24712,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Restoration of ",
+        {
+          "name": "Israel"
+        },
+        " and ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -27562,6 +27759,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        " Buys Hanamel’s Field"
       ]
     },
     {
@@ -27802,6 +28005,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        " Prays for Understanding"
       ]
     },
     {
@@ -27952,6 +28161,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The LORD Answers ",
+        {
+          "name": "Jeremiah"
+        }
       ]
     },
     {
@@ -28528,6 +28743,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Covenant with ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -29385,6 +29606,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Judah"
+        },
+        " Rebuked"
       ]
     },
     {
@@ -29551,6 +29778,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        "’s Scroll Read in the Temple"
       ]
     },
     {
@@ -29801,6 +30034,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        "’s Scroll Read in the Palace"
       ]
     },
     {
@@ -30050,6 +30289,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        " Rewrites the Scroll"
       ]
     },
     {
@@ -30186,6 +30431,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        " Warns Zedekiah"
       ]
     },
     {
@@ -30365,6 +30616,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        " Imprisoned"
       ]
     },
     {
@@ -30574,6 +30831,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        " Cast into the Cistern"
       ]
     },
     {
@@ -31230,6 +31493,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        " Delivered"
       ]
     },
     {
@@ -31352,6 +31621,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        " Remains in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -31477,6 +31755,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Gedaliah Governs in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -32329,6 +32613,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        " Taken to Egypt"
       ]
     },
     {
@@ -33097,6 +33387,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        "’s Message to Baruch"
       ]
     },
     {
@@ -39093,6 +39389,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Hope for ",
+        {
+          "name": "Israel"
+        },
+        " and ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -42242,6 +42548,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Praise to the God of ",
+        {
+          "name": "Jacob"
+        }
       ]
     },
     {
@@ -44469,6 +44781,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jeremiah"
+        },
+        "’s Message to Seraiah"
       ]
     },
     {

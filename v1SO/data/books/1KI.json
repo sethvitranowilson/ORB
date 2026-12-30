@@ -11,6 +11,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Abishag Cares for ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -188,6 +194,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Nathan"
+        },
+        " and Bathsheba before ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -409,6 +424,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Renews His Oath to Bathsheba"
       ]
     },
     {
@@ -492,6 +513,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        " Anointed King"
       ]
     },
     {
@@ -690,6 +717,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Adonijah Learns of ",
+        {
+          "name": "Solomon"
+        },
+        "’s Kingship"
       ]
     },
     {
@@ -945,6 +979,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Instructs ",
+        {
+          "name": "Solomon"
+        }
       ]
     },
     {
@@ -1111,6 +1154,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Reign and Death"
       ]
     },
     {
@@ -1674,6 +1723,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Execution of ",
+        {
+          "name": "Shimei"
+        }
       ]
     },
     {
@@ -1883,6 +1938,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        "’s Prayer for Wisdom"
       ]
     },
     {
@@ -2148,6 +2209,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        " Judges Wisely"
       ]
     },
     {
@@ -2320,6 +2387,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        "’s Princes"
       ]
     },
     {
@@ -2507,6 +2580,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        "’s Twelve Officers"
       ]
     },
     {
@@ -2782,6 +2861,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        "’s Prosperity"
       ]
     },
     {
@@ -2934,6 +3019,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        "’s Wisdom"
       ]
     },
     {
@@ -3167,6 +3258,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Hiram’s Reply to ",
+        {
+          "name": "Solomon"
+        }
       ]
     },
     {
@@ -3306,6 +3403,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        "’s Labor Force"
       ]
     },
     {
@@ -3602,6 +3705,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God’s Promise to ",
+        {
+          "name": "Solomon"
+        }
       ]
     },
     {
@@ -3995,6 +4104,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        "’s Palace Complex"
       ]
     },
     {
@@ -5170,6 +5285,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        " Blesses the LORD"
       ]
     },
     {
@@ -5427,6 +5548,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        "’s Prayer of Dedication"
       ]
     },
     {
@@ -5830,6 +5957,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        "’s Benediction"
       ]
     },
     {
@@ -6133,6 +6266,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The LORD ’s Response to ",
+        {
+          "name": "Solomon"
+        }
       ]
     },
     {
@@ -6313,6 +6452,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        "’s Additional Achievements"
       ]
     },
     {
@@ -6866,6 +7011,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        "’s Wealth and Splendor"
       ]
     },
     {
@@ -7097,6 +7248,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        "’s Foreign Wives"
       ]
     },
     {
@@ -7234,6 +7391,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God’s Anger against ",
+        {
+          "name": "Solomon"
+        }
       ]
     },
     {
@@ -7791,6 +7954,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Death of ",
+        {
+          "name": "Solomon"
+        }
       ]
     },
     {
@@ -7868,6 +8037,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Rebellion against ",
+        {
+          "name": "Rehoboam"
+        }
       ]
     },
     {
@@ -9537,6 +9712,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Rehoboam"
+        },
+        " Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -9758,6 +9942,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Abijam Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -9942,6 +10132,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Asa"
+        },
+        " Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -10066,6 +10265,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "War between ",
+        {
+          "name": "Asa"
+        },
+        " and Baasha"
       ]
     },
     {
@@ -10233,6 +10439,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jehoshaphat"
+        },
+        " Succeeds ",
+        {
+          "name": "Asa"
+        }
       ]
     },
     {
@@ -10296,6 +10511,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Nadab Reigns in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -10445,6 +10666,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Baasha Reigns in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -10649,6 +10876,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Elah Reigns in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -10772,6 +11005,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Zimri Reigns in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -10876,6 +11115,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Omri"
+        },
+        " Reigns in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -11041,6 +11289,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Ahab Reigns in ",
+        {
+          "name": "Israel"
+        },
+        ", Marries Jezebel"
       ]
     },
     {
@@ -11168,6 +11423,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Ravens Feed ",
+        {
+          "name": "Elijah"
+        }
       ]
     },
     {
@@ -11441,6 +11702,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elijah"
+        },
+        " Raises the Widow’s Son"
       ]
     },
     {
@@ -11592,6 +11859,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elijah"
+        },
+        "’s Message to Ahab"
       ]
     },
     {
@@ -11854,6 +12127,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elijah"
+        },
+        " on Mount Carmel"
       ]
     },
     {
@@ -12232,6 +12511,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elijah"
+        },
+        "’s Prayer"
       ]
     },
     {
@@ -12506,6 +12791,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elijah"
+        },
+        " Flees from Jezebel"
       ]
     },
     {
@@ -12655,6 +12946,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The LORD Speaks to ",
+        {
+          "name": "Elijah"
+        },
+        " at Horeb"
       ]
     },
     {
@@ -12919,6 +13217,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Call of ",
+        {
+          "name": "Elisha"
+        }
       ]
     },
     {
@@ -14095,6 +14399,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elijah"
+        },
+        " Denounces Ahab and Jezebel"
       ]
     },
     {
@@ -15429,6 +15739,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jehoshaphat"
+        },
+        " Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -15627,6 +15946,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Ahaziah Reigns in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {

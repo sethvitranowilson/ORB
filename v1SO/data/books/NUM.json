@@ -11,6 +11,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The First Census of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -1424,6 +1430,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Sons of ",
+        {
+          "name": "Aaron"
+        }
       ]
     },
     {
@@ -1994,6 +2006,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Moses and ",
+        {
+          "name": "Aaron"
+        }
       ]
     },
     {
@@ -3475,6 +3493,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Aaron"
+        },
+        "’s Blessing"
       ]
     },
     {
@@ -6232,6 +6256,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Complaint of ",
+        {
+          "name": "Miriam9"
+        },
+        " and ",
+        {
+          "name": "Aaron"
+        }
       ]
     },
     {
@@ -7070,6 +7104,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Rebellion"
       ]
     },
     {
@@ -7258,6 +7298,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Moses Intercedes for ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -9068,6 +9114,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Aaron"
+        },
+        "’s Staff Buds"
       ]
     },
     {
@@ -10362,6 +10414,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Death of ",
+        {
+          "name": "Aaron"
+        }
       ]
     },
     {
@@ -13551,6 +13609,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Moab Seduces ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -13810,6 +13874,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Second Census of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -13912,6 +13982,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Tribe of ",
+        {
+          "name": "Reuben"
+        }
       ]
     },
     {
@@ -14065,6 +14141,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Tribe of ",
+        {
+          "name": "Simeon"
+        }
       ]
     },
     {
@@ -14306,6 +14388,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Tribe of ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -14538,6 +14626,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Tribe of ",
+        {
+          "name": "Zebulun"
+        }
       ]
     },
     {
@@ -14617,6 +14711,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Tribe of ",
+        {
+          "name": "Manasseh"
+        }
       ]
     },
     {
@@ -14826,6 +14926,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Tribe of ",
+        {
+          "name": "Ephraim"
+        }
       ]
     },
     {
@@ -14934,6 +15040,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Tribe of ",
+        {
+          "name": "Benjamin"
+        }
       ]
     },
     {
@@ -15069,6 +15181,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Tribe of ",
+        {
+          "name": "Dan"
+        }
       ]
     },
     {
@@ -15127,6 +15245,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Tribe of ",
+        {
+          "name": "Asher"
+        }
       ]
     },
     {
@@ -15262,6 +15386,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Tribe of ",
+        {
+          "name": "Naphtali"
+        }
       ]
     },
     {
@@ -15374,6 +15504,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Inheritance by ",
+        {
+          "name": "Lot"
+        }
       ]
     },
     {
@@ -15638,6 +15774,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Only Caleb and ",
+        {
+          "name": "Joshua"
+        },
+        " Remain"
       ]
     },
     {
@@ -15940,6 +16083,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joshua"
+        },
+        " to Succeed Moses"
       ]
     },
     {

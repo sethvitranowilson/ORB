@@ -875,6 +875,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " Is Our Foundation"
       ]
     },
     {
@@ -1055,6 +1062,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Servants of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -1608,6 +1622,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Members of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -2636,6 +2657,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Warnings from ",
+        {
+          "name": "Israel"
+        },
+        "’s Past"
       ]
     },
     {
@@ -3441,6 +3469,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Body of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -4232,6 +4267,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Resurrection of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {

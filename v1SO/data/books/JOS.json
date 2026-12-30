@@ -11,6 +11,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God Instructs ",
+        {
+          "name": "Joshua"
+        }
       ]
     },
     {
@@ -154,6 +160,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joshua"
+        },
+        " Takes Charge"
       ]
     },
     {
@@ -288,6 +300,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Rahhab9"
+        },
+        " Welcomes the Spies"
       ]
     },
     {
@@ -412,6 +430,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Promise to ",
+        {
+          "name": "Rahhab9"
+        }
       ]
     },
     {
@@ -2972,6 +2996,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joshua"
+        },
+        " Renews the Covenant"
       ]
     },
     {
@@ -4628,6 +4658,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joshua"
+        },
+        " Takes the Whole Land"
       ]
     },
     {
@@ -5613,6 +5649,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Reuben"
+        },
+        "’s Inheritance"
       ]
     },
     {
@@ -5800,6 +5842,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Manasseh"
+        },
+        "’s Eastern Inheritance"
       ]
     },
     {
@@ -6198,6 +6246,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Judah"
+        },
+        "’s Inheritance"
       ]
     },
     {
@@ -6478,6 +6532,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Cities of ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -6891,6 +6951,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Ephraim"
+        },
+        "’s Inheritance"
       ]
     },
     {
@@ -7035,6 +7101,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Manasseh"
+        },
+        "’s Western Inheritance"
       ]
     },
     {
@@ -7592,6 +7664,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Benjamin"
+        },
+        "’s Inheritance"
       ]
     },
     {
@@ -7848,6 +7926,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Simeon"
+        },
+        "’s Inheritance"
       ]
     },
     {
@@ -7976,6 +8060,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Zebulun"
+        },
+        "’s Inheritance"
       ]
     },
     {
@@ -8139,6 +8229,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Asher"
+        },
+        "’s Inheritance"
       ]
     },
     {
@@ -8241,6 +8337,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Naphtali"
+        },
+        "’s Inheritance"
       ]
     },
     {
@@ -8347,6 +8449,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Dan"
+        },
+        "’s Inheritance"
       ]
     },
     {
@@ -8455,6 +8563,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joshua"
+        },
+        "’s Inheritance"
       ]
     },
     {
@@ -10077,6 +10191,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joshua"
+        },
+        "’s Charge to Leaders"
       ]
     },
     {
@@ -10312,6 +10432,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joshua"
+        },
+        " Reviews ",
+        {
+          "name": "Israel"
+        },
+        "’s History"
       ]
     },
     {
@@ -10819,6 +10949,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joshua"
+        },
+        "’s Death and Burial"
       ]
     },
     {

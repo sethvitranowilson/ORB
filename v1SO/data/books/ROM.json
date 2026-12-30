@@ -1067,6 +1067,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Righteousness through Faith in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -1209,6 +1216,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Abraham"
+        },
+        " Justified by Faith"
       ]
     },
     {
@@ -1397,6 +1410,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Abraham"
+        },
+        " Receives the Promise"
       ]
     },
     {
@@ -1628,6 +1647,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "’s Sacrifice for the Ungodly"
       ]
     },
     {
@@ -1710,6 +1736,17 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Death in ",
+        {
+          "name": "Adam"
+        },
+        ", Life in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -2561,6 +2598,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Heirs with ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -3425,6 +3469,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Unbelief"
       ]
     },
     {
@@ -4273,6 +4323,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "All ",
+        {
+          "name": "Israel"
+        },
+        " Will Be Saved"
       ]
     },
     {
@@ -5481,6 +5538,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " Is the Servant of Jews and Gentiles"
       ]
     },
     {

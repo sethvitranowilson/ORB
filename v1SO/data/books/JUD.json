@@ -11,6 +11,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Greeting from ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {

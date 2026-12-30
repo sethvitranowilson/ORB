@@ -467,6 +467,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Triumph in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -1086,6 +1093,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Ambassadors for ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {

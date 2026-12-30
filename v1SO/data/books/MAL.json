@@ -11,6 +11,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The LORD ’s Love for ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -529,6 +535,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Judah"
+        },
+        "’s Unfaithfulness"
       ]
     },
     {

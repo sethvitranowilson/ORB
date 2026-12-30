@@ -11,6 +11,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "From ",
+        {
+          "name": "Adam"
+        },
+        " to ",
+        {
+          "name": "Abraham"
+        }
       ]
     },
     {
@@ -586,6 +596,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Abraham"
+        }
       ]
     },
     {
@@ -794,6 +810,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Esau"
+        }
       ]
     },
     {
@@ -1247,6 +1269,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Sons of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -2441,6 +2469,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -2684,6 +2718,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Solomon"
+        }
       ]
     },
     {
@@ -3085,6 +3125,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -3306,6 +3352,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "More Descendants of ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -3668,6 +3720,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Simeon"
+        }
       ]
     },
     {
@@ -3924,6 +3982,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Reuben"
+        }
       ]
     },
     {
@@ -4263,6 +4327,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Half-Tribe of ",
+        {
+          "name": "Manasseh"
+        }
       ]
     },
     {
@@ -4355,6 +4425,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Levi"
+        }
       ]
     },
     {
@@ -5392,6 +5468,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Aaron"
+        }
       ]
     },
     {
@@ -6103,6 +6185,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Benjamin"
+        }
       ]
     },
     {
@@ -6273,6 +6361,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Naphtali"
+        }
       ]
     },
     {
@@ -6320,6 +6414,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Manasseh"
+        }
       ]
     },
     {
@@ -6472,6 +6572,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Ephraim"
+        }
       ]
     },
     {
@@ -6637,6 +6743,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Asher"
+        }
       ]
     },
     {
@@ -6909,6 +7021,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Genealogy from ",
+        {
+          "name": "Benjamin"
+        },
+        " to Saul"
       ]
     },
     {
@@ -8645,6 +8764,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Anointed King of All ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -8745,6 +8873,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Conquers Jerusalem"
       ]
     },
     {
@@ -8896,6 +9030,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Mighty Men"
       ]
     },
     {
@@ -9760,6 +9900,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Mighty Men Join ",
+        {
+          "name": "David"
+        },
+        " at Ziklag"
       ]
     },
     {
@@ -10227,6 +10374,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Army Grows at Hebron"
       ]
     },
     {
@@ -10587,6 +10740,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Fetches God’s Box"
       ]
     },
     {
@@ -10864,6 +11023,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Family Grows"
       ]
     },
     {
@@ -11686,6 +11851,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Michal’s Contempt for ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -11854,6 +12025,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Psalms of Thanksgiving"
       ]
     },
     {
@@ -12969,6 +13146,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God’s Covenant with ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -13212,6 +13395,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Prayer of Thanksgiving"
       ]
     },
     {
@@ -13410,6 +13599,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Triumphs"
       ]
     },
     {
@@ -13659,6 +13854,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Officers"
       ]
     },
     {
@@ -13797,6 +13998,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Messengers Disgraced"
       ]
     },
     {
@@ -13957,6 +14164,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Defeats Ammon and Aram"
       ]
     },
     {
@@ -14336,6 +14549,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Military Census"
       ]
     },
     {
@@ -14466,6 +14685,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Judgment for ",
+        {
+          "name": "David"
+        },
+        "’s Sin"
       ]
     },
     {
@@ -14622,6 +14848,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Plague on ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -14747,6 +14979,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Builds an Altar"
       ]
     },
     {
@@ -15127,6 +15365,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        " Anointed to Build the Temple"
       ]
     },
     {
@@ -18487,6 +18731,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Various Overseers"
       ]
     },
     {
@@ -18778,6 +19028,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Commissions ",
+        {
+          "name": "Solomon"
+        }
       ]
     },
     {
@@ -19406,6 +19665,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Prayer of Blessing"
       ]
     },
     {
@@ -19634,6 +19899,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        " Anointed King"
       ]
     },
     {
@@ -19783,6 +20054,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Reign and Death"
       ]
     },
     {

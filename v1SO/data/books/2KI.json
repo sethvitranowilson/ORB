@@ -11,6 +11,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elijah"
+        },
+        " Denounces Ahaziah"
       ]
     },
     {
@@ -383,6 +389,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jehoram"
+        },
+        " Succeeds Ahaziah"
       ]
     },
     {
@@ -454,6 +466,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elijah"
+        },
+        " Taken Up to Heaven"
       ]
     },
     {
@@ -907,6 +925,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elisha"
+        },
+        " Succeeds ",
+        {
+          "name": "Elijah"
+        }
       ]
     },
     {
@@ -1022,6 +1049,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elisha"
+        },
+        " Heals the Waters of Jericho"
       ]
     },
     {
@@ -1109,6 +1142,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elisha"
+        },
+        " Mocked"
       ]
     },
     {
@@ -2045,6 +2084,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elisha"
+        },
+        " Raises the Shunammite’s Son"
       ]
     },
     {
@@ -2390,6 +2435,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elisha"
+        },
+        " Purifies the Poisonous Stew"
       ]
     },
     {
@@ -2560,6 +2611,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Naaman"
+        },
+        " Cured of Leprosy"
       ]
     },
     {
@@ -3298,6 +3355,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elisha"
+        },
+        " Captures the Blinded Arameans"
       ]
     },
     {
@@ -3833,6 +3896,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elisha"
+        },
+        "’s Prophecy of Plenty"
       ]
     },
     {
@@ -4094,6 +4163,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elisha"
+        },
+        "’s Prophecy Fulfilled"
       ]
     },
     {
@@ -4529,6 +4604,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jehoram"
+        },
+        " Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -4755,6 +4839,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Ahaziah Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -4888,6 +4978,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Jehu Anointed King of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -5137,6 +5233,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Jehu Kills ",
+        {
+          "name": "Joram"
+        },
+        " and Ahaziah"
       ]
     },
     {
@@ -6303,6 +6406,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Jehoahaz Succeeds Jehu in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -6355,6 +6464,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Athaliah"
+        },
+        " and Joash"
       ]
     },
     {
@@ -6437,6 +6552,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Joash Anointed King of ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -6562,6 +6683,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Death of ",
+        {
+          "name": "Athaliah"
+        }
       ]
     },
     {
@@ -7130,6 +7257,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Jehoahaz Reigns in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -7313,6 +7446,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Jehoash Reigns in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -7399,6 +7538,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Elisha"
+        },
+        "’s Final Prophecy"
       ]
     },
     {
@@ -7768,6 +7913,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Amaziah Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -8041,6 +8192,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Jeroboam II Succeeds Jehoash in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -8160,6 +8317,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Azariah Succeeds Amaziah in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -8210,6 +8373,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Jeroboam II Reigns in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -8372,6 +8541,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Azariah Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -8518,6 +8693,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Zechariah"
+        },
+        " Reigns in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -8626,6 +8810,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Shallum Reigns in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -8708,6 +8898,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Menahem Reigns in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -8821,6 +9017,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Pekahiah Reigns in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -8899,6 +9101,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Pekah Reigns in ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -9019,6 +9227,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jotham"
+        },
+        " Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -9195,6 +9412,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Ahaz"
+        },
+        " Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -9378,6 +9604,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Idolatry of ",
+        {
+          "name": "Ahaz"
+        }
       ]
     },
     {
@@ -9595,6 +9827,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Hoshea"
+        },
+        " the Last King of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -9689,6 +9930,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        " Carried Captive to Assyria"
       ]
     },
     {
@@ -10267,6 +10514,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Hezekiah"
+        },
+        " Destroys Idolatry in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -10499,6 +10755,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Sennacherib Invades ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -10950,6 +11212,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Isaiah"
+        },
+        "’s Message of Deliverance"
       ]
     },
     {
@@ -11175,6 +11443,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Hezekiah"
+        },
+        "’s Prayer"
       ]
     },
     {
@@ -12223,6 +12497,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Hezekiah"
+        },
+        "’s Illness and Recovery"
       ]
     },
     {
@@ -12492,6 +12772,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Hezekiah"
+        },
+        " Shows His Treasures"
       ]
     },
     {
@@ -12683,6 +12969,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Manasseh"
+        },
+        " Succeeds ",
+        {
+          "name": "Hezekiah"
+        }
       ]
     },
     {
@@ -12742,6 +13037,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Manasseh"
+        },
+        " Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -12920,6 +13224,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Manasseh"
+        },
+        "’s Idolatries Rebuked"
       ]
     },
     {
@@ -13084,6 +13394,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Amon"
+        },
+        " Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -13213,6 +13532,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Josiah"
+        },
+        " Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -13604,6 +13932,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Josiah"
+        },
+        " Renews the Covenant"
       ]
     },
     {
@@ -13685,6 +14019,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Josiah"
+        },
+        " Destroys Idolatry"
       ]
     },
     {
@@ -14050,6 +14390,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Josiah"
+        },
+        " Restores the Passover"
       ]
     },
     {
@@ -14219,6 +14565,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Death of ",
+        {
+          "name": "Josiah"
+        }
       ]
     },
     {
@@ -14296,6 +14648,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Jehoahaz Succeeds ",
+        {
+          "name": "Josiah"
+        }
       ]
     },
     {
@@ -14400,6 +14758,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Jehoiakim Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -14547,6 +14911,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Jehoiachin Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -14733,6 +15103,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Zedekiah Reigns in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -15090,6 +15466,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Gedaliah Governs in ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {

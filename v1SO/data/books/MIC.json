@@ -1416,6 +1416,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Remnant of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -3383,6 +3389,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Remnant of ",
+        {
+          "name": "Jacob"
+        }
       ]
     },
     {
@@ -3755,6 +3767,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Case against ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -4146,6 +4164,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Punishment of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -4492,6 +4516,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Great Misery"
       ]
     },
     {
@@ -4816,6 +4846,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Confession and Comfort"
       ]
     },
     {
@@ -5169,6 +5205,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God’s Compassion on ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {

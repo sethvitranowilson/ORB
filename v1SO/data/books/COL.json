@@ -551,6 +551,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Alive with ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {

@@ -69,6 +69,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Witness of ",
+        {
+          "name": "John"
+        }
       ]
     },
     {
@@ -236,6 +242,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Mission of ",
+        {
+          "name": "John"
+        },
+        " the Baptist"
       ]
     },
     {
@@ -488,6 +501,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " the Lamb of God"
       ]
     },
     {
@@ -761,6 +780,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Calls ",
+        {
+          "name": "Philip"
+        },
+        " and Nathanael"
       ]
     },
     {
@@ -1126,6 +1155,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Enters the Temple"
       ]
     },
     {
@@ -1316,6 +1351,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " and Nicodemus"
       ]
     },
     {
@@ -1565,6 +1606,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "John"
+        },
+        "’s Testimony about ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -1752,6 +1802,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " and the Samaritan Woman"
       ]
     },
     {
@@ -2317,6 +2373,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Heals the Official’s Son"
       ]
     },
     {
@@ -2931,6 +2993,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Testimonies about ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -3351,6 +3419,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Walks on Water"
       ]
     },
     {
@@ -3430,6 +3504,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " the Bread of Life"
       ]
     },
     {
@@ -3935,6 +4015,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Simon"
+        },
+        " the Rock’s Confession of Faith"
       ]
     },
     {
@@ -4040,6 +4126,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Teaches at the Feast"
       ]
     },
     {
@@ -4334,6 +4426,18 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Is ",
+        {
+          "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "?"
       ]
     },
     {
@@ -4531,6 +4635,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Division over ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -4916,6 +5026,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " the Light of the World"
       ]
     },
     {
@@ -5401,6 +5517,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Before ",
+        {
+          "name": "Abraham"
+        },
+        " Was Born, I Am"
       ]
     },
     {
@@ -5582,6 +5705,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Heals the Man Born Blind"
       ]
     },
     {
@@ -6203,6 +6332,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " the Good Shepherd"
       ]
     },
     {
@@ -6415,6 +6550,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " at the Feast of Dedication"
       ]
     },
     {
@@ -6610,6 +6751,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "John"
+        },
+        "’s Testimony Confirmed"
       ]
     },
     {
@@ -6888,6 +7035,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Comforts Martha and Mary"
       ]
     },
     {
@@ -7052,11 +7205,7 @@
           "c": 11,
           "v": 29
         },
-        "And when ",
-        {
-          "name": "Miriam9"
-        },
-        " heard this, she got up quickly and went to him."
+        "And when Mary heard this, she got up quickly and went to him."
       ],
       "classes": [
         "m"
@@ -7192,6 +7341,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Raises Lazarus"
       ]
     },
     {
@@ -7332,6 +7487,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Plot to Kill ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -7511,6 +7672,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Mary Anoints ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -7879,6 +8046,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Predicts His Death"
       ]
     },
     {
@@ -8347,6 +8520,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Washes His Disciples’ Feet"
       ]
     },
     {
@@ -8589,6 +8768,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Predicts His Betrayal"
       ]
     },
     {
@@ -8873,6 +9058,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Predicts ",
+        {
+          "name": "Simon"
+        },
+        " the Rock’s Denial"
       ]
     },
     {
@@ -9133,6 +9328,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Promises the Holy Spirit"
       ]
     },
     {
@@ -9338,6 +9539,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " the True Vine"
       ]
     },
     {
@@ -10232,6 +10439,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Betrayal of ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -10509,6 +10722,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Simon"
+        },
+        " the Rock’s First Denial"
       ]
     },
     {
@@ -10593,6 +10812,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " before the High Priest"
       ]
     },
     {
@@ -10710,6 +10935,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Simon"
+        },
+        " the Rock’s Second and Third Denials"
       ]
     },
     {
@@ -10780,6 +11011,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " before ",
+        {
+          "name": "Pilate"
+        }
       ]
     },
     {
@@ -11058,6 +11298,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Soldiers Mock ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -11622,6 +11868,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Death of ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -11681,6 +11933,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        "’ Side Is Pierced"
       ]
     },
     {
@@ -11782,6 +12040,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Burial of ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -12013,6 +12277,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Appears to Mary Magdalene"
       ]
     },
     {
@@ -12200,6 +12470,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Appears to the Disciples"
       ]
     },
     {
@@ -12285,6 +12561,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Appears to ",
+        {
+          "name": "Thomas"
+        }
       ]
     },
     {
@@ -12414,6 +12699,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Purpose of ",
+        {
+          "name": "John"
+        },
+        "’s Book"
       ]
     },
     {
@@ -12460,6 +12752,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Appears by the Sea of Tiberias"
       ]
     },
     {
@@ -12704,6 +13002,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " and ",
+        {
+          "name": "Simon"
+        },
+        " the Rock"
       ]
     },
     {
@@ -12918,6 +13226,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " and the Beloved Disciple"
       ]
     },
     {

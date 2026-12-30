@@ -11,6 +11,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Naomi"
+        },
+        " Becomes a Widow"
       ]
     },
     {
@@ -108,6 +114,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Ruth"
+        },
+        "’s Loyalty to ",
+        {
+          "name": "Naomi"
+        }
       ]
     },
     {
@@ -549,6 +564,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Boaz"
+        },
+        " Meets ",
+        {
+          "name": "Ruth"
+        }
       ]
     },
     {
@@ -1011,6 +1035,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Ruth"
+        },
+        "’s Redemption Assured"
       ]
     },
     {
@@ -1317,6 +1347,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Boaz"
+        },
+        " Redeems ",
+        {
+          "name": "Ruth"
+        }
       ]
     },
     {
@@ -1564,6 +1603,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Boaz"
+        },
+        " Marries ",
+        {
+          "name": "Ruth"
+        }
       ]
     },
     {
@@ -1672,6 +1720,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Line of ",
+        {
+          "name": "David"
+        }
       ]
     },
     {

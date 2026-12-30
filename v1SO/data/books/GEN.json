@@ -1083,6 +1083,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God Arraigns ",
+        {
+          "name": "Adam"
+        },
+        " and ",
+        {
+          "name": "Eve"
+        }
       ]
     },
     {
@@ -1695,6 +1705,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Cain"
+        },
+        " and ",
+        {
+          "name": "Abel"
+        }
       ]
     },
     {
@@ -2085,6 +2104,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Cain"
+        }
       ]
     },
     {
@@ -2303,6 +2328,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Seth"
+        },
+        " and ",
+        {
+          "name": "Enosh"
+        }
       ]
     },
     {
@@ -2389,6 +2423,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Adam"
+        }
       ]
     },
     {
@@ -2659,6 +2699,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God Takes Up ",
+        {
+          "name": "Enoch"
+        }
       ]
     },
     {
@@ -2786,6 +2832,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "From ",
+        {
+          "name": "Methuselah"
+        },
+        " to ",
+        {
+          "name": "Noah"
+        }
       ]
     },
     {
@@ -3044,6 +3100,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Noah"
+        },
+        "’s Favor with God"
       ]
     },
     {
@@ -3651,6 +3713,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Noah"
+        },
+        " Sends a Raven and a Dove"
       ]
     },
     {
@@ -3835,6 +3903,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Noah"
+        },
+        " Builds an Altar"
       ]
     },
     {
@@ -4180,6 +4254,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Noah"
+        },
+        "’s Shame and Canaan’s Curse"
       ]
     },
     {
@@ -4345,6 +4425,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Shem"
+        },
+        "’s Blessing and ",
+        {
+          "name": "Noah"
+        },
+        "’s Death"
       ]
     },
     {
@@ -5267,6 +5357,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Genealogy from ",
+        {
+          "name": "Shem"
+        },
+        " to ",
+        {
+          "name": "Abram"
+        }
       ]
     },
     {
@@ -5577,6 +5677,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Terah"
+        },
+        "’s Descendants"
       ]
     },
     {
@@ -5724,6 +5830,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Call of ",
+        {
+          "name": "Abram"
+        }
       ]
     },
     {
@@ -6014,6 +6126,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Abram"
+        },
+        " and ",
+        {
+          "name": "Sarai"
+        },
+        " in Egypt"
       ]
     },
     {
@@ -6160,6 +6282,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Abram"
+        },
+        " and ",
+        {
+          "name": "Lot"
+        },
+        " Part Ways"
       ]
     },
     {
@@ -6301,6 +6433,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Lot"
+        },
+        " Proceeds toward Sodom"
       ]
     },
     {
@@ -6387,6 +6525,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God Renews the Promise to ",
+        {
+          "name": "Abram"
+        }
       ]
     },
     {
@@ -6611,6 +6755,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Abram"
+        },
+        " Rescues ",
+        {
+          "name": "Lot"
+        }
       ]
     },
     {
@@ -6744,6 +6897,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Melchizedek"
+        },
+        " Blesses ",
+        {
+          "name": "Abram"
+        }
       ]
     },
     {
@@ -6935,6 +7097,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God’s Covenant with ",
+        {
+          "name": "Abram"
+        }
       ]
     },
     {
@@ -7315,6 +7483,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Hagar and ",
+        {
+          "name": "Ishmael"
+        }
       ]
     },
     {
@@ -7715,6 +7889,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Abraham"
+        },
+        " to Father Many Nations"
       ]
     },
     {
@@ -8278,6 +8458,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Sarah"
+        },
+        " Laughs at the Promise"
       ]
     },
     {
@@ -8452,6 +8638,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Abraham"
+        },
+        " Intercedes for Sodom"
       ]
     },
     {
@@ -8801,6 +8993,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Lot"
+        },
+        " Welcomes the Messengers"
       ]
     },
     {
@@ -8967,6 +9165,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Lot"
+        },
+        " Flees to Zoar"
       ]
     },
     {
@@ -9254,6 +9458,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Lot"
+        },
+        " and His Daughters"
       ]
     },
     {
@@ -9379,6 +9589,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Abraham"
+        },
+        ", ",
+        {
+          "name": "Sarah"
+        },
+        ", and Abimelech"
       ]
     },
     {
@@ -9633,6 +9853,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Birth of ",
+        {
+          "name": "Isaac"
+        }
       ]
     },
     {
@@ -9800,6 +10026,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Sarah"
+        },
+        " Turns against Hagar"
       ]
     },
     {
@@ -10149,6 +10381,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Offering of ",
+        {
+          "name": "Isaac"
+        }
       ]
     },
     {
@@ -10575,6 +10813,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Sons of ",
+        {
+          "name": "Nahor"
+        }
       ]
     },
     {
@@ -10661,6 +10905,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Death and Burial of ",
+        {
+          "name": "Sarah"
+        }
       ]
     },
     {
@@ -10921,6 +11171,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Wife for ",
+        {
+          "name": "Isaac"
+        }
       ]
     },
     {
@@ -11118,6 +11374,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Rebekah"
+        },
+        " Is Chosen"
       ]
     },
     {
@@ -11878,6 +12140,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Isaac"
+        },
+        " Marries ",
+        {
+          "name": "Rebekah"
+        }
       ]
     },
     {
@@ -11992,6 +12263,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Abraham"
+        },
+        " and Keturah"
       ]
     },
     {
@@ -12107,6 +12384,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Death of ",
+        {
+          "name": "Abraham"
+        }
       ]
     },
     {
@@ -12200,6 +12483,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Ishmael"
+        }
       ]
     },
     {
@@ -12315,6 +12604,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " and ",
+        {
+          "name": "Esau"
+        }
       ]
     },
     {
@@ -12572,6 +12870,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Esau"
+        },
+        " Sells His Birthright"
       ]
     },
     {
@@ -12706,6 +13010,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God’s Promise to ",
+        {
+          "name": "Isaac"
+        }
       ]
     },
     {
@@ -12793,6 +13103,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Isaac"
+        },
+        " Deceives Abimelech"
       ]
     },
     {
@@ -12897,6 +13213,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Isaac"
+        },
+        "’s Prosperity"
       ]
     },
     {
@@ -13135,6 +13457,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Isaac"
+        },
+        "’s Covenant with Abimelech"
       ]
     },
     {
@@ -13267,6 +13595,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Esau"
+        },
+        "’s Wives"
       ]
     },
     {
@@ -13313,6 +13647,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Isaac"
+        },
+        " Blesses ",
+        {
+          "name": "Jacob"
+        }
       ]
     },
     {
@@ -13949,6 +14292,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Esau"
+        },
+        "’s Lost Hope"
       ]
     },
     {
@@ -14342,6 +14691,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        "’s Departure"
       ]
     },
     {
@@ -14444,6 +14799,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Esau"
+        },
+        " Marries Mahalath"
       ]
     },
     {
@@ -14527,6 +14888,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        "’s Ladder"
       ]
     },
     {
@@ -14714,6 +15081,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " Meets ",
+        {
+          "name": "Rachel"
+        }
       ]
     },
     {
@@ -14959,6 +15335,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " Marries Leah and ",
+        {
+          "name": "Rachel"
+        }
       ]
     },
     {
@@ -15220,6 +15605,23 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Reuben"
+        },
+        ", ",
+        {
+          "name": "Simeon"
+        },
+        ", ",
+        {
+          "name": "Levi"
+        },
+        ", and ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -15346,6 +15748,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Dan"
+        },
+        " and ",
+        {
+          "name": "Naphtali"
+        }
       ]
     },
     {
@@ -15507,6 +15918,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Gad and ",
+        {
+          "name": "Asher"
+        }
       ]
     },
     {
@@ -15654,6 +16071,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Issachar, ",
+        {
+          "name": "Zebulun"
+        },
+        ", and Dinah"
       ]
     },
     {
@@ -15734,6 +16158,11 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joseph"
+        }
       ]
     },
     {
@@ -15785,6 +16214,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " Prospers"
       ]
     },
     {
@@ -16038,6 +16473,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " Flees from Laban"
       ]
     },
     {
@@ -16309,6 +16750,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Laban Pursues ",
+        {
+          "name": "Jacob"
+        }
       ]
     },
     {
@@ -16568,6 +17015,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        "’s Covenant with Laban"
       ]
     },
     {
@@ -16757,6 +17210,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " Prepares to Meet ",
+        {
+          "name": "Esau"
+        }
       ]
     },
     {
@@ -17065,6 +17527,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " Wrestles with God"
       ]
     },
     {
@@ -17292,6 +17760,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " Meets ",
+        {
+          "name": "Esau"
+        }
       ]
     },
     {
@@ -17606,6 +18083,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " Settles in Shechem"
       ]
     },
     {
@@ -18014,6 +18497,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " Returns to Bethel"
       ]
     },
     {
@@ -18303,6 +18792,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Benjamin"
+        },
+        " Born, ",
+        {
+          "name": "Rachel"
+        },
+        " Dies"
       ]
     },
     {
@@ -18391,6 +18890,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Sons of ",
+        {
+          "name": "Jacob"
+        }
       ]
     },
     {
@@ -18579,6 +19084,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Death of ",
+        {
+          "name": "Isaac"
+        }
       ]
     },
     {
@@ -18650,6 +19161,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Descendants of ",
+        {
+          "name": "Esau"
+        }
       ]
     },
     {
@@ -19348,6 +19865,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joseph"
+        },
+        "’s Dreams"
       ]
     },
     {
@@ -19521,6 +20044,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joseph"
+        },
+        " Sold into Egypt"
       ]
     },
     {
@@ -19812,6 +20341,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " Mourns ",
+        {
+          "name": "Joseph"
+        }
       ]
     },
     {
@@ -19913,6 +20451,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Judah"
+        },
+        " and ",
+        {
+          "name": "Tamar"
+        }
       ]
     },
     {
@@ -20353,6 +20900,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Birth of ",
+        {
+          "name": "Perez"
+        },
+        " and ",
+        {
+          "name": "Zerah"
+        }
       ]
     },
     {
@@ -20412,6 +20969,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joseph"
+        },
+        " and ",
+        {
+          "name": "Potiphar"
+        },
+        "’s Wife"
       ]
     },
     {
@@ -20617,6 +21184,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joseph"
+        },
+        " Falsely Imprisoned"
       ]
     },
     {
@@ -21151,6 +21724,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joseph"
+        },
+        " Interprets Pharaoh’s Dreams"
       ]
     },
     {
@@ -21391,6 +21970,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joseph"
+        },
+        " Given Charge of Egypt"
       ]
     },
     {
@@ -21716,6 +22301,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joseph"
+        },
+        "’s Brothers Sent to Egypt"
       ]
     },
     {
@@ -22056,6 +22647,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joseph"
+        },
+        "’s Brothers Return to Canaan"
       ]
     },
     {
@@ -22273,6 +22870,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Return to Egypt with ",
+        {
+          "name": "Benjamin"
+        }
       ]
     },
     {
@@ -22466,6 +23069,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joseph"
+        },
+        "’s Hospitality to His Brothers"
       ]
     },
     {
@@ -22733,6 +23342,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Benjamin"
+        },
+        " and the Silver Cup"
       ]
     },
     {
@@ -22978,6 +23593,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Judah"
+        },
+        " Pleads for ",
+        {
+          "name": "Benjamin"
+        }
       ]
     },
     {
@@ -23199,6 +23823,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joseph"
+        },
+        " Reveals His Identity"
       ]
     },
     {
@@ -23338,6 +23968,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joseph"
+        },
+        " Sends for His Father"
       ]
     },
     {
@@ -23437,6 +24073,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Pharaoh Invites ",
+        {
+          "name": "Jacob"
+        },
+        " to Egypt"
       ]
     },
     {
@@ -23556,6 +24199,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Revival of ",
+        {
+          "name": "Jacob"
+        }
       ]
     },
     {
@@ -23647,6 +24296,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        "’s Journey to Egypt"
       ]
     },
     {
@@ -24341,6 +24996,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " Arrives in Egypt"
       ]
     },
     {
@@ -24461,6 +25122,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " Settles in Goshen"
       ]
     },
     {
@@ -24961,6 +25628,19 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " Blesses ",
+        {
+          "name": "Ephraim"
+        },
+        " and ",
+        {
+          "name": "Manasseh"
+        }
       ]
     },
     {
@@ -25534,6 +26214,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob"
+        },
+        " Blesses His Sons"
       ]
     },
     {
@@ -26628,6 +27314,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Death of ",
+        {
+          "name": "Jacob"
+        }
       ]
     },
     {
@@ -26710,6 +27402,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Mourning and Burial for ",
+        {
+          "name": "Jacob"
+        }
       ]
     },
     {
@@ -26923,6 +27621,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joseph"
+        },
+        " Comforts His Brothers"
       ]
     },
     {
@@ -27037,6 +27741,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Death of ",
+        {
+          "name": "Joseph"
+        }
       ]
     },
     {

@@ -11,6 +11,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Saul’s Death Reported to ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -309,6 +315,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Song for Saul and Jonathan"
       ]
     },
     {
@@ -716,6 +728,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Anointed King of ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -904,6 +925,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Ish-bosheth Made King of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -1305,6 +1332,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The House of ",
+        {
+          "name": "David"
+        },
+        " Strengthened"
       ]
     },
     {
@@ -1465,6 +1499,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Abner Joins ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -1907,6 +1947,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Mourns for Abner"
       ]
     },
     {
@@ -2281,6 +2327,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Anointed King of All ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -2406,6 +2461,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Conquers Jerusalem"
       ]
     },
     {
@@ -2540,6 +2601,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Family Grows"
       ]
     },
     {
@@ -2825,6 +2892,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Fetches God’s Box"
       ]
     },
     {
@@ -3207,6 +3280,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Michal’s Contempt for ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -3401,6 +3480,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God’s Covenant with ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -3668,6 +3753,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Prayer of Thanksgiving"
       ]
     },
     {
@@ -3876,6 +3967,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Triumphs"
       ]
     },
     {
@@ -4144,6 +4241,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Officers"
       ]
     },
     {
@@ -4281,6 +4384,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " and Mephibosheth"
       ]
     },
     {
@@ -4544,6 +4653,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Messengers Disgraced"
       ]
     },
     {
@@ -4691,6 +4806,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Defeats Ammon and Aram"
       ]
     },
     {
@@ -4869,6 +4990,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " and Bathsheba"
       ]
     },
     {
@@ -5181,6 +5308,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Arranges ",
+        {
+          "name": "Uriah"
+        },
+        "’s Death"
       ]
     },
     {
@@ -5358,6 +5495,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Marries Bathsheba"
       ]
     },
     {
@@ -5415,6 +5558,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Nathan"
+        },
+        " Rebukes ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -5629,6 +5781,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Loss and Repentance"
       ]
     },
     {
@@ -5857,6 +6015,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        "’s Birth"
       ]
     },
     {
@@ -6041,6 +6205,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Amnon and ",
+        {
+          "name": "Tamar"
+        }
       ]
     },
     {
@@ -7103,6 +7273,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Absalom Reconciled to ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -7412,6 +7588,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Flees Jerusalem"
       ]
     },
     {
@@ -7702,6 +7884,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Weeps at the Mount of Olives"
       ]
     },
     {
@@ -7866,6 +8054,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " and Ziba"
       ]
     },
     {
@@ -7975,6 +8169,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Shimei"
+        },
+        " Curses ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -8520,6 +8723,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Hushai’s Warning Saves ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -9021,6 +9230,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Mourns for Absalom"
       ]
     },
     {
@@ -9369,6 +9584,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Joab Reproves ",
+        {
+          "name": "David"
+        }
       ]
     },
     {
@@ -9460,6 +9681,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Restored as King"
       ]
     },
     {
@@ -9588,6 +9815,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Shimei"
+        },
+        " Pardoned"
       ]
     },
     {
@@ -9842,6 +10075,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Kindness to Barzillai"
       ]
     },
     {
@@ -10599,6 +10838,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Avenges the Gibeonites"
       ]
     },
     {
@@ -11092,6 +11337,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Song of Deliverance"
       ]
     },
     {
@@ -12604,6 +12855,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Last Song"
       ]
     },
     {
@@ -12957,6 +13214,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Mighty Men"
       ]
     },
     {
@@ -13702,6 +13965,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        "’s Military Census"
       ]
     },
     {
@@ -13887,6 +14156,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Judgment for ",
+        {
+          "name": "David"
+        },
+        "’s Sin"
       ]
     },
     {
@@ -14015,6 +14291,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Plague on ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -14115,6 +14397,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "David"
+        },
+        " Builds an Altar"
       ]
     },
     {

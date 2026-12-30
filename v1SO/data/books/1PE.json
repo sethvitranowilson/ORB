@@ -789,6 +789,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "’s Example of Suffering"
       ]
     },
     {

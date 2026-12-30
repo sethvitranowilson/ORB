@@ -11,6 +11,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Judgment on ",
+        {
+          "name": "Israel"
+        },
+        "’s Neighbors"
       ]
     },
     {
@@ -760,6 +767,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Judgment on Moab, ",
+        {
+          "name": "Judah"
+        },
+        ", and ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -1545,6 +1562,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Witnesses against ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -3041,6 +3064,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Lamentation against ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -3716,6 +3745,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Woe to Rebellious ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -4483,6 +4518,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Pride of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -5042,6 +5083,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Amaziah Accuses ",
+        {
+          "name": "Amos"
+        }
       ]
     },
     {
@@ -5966,6 +6013,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Destruction of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {

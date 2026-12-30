@@ -90,6 +90,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "John"
+        },
+        " Greets the Seven Churches"
       ]
     },
     {
@@ -233,6 +239,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "John"
+        },
+        "’s Vision on Patmos"
       ]
     },
     {
@@ -7501,6 +7513,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Is Coming"
       ]
     },
     {

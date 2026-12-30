@@ -378,6 +378,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Rebellion"
       ]
     },
     {
@@ -484,6 +490,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Penalty"
       ]
     },
     {
@@ -12626,6 +12638,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joshua"
+        },
+        " to Succeed Moses"
       ]
     },
     {
@@ -12889,6 +12907,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God Commissions ",
+        {
+          "name": "Joshua"
+        }
       ]
     },
     {

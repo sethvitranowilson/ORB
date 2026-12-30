@@ -362,6 +362,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "To Live Is ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -493,6 +500,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "One in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -556,6 +570,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Mind of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -1003,6 +1024,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Righteousness through Faith in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {

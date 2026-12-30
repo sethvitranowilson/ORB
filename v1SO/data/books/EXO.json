@@ -1359,6 +1359,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Appointment of ",
+        {
+          "name": "Aaron"
+        }
       ]
     },
     {
@@ -1625,6 +1631,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The People Believe Moses and ",
+        {
+          "name": "Aaron"
+        }
       ]
     },
     {
@@ -2275,6 +2287,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Genealogies of Moses and ",
+        {
+          "name": "Aaron"
+        }
       ]
     },
     {
@@ -2661,6 +2679,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God Commands Moses and ",
+        {
+          "name": "Aaron"
+        }
       ]
     },
     {
@@ -2778,6 +2802,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Aaron"
+        },
+        "’s Staff"
       ]
     },
     {
@@ -8610,6 +8640,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        " at Mount Sinai"
       ]
     },
     {

@@ -575,6 +575,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        " Rebuked at Bochim"
       ]
     },
     {
@@ -666,6 +672,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joshua"
+        },
+        "’s Death and Burial"
       ]
     },
     {
@@ -758,6 +770,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Unfaithfulness"
       ]
     },
     {
@@ -1030,6 +1048,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Nations Left to Test ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -3258,6 +3282,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Midian Oppresses ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -4987,6 +5017,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jotham"
+        },
+        "’s Parable"
       ]
     },
     {
@@ -5893,6 +5929,11 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jair"
+        }
       ]
     },
     {
@@ -6156,6 +6197,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Jephthah Delivers ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -6776,6 +6823,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Jephthah Defeats ",
+        {
+          "name": "Ephraim"
+        }
       ]
     },
     {
@@ -10062,6 +10115,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Civil War against ",
+        {
+          "name": "Benjamin"
+        }
       ]
     },
     {

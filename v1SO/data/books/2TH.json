@@ -118,6 +118,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Coming of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {

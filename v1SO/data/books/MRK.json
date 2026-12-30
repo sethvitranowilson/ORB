@@ -11,6 +11,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Mission of ",
+        {
+          "name": "John"
+        },
+        " the Baptist"
       ]
     },
     {
@@ -244,6 +251,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Temptation and Message of ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -419,6 +432,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Expels an Impure Spirit"
       ]
     },
     {
@@ -530,6 +549,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Heals at ",
+        {
+          "name": "Simon"
+        },
+        "’s House"
       ]
     },
     {
@@ -624,6 +653,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Prays and Preaches"
       ]
     },
     {
@@ -816,6 +851,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Heals a Paralytic"
       ]
     },
     {
@@ -970,6 +1011,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Calls ",
+        {
+          "name": "Levi"
+        }
       ]
     },
     {
@@ -1287,6 +1337,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Heals on the Sabbath"
       ]
     },
     {
@@ -1402,6 +1458,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Heals the Multitudes"
       ]
     },
     {
@@ -1786,6 +1848,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        "’ Mother and Brothers"
       ]
     },
     {
@@ -1988,6 +2056,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Purpose of ",
+        {
+          "name": "Jesus"
+        },
+        "’ Parables"
       ]
     },
     {
@@ -2386,6 +2461,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Calms the Storm"
       ]
     },
     {
@@ -2757,6 +2838,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Healing Touch of ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -3245,6 +3332,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Beheading of ",
+        {
+          "name": "John"
+        }
       ]
     },
     {
@@ -3751,6 +3844,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Walks on Water"
       ]
     },
     {
@@ -3854,6 +3953,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Heals at Gennesaret"
       ]
     },
     {
@@ -4664,6 +4769,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Leaven of the Pharisees and of ",
+        {
+          "name": "Herod"
+        }
       ]
     },
     {
@@ -4872,6 +4983,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Rock’s Confession of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -4985,6 +5103,14 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Suffering of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " Foretold"
       ]
     },
     {
@@ -6006,6 +6132,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Blesses the Children"
       ]
     },
     {
@@ -6352,6 +6484,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Request of ",
+        {
+          "name": "Jacob9"
+        },
+        " and ",
+        {
+          "name": "John"
+        }
       ]
     },
     {
@@ -6530,6 +6672,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Heals Bartimaeus"
       ]
     },
     {
@@ -6886,6 +7034,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Curses the Fig Tree"
       ]
     },
     {
@@ -6929,6 +7083,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Enters the Temple"
       ]
     },
     {
@@ -7105,6 +7265,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        "’ Authority Challenged"
       ]
     },
     {
@@ -7429,6 +7595,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Paying Taxes to ",
+        {
+          "name": "Caesar"
+        }
       ]
     },
     {
@@ -7791,6 +7963,14 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Whose Son Is ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "?"
       ]
     },
     {
@@ -8538,6 +8718,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Plot to Kill ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -8590,6 +8776,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Anointed at Bethany"
       ]
     },
     {
@@ -8691,6 +8883,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Judah"
+        },
+        " Agrees to Betray ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -8979,6 +9180,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Predicts Rock’s Denial"
       ]
     },
     {
@@ -9103,6 +9310,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Prays at Gethsemane"
       ]
     },
     {
@@ -9259,6 +9472,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Betrayal of ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -9392,6 +9611,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " before the Sanhedrin"
       ]
     },
     {
@@ -9600,6 +9825,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Rock Denies ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -9730,6 +9961,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Delivered to ",
+        {
+          "name": "Pilate"
+        }
       ]
     },
     {
@@ -9961,6 +10201,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Pilate"
+        },
+        " Delivers Up ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -10058,6 +10307,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Soldiers Mock ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -10315,6 +10570,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Death of ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -10500,6 +10761,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Burial of ",
+        {
+          "name": "Jesus"
+        }
       ]
     },
     {
@@ -10745,6 +11012,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Appears to Mary Magdalene"
       ]
     },
     {
@@ -10800,6 +11073,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Appears to Two Disciples"
       ]
     },
     {

@@ -3784,6 +3784,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Daniel’s Vision of the ",
+        {
+          "name": "Ram"
+        },
+        " and the Goat"
       ]
     },
     {
@@ -3964,6 +3971,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Gabriel"
+        },
+        " Interprets Daniel’s Vision"
       ]
     },
     {
@@ -4393,6 +4406,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Gabriel"
+        },
+        "’s Prophecy of the Seventy Weeks"
       ]
     },
     {

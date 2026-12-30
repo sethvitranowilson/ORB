@@ -728,6 +728,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Watchman for ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -2294,6 +2300,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Desolation of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -7734,6 +7746,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Lament for the Princes of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -8377,6 +8395,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Rebellion in Egypt"
       ]
     },
     {
@@ -8537,6 +8561,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Rebellion in the Wilderness"
       ]
     },
     {
@@ -8723,6 +8753,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Rebellion in the Land"
       ]
     },
     {
@@ -10459,6 +10495,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Wicked Leaders"
       ]
     },
     {
@@ -14953,6 +14995,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Restoration of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -18865,6 +18913,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Ezekiel the Watchman for ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -19303,6 +19357,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Prophecy against ",
+        {
+          "name": "Israel"
+        },
+        "’s Shepherds"
       ]
     },
     {
@@ -20003,6 +20064,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Prophecy to the Mountains of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -21575,6 +21642,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        " to Be Restored"
       ]
     },
     {

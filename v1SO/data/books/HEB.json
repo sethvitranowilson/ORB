@@ -508,6 +508,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " like His Brothers"
       ]
     },
     {
@@ -793,6 +799,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Our Emissary and High Priest"
       ]
     },
     {
@@ -1866,6 +1878,15 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Melchizedek"
+        },
+        " and ",
+        {
+          "name": "Abraham"
+        }
       ]
     },
     {
@@ -2288,6 +2309,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Eternal Priesthood of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -3070,6 +3098,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "’s Perfect Sacrifice"
       ]
     },
     {
@@ -3708,6 +3743,20 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Faith of ",
+        {
+          "name": "Abel"
+        },
+        ", ",
+        {
+          "name": "Enoch"
+        },
+        ", ",
+        {
+          "name": "Noah"
+        }
       ]
     },
     {
@@ -3812,6 +3861,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Faith of ",
+        {
+          "name": "Abraham"
+        },
+        " and ",
+        {
+          "name": "Sarah"
+        }
       ]
     },
     {
@@ -3979,6 +4038,20 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Faith of ",
+        {
+          "name": "Isaac"
+        },
+        ", ",
+        {
+          "name": "Jacob"
+        },
+        ", and ",
+        {
+          "name": "Joseph"
+        }
       ]
     },
     {
@@ -4169,6 +4242,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "(",
+        {
+          "name": "Joshua"
+        },
+        "–Malachi)"
       ]
     },
     {
@@ -4747,6 +4827,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        "’s Unchanging Nature"
       ]
     },
     {

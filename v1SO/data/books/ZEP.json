@@ -11,6 +11,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Zephaniah Prophesies Judgment on ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -2659,6 +2665,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Restoration"
       ]
     },
     {

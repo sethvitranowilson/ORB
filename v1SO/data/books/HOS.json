@@ -253,6 +253,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Adultery Rebuked"
       ]
     },
     {
@@ -899,6 +905,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God’s Mercy to ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -2441,6 +2453,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Judgment on ",
+        {
+          "name": "Israel"
+        },
+        " and ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -3224,6 +3246,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Unrepentance of ",
+        {
+          "name": "Israel"
+        },
+        " and ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -3737,6 +3769,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Ephraim"
+        },
+        "’s Iniquity"
       ]
     },
     {
@@ -4440,6 +4478,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        " Will Reap the Whirlwind"
       ]
     },
     {
@@ -5052,6 +5096,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        "’s Punishment"
       ]
     },
     {
@@ -5944,6 +5994,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Retribution for ",
+        {
+          "name": "Israel"
+        },
+        "’s Sin"
       ]
     },
     {
@@ -7065,6 +7122,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God’s Love for ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -7368,6 +7431,20 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Reproof of ",
+        {
+          "name": "Ephraim"
+        },
+        ", ",
+        {
+          "name": "Judah"
+        },
+        ", and ",
+        {
+          "name": "Jacob"
+        }
       ]
     },
     {
@@ -7963,6 +8040,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "God’s Anger against ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {

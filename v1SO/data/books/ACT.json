@@ -180,6 +180,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Matthias Replaces ",
+        {
+          "name": "Judah"
+        }
       ]
     },
     {
@@ -1469,6 +1475,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Rock Speaks in ",
+        {
+          "name": "Solomon"
+        },
+        "’s Colonnade"
       ]
     },
     {
@@ -1691,6 +1704,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Rock and ",
+        {
+          "name": "John"
+        },
+        " before the Sanhedrin"
       ]
     },
     {
@@ -2953,6 +2973,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Stephen’s Address: The Call of ",
+        {
+          "name": "Abraham"
+        }
       ]
     },
     {
@@ -3092,6 +3118,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Joseph"
+        },
+        " Sold into Egypt"
       ]
     },
     {
@@ -3183,6 +3215,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Israel"
+        },
+        " Oppressed in Egypt"
       ]
     },
     {
@@ -3528,6 +3566,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Rebellion of ",
+        {
+          "name": "Israel"
+        }
       ]
     },
     {
@@ -3977,6 +4021,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Philip"
+        },
+        " in Samaria"
       ]
     },
     {
@@ -4033,6 +4083,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Simon"
+        },
+        " the Sorcerer"
       ]
     },
     {
@@ -4245,6 +4301,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Philip"
+        },
+        " and the Ethiopian"
       ]
     },
     {
@@ -5174,6 +5236,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Cornelius Sends for ",
+        {
+          "name": "Simon"
+        },
+        " the Rock"
       ]
     },
     {
@@ -6169,6 +6238,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob9"
+        },
+        " Killed, Rock Imprisoned"
       ]
     },
     {
@@ -6455,6 +6530,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Death of ",
+        {
+          "name": "Herod"
+        }
       ]
     },
     {
@@ -10555,6 +10636,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Paul Visits ",
+        {
+          "name": "Philip"
+        },
+        " the Evmessengerist"
       ]
     },
     {
@@ -12224,6 +12312,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Paul Appeals to ",
+        {
+          "name": "Caesar"
+        }
       ]
     },
     {

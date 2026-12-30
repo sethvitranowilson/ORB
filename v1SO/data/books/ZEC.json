@@ -720,6 +720,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Vision of ",
+        {
+          "name": "Joshua"
+        },
+        " the High Priest"
       ]
     },
     {
@@ -2239,6 +2246,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Burden against ",
+        {
+          "name": "Israel"
+        },
+        "’s Enemies"
       ]
     },
     {
@@ -3197,6 +3211,16 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Judah"
+        },
+        " and ",
+        {
+          "name": "Israel"
+        },
+        " Will Be Restored"
       ]
     },
     {

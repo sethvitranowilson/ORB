@@ -6884,6 +6884,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Solomon"
+        },
+        "’s Proverbs: The Wise Son"
       ]
     },
     {
@@ -19427,6 +19433,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "More Proverbs of ",
+        {
+          "name": "Solomon"
+        }
       ]
     },
     {

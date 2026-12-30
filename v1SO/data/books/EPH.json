@@ -392,6 +392,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Alive with ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -529,6 +536,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "One in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -634,6 +648,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        },
+        " Is Our Cornerstone"
       ]
     },
     {
@@ -1216,6 +1237,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "New Life in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {

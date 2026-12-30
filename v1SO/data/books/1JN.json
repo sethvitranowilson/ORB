@@ -159,6 +159,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jesus"
+        },
+        " Our Advocate"
       ]
     },
     {
@@ -401,6 +407,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Beware of Opponents of ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
@@ -487,6 +500,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Remain in ",
+        {
+          "slot": "mashiach",
+          "form": "with_one"
+        }
       ]
     },
     {
