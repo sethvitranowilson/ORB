@@ -1329,35 +1329,18 @@ def build_tag_rules(names_path: Path | None, lexicon_path: Path | None) -> list:
         names_map = names_data.get("names") or {}
         all_keys_lower = {k.lower() for k in names_map}
 
-        for key, entry in names_map.items():
-            entry_variants = set()
-            if isinstance(entry, dict):
-                for v in entry.values():
-                    if isinstance(v, str) and _is_usable_variant(v):
-                        entry_variants.add(v.strip())
+  for key in names_map.keys():
+            if not isinstance(key, str) or not _is_usable_variant(key):
+                continue
+            key_clean = key.strip()
+            if key_clean.lower() in EXCLUDED_TAG_VARIANTS:
+                continue
 
             # Numbered keys like "Joseph2" or "Miriam9" get higher priority so base names don't hijack them.
-            has_variant_suffix = bool(VARIANT_KEY_SUFFIX_RE.search(key))
-            key_prio = 3 if has_variant_suffix else 2
-            candidates = [(key, key_prio)]
-            for variant in entry_variants:
-                if variant.lower() in EXCLUDED_TAG_VARIANTS:
-                    continue
-                if (
-                    has_variant_suffix
-                    and variant.lower() in all_keys_lower
-                    and variant.lower() != key.lower()
-                ):
-                    continue
-                candidates.append((variant, 1 if variant.lower() == key.lower() else 0))
-
-            for variant, priority in candidates:
-                if not _is_usable_variant(variant):
-                    continue
-                if variant.lower() in EXCLUDED_TAG_VARIANTS:
-                    continue
-                pattern = re.compile(rf"\b{re.escape(variant)}\b", re.IGNORECASE)
-                name_rules.append((len(variant), priority, pattern, {"name": key}))
+            has_variant_suffix = bool(VARIANT_KEY_SUFFIX_RE.search(key_clean))
+            priority = 3 if has_variant_suffix else 2
+            pattern = re.compile(rf"\b{re.escape(key_clean)}\b", re.IGNORECASE)
+            name_rules.append((len(key_clean), priority, pattern, {"name": key_clean}))
 
     if lexicon_path and lexicon_path.exists():
         lexicon_data = json.loads(lexicon_path.read_text(encoding="utf-8"))
