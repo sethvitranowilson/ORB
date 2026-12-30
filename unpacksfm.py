@@ -1327,7 +1327,6 @@ def build_tag_rules(names_path: Path | None, lexicon_path: Path | None) -> list:
     if names_path and names_path.exists():
         names_data = json.loads(names_path.read_text(encoding="utf-8"))
         names_map = names_data.get("names") or {}
-        all_keys_lower = {k.lower() for k in names_map}
 
   for key in names_map.keys():
             if not isinstance(key, str) or not _is_usable_variant(key):
