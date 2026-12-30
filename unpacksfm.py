@@ -60,13 +60,11 @@ CHAR_MARKERS = (
 )
 CHAR_MARKER_ALT = "|".join(CHAR_MARKERS)
 
-# Strip trailing disambiguation numbers from specific names while preserving the name,
-# and strip *N spelling-variant suffixes from any name token.
+# Strip trailing disambiguation/variant numbers from specific names while preserving the name.
 NUMBERED_NAME_PATTERN = re.compile(
-    r"\b(Jacob|Judah|Joseph|Rahhab|Miriam|Hebrew|Nazareth|Nazarene|Egypt|Jew|Thomas|Immanuel|Cainite|Shiloah)(?:\*\d+|\d+)\b"
+    r"\b(Jacob|Judah|Joseph|Rahhab|Miriam|Hebrew|Nazareth|Nazarene|Egypt|Jew|Thomas|Immanuel|Cainite|Shiloah)\d+\b"
 )
-ASTERISK_VARIANT_PATTERN = re.compile(r"(?<=\w)\*\d+(?=$|[^\w*])")
-VARIANT_KEY_SUFFIX_RE = re.compile(r"(?:\*\d+|\d+)$")
+VARIANT_KEY_SUFFIX_RE = re.compile(r"\d+$")
 
 BULLET_WORD_TO_ANCHOR: dict[str, str] = {}
 _BULLET_TERMS_SORTED: list[str] = []
@@ -327,8 +325,7 @@ def format_ordinal_book_title(text: str) -> str:
 def strip_numbered_names(text: str) -> str:
     def _repl_name(m: re.Match) -> str:
         return next((g for g in m.groups() if g is not None), m.group(0))
-    stripped = _replace_outside_tags(text, NUMBERED_NAME_PATTERN, _repl_name)
-    return _replace_outside_tags(stripped, ASTERISK_VARIANT_PATTERN, lambda _m: "")
+    return _replace_outside_tags(text, NUMBERED_NAME_PATTERN, _repl_name)
 
 
 def set_bullet_word_map(mapping: dict[str, str]) -> None:
@@ -1336,7 +1333,7 @@ def build_tag_rules(names_path: Path | None, lexicon_path: Path | None) -> list:
                     if isinstance(v, str) and _is_usable_variant(v):
                         entry_variants.add(v.strip())
 
-            # Numbered/variant keys like "Joseph2" or "Miriam9" get higher priority so base names don't hijack them.
+            # Numbered keys like "Joseph2" or "Miriam9" get higher priority so base names don't hijack them.
             has_variant_suffix = bool(VARIANT_KEY_SUFFIX_RE.search(key))
             key_prio = 3 if has_variant_suffix else 2
             candidates = [(key, key_prio)]
@@ -1464,7 +1461,7 @@ def process_sfm_file(
         book_code = infer_book_code(usfm_text, input_path, html_name)
         display_title = probe_parsed.get("book_name") or book_code
 
-    # 1) v1 HTML (numbered and *N variant suffixes stripped)
+    # 1) v1 HTML (numbered name suffixes stripped)
     v1_parsed = parse_usfm(usfm_text, strip_names=True)
     if mapped:
         if not v1_parsed.get("book_name"):
@@ -1549,3 +1546,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+```[cite: 1]
