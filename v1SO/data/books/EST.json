@@ -2324,7 +2324,7 @@
       },
       "; see ",
       {
-        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#24-12\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>"
+        "html": "<a href=\"2_Kings.html#24-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>"
       },
       "."
     ],
@@ -2357,7 +2357,7 @@
       },
       "; see ",
       {
-        "html": "<a h<a=\"\" href=\"e&lt;a href=\" r.html#6-2\"=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Esther 6:2</a>"
+        "html": "<a href=\"Esther.html#6-2\" rel=\"noopener noreferrer\" target=\"_blank\">Esther 6:2</a>"
       },
       "."
     ],
@@ -2441,7 +2441,7 @@
       },
       "; see ",
       {
-        "html": "<a h<a=\"\" href=\"e&lt;a href=\" r.html#2-21\"=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Esther 2:21</a>"
+        "html": "<a href=\"Esther.html#2-21\" rel=\"noopener noreferrer\" target=\"_blank\">Esther 2:21</a>"
       },
       "."
     ],

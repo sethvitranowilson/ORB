@@ -25012,7 +25012,7 @@
       },
       "; cited in ",
       {
-        "html": "<a e<a=\"\" href=\"s.html#12-5\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 12:5</a>"
+        "html": "<a href=\"Hebrews.html#12-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:5</a>"
       }
     ],
     "3-12": [
@@ -25023,7 +25023,7 @@
       },
       "; cited in ",
       {
-        "html": "<a e<a=\"\" href=\"s.html#12-6\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 12:6</a>"
+        "html": "<a href=\"Hebrews.html#12-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:6</a>"
       }
     ],
     "3-27": [
@@ -25041,11 +25041,11 @@
       },
       "; cited in ",
       {
-        "html": "<a a<a=\"\" e<a=\"\" href=\"s.html#4-6\" rel=\"noopener noreferrer\" target=\"_blank\">James 4:6</a>"
+        "html": "<a href=\"James.html#4-6\" rel=\"noopener noreferrer\" target=\"_blank\">James 4:6</a>"
       },
       " and ",
       {
-        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#5-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 5:5</a>"
+        "html": "<a href=\"1_Peter.html#5-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 5:5</a>"
       }
     ],
     "4-7": [
@@ -25068,7 +25068,7 @@
       },
       "; cited in ",
       {
-        "html": "<a e<a=\"\" href=\"s.html#12-13\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 12:13</a>"
+        "html": "<a href=\"Hebrews.html#12-13\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:13</a>"
       }
     ],
     "5-3": [
@@ -25236,7 +25236,7 @@
       },
       "parable and footnote at ",
       {
-        "html": "<a href=\"b&lt;a href=\" r<a=\"\" rel=\"noopener noreferrer\" s.html#1-1\"=\"\" target=\"_blank\" v<a=\"\">Proverbs 1:1</a>"
+        "html": "<a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>"
       }
     ],
     "10-6": [
@@ -25257,7 +25257,7 @@
     "10-12": [
       "See ",
       {
-        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#4-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:8</a>"
+        "html": "<a href=\"1_Peter.html#4-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:8</a>"
       }
     ],
     "11-31": [
@@ -25268,7 +25268,7 @@
       },
       " Cited in ",
       {
-        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#4-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:18</a>"
+        "html": "<a href=\"1_Peter.html#4-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:18</a>"
       }
     ],
     "13-14": [
@@ -25431,7 +25431,7 @@
       },
       "; see also ",
       {
-        "html": "<a _<a=\"\" href=\"s.html#9-7\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">2 Corinthians 9:7</a>"
+        "html": "<a href=\"2_Corinthians.html#9-7\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 9:7</a>"
       },
       "."
     ],
@@ -25508,7 +25508,7 @@
       },
       "parable and footnote at ",
       {
-        "html": "<a href=\"b&lt;a href=\" r<a=\"\" rel=\"noopener noreferrer\" s.html#1-1\"=\"\" target=\"_blank\" v<a=\"\">Proverbs 1:1</a>"
+        "html": "<a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>"
       }
     ],
     "25-7": [
@@ -25533,13 +25533,13 @@
       },
       "; cited in ",
       {
-        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#12-20\"=\"\" target=\"_blank\">Romans 12:20</a>"
+        "html": "<a href=\"Romans.html#12-20\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 12:20</a>"
       }
     ],
     "26-11": [
       "Cited in ",
       {
-        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#2-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 2:22</a>"
+        "html": "<a href=\"2_Peter.html#2-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 2:22</a>"
       }
     ],
     "26-23": [

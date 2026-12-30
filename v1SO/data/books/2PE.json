@@ -862,15 +862,15 @@
     ],
     "1-17": [
       {
-        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#17-5\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 17:5</a>"
+        "html": "<a href=\"Matthew.html#17-5\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 17:5</a>"
       },
       "; see also ",
       {
-        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#9-7\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:7</a>"
+        "html": "<a href=\"Mark.html#9-7\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:7</a>"
       },
       " and ",
       {
-        "html": "<a e.html#9-35\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 9:35</a>"
+        "html": "<a href=\"Luke.html#9-35\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:35</a>"
       },
       "."
     ],
@@ -939,13 +939,13 @@
     ],
     "2-22": [
       {
-        "html": "<a href=\"b&lt;a href=\" r<a=\"\" rel=\"noopener noreferrer\" s.html#26-11\"=\"\" target=\"_blank\" v<a=\"\">Proverbs 26:11</a>"
+        "html": "<a href=\"Proverbs.html#26-11\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 26:11</a>"
       }
     ],
     "3-3": [
       "See ",
       {
-        "html": "<a e.html#1-18\"=\"\" href=\"d&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Jude 1:18</a>"
+        "html": "<a href=\"Jude.html#1-18\" rel=\"noopener noreferrer\" target=\"_blank\">Jude 1:18</a>"
       },
       "."
     ],
@@ -959,7 +959,7 @@
     "3-8": [
       "See ",
       {
-        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#90-4\"=\"\" s<a=\"\" target=\"_blank\">Psalms 90:4</a>"
+        "html": "<a href=\"Psalms.html#90-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 90:4</a>"
       },
       "."
     ],

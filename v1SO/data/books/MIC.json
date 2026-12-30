@@ -5788,7 +5788,7 @@
     "5-2b": [
       "Cited in ",
       {
-        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#2-6\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 2:6</a>"
+        "html": "<a href=\"Matthew.html#2-6\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 2:6</a>"
       }
     ],
     "5-5": [
@@ -5829,11 +5829,11 @@
     "7-6": [
       "Cited in ",
       {
-        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#10-35\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 10:35–36</a>"
+        "html": "<a href=\"Matthew.html#10-35\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 10:35–36</a>"
       },
       "; see also ",
       {
-        "html": "<a e.html#12-53\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 12:53</a>"
+        "html": "<a href=\"Luke.html#12-53\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:53</a>"
       },
       "."
     ],

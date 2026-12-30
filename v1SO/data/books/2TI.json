@@ -1256,7 +1256,7 @@
     ],
     "2-19": [
       {
-        "html": "<a b<a=\"\" href=\"s.html#16-5\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Numbers 16:5</a>"
+        "html": "<a href=\"Numbers.html#16-5\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 16:5</a>"
       },
       " (see also Septuagint Greek)"
     ],
@@ -1314,7 +1314,7 @@
       },
       "; see ",
       {
-        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#18-2\"=\"\" target=\"_blank\">Acts 18:2</a>"
+        "html": "<a href=\"Acts.html#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 18:2</a>"
       },
       "."
     ],
