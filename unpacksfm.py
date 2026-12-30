@@ -60,10 +60,13 @@ CHAR_MARKERS = (
 )
 CHAR_MARKER_ALT = "|".join(CHAR_MARKERS)
 
-# Strip trailing disambiguation numbers from specific names while preserving the name.
+# Strip trailing disambiguation numbers from specific names while preserving the name,
+# and strip *N spelling-variant suffixes from any name token.
 NUMBERED_NAME_PATTERN = re.compile(
-    r"\b(Miriam)\d+\b|\b(Jacob)\d+\b|\b(Judah)\d+\b|\b(Joseph)\d+\b|\b(Rahhab)\d+\b|\b(Hebrew)\d+\b|\b(Nazareth)\d+\b|\b(Nazarene)\d+\b|\b(Egypt)\d+\b|\b(Jew)\d+\b|\b(Thomas)\d+\b|\b(Immanuel)\d+\b|\b(Cainite)\d+\b|\b(Shiloah)\d+\b"
+    r"\b(Jacob|Judah|Joseph|Rahhab|Miriam|Hebrew|Nazareth|Nazarene|Egypt|Jew|Thomas|Immanuel|Cainite|Shiloah)(?:\*\d+|\d+)\b"
 )
+ASTERISK_VARIANT_PATTERN = re.compile(r"(?<=\w)\*\d+(?=$|[^\w*])")
+VARIANT_KEY_SUFFIX_RE = re.compile(r"(?:\*\d+|\d+)$")
 
 BULLET_WORD_TO_ANCHOR: dict[str, str] = {}
 _BULLET_TERMS_SORTED: list[str] = []
@@ -324,17 +327,8 @@ def format_ordinal_book_title(text: str) -> str:
 def strip_numbered_names(text: str) -> str:
     def _repl_name(m: re.Match) -> str:
         return next((g for g in m.groups() if g is not None), m.group(0))
-    return _replace_outside_tags(text, NUMBERED_NAME_PATTERN, _repl_name)
-
-
-def strip_numbered_names_in_json(obj):
-    if isinstance(obj, str):
-        return strip_numbered_names(obj)
-    if isinstance(obj, list):
-        return [strip_numbered_names_in_json(item) for item in obj]
-    if isinstance(obj, dict):
-        return {k: strip_numbered_names_in_json(v) for k, v in obj.items()}
-    return obj
+    stripped = _replace_outside_tags(text, NUMBERED_NAME_PATTERN, _repl_name)
+    return _replace_outside_tags(stripped, ASTERISK_VARIANT_PATTERN, lambda _m: "")
 
 
 def set_bullet_word_map(mapping: dict[str, str]) -> None:
@@ -425,7 +419,7 @@ def move_footnotes_outside_closing_quotes(soup: BeautifulSoup) -> None:
             nxt.extract()
 
 
-def normalize_inline_char_markers(text: str) -> str:
+def normalize_inline_char_markers(text: str, strip_names: bool = False) -> str:
     text = strip_all_double_bullets(text)
     cleaned = re.sub(r"\\\+?x\s+.*?\\\+?x\*", "", text)
     cleaned = re.sub(r"\\\+?fig\s+.*?\\\+?fig\*", "", cleaned)
@@ -481,7 +475,8 @@ def normalize_inline_char_markers(text: str) -> str:
     cleaned = re.sub(rf"\\\+?(?:{CHAR_MARKER_ALT})\*", "", cleaned)
     cleaned = re.sub(rf"\\\+?(?:{CHAR_MARKER_ALT})\b\s*", "", cleaned)
 
-    cleaned = strip_numbered_names(cleaned)
+    if strip_names:
+        cleaned = strip_numbered_names(cleaned)
     cleaned = linkify_bullet_notes(cleaned)
     return clean_text(cleaned)
 
@@ -527,7 +522,7 @@ def append_parsed_html_fragment(parent: Tag, html_fragment: str) -> None:
         parent.append(child.extract())
 
 
-def tokenize_inline_parts(line: str, chap_num: str, current_verse: str, parts: list) -> None:
+def tokenize_inline_parts(line: str, chap_num: str, current_verse: str, parts: list, strip_names: bool = False) -> None:
     tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", line)
     for tok in tokens:
         if not tok:
@@ -543,17 +538,17 @@ def tokenize_inline_parts(line: str, chap_num: str, current_verse: str, parts: l
             ref_label = fr_match.group(1).strip() if fr_match else (current_verse or f"{chap_num}:0")
             ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
             raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
-            raw_note = normalize_inline_char_markers(raw_note)
+            raw_note = normalize_inline_char_markers(raw_note, strip_names=strip_names)
             note_body = format_footnote_text(raw_note)
             parts.append(("fn", (chap_num, current_verse or ref_label, ref_label, note_body)))
             continue
-        txt = normalize_inline_char_markers(tok)
+        txt = normalize_inline_char_markers(tok, strip_names=strip_names)
         if txt:
             txt = linkify_bullet_notes(txt)
             parts.append(("text", txt))
 
 
-def parse_usfm(usfm_text: str) -> dict:
+def parse_usfm(usfm_text: str, strip_names: bool = False) -> dict:
     picker_book_name = ""
     display_book_name = ""
     chapters: list[dict] = []
@@ -593,10 +588,10 @@ def parse_usfm(usfm_text: str) -> dict:
             continue
 
         if line.startswith("\\h "):
-            picker_book_name = strip_numbered_names(normalize_inline_char_markers(line[3:]))
+            picker_book_name = normalize_inline_char_markers(line[3:], strip_names=strip_names)
             continue
         if re.match(r"^\\mt\d*\b", line):
-            title_txt = strip_numbered_names(normalize_inline_char_markers(re.sub(r"^\\mt\d*\s*", "", line)))
+            title_txt = normalize_inline_char_markers(re.sub(r"^\\mt\d*\s*", "", line), strip_names=strip_names)
             if title_txt and not display_book_name:
                 display_book_name = title_txt
             continue
@@ -617,7 +612,7 @@ def parse_usfm(usfm_text: str) -> dict:
             pending_stanza_break = False
             ms_body = re.sub(r"^\\ms\d*\s*", "", line)
             mr_split = re.split(r"\s*(?=\\mr\b)", ms_body, maxsplit=1)
-            ms_text = normalize_inline_char_markers(mr_split[0])
+            ms_text = normalize_inline_char_markers(mr_split[0], strip_names=strip_names)
             if ms_text:
                 current_chapter["items"].append({"type": "heading", "level": 0, "text": ms_text})
             if len(mr_split) == 2 and mr_split[1]:
@@ -628,7 +623,7 @@ def parse_usfm(usfm_text: str) -> dict:
         if re.match(r"^\\mr\b", line):
             current_block = None
             pending_stanza_break = False
-            mr_text = normalize_inline_char_markers(re.sub(r"^\\mr\s*", "", line))
+            mr_text = normalize_inline_char_markers(re.sub(r"^\\mr\s*", "", line), strip_names=strip_names)
             if mr_text:
                 mr_blk = start_block(marker="mr", stanza_break=False)
                 mr_blk["parts"].append(("text", mr_text))
@@ -641,7 +636,7 @@ def parse_usfm(usfm_text: str) -> dict:
             d_raw = re.sub(r"^\\d\s*", "", line)
             if d_raw:
                 d_blk = start_block(marker="descriptivetitle", stanza_break=False)
-                tokenize_inline_parts(d_raw, current_chapter["num"], current_verse, d_blk["parts"])
+                tokenize_inline_parts(d_raw, current_chapter["num"], current_verse, d_blk["parts"], strip_names=strip_names)
                 current_block = None
             continue
 
@@ -653,15 +648,18 @@ def parse_usfm(usfm_text: str) -> dict:
             current_chapter["items"].append({
                 "type": "heading",
                 "level": level,
-                "text": strip_numbered_names(normalize_inline_char_markers(s_match.group(2))),
+                "text": normalize_inline_char_markers(s_match.group(2), strip_names=strip_names),
             })
             continue
 
         if line.startswith("\\r "):
             current_block = None
+            ref_txt = clean_text(line[3:])
+            if strip_names:
+                ref_txt = strip_numbered_names(ref_txt)
             current_chapter["items"].append({
                 "type": "section_ref",
-                "text": strip_numbered_names(clean_text(line[3:])),
+                "text": ref_txt,
             })
             continue
 
@@ -703,14 +701,14 @@ def parse_usfm(usfm_text: str) -> dict:
                 ref_label = fr_match.group(1).strip() if fr_match else current_verse
                 ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
                 raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
-                raw_note = normalize_inline_char_markers(raw_note)
+                raw_note = normalize_inline_char_markers(raw_note, strip_names=strip_names)
                 note_body = format_footnote_text(raw_note)
                 if current_block is None:
                     current_block = start_block(marker=current_marker, stanza_break=False)
                 current_block["parts"].append(("fn", (current_chapter["num"], current_verse or ref_label, ref_label, note_body)))
                 continue
 
-            txt = normalize_inline_char_markers(tok)
+            txt = normalize_inline_char_markers(tok, strip_names=strip_names)
             if txt:
                 txt = linkify_bullet_notes(txt)
                 if current_block is None:
@@ -718,8 +716,11 @@ def parse_usfm(usfm_text: str) -> dict:
                     pending_stanza_break = False
                 current_block["parts"].append(("text", txt))
 
-    final_display = strip_numbered_names(display_book_name or picker_book_name or "Haggai")
-    final_picker = strip_numbered_names(picker_book_name or final_display)
+    final_display = display_book_name or picker_book_name or "Haggai"
+    final_picker = picker_book_name or final_display
+    if strip_names:
+        final_display = strip_numbered_names(final_display)
+        final_picker = strip_numbered_names(final_picker)
     return {"book_name": final_display, "picker_book_name": final_picker, "chapters": chapters}
 
 
@@ -1335,12 +1336,13 @@ def build_tag_rules(names_path: Path | None, lexicon_path: Path | None) -> list:
                     if isinstance(v, str) and _is_usable_variant(v):
                         entry_variants.add(v.strip())
 
-            # Numbered keys like "Joseph2" get higher priority so "Joseph" doesn't hijack them.
-            key_prio = 3 if re.search(r"\d+$", key) else 2
+            # Numbered/variant keys like "Joseph2" or "Miriam9" get higher priority so base names don't hijack them.
+            has_variant_suffix = bool(VARIANT_KEY_SUFFIX_RE.search(key))
+            key_prio = 3 if has_variant_suffix else 2
             candidates = [(key, key_prio)]
             for variant in entry_variants:
                 if (
-                    re.search(r"\d+$", key)
+                    has_variant_suffix
                     and variant.lower() in all_keys_lower
                     and variant.lower() != key.lower()
                 ):
@@ -1452,29 +1454,37 @@ def process_sfm_file(
     set_bullet_word_map(load_bullet_notes(resolved_bullet_path))
 
     usfm_text = input_path.read_text(encoding="utf-8")
-    parsed = parse_usfm(usfm_text)
 
     mapped = match_book_prefix(input_path)
     if mapped:
         book_code, html_name, display_title = mapped
-        if not parsed.get("book_name"):
-            parsed["book_name"] = display_title
-        if not parsed.get("picker_book_name"):
-            parsed["picker_book_name"] = display_title
     else:
-        html_name = get_output_filename(parsed)
+        probe_parsed = parse_usfm(usfm_text, strip_names=True)
+        html_name = get_output_filename(probe_parsed)
         book_code = infer_book_code(usfm_text, input_path, html_name)
+        display_title = probe_parsed.get("book_name") or book_code
 
-    # 1) v1 HTML (numbered names stripped)
+    # 1) v1 HTML (numbered and *N variant suffixes stripped)
+    v1_parsed = parse_usfm(usfm_text, strip_names=True)
+    if mapped:
+        if not v1_parsed.get("book_name"):
+            v1_parsed["book_name"] = display_title
+        if not v1_parsed.get("picker_book_name"):
+            v1_parsed["picker_book_name"] = display_title
     html_dir.mkdir(parents=True, exist_ok=True)
     html_out_path = html_dir / html_name
-    html_out_path.write_text(render_html(parsed, output_filename=html_name, strip_numbers=True), encoding="utf-8")
+    html_out_path.write_text(render_html(v1_parsed, output_filename=html_name, strip_numbers=True), encoding="utf-8")
 
-    # 2) v1SO JSON (keep digits for tagging, then strip from final JSON text/titles/footnotes)
-    numbered_html = render_html(parsed, output_filename=html_name, strip_numbers=False)
+    # 2) v1SO JSON (preserve variant keys like Miriam9 for tagging and app.js resolution)
+    so_parsed = parse_usfm(usfm_text, strip_names=False)
+    if mapped:
+        if not so_parsed.get("book_name"):
+            so_parsed["book_name"] = display_title
+        if not so_parsed.get("picker_book_name"):
+            so_parsed["picker_book_name"] = display_title
+    numbered_html = render_html(so_parsed, output_filename=html_name, strip_numbers=False)
     book_json = parse_html_to_book_json(numbered_html, book_code)
     final_json = book_json if no_tag else tag_book_data(book_json, rules)
-    final_json = strip_numbered_names_in_json(final_json)
 
     books_dir = data_dir / "books"
     books_dir.mkdir(parents=True, exist_ok=True)
@@ -1539,3 +1549,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+```[cite: 1]
