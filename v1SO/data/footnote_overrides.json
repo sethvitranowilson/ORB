@@ -1,0 +1,16 @@
+{
+  "MAT:1-5": {
+    "traditional": "Greek <span class=\"tl\">Rakhab</span>. The name of the woman Rahab (Hebrew <span class=\"tl\">Raḥab</span>) is a different name in Hebrew from Rahab the mythical sea monster that represents Egypt (Hebrew <span class=\"tl\">Rahab</span>)."
+  },
+"MAT:1-16": {
+    "traditional": [
+      "Or ",
+      { "fmt": "fqa", "text": "Miriam" },
+      "; ",
+      { "fmt": "fq", "text": "Mary" },
+      " is simply the English transliteration of the Greek name ",
+      { "fmt": "tl", "text": "Maria(m)" },
+      ", which itself is the transliteration of the Hebrew name for Miriam, the sister of Moses."
+    ]
+  }
+}
