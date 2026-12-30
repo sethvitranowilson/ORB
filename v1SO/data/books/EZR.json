@@ -2153,11 +2153,7 @@
         {
           "name": "Joshua9"
         },
-        " and his sons and brothers, Kadmiel and his sons (descendants of ",
-        {
-          "name": "Judah"
-        },
-        "),",
+        " and his sons and brothers, Kadmiel and his sons (descendants of Yehudah),",
         {
           "fn": "3-9"
         },
@@ -5428,11 +5424,7 @@
         {
           "name": "Eliezer"
         },
-        ", Isshijah, Malchijah, Shemaiah, ",
-        {
-          "name": "Simeon"
-        },
-        ", ",
+        ", Isshijah, Malchijah, Shemaiah, Shimeon, ",
         {
           "c": 10,
           "v": 32
@@ -5888,11 +5880,7 @@
         "name": "Judah",
         "fmt": "fqa"
       },
-      "; that is, most likely, sons of ",
-      {
-        "name": "Judah"
-      },
-      ", another name for ",
+      "; that is, most likely, sons of Yehudah, another name for ",
       {
         "fmt": "fqa",
         "text": "Hodevah"

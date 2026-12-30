@@ -384,11 +384,7 @@
         {
           "name": "David"
         },
-        ". And the virgin’s name was ",
-        {
-          "name": "Miriam9"
-        },
-        ".",
+        ". And the virgin’s name was Miriam.",
         {
           "fn": "1-27"
         },
@@ -18779,8 +18775,8 @@
     "5-10": [
       "Traditionally ",
       {
-        "name": "Jacob9",
-        "fmt": "fqa"
+        "fmt": "fqa",
+        "text": "James"
       },
       "; Greek ",
       {

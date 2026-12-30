@@ -23511,10 +23511,7 @@
       "type": "p",
       "c": 30,
       "parts": [
-        {
-          "name": "Rahhab9"
-        },
-        " Who Sits Still.",
+        "Rahab Who Sits Still.",
         {
           "fn": "30-7"
         }
@@ -43593,10 +43590,7 @@
       "type": "p",
       "c": 51,
       "parts": [
-        "Was it not you who cut ",
-        {
-          "name": "Rahhab9"
-        },
+        "Was it not you who cut Rahab",
         {
           "fn": "51-9"
         },
@@ -57822,12 +57816,8 @@
     "30-7": [
       "Hebrew ",
       {
-        "name": "Rahhab9",
-        "fmt": "tl"
-      },
-      {
         "fmt": "tl",
-        "text": "-hem-shebeth"
+        "text": "Rahab-hem-shebeth"
       }
     ],
     "30-32": [
@@ -58426,10 +58416,7 @@
       }
     ],
     "51-9": [
-      {
-        "name": "Rahhab9"
-      },
-      " is the name of a mythical sea monster associated with Egypt; its name means “proud one.”"
+      "Rahab is the name of a mythical sea monster associated with Egypt; its name means “proud one.”"
     ],
     "51-16": [
       "Or ",

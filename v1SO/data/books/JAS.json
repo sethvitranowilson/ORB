@@ -11,12 +11,6 @@
       "classes": [
         "center",
         "add"
-      ],
-      "text_parts": [
-        "A Greeting from ",
-        {
-          "name": "Jacob9"
-        }
       ]
     },
     {
@@ -635,11 +629,7 @@
           "c": 2,
           "v": 25
         },
-        "In the same way, was not even ",
-        {
-          "name": "Rahhab9"
-        },
-        " the prostitute justified by her actions when she welcomed the messengers and sent them off on another route? ",
+        "In the same way, was not even Rahab the prostitute justified by her actions when she welcomed the messengers and sent them off on another route? ",
         {
           "c": 2,
           "v": 26
@@ -1328,8 +1318,8 @@
     "1-1": [
       "Traditionally ",
       {
-        "name": "Jacob9",
-        "fmt": "fqa"
+        "fmt": "fqa",
+        "text": "James"
       },
       "; Greek ",
       {

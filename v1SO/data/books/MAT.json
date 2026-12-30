@@ -858,11 +858,7 @@
         {
           "name": "Joseph"
         },
-        ", the husband of ",
-        {
-          "name": "Miriam9"
-        },
-        ",",
+        ", the husband of Miriam,",
         {
           "fn": "1-16"
         }
@@ -10125,11 +10121,7 @@
         {
           "name": "John"
         },
-        " the brother of ",
-        {
-          "name": "Jacob9"
-        },
-        ", and led them up a high mountain by themselves. ",
+        " the brother of James, and led them up a high mountain by themselves. ",
         {
           "c": 17,
           "v": 2
@@ -18037,36 +18029,28 @@
     "1-5": [
       "Greek ",
       {
-        "name": "Rahhab9",
-        "fmt": "tl"
+        "fmt": "tl",
+        "text": "Rakhab"
       },
       ", traditionally ",
       {
-        "name": "Rahhab9",
-        "fmt": "fqa"
+        "fmt": "fqa",
+        "text": "Rahab"
       },
       " but spelled ",
       {
         "name": "Rahhab",
         "fmt": "fq"
       },
-      " here to distinguish between ",
+      " here to distinguish between Rahab the woman (Hebrew ",
       {
-        "name": "Rahhab9"
+        "fmt": "tl",
+        "text": "Raḥab"
       },
-      " the woman (Hebrew ",
+      ") and Rahab the mythical sea monster that represents Egypt (Hebrew ",
       {
-        "name": "Rahhab",
-        "fmt": "tl"
-      },
-      ") and ",
-      {
-        "name": "Rahhab9"
-      },
-      " the mythical sea monster that represents Egypt (Hebrew ",
-      {
-        "name": "Rahhab9",
-        "fmt": "tl"
+        "fmt": "tl",
+        "text": "Rahab"
       },
       "; see for example <a href=\"Psalms.html#89-10\" rel=\"noopener noreferrer\" target=\"_blank\">Psalm 89:10</a>)"
     ],
@@ -18343,8 +18327,8 @@
     "4-21": [
       "Traditionally ",
       {
-        "name": "Jacob9",
-        "fmt": "fqa"
+        "fmt": "fqa",
+        "text": "James"
       },
       "; Greek ",
       {
@@ -18850,11 +18834,7 @@
       "See <a href=\"Daniel.html#12-3\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:3</a>."
     ],
     "13-55": [
-      "BYZ and TR ",
-      {
-        "name": "Joey"
-      },
-      "; see <a href=\"Mark.html#6-3\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:3</a>."
+      "BYZ and TR Joses; see <a href=\"Mark.html#6-3\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:3</a>."
     ],
     "14-2": [
       "More literally ",

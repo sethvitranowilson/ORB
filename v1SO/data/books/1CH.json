@@ -3573,11 +3573,7 @@
           "fmt": "add",
           "text": "Mered’s wife Bithiah"
         },
-        " gave birth to ",
-        {
-          "name": "Miriam9"
-        },
-        ", Shammai, and Ishbah the father of Eshtemoa. ",
+        " gave birth to Miriam, Shammai, and Ishbah the father of Eshtemoa. ",
         {
           "c": 4,
           "v": 18
@@ -4516,11 +4512,7 @@
         {
           "name": "Aaron"
         },
-        ", Moses, and ",
-        {
-          "name": "Miriam9"
-        },
-        "."
+        ", Moses, and Miriam."
       ],
       "classes": [
         "li2",

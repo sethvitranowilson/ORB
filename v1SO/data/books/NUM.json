@@ -6258,11 +6258,7 @@
         "add"
       ],
       "text_parts": [
-        "The Complaint of ",
-        {
-          "name": "Miriam9"
-        },
-        " and ",
+        "The Complaint of Miriam and ",
         {
           "name": "Aaron"
         }
@@ -6280,11 +6276,7 @@
           "c": 12,
           "v": 1
         },
-        "Then ",
-        {
-          "name": "Miriam9"
-        },
-        " and ",
+        "Then Miriam and ",
         {
           "name": "Aaron"
         },
@@ -6341,11 +6333,7 @@
         {
           "name": "Aaron"
         },
-        ", and ",
-        {
-          "name": "Miriam9"
-        },
-        ", “You three, come out to the meeting tent.” So the three went out, ",
+        ", and Miriam, “You three, come out to the meeting tent.” So the three went out, ",
         {
           "c": 12,
           "v": 5
@@ -6359,11 +6347,7 @@
         {
           "name": "Aaron"
         },
-        " and ",
-        {
-          "name": "Miriam9"
-        },
-        ". When both of them had stepped forward, ",
+        " and Miriam. When both of them had stepped forward, ",
         {
           "c": 12,
           "v": 6
@@ -6504,11 +6488,7 @@
           "c": 12,
           "v": 10
         },
-        "As the cloud lifted from above the Tent, suddenly ",
-        {
-          "name": "Miriam9"
-        },
-        " became leprous,",
+        "As the cloud lifted from above the Tent, suddenly Miriam became leprous,",
         {
           "fn": "12-10"
         },
@@ -6578,11 +6558,7 @@
           "c": 12,
           "v": 15
         },
-        "So ",
-        {
-          "name": "Miriam9"
-        },
-        " was confined outside the camp for seven days, and the people did not move on until she was brought in again. ",
+        "So Miriam was confined outside the camp for seven days, and the people did not move on until she was brought in again. ",
         {
           "c": 12,
           "v": 16
@@ -10114,11 +10090,7 @@
         {
           "name": "Israel"
         },
-        " entered the Wilderness of Zin and stayed in Kadesh. There ",
-        {
-          "name": "Miriam9"
-        },
-        " died and was buried."
+        " entered the Wilderness of Zin and stayed in Kadesh. There Miriam died and was buried."
       ],
       "classes": [
         "m",
@@ -13319,11 +13291,7 @@
       "type": "p",
       "c": 24,
       "parts": [
-        "and strike down all the sons of ",
-        {
-          "name": "Seth"
-        },
-        "."
+        "and strike down all the sons of Sheth."
       ],
       "classes": [
         "q2"
@@ -15715,11 +15683,7 @@
         {
           "name": "Aaron"
         },
-        ", Moses, and their sister ",
-        {
-          "name": "Miriam9"
-        },
-        ". ",
+        ", Moses, and their sister Miriam. ",
         {
           "c": 26,
           "v": 60

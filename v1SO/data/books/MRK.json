@@ -1603,10 +1603,7 @@
           "c": 3,
           "v": 17
         },
-        {
-          "name": "Jacob9"
-        },
-        " son of ",
+        "James son of ",
         {
           "name": "Zebedee"
         },
@@ -6488,11 +6485,7 @@
         "add"
       ],
       "text_parts": [
-        "The Request of ",
-        {
-          "name": "Jacob9"
-        },
-        " and ",
+        "The Request of James and ",
         {
           "name": "John"
         }
@@ -11356,8 +11349,8 @@
     "1-19": [
       "Traditionally ",
       {
-        "name": "Jacob9",
-        "fmt": "fqa"
+        "fmt": "fqa",
+        "text": "James"
       },
       "; Greek ",
       {

@@ -46119,10 +46119,7 @@
           "c": 87,
           "v": 4
         },
-        "“I will mention ",
-        {
-          "name": "Rahhab9"
-        },
+        "“I will mention Rahab",
         {
           "fn": "87-4"
         },
@@ -47146,11 +47143,7 @@
           "c": 89,
           "v": 10
         },
-        "You crushed ",
-        {
-          "name": "Rahhab9"
-        },
-        " like a carcass;"
+        "You crushed Rahab like a carcass;"
       ],
       "classes": [
         "q1"
@@ -81680,8 +81673,8 @@
     ],
     "87-4": [
       {
-        "name": "Rahhab9",
-        "fmt": "fq"
+        "fmt": "fq",
+        "text": "Rahab"
       },
       " is a poetic name for Egypt."
     ],
