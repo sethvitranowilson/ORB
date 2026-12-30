@@ -3086,9 +3086,12 @@
           "c": 6,
           "v": 3
         },
-        "Isn’t this the carpenter, the son of •",
+        "Isn’t this the carpenter, the son of ",
         {
-          "name": "Miriam9"
+          "note": "Miriam"
+        },
+        {
+          "name": "Miriam"
         },
         " and the brother of ",
         {
@@ -10474,13 +10477,16 @@
           "c": 15,
           "v": 40
         },
-        "And there were also women watching from a distance. Among them were •",
+        "And there were also women watching from a distance. Among them were ",
         {
-          "name": "Miriam9"
+          "note": "Miriam"
+        },
+        {
+          "name": "Miriam"
         },
         " the Magdalene, ",
         {
-          "name": "Miriam9"
+          "name": "Miriam"
         },
         " the mother of ",
         {
@@ -10617,11 +10623,11 @@
           "v": 47
         },
         {
-          "name": "Miriam9"
+          "name": "Miriam"
         },
         " the Magdalene and ",
         {
-          "name": "Miriam9"
+          "name": "Miriam"
         },
         " ",
         {
@@ -10666,13 +10672,16 @@
           "c": 16,
           "v": 1
         },
-        "When the Sabbath was over, •",
+        "When the Sabbath was over, ",
         {
-          "name": "Miriam9"
+          "note": "Miriam"
+        },
+        {
+          "name": "Miriam"
         },
         " the Magdalene, ",
         {
-          "name": "Miriam9"
+          "name": "Miriam"
         },
         " the mother of ",
         {
@@ -10797,7 +10806,7 @@
         },
         " he appeared first to ",
         {
-          "name": "Miriam9"
+          "name": "Miriam"
         },
         " the Magdalene, from whom he had driven out seven demons. ",
         {

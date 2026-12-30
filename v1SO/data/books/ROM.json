@@ -6106,9 +6106,12 @@
           "c": 16,
           "v": 6
         },
-        "Greet •",
+        "Greet ",
         {
-          "name": "Miriam9"
+          "note": "Miriam"
+        },
+        {
+          "name": "Miriam"
         },
         ", who has worked very hard for you."
       ],
