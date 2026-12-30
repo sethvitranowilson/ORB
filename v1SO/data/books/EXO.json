@@ -19363,7 +19363,8 @@
       },
       " is a variant of ",
       {
-        "name": "Zerah"
+        "name": "Zerah",
+        "fmt": "fqa"
       },
       " (see <a href=\"Numbers.html#26-13\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 26:13</a> and <a href=\"1_Chronicles.html#4-24\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 4:24</a>)."
     ],
@@ -19876,7 +19877,8 @@
     ],
     "18-4": [
       {
-        "name": "Eliezer"
+        "name": "Eliezer",
+        "fmt": "fq"
       },
       " means ",
       {

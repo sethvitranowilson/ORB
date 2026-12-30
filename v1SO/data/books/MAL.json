@@ -1295,7 +1295,8 @@
         "text": ", the God of "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

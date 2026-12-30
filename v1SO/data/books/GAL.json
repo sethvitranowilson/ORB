@@ -2042,7 +2042,8 @@
         "text": "God the Father and our Lord "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -2109,7 +2110,8 @@
         "text": "the blessing of "
       },
       {
-        "name": "Abraham"
+        "name": "Abraham",
+        "fmt": "fqa"
       }
     ],
     "3-16": [

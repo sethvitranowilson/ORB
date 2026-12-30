@@ -669,7 +669,8 @@
         "text": "the grace of our God and Lord, "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

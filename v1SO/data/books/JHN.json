@@ -6053,7 +6053,8 @@
         },
         " had already determined that anyone who confessed ",
         {
-          "name": "Jesus"
+          "name": "Jesus",
+          "fmt": "add"
         },
         " as ",
         {
@@ -13487,14 +13488,16 @@
         "text": "When therefore "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
         "text": " knew that the Pharisees had heard that "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       "; NE, WH, BYZ, and TR ",
       {
@@ -13502,7 +13505,8 @@
         "text": "When therefore the Lord knew that the Pharisees had heard that "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       }
     ],
     "4-6": [
@@ -13725,7 +13729,8 @@
         "text": "³⁸“Lord, I believe.”... ³⁹Then "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fq"
       },
       {
         "fmt": "fq",
@@ -13905,7 +13910,8 @@
         "text": "was reclining in the bosom of "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       }
     ],
     "13-32": [

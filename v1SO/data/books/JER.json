@@ -45812,7 +45812,8 @@
         "text": "up for "
       },
       {
-        "name": "David"
+        "name": "David",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -45832,7 +45833,8 @@
     ],
     "24-1": [
       {
-        "name": "Jeconiah"
+        "name": "Jeconiah",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -45953,7 +45955,8 @@
         "text": "according to all the words of "
       },
       {
-        "name": "Jeremiah"
+        "name": "Jeremiah",
+        "fmt": "fqa"
       }
     ],
     "27-1": [
@@ -45976,7 +45979,8 @@
     ],
     "27-20": [
       {
-        "name": "Jeconiah"
+        "name": "Jeconiah",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -45987,7 +45991,8 @@
     ],
     "28-4": [
       {
-        "name": "Jeconiah"
+        "name": "Jeconiah",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -45998,7 +46003,8 @@
     ],
     "29-2": [
       {
-        "name": "Jeconiah"
+        "name": "Jeconiah",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -46185,14 +46191,16 @@
         "text": "restore the fortunes of "
       },
       {
-        "name": "Judah"
+        "name": "Judah",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
         "text": " and "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       }
     ],
     "33-11": [
@@ -46534,7 +46542,8 @@
     "46-25": [
       "More literally ",
       {
-        "name": "Amon"
+        "name": "Amon",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

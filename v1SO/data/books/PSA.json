@@ -80526,7 +80526,8 @@
         "text": "who seek your face, O "
       },
       {
-        "name": "Jacob"
+        "name": "Jacob",
+        "fmt": "fqa"
       }
     ],
     "25-25:0": [
@@ -81592,7 +81593,8 @@
         "text": "in "
       },
       {
-        "name": "Joseph"
+        "name": "Joseph",
+        "fmt": "fqa"
       }
     ],
     "81-7": [
@@ -81665,7 +81667,8 @@
         "text": "restored the fortunes of "
       },
       {
-        "name": "Jacob"
+        "name": "Jacob",
+        "fmt": "fqa"
       }
     ],
     "87-1": [
@@ -81677,7 +81680,8 @@
     ],
     "87-4": [
       {
-        "name": "Rahhab9"
+        "name": "Rahhab9",
+        "fmt": "fq"
       },
       " is a poetic name for Egypt."
     ],
@@ -82180,7 +82184,8 @@
         "text": "O house of "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       }
     ],
     "115-18": [
@@ -82462,7 +82467,8 @@
         "text": "for the God of "
       },
       {
-        "name": "Jacob"
+        "name": "Jacob",
+        "fmt": "fqa"
       },
       "; see <a href=\"Acts.html#7-46\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:46</a>."
     ],

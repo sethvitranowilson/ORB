@@ -18029,22 +18029,26 @@
       },
       ", a variant of ",
       {
-        "name": "Ram"
+        "name": "Ram",
+        "fmt": "fqa"
       },
       "; also in verse 4; see <a href=\"1_Chronicles.html#2-9\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:9–10</a>."
     ],
     "1-5": [
       "Greek ",
       {
-        "name": "Rahhab9"
+        "name": "Rahhab9",
+        "fmt": "tl"
       },
       ", traditionally ",
       {
-        "name": "Rahhab9"
+        "name": "Rahhab9",
+        "fmt": "fqa"
       },
       " but spelled ",
       {
-        "name": "Rahhab"
+        "name": "Rahhab",
+        "fmt": "fq"
       },
       " here to distinguish between ",
       {
@@ -18052,7 +18056,8 @@
       },
       " the woman (Hebrew ",
       {
-        "name": "Rahhab"
+        "name": "Rahhab",
+        "fmt": "tl"
       },
       ") and ",
       {
@@ -18060,18 +18065,21 @@
       },
       " the mythical sea monster that represents Egypt (Hebrew ",
       {
-        "name": "Rahhab9"
+        "name": "Rahhab9",
+        "fmt": "tl"
       },
       "; see for example <a href=\"Psalms.html#89-10\" rel=\"noopener noreferrer\" target=\"_blank\">Psalm 89:10</a>)"
     ],
     "1-7": [
       "Greek ",
       {
-        "name": "Asaph"
+        "name": "Asaph",
+        "fmt": "tl"
       },
       ", a variant of ",
       {
-        "name": "Asa"
+        "name": "Asa",
+        "fmt": "fqa"
       },
       "; also in verse 8; see <a href=\"1_Chronicles.html#3-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 3:10</a>."
     ],
@@ -18083,7 +18091,8 @@
       },
       ", a variant spelling of ",
       {
-        "name": "Amon"
+        "name": "Amon",
+        "fmt": "fqa"
       },
       "; twice in this verse; see <a href=\"1_Chronicles.html#3-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 3:14</a>."
     ],
@@ -18101,7 +18110,8 @@
     ],
     "1-21": [
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -18121,7 +18131,8 @@
         "text": "they will call his name "
       },
       {
-        "name": "Immanuel"
+        "name": "Immanuel",
+        "fmt": "fqa"
       },
       "; <a href=\"",
       {
@@ -18332,7 +18343,8 @@
     "4-21": [
       "Traditionally ",
       {
-        "name": "Jacob9"
+        "name": "Jacob9",
+        "fmt": "fqa"
       },
       "; Greek ",
       {
@@ -18586,7 +18598,8 @@
     "10-4": [
       "More literally ",
       {
-        "name": "Simon"
+        "name": "Simon",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -18974,20 +18987,23 @@
     "16-17": [
       "More literally ",
       {
-        "name": "Simon"
+        "name": "Simon",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
         "text": " Bar-"
       },
       {
-        "name": "Jonah"
+        "name": "Jonah",
+        "fmt": "fqa"
       }
     ],
     "16-21": [
       "NE and WH ",
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -19538,7 +19554,8 @@
         "text": "“Friend,” "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -19597,7 +19614,8 @@
     "27-16": [
       "SBL and NA ",
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

@@ -25762,7 +25762,8 @@
         "text": "Son of "
       },
       {
-        "name": "Adam"
+        "name": "Adam",
+        "fmt": "fqa"
       },
       "; here and throughout Ezekiel"
     ],
@@ -26205,7 +26206,8 @@
         "text": "let no "
       },
       {
-        "name": "Lot"
+        "name": "Lot",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -26311,7 +26313,8 @@
         "text": "—and "
       },
       {
-        "name": "Dan"
+        "name": "Dan",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -26613,7 +26616,8 @@
         "text": "restore the fortunes of "
       },
       {
-        "name": "Jacob"
+        "name": "Jacob",
+        "fmt": "fqa"
       }
     ],
     "39-26": [
@@ -27057,7 +27061,8 @@
         "text": "of "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

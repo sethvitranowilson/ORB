@@ -1950,7 +1950,8 @@
     ],
     "1-20": [
       {
-        "name": "Naomi"
+        "name": "Naomi",
+        "fmt": "fq"
       },
       " means ",
       {

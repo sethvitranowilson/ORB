@@ -9636,7 +9636,8 @@
         "text": "As at "
       },
       {
-        "name": "Adam"
+        "name": "Adam",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -9707,7 +9708,8 @@
         "text": "The prophet is the watchman over "
       },
       {
-        "name": "Ephraim"
+        "name": "Ephraim",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -9807,7 +9809,8 @@
         "text": "and "
       },
       {
-        "name": "Judah"
+        "name": "Judah",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -9823,7 +9826,8 @@
     ],
     "12-2": [
       {
-        "name": "Jacob"
+        "name": "Jacob",
+        "fmt": "fq"
       },
       " means ",
       {

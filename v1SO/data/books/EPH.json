@@ -2244,7 +2244,8 @@
         "text": "before the Father of our Lord "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

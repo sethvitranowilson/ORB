@@ -16825,7 +16825,8 @@
         "text": "the villages of "
       },
       {
-        "name": "Jair"
+        "name": "Jair",
+        "fmt": "fqa"
       }
     ],
     "3-17": [
@@ -17621,7 +17622,8 @@
         "text": "according to the number of the sons of "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       }
     ],
     "32-10": [
@@ -17724,11 +17726,13 @@
     "32-44": [
       "Septuagint Greek, Syriac, and Vulgate; Masoretic Hebrew ",
       {
-        "name": "Hoshea"
+        "name": "Hoshea",
+        "fmt": "fqa"
       },
       ", a variant of ",
       {
-        "name": "Joshua"
+        "name": "Joshua",
+        "fmt": "fq"
       }
     ],
     "33-2": [
@@ -17782,7 +17786,8 @@
         "text": "to "
       },
       {
-        "name": "Levi"
+        "name": "Levi",
+        "fmt": "fq"
       },
       "; more literally ",
       {

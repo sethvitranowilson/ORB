@@ -28024,7 +28024,8 @@
     ],
     "3-20": [
       {
-        "name": "Eve"
+        "name": "Eve",
+        "fmt": "fq"
       },
       " sounds like the Hebrew for ",
       {
@@ -28052,7 +28053,8 @@
     ],
     "4-1": [
       {
-        "name": "Cain"
+        "name": "Cain",
+        "fmt": "fq"
       },
       " sounds like the Hebrew for ",
       {
@@ -28080,14 +28082,16 @@
         "text": "Then "
       },
       {
-        "name": "Cain"
+        "name": "Cain",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
         "text": " spoke to his brother "
       },
       {
-        "name": "Abel"
+        "name": "Abel",
+        "fmt": "fqa"
       },
       "."
     ],
@@ -28145,7 +28149,8 @@
     ],
     "4-25": [
       {
-        "name": "Seth"
+        "name": "Seth",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -28190,7 +28195,8 @@
     "5-2b": [
       "Hebrew ",
       {
-        "name": "Adam"
+        "name": "Adam",
+        "fmt": "tl"
       }
     ],
     "5-22": [
@@ -28399,14 +28405,16 @@
     "10-21": [
       "Or ",
       {
-        "name": "Shem"
+        "name": "Shem",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
         "text": ", whose older brother was "
       },
       {
-        "name": "Japheth"
+        "name": "Japheth",
+        "fmt": "fqa"
       }
     ],
     "10-23": [
@@ -28425,7 +28433,8 @@
     ],
     "10-25": [
       {
-        "name": "Peleg"
+        "name": "Peleg",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -28519,7 +28528,8 @@
       },
       "’s son from ",
       {
-        "name": "Kenan"
+        "name": "Kenan",
+        "fmt": "fqa"
       },
       " to ",
       {
@@ -28699,7 +28709,8 @@
     ],
     "16-11": [
       {
-        "name": "Ishmael"
+        "name": "Ishmael",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -28731,7 +28742,8 @@
     ],
     "17-5": [
       {
-        "name": "Abram"
+        "name": "Abram",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -28742,7 +28754,8 @@
     ],
     "17-5b": [
       {
-        "name": "Abraham"
+        "name": "Abraham",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -28757,17 +28770,20 @@
     "17-15": [
       "Both ",
       {
-        "name": "Sarai"
+        "name": "Sarai",
+        "fmt": "fq"
       },
       " and ",
       {
-        "name": "Sarah"
+        "name": "Sarah",
+        "fmt": "fq"
       },
       " mean princess; the change in spelling may reflect the difference in dialect between Ur and Canaan."
     ],
     "17-19": [
       {
-        "name": "Isaac"
+        "name": "Isaac",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -28835,7 +28851,8 @@
     ],
     "21-3": [
       {
-        "name": "Isaac"
+        "name": "Isaac",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -28910,7 +28927,8 @@
         "text": "saw one "
       },
       {
-        "name": "Ram"
+        "name": "Ram",
+        "fmt": "fqa"
       }
     ],
     "22-14": [
@@ -28937,7 +28955,8 @@
         "text": "sons of "
       },
       {
-        "name": "Heth"
+        "name": "Heth",
+        "fmt": "fqa"
       },
       "; also in verses 5, 7, 10, 16, 18, and 20"
     ],
@@ -28978,13 +28997,15 @@
     ],
     "25-25": [
       {
-        "name": "Esau"
+        "name": "Esau",
+        "fmt": "fq"
       },
       " sounds like a Hebrew term that means “hairy.”"
     ],
     "25-26": [
       {
-        "name": "Jacob"
+        "name": "Jacob",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -29104,7 +29125,8 @@
     ],
     "27-36": [
       {
-        "name": "Jacob"
+        "name": "Jacob",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -29125,7 +29147,8 @@
         "text": "daughters of "
       },
       {
-        "name": "Heth"
+        "name": "Heth",
+        "fmt": "fqa"
       }
     ],
     "28-2": [
@@ -29166,7 +29189,8 @@
     ],
     "29-32": [
       {
-        "name": "Reuben"
+        "name": "Reuben",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -29182,7 +29206,8 @@
     ],
     "29-33": [
       {
-        "name": "Simeon"
+        "name": "Simeon",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -29193,7 +29218,8 @@
     ],
     "29-34": [
       {
-        "name": "Levi"
+        "name": "Levi",
+        "fmt": "fq"
       },
       " sounds like the Hebrew for ",
       {
@@ -29209,7 +29235,8 @@
     ],
     "29-35": [
       {
-        "name": "Judah"
+        "name": "Judah",
+        "fmt": "fq"
       },
       " sounds like the Hebrew for ",
       {
@@ -29227,7 +29254,8 @@
     ],
     "30-6": [
       {
-        "name": "Dan"
+        "name": "Dan",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -29243,7 +29271,8 @@
     ],
     "30-8": [
       {
-        "name": "Naphtali"
+        "name": "Naphtali",
+        "fmt": "fq"
       },
       " sounds like the Hebrew for ",
       {
@@ -29278,7 +29307,8 @@
     ],
     "30-13": [
       {
-        "name": "Asher"
+        "name": "Asher",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -29306,7 +29336,8 @@
     ],
     "30-20": [
       {
-        "name": "Zebulun"
+        "name": "Zebulun",
+        "fmt": "fq"
       },
       " sounds like the Hebrew for ",
       {
@@ -29317,7 +29348,8 @@
     ],
     "30-24": [
       {
-        "name": "Joseph"
+        "name": "Joseph",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -29409,7 +29441,8 @@
     ],
     "32-28": [
       {
-        "name": "Jacob"
+        "name": "Jacob",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -29425,7 +29458,8 @@
     ],
     "32-28b": [
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -29448,7 +29482,8 @@
     ],
     "32-31": [
       {
-        "name": "Penuel"
+        "name": "Penuel",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -29508,7 +29543,8 @@
         "text": "El-Elohe-"
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -29516,7 +29552,8 @@
         "text": "God is the God of "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       },
       " or ",
       {
@@ -29524,7 +29561,8 @@
         "text": "mighty is the God of "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       },
       "."
     ],
@@ -29535,7 +29573,8 @@
         "text": "against "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       }
     ],
     "35-4": [
@@ -29581,7 +29620,8 @@
     ],
     "35-10": [
       {
-        "name": "Jacob"
+        "name": "Jacob",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -29597,7 +29637,8 @@
     ],
     "35-10b": [
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -29644,7 +29685,8 @@
     ],
     "35-18b": [
       {
-        "name": "Benjamin"
+        "name": "Benjamin",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -29728,7 +29770,8 @@
     ],
     "38-29": [
       {
-        "name": "Perez"
+        "name": "Perez",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -29739,7 +29782,8 @@
     ],
     "38-30": [
       {
-        "name": "Zerah"
+        "name": "Zerah",
+        "fmt": "fq"
       },
       " can mean ",
       {
@@ -29811,7 +29855,8 @@
     ],
     "41-51": [
       {
-        "name": "Manasseh"
+        "name": "Manasseh",
+        "fmt": "fq"
       },
       " sounds like the Hebrew for ",
       {
@@ -29822,7 +29867,8 @@
     ],
     "41-52": [
       {
-        "name": "Ephraim"
+        "name": "Ephraim",
+        "fmt": "fq"
       },
       " sounds like the Hebrew for ",
       {
@@ -29887,7 +29933,8 @@
       },
       " is a variant of ",
       {
-        "name": "Zerah"
+        "name": "Zerah",
+        "fmt": "fqa"
       },
       " (see <a href=\"Numbers.html#26-13\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 26:13</a> and <a href=\"1_Chronicles.html#4-24\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 4:24</a>)."
     ],
@@ -29978,7 +30025,8 @@
     "47-31": [
       "Masoretic Hebrew; Septuagint Greek ",
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -30025,7 +30073,8 @@
     ],
     "49-8": [
       {
-        "name": "Judah"
+        "name": "Judah",
+        "fmt": "fq"
       },
       " sounds like the Hebrew for ",
       {
@@ -30063,7 +30112,8 @@
     "49-16": [
       "Or ",
       {
-        "name": "Dan"
+        "name": "Dan",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -30071,7 +30121,8 @@
       },
       " (",
       {
-        "name": "Dan"
+        "name": "Dan",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -30117,7 +30168,8 @@
     "49-22": [
       "Or ",
       {
-        "name": "Joseph"
+        "name": "Joseph",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -30140,7 +30192,8 @@
     ],
     "50-11": [
       {
-        "name": "Abel"
+        "name": "Abel",
+        "fmt": "fq"
       },
       {
         "fmt": "fq",

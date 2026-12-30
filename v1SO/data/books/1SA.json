@@ -15589,7 +15589,8 @@
       },
       "; Hebrew ",
       {
-        "name": "Abel"
+        "name": "Abel",
+        "fmt": "tl"
       },
       {
         "fmt": "tl",
@@ -15688,7 +15689,8 @@
         "text": " anointed you ruler over "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -15768,7 +15770,8 @@
         "text": "Nahash, king of the Ammonites, had viciously oppressed the people of Gad and "
       },
       {
-        "name": "Reuben"
+        "name": "Reuben",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -15921,7 +15924,8 @@
         "text": "over "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -15933,7 +15937,8 @@
         "text": "over "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -15954,7 +15959,8 @@
         "text": "Then Samuel set out, and the rest of the people went up after Saul to meet the army; they went up from Gilgal to Gibeah of "
       },
       {
-        "name": "Benjamin"
+        "name": "Benjamin",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -16032,7 +16038,8 @@
         "text": "“Give a perfect ("
       },
       {
-        "name": "Lot"
+        "name": "Lot",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -16117,7 +16124,8 @@
       },
       ", and ",
       {
-        "name": "Shimei"
+        "name": "Shimei",
+        "fmt": "fqa"
       },
       "; see <a href=\"2_Samuel.html#13-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 13:3</a>, <a href=\"2_Samuel.html#21-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:21</a>, and <a href=\"1_Chronicles.html#2-13\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:13</a>."
     ],
@@ -16302,7 +16310,8 @@
     "25-22": [
       "Some Septuagint Greek manuscripts; Masoretic Hebrew ",
       {
-        "name": "David"
+        "name": "David",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

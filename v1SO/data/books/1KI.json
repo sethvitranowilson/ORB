@@ -16450,7 +16450,8 @@
     ],
     "7-21b": [
       {
-        "name": "Boaz"
+        "name": "Boaz",
+        "fmt": "fq"
       },
       " probably means ",
       {
@@ -16777,7 +16778,8 @@
     ],
     "12-25": [
       {
-        "name": "Penuel"
+        "name": "Penuel",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -16793,7 +16795,8 @@
         "text": "the people walked to the one as far as "
       },
       {
-        "name": "Dan"
+        "name": "Dan",
+        "fmt": "fqa"
       },
       "; Septuagint Greek ",
       {
@@ -16801,7 +16804,8 @@
         "text": "the people went to the one at Bethel and to the other as far as "
       },
       {
-        "name": "Dan"
+        "name": "Dan",
+        "fmt": "fqa"
       }
     ],
     "12-32": [
@@ -16868,11 +16872,13 @@
       },
       " is a variant of ",
       {
-        "name": "Abijah"
+        "name": "Abijah",
+        "fmt": "fqa"
       },
       "; some Hebrew manuscripts and Septuagint Greek ",
       {
-        "name": "Abijah"
+        "name": "Abijah",
+        "fmt": "fqa"
       },
       "; see <a href=\"2_Chronicles.html#12-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 12:16</a>."
     ],
@@ -16883,11 +16889,13 @@
       },
       " is a variant of ",
       {
-        "name": "Abijah"
+        "name": "Abijah",
+        "fmt": "fqa"
       },
       "; some Hebrew manuscripts and Septuagint Greek ",
       {
-        "name": "Abijah"
+        "name": "Abijah",
+        "fmt": "fqa"
       },
       "; also in verses 3, 6, 7, and 8; see <a href=\"2_Chronicles.html#12-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 12:16</a>."
     ],
@@ -16950,14 +16958,16 @@
         "text": "Then King "
       },
       {
-        "name": "Asa"
+        "name": "Asa",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
         "text": " made a proclamation throughout all "
       },
       {
-        "name": "Judah"
+        "name": "Judah",
+        "fmt": "fqa"
       }
     ],
     "16-24": [

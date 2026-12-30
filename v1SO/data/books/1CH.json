@@ -2656,7 +2656,8 @@
           "v": 6
         },
         {
-          "name": "David"
+          "name": "David",
+          "fmt": "add"
         },
         {
           "fmt": "add",
@@ -9129,14 +9130,16 @@
         },
         "But ",
         {
-          "name": "Eleazar"
+          "name": "Eleazar",
+          "fmt": "add"
         },
         {
           "fmt": "add",
           "text": " and "
         },
         {
-          "name": "David"
+          "name": "David",
+          "fmt": "add"
         },
         " stationed themselves in the middle of the field and defended it. They struck down the Philistines, and ",
         {
@@ -15711,7 +15714,8 @@
           "text": "” said "
         },
         {
-          "name": "David"
+          "name": "David",
+          "fmt": "add"
         },
         {
           "fmt": "add",
@@ -20154,7 +20158,8 @@
         "text": "The sons of "
       },
       {
-        "name": "Noah"
+        "name": "Noah",
+        "fmt": "fq"
       },
       {
         "fmt": "fq",
@@ -20226,7 +20231,8 @@
         "text": "and of "
       },
       {
-        "name": "Heth"
+        "name": "Heth",
+        "fmt": "fqa"
       }
     ],
     "1-17": [
@@ -20251,7 +20257,8 @@
     ],
     "1-19": [
       {
-        "name": "Peleg"
+        "name": "Peleg",
+        "fmt": "fq"
       },
       " means division."
     ],
@@ -20265,7 +20272,8 @@
     "1-24": [
       "More literally ",
       {
-        "name": "Shem"
+        "name": "Shem",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -20273,7 +20281,8 @@
       },
       "; some Septuagint Greek manuscripts ",
       {
-        "name": "Shem"
+        "name": "Shem",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -20461,7 +20470,8 @@
       },
       ", and ",
       {
-        "name": "Shimei"
+        "name": "Shimei",
+        "fmt": "fqa"
       },
       "; see <a href=\"1_Samuel.html#16-9\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 16:9</a>, <a href=\"2_Samuel.html#13-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 13:3</a>, and <a href=\"2_Samuel.html#21-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:21</a>."
     ],
@@ -20496,7 +20506,8 @@
         "text": "the villages of "
       },
       {
-        "name": "Jair"
+        "name": "Jair",
+        "fmt": "fqa"
       }
     ],
     "2-24": [
@@ -20506,14 +20517,16 @@
         "text": "After "
       },
       {
-        "name": "Hezron"
+        "name": "Hezron",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
         "text": " died, Caleb had relations with Ephrathah, the wife of "
       },
       {
-        "name": "Hezron"
+        "name": "Hezron",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -20622,11 +20635,13 @@
     ],
     "3-11": [
       {
-        "name": "Joram"
+        "name": "Joram",
+        "fmt": "fq"
       },
       " is a variant spelling of ",
       {
-        "name": "Jehoram"
+        "name": "Jehoram",
+        "fmt": "fqa"
       },
       "."
     ],
@@ -20637,7 +20652,8 @@
       },
       " is also called ",
       {
-        "name": "Uzziah"
+        "name": "Uzziah",
+        "fmt": "fqa"
       },
       "; see <a href=\"2_Chronicles.html#26-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 26:1</a>."
     ],
@@ -20655,7 +20671,8 @@
     ],
     "3-16": [
       {
-        "name": "Jeconiah"
+        "name": "Jeconiah",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -20744,7 +20761,8 @@
     ],
     "4-24": [
       {
-        "name": "Zerah"
+        "name": "Zerah",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -20840,14 +20858,16 @@
     "6-26": [
       "Some Hebrew manuscripts, Septuagint Greek, and Syriac; most Hebrew manuscripts ",
       {
-        "name": "Elkanah"
+        "name": "Elkanah",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
         "text": ". The sons of "
       },
       {
-        "name": "Elkanah"
+        "name": "Elkanah",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -21223,7 +21243,8 @@
       },
       " is likely a variant of ",
       {
-        "name": "Zechariah"
+        "name": "Zechariah",
+        "fmt": "fqa"
       },
       "; see <a href=\"1_Chronicles.html#9-37\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:37</a>."
     ],
@@ -21593,7 +21614,8 @@
         "text": "to "
       },
       {
-        "name": "David"
+        "name": "David",
+        "fmt": "fq"
       },
       "."
     ],
@@ -21646,7 +21668,8 @@
     ],
     "13-11": [
       {
-        "name": "Perez"
+        "name": "Perez",
+        "fmt": "fq"
       },
       {
         "fmt": "fq",
@@ -21723,14 +21746,16 @@
     "15-18": [
       "Several Hebrew manuscripts and most Septuagint Greek manuscripts (see also verse 20 and <a href=\"1_Chronicles.html#16-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 16:5</a>); most Hebrew manuscripts ",
       {
-        "name": "Zechariah"
+        "name": "Zechariah",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
         "text": " son of or "
       },
       {
-        "name": "Zechariah"
+        "name": "Zechariah",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -21740,14 +21765,16 @@
     "15-18b": [
       "Masoretic Hebrew; some Septuagint Greek manuscripts ",
       {
-        "name": "Obed"
+        "name": "Obed",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
         "text": "-edom, Jeiel, and Azaziah or "
       },
       {
-        "name": "Obed"
+        "name": "Obed",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -21886,7 +21913,8 @@
         "text": " saved "
       },
       {
-        "name": "David"
+        "name": "David",
+        "fmt": "fqa"
       },
       "; also in verse 13"
     ],
@@ -21921,7 +21949,8 @@
       },
       " is a variant of ",
       {
-        "name": "Joram"
+        "name": "Joram",
+        "fmt": "fqa"
       },
       "; see <a href=\"2_Samuel.html#8-10\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:10</a>."
     ],
@@ -22036,7 +22065,8 @@
         "text": "Elhanan son of "
       },
       {
-        "name": "Jair"
+        "name": "Jair",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -22077,7 +22107,8 @@
     ],
     "22-9": [
       {
-        "name": "Solomon"
+        "name": "Solomon",
+        "fmt": "fq"
       },
       " sounds like and is probably derived from the Hebrew word for ",
       {
@@ -22199,7 +22230,8 @@
     "25-3": [
       "One Hebrew manuscript and some Septuagint Greek manuscripts (see also verse 17); most Hebrew manuscripts do not include ",
       {
-        "name": "Shimei"
+        "name": "Shimei",
+        "fmt": "fq"
       },
       "."
     ],

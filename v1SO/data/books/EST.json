@@ -2314,7 +2314,8 @@
     ],
     "2-6": [
       {
-        "name": "Jeconiah"
+        "name": "Jeconiah",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -2381,7 +2382,8 @@
         "text": "was cast before Haman—a day and month—and the "
       },
       {
-        "name": "Lot"
+        "name": "Lot",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

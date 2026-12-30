@@ -5405,7 +5405,8 @@
         "text": "and "
       },
       {
-        "name": "Josiah"
+        "name": "Josiah",
+        "fmt": "fqa"
       },
       "; see verse 10."
     ],
@@ -5475,7 +5476,8 @@
         "text": " is on all men and all the tribes of "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       }
     ],
     "9-4": [

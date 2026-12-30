@@ -5297,7 +5297,8 @@
         "text": "among the chariots of "
       },
       {
-        "name": "Amminadab"
+        "name": "Amminadab",
+        "fmt": "fqa"
       }
     ],
     "6-13": [

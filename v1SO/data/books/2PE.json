@@ -922,7 +922,8 @@
         "text": "the Lord and Savior "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

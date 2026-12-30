@@ -798,7 +798,8 @@
           "v": 43
         },
         {
-          "name": "Jesus"
+          "name": "Jesus",
+          "fmt": "add"
         },
         " promptly sent him away with a stern warning: ",
         {
@@ -5051,7 +5052,8 @@
         },
         "“But what about you?” ",
         {
-          "name": "Jesus"
+          "name": "Jesus",
+          "fmt": "add"
         },
         " asked. “Who do you say I am?”"
       ],
@@ -7159,7 +7161,8 @@
         },
         "And when evening came, ",
         {
-          "name": "Jesus"
+          "name": "Jesus",
+          "fmt": "add"
         },
         {
           "fmt": "add",
@@ -10118,7 +10121,8 @@
         },
         "Now it was ",
         {
-          "name": "Pilate"
+          "name": "Pilate",
+          "fmt": "add"
         },
         "’s custom at the feast to release to ",
         {
@@ -11247,7 +11251,8 @@
         "text": "the beginning of the good news of "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -11351,7 +11356,8 @@
     "1-19": [
       "Traditionally ",
       {
-        "name": "Jacob9"
+        "name": "Jacob9",
+        "fmt": "fqa"
       },
       "; Greek ",
       {
@@ -11589,7 +11595,8 @@
       },
       ", a diminutive of ",
       {
-        "name": "Joseph"
+        "name": "Joseph",
+        "fmt": "fqa"
       },
       "; see <a href=\"",
       {
@@ -11639,7 +11646,8 @@
     "6-14b": [
       "More literally ",
       {
-        "name": "John"
+        "name": "John",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -11647,7 +11655,8 @@
       },
       " or ",
       {
-        "name": "John"
+        "name": "John",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -11669,7 +11678,8 @@
         "text": "When his daughter "
       },
       {
-        "name": "Herodias"
+        "name": "Herodias",
+        "fmt": "fqa"
       }
     ],
     "6-37": [
@@ -12327,7 +12337,8 @@
         "text": "⁹But they quickly reported all these instructions to Rock’s companions. Afterward, "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -12341,7 +12352,8 @@
         "text": "After "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

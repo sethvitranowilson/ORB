@@ -8405,7 +8405,8 @@
         "text": "the Lord "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -8421,7 +8422,8 @@
         "text": "our Lord "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

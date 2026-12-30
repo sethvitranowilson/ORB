@@ -3251,7 +3251,8 @@
         "text": "the Lord "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       }
     ],
     "1-19": [
@@ -3295,7 +3296,8 @@
         "text": "who raised "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       }
     ],
     "5-17": [

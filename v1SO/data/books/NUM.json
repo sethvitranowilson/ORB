@@ -21070,7 +21070,8 @@
     ],
     "26-13": [
       {
-        "name": "Zerah"
+        "name": "Zerah",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -21276,7 +21277,8 @@
         "text": "Havvoth-"
       },
       {
-        "name": "Jair"
+        "name": "Jair",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -21284,7 +21286,8 @@
         "text": "the villages of "
       },
       {
-        "name": "Jair"
+        "name": "Jair",
+        "fmt": "fqa"
       },
       "."
     ],

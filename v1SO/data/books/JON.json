@@ -1268,7 +1268,8 @@
         "text": "It was exceedingly evil to "
       },
       {
-        "name": "Jonah"
+        "name": "Jonah",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

@@ -7928,7 +7928,8 @@
           "v": 21
         },
         {
-          "name": "Jesus"
+          "name": "Jesus",
+          "fmt": "add"
         },
         " strictly warned them not to tell this to anyone. ",
         {
@@ -18574,7 +18575,8 @@
     "3-32": [
       "BYZ and TR ",
       {
-        "name": "Salmon"
+        "name": "Salmon",
+        "fmt": "fqa"
       },
       "; see <a href=\"",
       {
@@ -18602,7 +18604,8 @@
       },
       "; others ",
       {
-        "name": "Ram"
+        "name": "Ram",
+        "fmt": "fqa"
       },
       "; see <a href=\"",
       {
@@ -18776,7 +18779,8 @@
     "5-10": [
       "Traditionally ",
       {
-        "name": "Jacob9"
+        "name": "Jacob9",
+        "fmt": "fqa"
       },
       "; Greek ",
       {
@@ -19049,7 +19053,8 @@
         "text": "from heaven, just as "
       },
       {
-        "name": "Elijah"
+        "name": "Elijah",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -19325,7 +19330,8 @@
         "text": "into "
       },
       {
-        "name": "Abraham"
+        "name": "Abraham",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -19569,7 +19575,8 @@
         "text": "¹⁷Now "
       },
       {
-        "name": "Pilate"
+        "name": "Pilate",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -19619,7 +19626,8 @@
         "text": "Then "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fq"
       },
       {
         "fmt": "fq",
@@ -19662,7 +19670,8 @@
         "text": "said to "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

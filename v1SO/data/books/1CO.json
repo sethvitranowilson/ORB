@@ -5505,7 +5505,8 @@
         "text": "In the name of our Lord "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -5519,7 +5520,8 @@
         "text": "the Lord "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       }
     ],
     "5-13": [

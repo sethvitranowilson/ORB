@@ -6672,7 +6672,8 @@
         "text": "through "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -6796,7 +6797,8 @@
         "text": "in "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -7307,7 +7309,8 @@
         "text": "Lord "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       }
     ],
     "16-23": [
@@ -7317,7 +7320,8 @@
         "text": "²⁴May the grace of our Lord "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

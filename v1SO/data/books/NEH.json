@@ -8550,7 +8550,8 @@
         "text": "Meanwhile, "
       },
       {
-        "name": "Judah"
+        "name": "Judah",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -8604,14 +8605,16 @@
         "text": "accompanied by "
       },
       {
-        "name": "Zerubbabel"
+        "name": "Zerubbabel",
+        "fmt": "fq"
       },
       {
         "fmt": "fq",
         "text": ", "
       },
       {
-        "name": "Joshua9"
+        "name": "Joshua9",
+        "fmt": "fq"
       },
       {
         "fmt": "fq",
@@ -8758,7 +8761,8 @@
     ],
     "7-59": [
       {
-        "name": "Amon"
+        "name": "Amon",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -8849,7 +8853,8 @@
       },
       ", a variant of ",
       {
-        "name": "Joshua"
+        "name": "Joshua",
+        "fmt": "fqa"
       }
     ],
     "9-9": [
@@ -9146,7 +9151,8 @@
         "text": "Sherebiah, "
       },
       {
-        "name": "Joshua9"
+        "name": "Joshua9",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

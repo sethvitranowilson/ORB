@@ -17278,7 +17278,8 @@
     ],
     "3-17b": [
       {
-        "name": "Boaz"
+        "name": "Boaz",
+        "fmt": "fq"
       },
       " probably means ",
       {
@@ -17529,7 +17530,8 @@
         "text": "And all "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -17584,7 +17586,8 @@
     ],
     "12-16": [
       {
-        "name": "Abijah"
+        "name": "Abijah",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -17595,7 +17598,8 @@
     ],
     "13-1": [
       {
-        "name": "Abijah"
+        "name": "Abijah",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -17678,7 +17682,8 @@
     ],
     "16-4": [
       {
-        "name": "Abel"
+        "name": "Abel",
+        "fmt": "fq"
       },
       {
         "fmt": "fq",
@@ -17686,7 +17691,8 @@
       },
       " was also known as ",
       {
-        "name": "Abel"
+        "name": "Abel",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -17863,11 +17869,13 @@
     "22-5b": [
       "Hebrew ",
       {
-        "name": "Jehoram"
+        "name": "Jehoram",
+        "fmt": "tl"
       },
       ", a variant of ",
       {
-        "name": "Joram"
+        "name": "Joram",
+        "fmt": "fqa"
       },
       "; also in verses 6 and 7"
     ],
@@ -18014,13 +18022,15 @@
         "text": "City of "
       },
       {
-        "name": "David"
+        "name": "David",
+        "fmt": "fqa"
       },
       "; see <a href=\"2_Kings.html#14-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:20</a>."
     ],
     "26-1": [
       {
-        "name": "Uzziah"
+        "name": "Uzziah",
+        "fmt": "fq"
       },
       " is also called ",
       {
@@ -18096,7 +18106,8 @@
     ],
     "27-2": [
       {
-        "name": "Uzziah"
+        "name": "Uzziah",
+        "fmt": "fq"
       },
       " is also called ",
       {
@@ -18192,7 +18203,8 @@
     ],
     "29-1": [
       {
-        "name": "Abijah"
+        "name": "Abijah",
+        "fmt": "fq"
       },
       " is a variant of ",
       {

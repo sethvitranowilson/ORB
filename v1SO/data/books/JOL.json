@@ -3596,7 +3596,8 @@
         "text": "restore the fortunes of "
       },
       {
-        "name": "Judah"
+        "name": "Judah",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -3605,7 +3606,8 @@
     ],
     "3-2": [
       {
-        "name": "Jehoshaphat"
+        "name": "Jehoshaphat",
+        "fmt": "fq"
       },
       " means ",
       {

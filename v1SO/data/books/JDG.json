@@ -11027,7 +11027,8 @@
         "text": "But "
       },
       {
-        "name": "Judah"
+        "name": "Judah",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -11270,7 +11271,8 @@
     ],
     "8-8": [
       {
-        "name": "Penuel"
+        "name": "Penuel",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -11413,7 +11415,8 @@
         "text": "the villages of "
       },
       {
-        "name": "Jair"
+        "name": "Jair",
+        "fmt": "fqa"
       }
     ],
     "10-12": [
@@ -11458,7 +11461,8 @@
         "text": "Mahaneh-"
       },
       {
-        "name": "Dan"
+        "name": "Dan",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -11466,7 +11470,8 @@
         "text": "camp of "
       },
       {
-        "name": "Dan"
+        "name": "Dan",
+        "fmt": "fqa"
       },
       "."
     ],
@@ -11582,7 +11587,8 @@
         "text": "Mahaneh-"
       },
       {
-        "name": "Dan"
+        "name": "Dan",
+        "fmt": "fq"
       },
       " means ",
       {
@@ -11590,7 +11596,8 @@
         "text": "camp of "
       },
       {
-        "name": "Dan"
+        "name": "Dan",
+        "fmt": "fqa"
       },
       "."
     ],
@@ -11601,7 +11608,8 @@
         "text": "the son of "
       },
       {
-        "name": "Manasseh"
+        "name": "Manasseh",
+        "fmt": "fqa"
       }
     ],
     "19-2": [

@@ -7197,7 +7197,8 @@
         "text": "restore the fortunes of my people "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       }
     ]
   },

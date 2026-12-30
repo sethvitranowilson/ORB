@@ -1100,7 +1100,8 @@
         "text": "from God our Father and the Lord "
       },
       {
-        "name": "Jesus"
+        "name": "Jesus",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

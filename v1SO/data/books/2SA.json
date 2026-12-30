@@ -14695,7 +14695,8 @@
         "text": "who are enemies of "
       },
       {
-        "name": "David"
+        "name": "David",
+        "fmt": "fqa"
       }
     ],
     "5-9": [
@@ -14809,7 +14810,8 @@
     ],
     "6-8": [
       {
-        "name": "Perez"
+        "name": "Perez",
+        "fmt": "fq"
       },
       {
         "fmt": "fq",
@@ -14921,7 +14923,8 @@
     ],
     "8-10": [
       {
-        "name": "Joram"
+        "name": "Joram",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -15187,7 +15190,8 @@
       },
       ", and ",
       {
-        "name": "Shimei"
+        "name": "Shimei",
+        "fmt": "fqa"
       },
       "; see <a href=\"1_Samuel.html#16-9\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 16:9</a>, <a href=\"2_Samuel.html#21-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:21</a>, and <a href=\"1_Chronicles.html#2-13\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:13</a>."
     ],
@@ -15285,7 +15289,8 @@
     "15-24": [
       "Or ",
       {
-        "name": "Abiathar"
+        "name": "Abiathar",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -15306,7 +15311,8 @@
         "text": "your son Ahimaaz and Jonathan son of "
       },
       {
-        "name": "Abiathar"
+        "name": "Abiathar",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -15372,7 +15378,8 @@
         "text": "of "
       },
       {
-        "name": "Jesse"
+        "name": "Jesse",
+        "fmt": "fqa"
       },
       "; see Dead Sea Scrolls and <a href=\"1_Chronicles.html#2-13\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:13–16</a>"
     ],
@@ -15472,7 +15479,8 @@
         "text": "to "
       },
       {
-        "name": "Abel"
+        "name": "Abel",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -15589,7 +15597,8 @@
     ],
     "21-21": [
       {
-        "name": "Shimei"
+        "name": "Shimei",
+        "fmt": "fq"
       },
       " is a variant of ",
       {
@@ -15656,7 +15665,8 @@
         "text": "the hero of the songs of "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       },
       " or ",
       {
@@ -15664,7 +15674,8 @@
         "text": "the favorite of the Strong One of "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       }
     ],
     "23-8": [
@@ -15834,7 +15845,8 @@
         "text": "to the south of "
       },
       {
-        "name": "Judah"
+        "name": "Judah",
+        "fmt": "fqa"
       }
     ],
     "24-13": [
@@ -15851,7 +15863,8 @@
         "text": "and of the people from "
       },
       {
-        "name": "Dan"
+        "name": "Dan",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",

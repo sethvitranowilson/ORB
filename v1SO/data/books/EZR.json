@@ -5649,14 +5649,16 @@
         "text": "accompanied by "
       },
       {
-        "name": "Zerubbabel"
+        "name": "Zerubbabel",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
         "text": ", "
       },
       {
-        "name": "Joshua9"
+        "name": "Joshua9",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
@@ -5815,7 +5817,8 @@
       },
       " is a variant of ",
       {
-        "name": "Amon"
+        "name": "Amon",
+        "fmt": "fqa"
       },
       "; see <a href=\"Nehemiah.html#7-59\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:59</a>."
     ],
@@ -5856,7 +5859,8 @@
         "text": "all "
       },
       {
-        "name": "Israel"
+        "name": "Israel",
+        "fmt": "fqa"
       }
     ],
     "3-2": [
@@ -5881,7 +5885,8 @@
         "text": "sons of "
       },
       {
-        "name": "Judah"
+        "name": "Judah",
+        "fmt": "fqa"
       },
       "; that is, most likely, sons of ",
       {
@@ -6171,7 +6176,8 @@
         "text": "And Bani, and Binnui, (and) "
       },
       {
-        "name": "Shimei"
+        "name": "Shimei",
+        "fmt": "fqa"
       },
       {
         "fmt": "fqa",
