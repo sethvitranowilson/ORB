@@ -379,7 +379,7 @@
         },
         "Going on a little farther, he saw ",
         {
-          "name": "Jacob*2"
+          "name": "Jacob"
         },
         {
           "fn": "1-19"
@@ -551,7 +551,7 @@
         },
         " and his companions had left the synagogue, they went with ",
         {
-          "name": "Jacob*2"
+          "name": "Jacob"
         },
         " and ",
         {
@@ -1541,7 +1541,7 @@
           "v": 17
         },
         {
-          "name": "Jacob*2"
+          "name": "Jacob"
         },
         " son of ",
         {
@@ -1575,9 +1575,12 @@
         {
           "name": "Thomas"
         },
-        ", •",
+        ", ",
         {
-          "name": "Jacob*2"
+          "note": "Jacob"
+        },
+        {
+          "name": "Jacob"
         },
         " son of ",
         {
@@ -2960,9 +2963,12 @@
         {
           "note": "Rock"
         },
-        "Rock, •",
+        "Rock, ",
         {
-          "name": "Jacob*2"
+          "note": "Jacob"
+        },
+        {
+          "name": "Jacob"
         },
         ", and ",
         {
@@ -2970,7 +2976,7 @@
         },
         " the brother of ",
         {
-          "name": "Jacob*2"
+          "name": "Jacob"
         },
         "."
       ],
@@ -3082,11 +3088,14 @@
         },
         "Isn’t this the carpenter, the son of •",
         {
-          "name": "Miriam*2"
+          "name": "Miriam9"
         },
-        " and the brother of •",
+        " and the brother of ",
         {
-          "name": "Jacob*2"
+          "note": "Jacob"
+        },
+        {
+          "name": "Jacob"
         },
         ", ",
         {
@@ -5150,9 +5159,12 @@
         {
           "note": "Rock"
         },
-        "Rock, •",
+        "Rock, ",
         {
-          "name": "Jacob*2"
+          "note": "Jacob"
+        },
+        {
+          "name": "Jacob"
         },
         ", and ",
         {
@@ -6367,9 +6379,12 @@
           "c": 10,
           "v": 35
         },
-        "Then •",
+        "Then ",
         {
-          "name": "Jacob*2"
+          "note": "Jacob"
+        },
+        {
+          "name": "Jacob"
         },
         " and ",
         {
@@ -6486,7 +6501,7 @@
         },
         "When the ten heard about this, they became indignant with ",
         {
-          "name": "Jacob*2"
+          "name": "Jacob"
         },
         " and ",
         {
@@ -8092,9 +8107,12 @@
         {
           "note": "Rock"
         },
-        "Rock, •",
+        "Rock, ",
         {
-          "name": "Jacob*2"
+          "note": "Jacob"
+        },
+        {
+          "name": "Jacob"
         },
         ", ",
         {
@@ -9136,9 +9154,12 @@
           "c": 14,
           "v": 33
         },
-        "He took with him Rock, •",
+        "He took with him Rock, ",
         {
-          "name": "Jacob*2"
+          "note": "Jacob"
+        },
+        {
+          "name": "Jacob"
         },
         ", and ",
         {
@@ -10455,15 +10476,18 @@
         },
         "And there were also women watching from a distance. Among them were •",
         {
-          "name": "Miriam*2"
+          "name": "Miriam9"
         },
         " the Magdalene, ",
         {
-          "name": "Miriam*2"
+          "name": "Miriam9"
         },
-        " the mother of •",
+        " the mother of ",
         {
-          "name": "Jacob*2"
+          "note": "Jacob"
+        },
+        {
+          "name": "Jacob"
         },
         " the younger and of ",
         {
@@ -10593,11 +10617,11 @@
           "v": 47
         },
         {
-          "name": "Miriam*2"
+          "name": "Miriam9"
         },
         " the Magdalene and ",
         {
-          "name": "Miriam*2"
+          "name": "Miriam9"
         },
         " ",
         {
@@ -10644,15 +10668,18 @@
         },
         "When the Sabbath was over, •",
         {
-          "name": "Miriam*2"
+          "name": "Miriam9"
         },
         " the Magdalene, ",
         {
-          "name": "Miriam*2"
+          "name": "Miriam9"
         },
-        " the mother of •",
+        " the mother of ",
         {
-          "name": "Jacob*2"
+          "note": "Jacob"
+        },
+        {
+          "name": "Jacob"
         },
         ", and ",
         {
@@ -10770,7 +10797,7 @@
         },
         " he appeared first to ",
         {
-          "name": "Miriam*2"
+          "name": "Miriam9"
         },
         " the Magdalene, from whom he had driven out seven demons. ",
         {

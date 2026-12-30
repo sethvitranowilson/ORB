@@ -209,7 +209,7 @@
         },
         ", ",
         {
-          "name": "Jacob*2"
+          "name": "Jacob"
         },
         {
           "fn": "1-13"
@@ -234,9 +234,12 @@
         {
           "name": "Matthew"
         },
-        ", •",
+        ", ",
         {
-          "name": "Jacob*2"
+          "note": "Jacob"
+        },
+        {
+          "name": "Jacob"
         },
         " son of ",
         {
@@ -252,7 +255,7 @@
         },
         " son of ",
         {
-          "name": "Jacob*2"
+          "name": "Jacob"
         },
         ". ",
         {
@@ -261,7 +264,7 @@
         },
         "With one accord they all continued in prayer, along with the women and •",
         {
-          "name": "Miriam*2"
+          "name": "Miriam9"
         },
         " the mother of ",
         {
@@ -6208,9 +6211,12 @@
           "c": 12,
           "v": 2
         },
-        "He had •",
+        "He had ",
         {
-          "name": "Jacob*2"
+          "note": "Jacob"
+        },
+        {
+          "name": "Jacob"
         },
         ", the brother of ",
         {
@@ -6365,7 +6371,7 @@
         },
         "And when he had realized this, he went to the house of •",
         {
-          "name": "Miriam*2"
+          "name": "Miriam9"
         },
         " the mother of ",
         {
@@ -6416,7 +6422,7 @@
         },
         "He motioned with his hand for silence, and he described how the Lord had brought him out of the prison. “Send word to ",
         {
-          "name": "Jacob*2"
+          "name": "Jacob"
         },
         " and to the brothers,” he said, and he left for another place."
       ],
@@ -7751,9 +7757,12 @@
           "c": 15,
           "v": 13
         },
-        "When they had finished speaking, •",
+        "When they had finished speaking, ",
         {
-          "name": "Jacob*2"
+          "note": "Jacob"
+        },
+        {
+          "name": "Jacob"
         },
         " declared, “Brothers, listen to me! ",
         {
@@ -10677,9 +10686,12 @@
           "c": 21,
           "v": 18
         },
-        "The next day Paul went in with us to see •",
+        "The next day Paul went in with us to see ",
         {
-          "name": "Jacob*2"
+          "note": "Jacob"
+        },
+        {
+          "name": "Jacob"
         },
         ", and all the elders were present. ",
         {

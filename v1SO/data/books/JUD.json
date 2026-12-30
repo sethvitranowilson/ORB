@@ -46,9 +46,12 @@
           "slot": "mashiach",
           "form": "base"
         },
-        " and a brother of •",
+        " and a brother of ",
         {
-          "name": "Jacob*2"
+          "note": "Jacob"
+        },
+        {
+          "name": "Jacob"
         },
         ","
       ],

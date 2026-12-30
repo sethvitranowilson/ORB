@@ -1,6 +1,6 @@
 {
   "book": "JAS",
-  "title": "From Jacob*2 (James)",
+  "title": "From Jacob (James)",
   "blocks": [
     {
       "type": "heading",
@@ -31,7 +31,7 @@
           "v": 1
         },
         {
-          "name": "Jacob*2"
+          "name": "Jacob"
         },
         ",",
         {
@@ -631,7 +631,7 @@
         },
         "In the same way, was not even ",
         {
-          "name": "Rahhab*2"
+          "name": "Rahhab"
         },
         " the prostitute justified by her actions when she welcomed the messengers and sent them off on another route? ",
         {
@@ -1344,6 +1344,6 @@
     "5-7": "More literally <span class=\"fqa\">for it until it receives the early and the late</span>"
   },
   "title_parts": [
-    "From Jacob*2 (James)"
+    "From Jacob (James)"
   ]
 }
