@@ -10,7 +10,22 @@
       { "fmt": "fq", "text": "Mary" },
       " is simply the English transliteration of the Greek name ",
       { "fmt": "tl", "text": "Maria(m)" },
-      ", which itself is the transliteration of the Hebrew name for Miriam, the sister of Moses."
+      ", which itself is the transliteration of the Hebrew name for Miriam, the sister of Moses. See ",
+      { "note": "Miriam" },
+      "Miriam."
+    ]
+  },
+"MAT:4-21": {
+    "traditional": [
+      "Or ",
+      { "fmt": "fqa", "text": "Jacob" },
+      "; the English name ",
+      { "fmt": "fq", "text": "James" },
+      " ultimately comes from the Greek ",
+      { "fmt": "tl", "text": "Iakobos" },
+      ", the Hellenized form of Jacob. See ",
+      { "note": "Jacob" },
+      "Jacob."
     ]
   }
 }
