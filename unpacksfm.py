@@ -1410,9 +1410,14 @@ def tag_parts(parts: list, rules: list) -> list:
         if isinstance(part, dict) and "fmt" in part and isinstance(part.get("text"), str):
             tagged_inner = _tag_string_with_rules(part["text"], rules)
             if any(isinstance(x, dict) for x in tagged_inner):
+                fmt = part["fmt"]
                 for item in tagged_inner:
                     if isinstance(item, str):
-                        out.append({"fmt": part["fmt"], "text": item})
+                        out.append({"fmt": fmt, "text": item})
+                    elif isinstance(item, dict) and "name" in item and fmt in INLINE_FORMAT_CLASSES:
+                        tagged_obj = dict(item)
+                        tagged_obj["fmt"] = fmt
+                        out.append(tagged_obj)
                     else:
                         out.append(item)
                 continue
