@@ -5499,7 +5499,15 @@
       "; also in verses 4, 5, and 10"
     ],
     "2-4": [
-      "The original text from this point of <a href=\"Daniel.html#2-4\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 2:4</a> through <a href=\"Daniel.html#7-28\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:28</a> is in Aramaic."
+      "The original text from this point of ",
+      {
+        "html": "<a a<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l.html#2-4\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 2:4</a>"
+      },
+      " through ",
+      {
+        "html": "<a a<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l.html#7-28\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:28</a>"
+      },
+      " is in Aramaic."
     ],
     "2-31": [
       "Or ",
@@ -5700,23 +5708,35 @@
       }
     ],
     "7-13b": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#24-30\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 24:30</a>"
       },
-      ".html#24-30\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#26-64\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 26:64</a>"
       },
-      " 24:30</a>, <a href=\"",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#13-26\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 13:26</a>"
       },
-      ".html#26-64\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#14-62\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:62</a>"
       },
-      " 26:64</a>, <a href=\"Mark.html#13-26\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 13:26</a>, <a href=\"Mark.html#14-62\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:62</a>, <a href=\"Luke.html#21-27\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 21:27</a>, <a href=\"Revelation.html#1-13\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 1:13</a>, and <a href=\"Revelation.html#14-14\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 14:14</a>."
+      ", ",
+      {
+        "html": "<a e.html#21-27\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 21:27</a>"
+      },
+      ", ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#1-13\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 1:13</a>"
+      },
+      ", and ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#14-14\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 14:14</a>"
+      },
+      "."
     ],
     "8-12": [
       "Or ",
@@ -5743,23 +5763,15 @@
       "That is, the Babylonians"
     ],
     "9-2": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "Jeremiah"
+        "html": "<a e<a=\"\" h.html#25-11\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 25:11–12</a>"
       },
-      ".html#25-11\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Jeremiah"
+        "html": "<a e<a=\"\" h.html#29-10\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 29:10</a>"
       },
-      " 25:11–12</a> and <a href=\"",
-      {
-        "name": "Jeremiah"
-      },
-      ".html#29-10\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Jeremiah"
-      },
-      " 29:10</a>."
+      "."
     ],
     "9-4": [
       "Forms of the Hebrew ",
@@ -5927,15 +5939,15 @@
       " refer to the giving over of things or persons, either by destroying them or by giving them as an offering."
     ],
     "12-2": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "John"
+        "html": "<a href=\"h&lt;a href=\" n.html#5-29\"=\"\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">John 5:29</a>"
       },
-      ".html#5-29\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "John"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#11-18\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 11:18</a>"
       },
-      " 5:29</a> and <a href=\"Revelation.html#11-18\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 11:18</a>."
+      "."
     ],
     "12-3": [
       "Or ",
@@ -5948,18 +5960,18 @@
         "fmt": "fqa",
         "text": "firmament"
       },
-      "; see also <a href=\"Genesis.html#1-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 1:6–8</a>."
+      "; see also ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#1-6\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 1:6–8</a>"
+      },
+      "."
     ],
     "12-3b": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#13-43\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 13:43</a>"
       },
-      ".html#13-43\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Matthew"
-      },
-      " 13:43</a>."
+      "."
     ]
   },
   "title_parts": [

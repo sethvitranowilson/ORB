@@ -7797,7 +7797,11 @@
         "fmt": "nd",
         "text": "Yahweh"
       },
-      " (see <a href=\"Exodus.html#3-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 3:14–16</a>, where the phrase ",
+      " (see ",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#3-14\"=\"\" target=\"_blank\" x<a=\"\">Exodus 3:14–16</a>"
+      },
+      ", where the phrase ",
       {
         "fmt": "nd",
         "text": "I am who I am"
@@ -7837,7 +7841,15 @@
         "fmt": "fq",
         "text": "Who Is To Come"
       },
-      " evokes the coming Messiah (see for example <a href=\"Psalms.html#118-26\" rel=\"noopener noreferrer\" target=\"_blank\">Psalm 118:26</a>, <a href=\"Deuteronomy.html#18-15\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 18:15–19</a>) as well as the coming of the Lord ",
+      " evokes the coming Messiah (see for example ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#118-26\"=\"\" s<a=\"\" target=\"_blank\">Psalm 118:26</a>"
+      },
+      ", ",
+      {
+        "html": "<a e<a=\"\" href=\"y.html#18-15\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 18:15–19</a>"
+      },
+      ") as well as the coming of the Lord ",
       {
         "name": "Jesus"
       },
@@ -7865,10 +7877,17 @@
       }
     ],
     "1-13": [
-      "See <a href=\"Daniel.html#7-13\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:13</a>."
+      "See ",
+      {
+        "html": "<a a<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l.html#7-13\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:13</a>"
+      },
+      "."
     ],
     "2-27": [
-      "<a href=\"Psalms.html#2-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:9</a> (see also Septuagint Greek)"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#2-9\"=\"\" s<a=\"\" target=\"_blank\">Psalms 2:9</a>"
+      },
+      " (see also Septuagint Greek)"
     ],
     "3-1": [
       "Or ",
@@ -7885,15 +7904,11 @@
       }
     ],
     "3-7": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#22-22\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 22:22</a>"
       },
-      ".html#22-22\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 22:22</a>."
+      "."
     ],
     "3-11": [
       "Or ",
@@ -7937,7 +7952,11 @@
         "fmt": "nd",
         "text": "Yahweh"
       },
-      " (see <a href=\"Exodus.html#3-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 3:14–16</a>, where the phrase ",
+      " (see ",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#3-14\"=\"\" target=\"_blank\" x<a=\"\">Exodus 3:14–16</a>"
+      },
+      ", where the phrase ",
       {
         "fmt": "fq",
         "text": "I am who I am"
@@ -7967,7 +7986,15 @@
         "fmt": "fq",
         "text": "Who Is To Come"
       },
-      " evokes the coming Messiah (see for example <a href=\"Psalms.html#118-26\" rel=\"noopener noreferrer\" target=\"_blank\">Psalm 118:26</a>, <a href=\"Deuteronomy.html#18-15\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 18:15–19</a>) as well as the coming of the Lord ",
+      " evokes the coming Messiah (see for example ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#118-26\"=\"\" s<a=\"\" target=\"_blank\">Psalm 118:26</a>"
+      },
+      ", ",
+      {
+        "html": "<a e<a=\"\" href=\"y.html#18-15\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 18:15–19</a>"
+      },
+      ") as well as the coming of the Lord ",
       {
         "name": "Jesus"
       },
@@ -8006,18 +8033,18 @@
         "fmt": "fqa",
         "text": "A choenix of wheat for a denarius"
       },
-      ". A choenix was a Greek dry measure equivalent to 1.92 pints or 0.91 liters. A denarius was customarily a day’s wage for a laborer; see <a href=\"",
+      ". A choenix was a Greek dry measure equivalent to 1.92 pints or 0.91 liters. A denarius was customarily a day’s wage for a laborer; see ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#20-2\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 20:2</a>"
       },
-      ".html#20-2\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Matthew"
-      },
-      " 20:2</a>."
+      "."
     ],
     "6-16": [
-      "See <a href=\"Hosea.html#10-8\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 10:8</a>."
+      "See ",
+      {
+        "html": "<a e<a=\"\" href=\"a.html#10-8\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 10:8</a>"
+      },
+      "."
     ],
     "6-17": [
       "BYZ and TR ",
@@ -8027,40 +8054,26 @@
       }
     ],
     "7-16": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
-      },
-      ".html#49-10\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 49:10</a>"
+        "html": "<a h.html#49-10\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 49:10</a>"
+      }
     ],
     "7-17": [
-      "See <a href=\"Psalms.html#23-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 23:1</a>."
+      "See ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#23-1\"=\"\" s<a=\"\" target=\"_blank\">Psalms 23:1</a>"
+      },
+      "."
     ],
     "7-17b": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
-      },
-      ".html#49-10\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 49:10</a>"
+        "html": "<a h.html#49-10\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 49:10</a>"
+      }
     ],
     "7-17c": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
-      },
-      ".html#25-8\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 25:8</a>"
+        "html": "<a h.html#25-8\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 25:8</a>"
+      }
     ],
     "8-11": [
       "More literally ",
@@ -8094,18 +8107,22 @@
       "."
     ],
     "10-9": [
-      "See <a href=\"Numbers.html#5-24\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 5:24</a> and <a href=\"Ezekiel.html#3-3\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 3:3</a>."
+      "See ",
+      {
+        "html": "<a b<a=\"\" href=\"s.html#5-24\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Numbers 5:24</a>"
+      },
+      " and ",
+      {
+        "html": "<a e<a=\"\" href=\"l.html#3-3\" k<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" z<a=\"\">Ezekiel 3:3</a>"
+      },
+      "."
     ],
     "11-4": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "Zechariah"
+        "html": "<a a<a=\"\" e<a=\"\" h<a=\"\" href=\"h.html#4-14\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 4:14</a>"
       },
-      ".html#4-14\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Zechariah"
-      },
-      " 4:14</a>."
+      "."
     ],
     "11-17": [
       "TR includes ",
@@ -8116,10 +8133,18 @@
       "."
     ],
     "11-18": [
-      "See <a href=\"Psalms.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:1</a>."
+      "See ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#2-1\"=\"\" s<a=\"\" target=\"_blank\">Psalms 2:1</a>"
+      },
+      "."
     ],
     "11-18b": [
-      "See <a href=\"Daniel.html#12-2\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:2</a>."
+      "See ",
+      {
+        "html": "<a a<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l.html#12-2\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:2</a>"
+      },
+      "."
     ],
     "12-3": [
       "Or ",
@@ -8139,7 +8164,11 @@
       "monster. Also verses 4, 7, 9, 13, 16, and 17."
     ],
     "12-5": [
-      "See <a href=\"Psalms.html#2-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:9</a> (see also Septuagint Greek)."
+      "See ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#2-9\"=\"\" s<a=\"\" target=\"_blank\">Psalms 2:9</a>"
+      },
+      " (see also Septuagint Greek)."
     ],
     "12-17": [
       "More literally ",
@@ -8152,7 +8181,11 @@
         "fmt": "fqa",
         "text": "And I stood on the sand of the sea"
       },
-      ". Some texts number this sentence as verse 18; others include it with <a href=\"Revelation.html#13-1\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 13:1</a>."
+      ". Some texts number this sentence as verse 18; others include it with ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#13-1\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 13:1</a>"
+      },
+      "."
     ],
     "13-8": [
       "Or ",
@@ -8169,15 +8202,11 @@
       }
     ],
     "13-10b": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "Jeremiah"
+        "html": "<a e<a=\"\" h.html#15-2\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 15:2</a>"
       },
-      ".html#15-2\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Jeremiah"
-      },
-      " 15:2</a>."
+      "."
     ],
     "13-18": [
       "Some manuscripts 616"
@@ -8190,18 +8219,22 @@
       }
     ],
     "14-8": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#21-9\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 21:9</a>"
       },
-      ".html#21-9\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Isaiah"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#18-2\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 18:2</a>"
       },
-      " 21:9</a> and <a href=\"Revelation.html#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 18:2</a>."
+      "."
     ],
     "14-14": [
-      "See <a href=\"Daniel.html#7-13\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:13</a>."
+      "See ",
+      {
+        "html": "<a a<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l.html#7-13\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:13</a>"
+      },
+      "."
     ],
     "14-20": [
       "1,600 stadia is approximately 184 miles or 296 kilometers."
@@ -8226,15 +8259,15 @@
       "More literally great hail as of a talent; that is, hailstones weighing approximately 75.4 pounds or 34.2 kilograms each"
     ],
     "18-2": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#21-9\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 21:9</a>"
       },
-      ".html#21-9\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Isaiah"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#14-8\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 14:8</a>"
       },
-      " 21:9</a> and <a href=\"Revelation.html#14-8\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 14:8</a>."
+      "."
     ],
     "18-2b": [
       "NE, WH, BYZ, and TR ",
@@ -8252,15 +8285,11 @@
       }
     ],
     "18-4": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "Jeremiah"
+        "html": "<a e<a=\"\" h.html#51-45\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 51:45</a>"
       },
-      ".html#51-45\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Jeremiah"
-      },
-      " 51:45</a>."
+      "."
     ],
     "18-9": [
       "More literally ",
@@ -8310,7 +8339,11 @@
       }
     ],
     "19-15": [
-      "See <a href=\"Psalms.html#2-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:9</a> (see also Septuagint Greek)."
+      "See ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#2-9\"=\"\" s<a=\"\" target=\"_blank\">Psalms 2:9</a>"
+      },
+      " (see also Septuagint Greek)."
     ],
     "20-9": [
       "BYZ and TR ",
@@ -8320,23 +8353,15 @@
       }
     ],
     "21-1": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#65-17\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 65:17</a>"
       },
-      ".html#65-17\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#66-22\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 66:22</a>"
       },
-      " 65:17</a> and <a href=\"",
-      {
-        "name": "Isaiah"
-      },
-      ".html#66-22\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 66:22</a> (see also Septuagint Greek)."
+      " (see also Septuagint Greek)."
     ],
     "21-3": [
       "SBL, NE, WH, and BYZ ",
@@ -8346,15 +8371,10 @@
       }
     ],
     "21-4": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#25-8\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 25:8</a>"
       },
-      ".html#25-8\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 25:8</a>."
+      "."
     ],
     "21-16": [
       "12,000 stadia is approximately 1,380 miles or 2,220 kilometers."

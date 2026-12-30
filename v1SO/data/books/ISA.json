@@ -56829,7 +56829,10 @@
       }
     ],
     "1-9b": [
-      "Cited in <a href=\"Romans.html#9-29\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:29</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-29\"=\"\" target=\"_blank\">Romans 9:29</a>"
+      }
     ],
     "1-17": [
       "Or ",
@@ -56916,15 +56919,22 @@
         "fmt": "fqa",
         "text": "‘You shall be ever hearing, but never understanding; you shall be ever seeing, but never perceiving.’"
       },
-      " Cited in <a href=\"",
+      " Cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#13-14\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 13:14</a>"
       },
-      ".html#13-14\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#4-12\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:12</a>"
       },
-      " 13:14</a>, <a href=\"Mark.html#4-12\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:12</a>, <a href=\"Luke.html#8-10\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:10</a>, and <a href=\"Acts.html#28-26\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 28:26</a>"
+      ", ",
+      {
+        "html": "<a e.html#8-10\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 8:10</a>"
+      },
+      ", and ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#28-26\"=\"\" target=\"_blank\">Acts 28:26</a>"
+      }
     ],
     "6-10": [
       "Masoretic Hebrew; Septuagint Greek ",
@@ -56932,23 +56942,22 @@
         "fmt": "fqa",
         "text": "For this people’s heart has grown callous; they hardly hear with their ears, and they have closed their eyes. Otherwise they might see with their eyes, hear with their ears, understand with their hearts, and turn, and I would heal them."
       },
-      " Cited in <a href=\"",
+      " Cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#13-15\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 13:15</a>"
       },
-      ".html#13-15\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#4-12\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:12</a>"
       },
-      " 13:15</a>, <a href=\"Mark.html#4-12\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:12</a>, <a href=\"",
+      ", ",
       {
-        "name": "John"
+        "html": "<a href=\"h&lt;a href=\" n.html#12-40\"=\"\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">John 12:40</a>"
       },
-      ".html#12-40\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", and ",
       {
-        "name": "John"
-      },
-      " 12:40</a>, and <a href=\"Acts.html#28-27\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 28:27</a>"
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#28-27\"=\"\" target=\"_blank\">Acts 28:27</a>"
+      }
     ],
     "7-1": [
       "That is, ",
@@ -57044,15 +57053,11 @@
         "name": "Immanuel",
         "fmt": "fqa"
       },
-      "; cited in <a href=\"",
+      "; cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#1-23\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 1:23</a>"
       },
-      ".html#1-23\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Matthew"
-      },
-      " 1:23</a>."
+      "."
     ],
     "7-20": [
       "More literally ",
@@ -57135,15 +57140,11 @@
         "name": "Immanuel",
         "fmt": "tl"
       },
-      "; see <a href=\"",
+      "; see ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#1-23\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 1:23</a>"
       },
-      ".html#1-23\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Matthew"
-      },
-      " 1:23</a>."
+      "."
     ],
     "8-12": [
       "Or ",
@@ -57158,10 +57159,20 @@
         "fmt": "fqa",
         "text": "do not be shaken"
       },
-      "; cited in <a href=\"1_Peter.html#3-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 3:14</a>"
+      "; cited in ",
+      {
+        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#3-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 3:14</a>"
+      }
     ],
     "8-14": [
-      "Cited in <a href=\"Romans.html#9-33\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:33</a> and <a href=\"1_Peter.html#2-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:8</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-33\"=\"\" target=\"_blank\">Romans 9:33</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#2-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:8</a>"
+      }
     ],
     "8-17": [
       "Or ",
@@ -57169,21 +57180,22 @@
         "fmt": "fqa",
         "text": "I will eagerly look for him"
       },
-      "; cited in <a href=\"Hebrews.html#2-13\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 2:13</a>"
+      "; cited in ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#2-13\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 2:13</a>"
+      }
     ],
     "8-18": [
-      "Cited in <a href=\"Hebrews.html#2-13\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 2:13</a>"
+      "Cited in ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#2-13\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 2:13</a>"
+      }
     ],
     "9-2": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "Matthew"
-      },
-      ".html#4-15\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Matthew"
-      },
-      " 4:15–16</a>"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#4-15\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 4:15–16</a>"
+      }
     ],
     "9-9": [
       "That is, the northern kingdom of ",
@@ -57207,15 +57219,11 @@
         "fmt": "tl",
         "text": "Shear-jashub"
       },
-      "; also in verse 22; see <a href=\"",
+      "; also in verse 22; see ",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#7-3\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 7:3</a>"
       },
-      ".html#7-3\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 7:3</a>."
+      "."
     ],
     "10-22": [
       "Septuagint Greek ",
@@ -57231,7 +57239,10 @@
         "fmt": "fqa",
         "text": " be like the sand of the sea, only a remnant will be saved"
       },
-      ". Cited in <a href=\"Romans.html#9-27\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:27</a>"
+      ". Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-27\"=\"\" target=\"_blank\">Romans 9:27</a>"
+      }
     ],
     "10-23": [
       "Septuagint Greek ",
@@ -57239,7 +57250,10 @@
         "fmt": "fqa",
         "text": "He will finish the work and cut it short in righteousness, because the Lord will make a short work in all the world"
       },
-      ". Cited in <a href=\"Romans.html#9-28\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:28</a>"
+      ". Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-28\"=\"\" target=\"_blank\">Romans 9:28</a>"
+      }
     ],
     "10-27": [
       "More literally ",
@@ -57274,7 +57288,11 @@
         "fmt": "fqa",
         "text": " will appear, who will arise to rule over the Gentiles; in him the Gentiles will put their hope"
       },
-      "; cited in <a href=\"Romans.html#15-12\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 15:12</a>."
+      "; cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#15-12\"=\"\" target=\"_blank\">Romans 15:12</a>"
+      },
+      "."
     ],
     "11-11": [
       "That is, the upper Nile region"
@@ -57550,7 +57568,15 @@
       }
     ],
     "21-9": [
-      "See <a href=\"Revelation.html#14-8\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 14:8</a> and <a href=\"Revelation.html#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 18:2</a>."
+      "See ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#14-8\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 14:8</a>"
+      },
+      " and ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#18-2\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 18:2</a>"
+      },
+      "."
     ],
     "21-11": [
       {
@@ -57582,10 +57608,17 @@
       "."
     ],
     "22-13": [
-      "Cited in <a href=\"1_Corinthians.html#15-32\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 15:32</a>"
+      "Cited in ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#15-32\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">1 Corinthians 15:32</a>"
+      }
     ],
     "22-22": [
-      "See <a href=\"Revelation.html#3-7\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 3:7</a>."
+      "See ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#3-7\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 3:7</a>"
+      },
+      "."
     ],
     "23-1": [
       "Or ",
@@ -57640,10 +57673,20 @@
         "fmt": "fqa",
         "text": "he will swallow up death in victory"
       },
-      "; cited in <a href=\"1_Corinthians.html#15-54\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 15:54</a>"
+      "; cited in ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#15-54\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">1 Corinthians 15:54</a>"
+      }
     ],
     "25-8b": [
-      "Cited in <a href=\"Revelation.html#7-17\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 7:17</a> and <a href=\"Revelation.html#21-4\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 21:4</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#7-17\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 7:17</a>"
+      },
+      " and ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#21-4\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 21:4</a>"
+      }
     ],
     "25-11": [
       "Or ",
@@ -57698,7 +57741,10 @@
         "fmt": "fqa",
         "text": " will be taken away, and this is his blessing when I take away his sin"
       },
-      "; cited in <a href=\"Romans.html#11-27\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 11:27</a>"
+      "; cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#11-27\"=\"\" target=\"_blank\">Romans 11:27</a>"
+      }
     ],
     "27-12": [
       "More literally ",
@@ -57748,7 +57794,10 @@
       " (possibly meaningless sounds to demonstrate an inability to understand); also in verse 13"
     ],
     "28-11": [
-      "Cited in <a href=\"1_Corinthians.html#14-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 14:21</a>"
+      "Cited in ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#14-21\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">1 Corinthians 14:21</a>"
+      }
     ],
     "28-15": [
       "Or ",
@@ -57763,7 +57812,18 @@
         "fmt": "fqa",
         "text": "will never be put to shame"
       },
-      "; cited in <a href=\"Romans.html#9-33\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:33</a>, <a href=\"Romans.html#10-11\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 10:11</a>, and <a href=\"1_Peter.html#2-6\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:6</a>"
+      "; cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-33\"=\"\" target=\"_blank\">Romans 9:33</a>"
+      },
+      ", ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#10-11\"=\"\" target=\"_blank\">Romans 10:11</a>"
+      },
+      ", and ",
+      {
+        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#2-6\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:6</a>"
+      }
     ],
     "29-1": [
       "Or ",
@@ -57792,15 +57852,14 @@
         "fmt": "fqa",
         "text": "They worship me in vain; they teach as doctrine the precepts of men"
       },
-      ". Cited in <a href=\"",
+      ". Cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#15-8\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 15:8–9</a>"
       },
-      ".html#15-8\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Matthew"
-      },
-      " 15:8–9</a> and <a href=\"Mark.html#7-6\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:6–7</a>"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#7-6\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:6–7</a>"
+      }
     ],
     "29-14": [
       "Masoretic Hebrew; Septuagint Greek ",
@@ -57808,10 +57867,16 @@
         "fmt": "fqa",
         "text": "I will destroy the wisdom of the wise, and will hide the intelligence of the intelligent"
       },
-      ". Cited in <a href=\"1_Corinthians.html#1-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 1:19</a>"
+      ". Cited in ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#1-19\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">1 Corinthians 1:19</a>"
+      }
     ],
     "29-16": [
-      "Cited in <a href=\"Romans.html#9-20\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:20</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-20\"=\"\" target=\"_blank\">Romans 9:20</a>"
+      }
     ],
     "30-7": [
       "Hebrew ",
@@ -57918,7 +57983,10 @@
       }
     ],
     "35-3": [
-      "Cited in <a href=\"Hebrews.html#12-12\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:12</a>"
+      "Cited in ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#12-12\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 12:12</a>"
+      }
     ],
     "35-7": [
       "Or ",
@@ -57946,7 +58014,11 @@
         "fmt": "fqa",
         "text": "You speak"
       },
-      " (see Dead Sea Scrolls and <a href=\"2_Kings.html#18-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:20</a>); Masoretic Hebrew ",
+      " (see Dead Sea Scrolls and ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#18-20\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:20</a>"
+      },
+      "); Masoretic Hebrew ",
       {
         "fmt": "fqa",
         "text": "I speak"
@@ -57983,7 +58055,11 @@
       " refer to the giving over of things or persons, either by destroying them or by giving them as an offering."
     ],
     "37-20": [
-      "Dead Sea Scrolls (see also <a href=\"2_Kings.html#19-19\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 19:19</a>); Masoretic Hebrew ",
+      "Dead Sea Scrolls (see also ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#19-19\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 19:19</a>"
+      },
+      "); Masoretic Hebrew ",
       {
         "fmt": "fqa",
         "text": "you alone are "
@@ -58011,7 +58087,11 @@
       }
     ],
     "37-25": [
-      "Dead Sea Scrolls (see also <a href=\"2_Kings.html#19-24\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 19:24</a>); Masoretic Hebrew does not include ",
+      "Dead Sea Scrolls (see also ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#19-24\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 19:24</a>"
+      },
+      "); Masoretic Hebrew does not include ",
       {
         "fmt": "fq",
         "text": "foreign"
@@ -58019,7 +58099,11 @@
       "."
     ],
     "37-27": [
-      "Dead Sea Scrolls, some Masoretic Hebrew manuscripts, and some Septuagint Greek manuscripts (see also <a href=\"2_Kings.html#19-26\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 19:26</a>); most Masoretic Hebrew manuscripts ",
+      "Dead Sea Scrolls, some Masoretic Hebrew manuscripts, and some Septuagint Greek manuscripts (see also ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#19-26\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 19:26</a>"
+      },
+      "); most Masoretic Hebrew manuscripts ",
       {
         "fmt": "fqa",
         "text": "on the rooftops and terraced fields"
@@ -58042,7 +58126,11 @@
         "name": "David",
         "fmt": "fqa"
       },
-      "; see <a href=\"2_Kings.html#20-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 20:6</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#20-6\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 20:6</a>"
+      },
+      "."
     ],
     "38-10": [
       "Or ",
@@ -58081,23 +58169,22 @@
         "fmt": "fqa",
         "text": "make straight the paths of our God"
       },
-      "; cited in <a href=\"",
+      "; cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#3-3\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 3:3</a>"
       },
-      ".html#3-3\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#1-3\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:3</a>"
       },
-      " 3:3</a>, <a href=\"Mark.html#1-3\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:3</a>, <a href=\"Luke.html#3-4\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:4</a>, and <a href=\"",
+      ", ",
       {
-        "name": "John"
+        "html": "<a e.html#3-4\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 3:4</a>"
       },
-      ".html#1-23\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", and ",
       {
-        "name": "John"
-      },
-      " 1:23</a>"
+        "html": "<a href=\"h&lt;a href=\" n.html#1-23\"=\"\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">John 1:23</a>"
+      }
     ],
     "40-4": [
       "Septuagint Greek ",
@@ -58105,7 +58192,10 @@
         "fmt": "fqa",
         "text": "Every valley shall be filled in, and every mountain and hill shall be brought low. All the crooked ways shall become straight, and the rough places plains."
       },
-      " Cited in <a href=\"Luke.html#3-5\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:5</a>"
+      " Cited in ",
+      {
+        "html": "<a e.html#3-5\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 3:5</a>"
+      }
     ],
     "40-5": [
       "More literally ",
@@ -58113,10 +58203,16 @@
         "fmt": "fqa",
         "text": "and all flesh together will see it.”"
       },
-      " Cited in <a href=\"Luke.html#3-6\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:6</a>"
+      " Cited in ",
+      {
+        "html": "<a e.html#3-6\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 3:6</a>"
+      }
     ],
     "40-8": [
-      "Cited in <a href=\"1_Peter.html#1-24\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 1:24–25</a>"
+      "Cited in ",
+      {
+        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#1-24\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 1:24–25</a>"
+      }
     ],
     "40-9": [
       "Or ",
@@ -58138,7 +58234,14 @@
       "; see also Septuagint Greek."
     ],
     "40-13b": [
-      "Cited in <a href=\"Romans.html#11-34\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 11:34</a> and <a href=\"1_Corinthians.html#2-16\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 2:16</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#11-34\"=\"\" target=\"_blank\">Romans 11:34</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#2-16\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">1 Corinthians 2:16</a>"
+      }
     ],
     "40-15": [
       "Or ",
@@ -58211,15 +58314,10 @@
         "fmt": "fqa",
         "text": "In his name the nations will put their hope"
       },
-      "; cited in <a href=\"",
+      "; cited in ",
       {
-        "name": "Matthew"
-      },
-      ".html#12-18\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Matthew"
-      },
-      " 12:18–21</a>"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#12-18\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 12:18–21</a>"
+      }
     ],
     "42-10": [
       "Or ",
@@ -58328,7 +58426,10 @@
       }
     ],
     "45-9": [
-      "Cited in <a href=\"Romans.html#9-20\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:20</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-20\"=\"\" target=\"_blank\">Romans 9:20</a>"
+      }
     ],
     "45-14": [
       "That is, the upper Nile region"
@@ -58344,7 +58445,10 @@
         "fmt": "fqa",
         "text": "every tongue will swear by God"
       },
-      "; cited in <a href=\"Romans.html#14-11\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 14:11</a>"
+      "; cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#14-11\"=\"\" target=\"_blank\">Romans 14:11</a>"
+      }
     ],
     "47-1": [
       "That is, the Babylonians; also in verse 5"
@@ -58360,7 +58464,10 @@
       }
     ],
     "49-6": [
-      "Cited in <a href=\"Acts.html#13-47\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 13:47</a>"
+      "Cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#13-47\"=\"\" target=\"_blank\">Acts 13:47</a>"
+      }
     ],
     "49-8": [
       "Septuagint Greek ",
@@ -58368,10 +58475,16 @@
         "fmt": "fqa",
         "text": "In the time of favor I heard you, and in the day of salvation I helped you"
       },
-      "; cited in <a href=\"2_Corinthians.html#6-2\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 6:2</a>"
+      "; cited in ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#6-2\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">2 Corinthians 6:2</a>"
+      }
     ],
     "49-10": [
-      "Cited in <a href=\"Revelation.html#7-16\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 7:16</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#7-16\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 7:16</a>"
+      }
     ],
     "49-12": [
       "Or ",
@@ -58445,13 +58558,22 @@
         "fmt": "fqa",
         "text": "—on account of you my name is blasphemed continually among the Gentiles"
       },
-      "; cited in <a href=\"Romans.html#2-24\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 2:24</a>"
+      "; cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#2-24\"=\"\" target=\"_blank\">Romans 2:24</a>"
+      }
     ],
     "52-7": [
-      "Cited in <a href=\"Romans.html#10-15\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 10:15</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#10-15\"=\"\" target=\"_blank\">Romans 10:15</a>"
+      }
     ],
     "52-11": [
-      "Cited in <a href=\"2_Corinthians.html#6-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 6:17</a>"
+      "Cited in ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#6-17\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">2 Corinthians 6:17</a>"
+      }
     ],
     "52-13": [
       "Or ",
@@ -58480,18 +58602,20 @@
         "fmt": "fqa",
         "text": "For those who were not told will see, and those who have not heard will understand"
       },
-      ". Cited in <a href=\"Romans.html#15-21\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 15:21</a>"
+      ". Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#15-21\"=\"\" target=\"_blank\">Romans 15:21</a>"
+      }
     ],
     "53-1": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "John"
+        "html": "<a href=\"h&lt;a href=\" n.html#12-38\"=\"\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">John 12:38</a>"
       },
-      ".html#12-38\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "John"
-      },
-      " 12:38</a> and <a href=\"Romans.html#10-16\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 10:16</a>"
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#10-16\"=\"\" target=\"_blank\">Romans 10:16</a>"
+      }
     ],
     "53-4": [
       "Septuagint Greek ",
@@ -58499,21 +58623,26 @@
         "fmt": "fqa",
         "text": "This one bears our sins and is pained for us"
       },
-      "; cited in <a href=\"",
+      "; cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#8-17\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 8:17</a>"
       },
-      ".html#8-17\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Matthew"
-      },
-      " 8:17</a> and <a href=\"1_Peter.html#2-24\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:24</a>"
+        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#2-24\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:24</a>"
+      }
     ],
     "53-5": [
-      "Cited in <a href=\"1_Peter.html#2-24\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:24</a>"
+      "Cited in ",
+      {
+        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#2-24\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:24</a>"
+      }
     ],
     "53-6": [
-      "Cited in <a href=\"1_Peter.html#2-25\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:25</a>"
+      "Cited in ",
+      {
+        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#2-25\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:25</a>"
+      }
     ],
     "53-8": [
       "Septuagint Greek ",
@@ -58521,10 +58650,17 @@
         "fmt": "fqa",
         "text": "In humiliation he was deprived of justice. Who can recount his descendants? For his life was removed from the earth"
       },
-      "; cited in <a href=\"Acts.html#8-32\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 8:32–33</a>."
+      "; cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#8-32\"=\"\" target=\"_blank\">Acts 8:32–33</a>"
+      },
+      "."
     ],
     "53-9": [
-      "Cited in <a href=\"1_Peter.html#2-22\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:22</a>"
+      "Cited in ",
+      {
+        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#2-22\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:22</a>"
+      }
     ],
     "53-10": [
       "Or ",
@@ -58556,10 +58692,16 @@
       }
     ],
     "53-12c": [
-      "Cited in <a href=\"Luke.html#22-37\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:37</a>"
+      "Cited in ",
+      {
+        "html": "<a e.html#22-37\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 22:37</a>"
+      }
     ],
     "54-1": [
-      "Cited in <a href=\"Galatians.html#4-27\" rel=\"noopener noreferrer\" target=\"_blank\">Galatians 4:27</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"s.html#4-27\" i<a=\"\" n<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Galatians 4:27</a>"
+      }
     ],
     "54-2": [
       "Or ",
@@ -58587,18 +58729,16 @@
       }
     ],
     "54-13": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "John"
-      },
-      ".html#6-45\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "John"
-      },
-      " 6:45</a>"
+        "html": "<a href=\"h&lt;a href=\" n.html#6-45\"=\"\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">John 6:45</a>"
+      }
     ],
     "55-3": [
-      "Cited in <a href=\"Acts.html#13-34\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 13:34</a>"
+      "Cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#13-34\"=\"\" target=\"_blank\">Acts 13:34</a>"
+      }
     ],
     "55-13": [
       "Or ",
@@ -58618,15 +58758,18 @@
       }
     ],
     "56-7": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#21-13\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 21:13</a>"
       },
-      ".html#21-13\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#11-17\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:17</a>"
       },
-      " 21:13</a>, <a href=\"Mark.html#11-17\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:17</a>, and <a href=\"Luke.html#19-46\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:46</a>"
+      ", and ",
+      {
+        "html": "<a e.html#19-46\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 19:46</a>"
+      }
     ],
     "57-9": [
       "Or ",
@@ -58650,7 +58793,10 @@
       }
     ],
     "59-8": [
-      "Cited in <a href=\"Romans.html#3-15\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:15–17</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#3-15\"=\"\" target=\"_blank\">Romans 3:15–17</a>"
+      }
     ],
     "59-15": [
       "More literally ",
@@ -58691,10 +58837,16 @@
         "name": "Jacob",
         "fmt": "fqa"
       },
-      "; cited in <a href=\"Romans.html#11-26\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 11:26</a>"
+      "; cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#11-26\"=\"\" target=\"_blank\">Romans 11:26</a>"
+      }
     ],
     "59-21": [
-      "Cited in <a href=\"Romans.html#11-27\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 11:27</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#11-27\"=\"\" target=\"_blank\">Romans 11:27</a>"
+      }
     ],
     "59-21b": [
       "More literally ",
@@ -58754,7 +58906,10 @@
         "fmt": "fqa",
         "text": "to proclaim liberty to the captives and recovery of sight to the blind"
       },
-      "; cited in <a href=\"Luke.html#4-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 4:18</a>"
+      "; cited in ",
+      {
+        "html": "<a e.html#4-18\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 4:18</a>"
+      }
     ],
     "61-2": [
       "Or ",
@@ -58766,7 +58921,10 @@
         "fmt": "nd",
         "text": "the LORD"
       },
-      "; cited in <a href=\"Luke.html#4-19\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 4:19</a>"
+      "; cited in ",
+      {
+        "html": "<a e.html#4-19\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 4:19</a>"
+      }
     ],
     "62-4": [
       "Hebrew ",
@@ -58821,7 +58979,10 @@
       }
     ],
     "64-4": [
-      "Cited in <a href=\"1_Corinthians.html#2-9\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 2:9</a>"
+      "Cited in ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#2-9\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">1 Corinthians 2:9</a>"
+      }
     ],
     "64-6": [
       "Or ",
@@ -58838,7 +58999,10 @@
       }
     ],
     "65-1": [
-      "Cited in <a href=\"Romans.html#10-20\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 10:20</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#10-20\"=\"\" target=\"_blank\">Romans 10:20</a>"
+      }
     ],
     "65-2": [
       "Septuagint Greek ",
@@ -58846,7 +59010,10 @@
         "fmt": "fqa",
         "text": "to a disobedient and obstinate people"
       },
-      "; cited in <a href=\"Romans.html#10-21\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 10:21</a>"
+      "; cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#10-21\"=\"\" target=\"_blank\">Romans 10:21</a>"
+      }
     ],
     "65-9": [
       "Or ",
@@ -58885,15 +59052,15 @@
         "fmt": "fqa",
         "text": "a new heaven and a new earth"
       },
-      "; see also <a href=\"",
+      "; see also ",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#66-22\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 66:22</a>"
       },
-      ".html#66-22\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Isaiah"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#21-1\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 21:1</a>"
       },
-      " 66:22</a> and <a href=\"Revelation.html#21-1\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 21:1</a>."
+      "."
     ],
     "65-25": [
       "Hebrew ",
@@ -58908,7 +59075,10 @@
       }
     ],
     "66-2": [
-      "Cited in <a href=\"Acts.html#7-49\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:49–50</a>"
+      "Cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#7-49\"=\"\" target=\"_blank\">Acts 7:49–50</a>"
+      }
     ],
     "66-19": [
       "Or ",
@@ -58923,18 +59093,21 @@
         "fmt": "fqa",
         "text": "the new heaven and the new earth"
       },
-      "; see also <a href=\"",
+      "; see also ",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#65-17\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 65:17</a>"
       },
-      ".html#65-17\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Isaiah"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#21-1\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 21:1</a>"
       },
-      " 65:17</a> and <a href=\"Revelation.html#21-1\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 21:1</a>."
+      "."
     ],
     "66-24": [
-      "Cited in <a href=\"Mark.html#9-48\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:48</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#9-48\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:48</a>"
+      }
     ]
   },
   "title_parts": [

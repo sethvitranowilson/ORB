@@ -6653,7 +6653,9 @@
       }
     ],
     "1-17b": [
-      "<a href=\"Habakkuk.html#2-4\" rel=\"noopener noreferrer\" target=\"_blank\">Habakkuk 2:4</a>"
+      {
+        "html": "<a a<a=\"\" href=\"u&lt;a href=\" k.html#2-4\"=\"\" k<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Habakkuk 2:4</a>"
+      }
     ],
     "1-25": [
       "Or ",
@@ -6663,7 +6665,9 @@
       }
     ],
     "2-6": [
-      "<a href=\"Psalms.html#62-12\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 62:12</a>"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#62-12\"=\"\" s<a=\"\" target=\"_blank\">Psalms 62:12</a>"
+      }
     ],
     "2-16": [
       "BYZ and TR ",
@@ -6685,15 +6689,10 @@
       }
     ],
     "2-24": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#52-5\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 52:5</a>"
       },
-      ".html#52-5\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 52:5</a> (see also Septuagint Greek)"
+      " (see also Septuagint Greek)"
     ],
     "3-2": [
       "Or ",
@@ -6708,33 +6707,48 @@
         "fmt": "fqa",
         "text": "when you are judged"
       },
-      "; <a href=\"Psalms.html#51-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 51:4</a> (see also Septuagint Greek)"
+      "; ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#51-4\"=\"\" s<a=\"\" target=\"_blank\">Psalms 51:4</a>"
+      },
+      " (see also Septuagint Greek)"
     ],
     "3-12": [
-      "<a href=\"Psalms.html#14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 14:1–3</a> and <a href=\"Psalms.html#53-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 53:1–3</a> (see also Septuagint Greek)"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#14-1\"=\"\" s<a=\"\" target=\"_blank\">Psalms 14:1–3</a>"
+      },
+      " and ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#53-1\"=\"\" s<a=\"\" target=\"_blank\">Psalms 53:1–3</a>"
+      },
+      " (see also Septuagint Greek)"
     ],
     "3-13": [
-      "<a href=\"Psalms.html#5-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 5:9</a>"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#5-9\"=\"\" s<a=\"\" target=\"_blank\">Psalms 5:9</a>"
+      }
     ],
     "3-13b": [
-      "<a href=\"Psalms.html#140-3\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 140:3</a>"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#140-3\"=\"\" s<a=\"\" target=\"_blank\">Psalms 140:3</a>"
+      }
     ],
     "3-14": [
-      "<a href=\"Psalms.html#10-7\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 10:7</a> (see also Septuagint Greek)"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#10-7\"=\"\" s<a=\"\" target=\"_blank\">Psalms 10:7</a>"
+      },
+      " (see also Septuagint Greek)"
     ],
     "3-17": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#59-7\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 59:7–8</a>"
       },
-      ".html#59-7\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 59:7–8</a> (see also Septuagint Greek)"
+      " (see also Septuagint Greek)"
     ],
     "3-18": [
-      "<a href=\"Psalms.html#36-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 36:1</a>"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#36-1\"=\"\" s<a=\"\" target=\"_blank\">Psalms 36:1</a>"
+      }
     ],
     "3-25": [
       "Or ",
@@ -6744,10 +6758,15 @@
       }
     ],
     "4-3": [
-      "<a href=\"Genesis.html#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>"
+      {
+        "html": "<a e<a=\"\" href=\"s.html#15-6\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>"
+      }
     ],
     "4-8": [
-      "<a href=\"Psalms.html#32-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 32:1–2</a> (see also Septuagint Greek)"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#32-1\"=\"\" s<a=\"\" target=\"_blank\">Psalms 32:1–2</a>"
+      },
+      " (see also Septuagint Greek)"
     ],
     "4-10": [
       "More literally ",
@@ -6757,13 +6776,19 @@
       }
     ],
     "4-17": [
-      "<a href=\"Genesis.html#17-5\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 17:5</a>"
+      {
+        "html": "<a e<a=\"\" href=\"s.html#17-5\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 17:5</a>"
+      }
     ],
     "4-18": [
-      "<a href=\"Genesis.html#15-5\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:5</a>"
+      {
+        "html": "<a e<a=\"\" href=\"s.html#15-5\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:5</a>"
+      }
     ],
     "4-22": [
-      "<a href=\"Genesis.html#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>"
+      {
+        "html": "<a e<a=\"\" href=\"s.html#15-6\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>"
+      }
     ],
     "5-1": [
       "Or ",
@@ -6781,7 +6806,13 @@
       "; also in verses 3 and 11"
     ],
     "7-7": [
-      "<a href=\"Exodus.html#20-17\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:17</a>; <a href=\"Deuteronomy.html#5-21\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:21</a>"
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#20-17\"=\"\" target=\"_blank\" x<a=\"\">Exodus 20:17</a>"
+      },
+      "; ",
+      {
+        "html": "<a e<a=\"\" href=\"y.html#5-21\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 5:21</a>"
+      }
     ],
     "7-23": [
       "More literally ",
@@ -6858,7 +6889,9 @@
       }
     ],
     "8-36": [
-      "<a href=\"Psalms.html#44-22\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 44:22</a>"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#44-22\"=\"\" s<a=\"\" target=\"_blank\">Psalms 44:22</a>"
+      }
     ],
     "9-5": [
       "Or ",
@@ -6868,117 +6901,115 @@
       }
     ],
     "9-7": [
-      "<a href=\"Genesis.html#21-12\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 21:12</a>"
+      {
+        "html": "<a e<a=\"\" href=\"s.html#21-12\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 21:12</a>"
+      }
     ],
     "9-9": [
-      "<a href=\"Genesis.html#18-14\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 18:14</a>"
+      {
+        "html": "<a e<a=\"\" href=\"s.html#18-14\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 18:14</a>"
+      }
     ],
     "9-12": [
-      "<a href=\"Genesis.html#25-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 25:23</a>"
+      {
+        "html": "<a e<a=\"\" href=\"s.html#25-23\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 25:23</a>"
+      }
     ],
     "9-13": [
-      "<a href=\"Malachi.html#1-2\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 1:2–3</a>"
+      {
+        "html": "<a a<a=\"\" h<a=\"\" href=\"i.html#1-2\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 1:2–3</a>"
+      }
     ],
     "9-15": [
-      "<a href=\"Exodus.html#33-19\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 33:19</a>"
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#33-19\"=\"\" target=\"_blank\" x<a=\"\">Exodus 33:19</a>"
+      }
     ],
     "9-17": [
-      "<a href=\"Exodus.html#9-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 9:16</a> (see also Septuagint Greek)"
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#9-16\"=\"\" target=\"_blank\" x<a=\"\">Exodus 9:16</a>"
+      },
+      " (see also Septuagint Greek)"
     ],
     "9-20": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#29-16\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 29:16</a>"
       },
-      ".html#29-16\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      "; ",
       {
-        "name": "Isaiah"
-      },
-      " 29:16</a>; <a href=\"",
-      {
-        "name": "Isaiah"
-      },
-      ".html#45-9\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 45:9</a>"
+        "html": "<a h.html#45-9\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 45:9</a>"
+      }
     ],
     "9-25": [
-      "<a href=\"Hosea.html#2-23\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 2:23</a>"
+      {
+        "html": "<a e<a=\"\" href=\"a.html#2-23\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 2:23</a>"
+      }
     ],
     "9-26": [
-      "<a href=\"Hosea.html#1-10\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 1:10</a>"
+      {
+        "html": "<a e<a=\"\" href=\"a.html#1-10\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 1:10</a>"
+      }
     ],
     "9-28": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#10-22\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 10:22–23</a>"
       },
-      ".html#10-22\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 10:22–23</a> (see also Septuagint Greek)"
+      " (see also Septuagint Greek)"
     ],
     "9-29": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#1-9\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 1:9</a>"
       },
-      ".html#1-9\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 1:9</a> (see also Septuagint Greek)"
+      " (see also Septuagint Greek)"
     ],
     "9-33": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
-      },
-      ".html#8-14\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 8:14</a>"
+        "html": "<a h.html#8-14\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 8:14</a>"
+      }
     ],
     "9-33b": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#28-16\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 28:16</a>"
       },
-      ".html#28-16\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 28:16</a> (see also Septuagint Greek)"
+      " (see also Septuagint Greek)"
     ],
     "10-5": [
-      "<a href=\"Leviticus.html#18-5\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:5</a>; see also <a href=\"Ezekiel.html#20-11\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 20:11</a>,~13,~and~21."
+      {
+        "html": "<a e<a=\"\" href=\"s.html#18-5\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Leviticus 18:5</a>"
+      },
+      "; see also ",
+      {
+        "html": "<a e<a=\"\" href=\"l.html#20-11\" k<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" z<a=\"\">Ezekiel 20:11</a>"
+      },
+      ",~13,~and~21."
     ],
     "10-6": [
-      "<a href=\"Deuteronomy.html#30-12\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:12</a>"
+      {
+        "html": "<a e<a=\"\" href=\"y.html#30-12\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 30:12</a>"
+      }
     ],
     "10-7": [
-      "See <a href=\"Deuteronomy.html#30-13\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:13</a>."
+      "See ",
+      {
+        "html": "<a e<a=\"\" href=\"y.html#30-13\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 30:13</a>"
+      },
+      "."
     ],
     "10-8": [
-      "<a href=\"Deuteronomy.html#30-14\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:14</a>"
+      {
+        "html": "<a e<a=\"\" href=\"y.html#30-14\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 30:14</a>"
+      }
     ],
     "10-11": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#28-16\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 28:16</a>"
       },
-      ".html#28-16\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 28:16</a> (see also Septuagint Greek)"
+      " (see also Septuagint Greek)"
     ],
     "10-13": [
-      "<a href=\"Joel.html#2-32\" rel=\"noopener noreferrer\" target=\"_blank\">Joel 2:32</a>"
+      {
+        "html": "<a href=\"e&lt;a href=\" l.html#2-32\"=\"\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joel 2:32</a>"
+      }
     ],
     "10-15": [
       "More literally ",
@@ -6991,60 +7022,49 @@
         "fmt": "fqa",
         "text": "How beautiful are the feet of those who bring good news of peace, who bring good news of good things"
       },
-      "; <a href=\"",
+      "; ",
       {
-        "name": "Isaiah"
-      },
-      ".html#52-7\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 52:7</a>"
+        "html": "<a h.html#52-7\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 52:7</a>"
+      }
     ],
     "10-16": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
-      },
-      ".html#53-1\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 53:1</a>"
+        "html": "<a h.html#53-1\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 53:1</a>"
+      }
     ],
     "10-18": [
-      "<a href=\"Psalms.html#19-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 19:4</a> (see also Septuagint Greek)"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#19-4\"=\"\" s<a=\"\" target=\"_blank\">Psalms 19:4</a>"
+      },
+      " (see also Septuagint Greek)"
     ],
     "10-19": [
-      "<a href=\"Deuteronomy.html#32-21\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:21</a> (see also Septuagint Greek)"
+      {
+        "html": "<a e<a=\"\" href=\"y.html#32-21\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 32:21</a>"
+      },
+      " (see also Septuagint Greek)"
     ],
     "10-20": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
-      },
-      ".html#65-1\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 65:1</a>"
+        "html": "<a h.html#65-1\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 65:1</a>"
+      }
     ],
     "10-21": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#65-2\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 65:2</a>"
       },
-      ".html#65-2\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 65:2</a> (see also Septuagint Greek)"
+      " (see also Septuagint Greek)"
     ],
     "11-3": [
-      "<a href=\"1_Kings.html#19-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 19:10</a>,~14"
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#19-10\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 19:10</a>"
+      },
+      ",~14"
     ],
     "11-4": [
-      "<a href=\"1_Kings.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 19:18</a>"
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#19-18\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 19:18</a>"
+      }
     ],
     "11-6": [
       "BYZ and TR include ",
@@ -7054,18 +7074,21 @@
       }
     ],
     "11-8": [
-      "See <a href=\"Deuteronomy.html#29-4\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 29:4</a> and <a href=\"",
+      "See ",
       {
-        "name": "Isaiah"
+        "html": "<a e<a=\"\" href=\"y.html#29-4\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 29:4</a>"
       },
-      ".html#29-10\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#29-10\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 29:10</a>"
       },
-      " 29:10</a>."
+      "."
     ],
     "11-10": [
-      "<a href=\"Psalms.html#69-22\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 69:22–23</a> (see also Septuagint Greek)"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#69-22\"=\"\" s<a=\"\" target=\"_blank\">Psalms 69:22–23</a>"
+      },
+      " (see also Septuagint Greek)"
     ],
     "11-11": [
       "Or ",
@@ -7092,23 +7115,14 @@
       }
     ],
     "11-27": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#27-9\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 27:9</a>"
       },
-      ".html#27-9\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#59-20\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 59:20–21</a>"
       },
-      " 27:9</a> and <a href=\"",
-      {
-        "name": "Isaiah"
-      },
-      ".html#59-20\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 59:20–21</a>; see also Septuagint Greek"
+      "; see also Septuagint Greek"
     ],
     "11-31": [
       "More literally",
@@ -7123,18 +7137,15 @@
       }
     ],
     "11-34": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#40-13\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 40:13</a>"
       },
-      ".html#40-13\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 40:13</a> (see also Septuagint Greek)"
+      " (see also Septuagint Greek)"
     ],
     "11-35": [
-      "<a href=\"Job.html#41-11\" rel=\"noopener noreferrer\" target=\"_blank\">Job 41:11</a>"
+      {
+        "html": "<a href=\"b.html#41-11\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Job 41:11</a>"
+      }
     ],
     "12-1": [
       "Or ",
@@ -7144,16 +7155,30 @@
       }
     ],
     "12-19": [
-      "<a href=\"Deuteronomy.html#32-35\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:35</a> (see also Septuagint Greek)"
+      {
+        "html": "<a e<a=\"\" href=\"y.html#32-35\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 32:35</a>"
+      },
+      " (see also Septuagint Greek)"
     ],
     "12-20": [
-      "<a href=\"Proverbs.html#25-21\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 25:21–22</a> (see also Septuagint Greek)"
+      {
+        "html": "<a href=\"b&lt;a href=\" r<a=\"\" rel=\"noopener noreferrer\" s.html#25-21\"=\"\" target=\"_blank\" v<a=\"\">Proverbs 25:21–22</a>"
+      },
+      " (see also Septuagint Greek)"
     ],
     "13-9": [
-      "<a href=\"Exodus.html#20-13\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:13–17</a>; <a href=\"Deuteronomy.html#5-17\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:17–21</a>"
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#20-13\"=\"\" target=\"_blank\" x<a=\"\">Exodus 20:13–17</a>"
+      },
+      "; ",
+      {
+        "html": "<a e<a=\"\" href=\"y.html#5-17\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 5:17–21</a>"
+      }
     ],
     "13-9b": [
-      "<a href=\"Leviticus.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>"
+      {
+        "html": "<a e<a=\"\" href=\"s.html#19-18\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Leviticus 19:18</a>"
+      }
     ],
     "13-14": [
       "Or ",
@@ -7188,15 +7213,11 @@
         "fmt": "fqa",
         "text": "will acknowledge God"
       },
-      "; <a href=\"",
+      "; ",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#45-23\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 45:23</a>"
       },
-      ".html#45-23\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 45:23</a> (see also Septuagint Greek)"
+      " (see also Septuagint Greek)"
     ],
     "14-21": [
       "SBL, BYZ, and TR include ",
@@ -7213,30 +7234,41 @@
       }
     ],
     "14-23": [
-      "Some manuscripts place the text of <a href=\"Romans.html#16-25\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 16:25–27</a> here."
+      "Some manuscripts place the text of ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#16-25\"=\"\" target=\"_blank\">Romans 16:25–27</a>"
+      },
+      " here."
     ],
     "15-3": [
-      "<a href=\"Psalms.html#69-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 69:9</a>"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#69-9\"=\"\" s<a=\"\" target=\"_blank\">Psalms 69:9</a>"
+      }
     ],
     "15-9": [
-      "<a href=\"2_Samuel.html#22-50\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 22:50</a>; <a href=\"Psalms.html#18-49\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 18:49</a>"
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#22-50\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 22:50</a>"
+      },
+      "; ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#18-49\"=\"\" s<a=\"\" target=\"_blank\">Psalms 18:49</a>"
+      }
     ],
     "15-10": [
-      "<a href=\"Deuteronomy.html#32-43\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:43</a>"
+      {
+        "html": "<a e<a=\"\" href=\"y.html#32-43\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 32:43</a>"
+      }
     ],
     "15-11": [
-      "<a href=\"Psalms.html#117-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 117:1</a>"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#117-1\"=\"\" s<a=\"\" target=\"_blank\">Psalms 117:1</a>"
+      }
     ],
     "15-12": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#11-10\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 11:10</a>"
       },
-      ".html#11-10\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 11:10</a> (see also Septuagint Greek)"
+      " (see also Septuagint Greek)"
     ],
     "15-19": [
       "SBL ",
@@ -7247,15 +7279,10 @@
       "; NE and WH the power of the Holy Spirit"
     ],
     "15-21": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#52-15\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 52:15</a>"
       },
-      ".html#52-15\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 52:15</a> (see also Septuagint Greek)"
+      " (see also Septuagint Greek)"
     ],
     "15-29": [
       "TR and BYZ include ",
@@ -7271,7 +7298,11 @@
         "fmt": "fq",
         "text": "Amen"
       },
-      ". One early manuscript places the text of <a href=\"Romans.html#16-25\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 16:25–27</a> here."
+      ". One early manuscript places the text of ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#16-25\"=\"\" target=\"_blank\">Romans 16:25–27</a>"
+      },
+      " here."
     ],
     "16-1": [
       "Or ",
@@ -7290,7 +7321,11 @@
         "fmt": "fqa",
         "text": "Priscilla"
       },
-      "; see <a href=\"Acts.html#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 18:2</a>."
+      "; see ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#18-2\"=\"\" target=\"_blank\">Acts 18:2</a>"
+      },
+      "."
     ],
     "16-5": [
       "Asia was a Roman province in what is now western Turkey."
@@ -7344,7 +7379,15 @@
       }
     ],
     "16-27": [
-      "Some manuscripts place the text of verses 25–27 after <a href=\"Romans.html#14-23\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 14:23</a> or after <a href=\"Romans.html#15-33\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 15:33</a>."
+      "Some manuscripts place the text of verses 25–27 after ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#14-23\"=\"\" target=\"_blank\">Romans 14:23</a>"
+      },
+      " or after ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#15-33\"=\"\" target=\"_blank\">Romans 15:33</a>"
+      },
+      "."
     ]
   },
   "title_parts": [

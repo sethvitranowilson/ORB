@@ -6967,7 +6967,15 @@
         "fmt": "fqa",
         "text": "Milcom will go into exile"
       },
-      "; Milcom, also called Molech, was god of the Ammonites; see <a href=\"Leviticus.html#18-21\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:21</a> and <a href=\"1_Kings.html#11-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 11:7</a>."
+      "; Milcom, also called Molech, was god of the Ammonites; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#18-21\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Leviticus 18:21</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#11-7\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 11:7</a>"
+      },
+      "."
     ],
     "2-1": [
       "Or ",
@@ -7046,7 +7054,11 @@
         "fmt": "tl",
         "text": "Aven"
       },
-      ", a reference to Beth-aven, a derogatory term for Bethel; see <a href=\"Hosea.html#4-15\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 4:15</a>."
+      ", a reference to Beth-aven, a derogatory term for Bethel; see ",
+      {
+        "html": "<a e<a=\"\" href=\"a.html#4-15\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 4:15</a>"
+      },
+      "."
     ],
     "5-26": [
       "Septuagint Greek ",
@@ -7056,7 +7068,10 @@
       }
     ],
     "5-27": [
-      "Cited in <a href=\"Acts.html#7-42\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:42–43</a>"
+      "Cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#7-42\"=\"\" target=\"_blank\">Acts 7:42–43</a>"
+      }
     ],
     "6-10": [
       "Or ",
@@ -7188,7 +7203,10 @@
         "fmt": "fqa",
         "text": "that the remnant of men, and all the nations that bear my name, may earnestly seek me"
       },
-      "; cited in <a href=\"Acts.html#15-16\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 15:16–18</a>"
+      "; cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#15-16\"=\"\" target=\"_blank\">Acts 15:16–18</a>"
+      }
     ],
     "9-14": [
       "Or ",

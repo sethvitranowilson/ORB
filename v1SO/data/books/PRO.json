@@ -25010,7 +25010,10 @@
         "fmt": "fqa",
         "text": "and do not lose heart when he rebukes"
       },
-      "; cited in <a href=\"Hebrews.html#12-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:5</a>"
+      "; cited in ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#12-5\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 12:5</a>"
+      }
     ],
     "3-12": [
       "Septuagint Greek ",
@@ -25018,7 +25021,10 @@
         "fmt": "fqa",
         "text": "and he flogs every son he receives"
       },
-      "; cited in <a href=\"Hebrews.html#12-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:6</a>"
+      "; cited in ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#12-6\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 12:6</a>"
+      }
     ],
     "3-27": [
       "Or ",
@@ -25033,7 +25039,14 @@
         "fmt": "fqa",
         "text": "The Lord opposes the proud, but gives grace to the humble"
       },
-      "; cited in <a href=\"James.html#4-6\" rel=\"noopener noreferrer\" target=\"_blank\">James 4:6</a> and <a href=\"1_Peter.html#5-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 5:5</a>"
+      "; cited in ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"s.html#4-6\" rel=\"noopener noreferrer\" target=\"_blank\">James 4:6</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#5-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 5:5</a>"
+      }
     ],
     "4-7": [
       "Or ",
@@ -25053,7 +25066,10 @@
         "fmt": "fqa",
         "text": "Make straight paths for your feet"
       },
-      "; cited in <a href=\"Hebrews.html#12-13\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:13</a>"
+      "; cited in ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#12-13\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 12:13</a>"
+      }
     ],
     "5-3": [
       "Or ",
@@ -25218,7 +25234,10 @@
       {
         "note": "parable"
       },
-      "parable and footnote at <a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>"
+      "parable and footnote at ",
+      {
+        "html": "<a href=\"b&lt;a href=\" r<a=\"\" rel=\"noopener noreferrer\" s.html#1-1\"=\"\" target=\"_blank\" v<a=\"\">Proverbs 1:1</a>"
+      }
     ],
     "10-6": [
       "Or ",
@@ -25236,7 +25255,10 @@
       }
     ],
     "10-12": [
-      "See <a href=\"1_Peter.html#4-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:8</a>"
+      "See ",
+      {
+        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#4-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:8</a>"
+      }
     ],
     "11-31": [
       "Septuagint Greek ",
@@ -25244,7 +25266,10 @@
         "fmt": "fqa",
         "text": "If it is hard for the righteous to be saved, what will become of the ungodly and the sinner?"
       },
-      " Cited in <a href=\"1_Peter.html#4-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:18</a>"
+      " Cited in ",
+      {
+        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#4-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:18</a>"
+      }
     ],
     "13-14": [
       "Or ",
@@ -25404,7 +25429,11 @@
         "fmt": "fqa",
         "text": "God blesses a cheerful and generous man, but foolish works will come to an end"
       },
-      "; see also <a href=\"2_Corinthians.html#9-7\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 9:7</a>."
+      "; see also ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#9-7\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">2 Corinthians 9:7</a>"
+      },
+      "."
     ],
     "22-9": [
       "More literally ",
@@ -25477,7 +25506,10 @@
       {
         "note": "parable"
       },
-      "parable and footnote at <a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>"
+      "parable and footnote at ",
+      {
+        "html": "<a href=\"b&lt;a href=\" r<a=\"\" rel=\"noopener noreferrer\" s.html#1-1\"=\"\" target=\"_blank\" v<a=\"\">Proverbs 1:1</a>"
+      }
     ],
     "25-7": [
       "Or ",
@@ -25499,10 +25531,16 @@
         "fmt": "fqa",
         "text": "For you will heap burning coals on his head"
       },
-      "; cited in <a href=\"Romans.html#12-20\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 12:20</a>"
+      "; cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#12-20\"=\"\" target=\"_blank\">Romans 12:20</a>"
+      }
     ],
     "26-11": [
-      "Cited in <a href=\"2_Peter.html#2-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 2:22</a>"
+      "Cited in ",
+      {
+        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#2-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 2:22</a>"
+      }
     ],
     "26-23": [
       "Masoretic Hebrew; Septuagint Greek ",

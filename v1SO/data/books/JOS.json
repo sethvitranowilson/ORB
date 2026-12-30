@@ -11041,7 +11041,10 @@
       "That is, the Mediterranean Sea"
     ],
     "1-5": [
-      "Cited in <a href=\"Hebrews.html#13-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 13:5</a>"
+      "Cited in ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#13-5\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 13:5</a>"
+      }
     ],
     "2-1": [
       "Or ",
@@ -11196,7 +11199,11 @@
       ", either by destroying them or by giving them as an offering; also in verses 18 and 21."
     ],
     "6-26": [
-      "See <a href=\"1_Kings.html#16-34\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 16:34</a>."
+      "See ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#16-34\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 16:34</a>"
+      },
+      "."
     ],
     "7-1": [
       "Forms of the Hebrew ",
@@ -11221,7 +11228,11 @@
         "fmt": "fqa",
         "text": "troubler"
       },
-      "; also called Achar in <a href=\"1_Chronicles.html#2-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:7</a>."
+      "; also called Achar in ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#2-7\"=\"\" target=\"_blank\">1 Chronicles 2:7</a>"
+      },
+      "."
     ],
     "7-1c": [
       {
@@ -11233,7 +11244,11 @@
         "fmt": "fqa",
         "text": "Zimri"
       },
-      "; also in verses 17 and 18; see Septuagint Greek and <a href=\"1_Chronicles.html#2-6\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:6</a>."
+      "; also in verses 17 and 18; see Septuagint Greek and ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#2-6\"=\"\" target=\"_blank\">1 Chronicles 2:6</a>"
+      },
+      "."
     ],
     "7-5": [
       "Or ",
@@ -11304,7 +11319,13 @@
       }
     ],
     "8-31": [
-      "<a href=\"Exodus.html#20-25\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:25</a>; <a href=\"Deuteronomy.html#27-5\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 27:5</a>"
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#20-25\"=\"\" target=\"_blank\" x<a=\"\">Exodus 20:25</a>"
+      },
+      "; ",
+      {
+        "html": "<a e<a=\"\" href=\"y.html#27-5\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 27:5</a>"
+      }
     ],
     "9-1": [
       "Hebrew ",
@@ -11421,15 +11442,11 @@
         "fmt": "fqa",
         "text": "Naphath-dor"
       },
-      " (see <a href=\"",
+      " (see ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#12-23\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 12:23</a>"
       },
-      ".html#12-23\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 12:23</a>)."
+      ")."
     ],
     "11-11": [
       "Forms of the Hebrew ",
@@ -11498,15 +11515,11 @@
         "fmt": "fqa",
         "text": "Naphoth-dor"
       },
-      " (see <a href=\"",
+      " (see ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#11-2\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 11:2</a>"
       },
-      ".html#11-2\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 11:2</a>)."
+      ")."
     ],
     "12-23b": [
       "Masoretic Hebrew; Septuagint Greek ",
@@ -11540,15 +11553,19 @@
         "fmt": "fqa",
         "text": "Lo-debar"
       },
-      " (see <a href=\"2_Samuel.html#9-4\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 9:4</a>, <a href=\"2_Samuel.html#17-27\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 17:27</a>, and <a href=\"",
+      " (see ",
       {
-        "name": "Amos"
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#9-4\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 9:4</a>"
       },
-      ".html#6-13\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Amos"
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#17-27\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 17:27</a>"
       },
-      " 6:13</a>)."
+      ", and ",
+      {
+        "html": "<a href=\"o&lt;a href=\" m<a=\"\" rel=\"noopener noreferrer\" s.html#6-13\"=\"\" target=\"_blank\">Amos 6:13</a>"
+      },
+      ")."
     ],
     "13-27": [
       "That is, the Sea of Galilee"
@@ -11584,7 +11601,11 @@
         "fmt": "fqa",
         "text": "and he urged her"
       },
-      "; see <a href=\"Judges.html#1-14\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 1:14</a>."
+      "; see ",
+      {
+        "html": "<a g<a=\"\" href=\"e&lt;a href=\" rel=\"noopener noreferrer\" s.html#1-14\"=\"\" target=\"_blank\" u<a=\"\">Judges 1:14</a>"
+      },
+      "."
     ],
     "15-33": [
       "Hebrew ",
@@ -11600,15 +11621,11 @@
       "; that is, the western foothills of Judea"
     ],
     "16-2": [
-      "Septuagint Greek (see also <a href=\"",
+      "Septuagint Greek (see also ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#18-13\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 18:13</a>"
       },
-      ".html#18-13\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 18:13</a>); Masoretic Hebrew ",
+      "); Masoretic Hebrew ",
       {
         "fmt": "fqa",
         "text": "from Bethel to Luz"
@@ -11627,7 +11644,11 @@
         "fmt": "fqa",
         "text": "Iezer"
       },
-      " (see <a href=\"Numbers.html#26-30\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 26:30</a>)."
+      " (see ",
+      {
+        "html": "<a b<a=\"\" href=\"s.html#26-30\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Numbers 26:30</a>"
+      },
+      ")."
     ],
     "17-9": [
       "That is, the Mediterranean Sea, also called the Great Sea; also in verse 10"
@@ -11669,15 +11690,11 @@
         "fmt": "fqa",
         "text": "Abdon"
       },
-      " (see <a href=\"",
+      " (see ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#21-30\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:30</a>"
       },
-      ".html#21-30\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 21:30</a>)."
+      ")."
     ],
     "19-29": [
       "That is, the Mediterranean Sea, also called the Great Sea"
@@ -11699,7 +11716,11 @@
         "fmt": "fqa",
         "text": "Timnath-heres"
       },
-      " (see <a href=\"Judges.html#2-9\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 2:9</a>)."
+      " (see ",
+      {
+        "html": "<a g<a=\"\" href=\"e&lt;a href=\" rel=\"noopener noreferrer\" s.html#2-9\"=\"\" target=\"_blank\" u<a=\"\">Judges 2:9</a>"
+      },
+      ")."
     ],
     "22-10": [
       "Or ",
@@ -11724,7 +11745,11 @@
         "fmt": "fqa",
         "text": "Achar"
       },
-      " in <a href=\"1_Chronicles.html#2-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:7</a>."
+      " in ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#2-7\"=\"\" target=\"_blank\">1 Chronicles 2:7</a>"
+      },
+      "."
     ],
     "22-20b": [
       "Forms of the Hebrew ",
@@ -11774,7 +11799,11 @@
         "fmt": "fqa",
         "text": "Timnath-heres"
       },
-      " (see <a href=\"Judges.html#2-9\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 2:9</a>)."
+      " (see ",
+      {
+        "html": "<a g<a=\"\" href=\"e&lt;a href=\" rel=\"noopener noreferrer\" s.html#2-9\"=\"\" target=\"_blank\" u<a=\"\">Judges 2:9</a>"
+      },
+      ")."
     ],
     "24-32": [
       "More literally ",

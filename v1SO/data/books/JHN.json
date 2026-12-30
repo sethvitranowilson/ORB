@@ -13376,15 +13376,10 @@
       }
     ],
     "1-23": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#40-3\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 40:3</a>"
       },
-      ".html#40-3\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 40:3</a> (see also Septuagint Greek)"
+      " (see also Septuagint Greek)"
     ],
     "1-26": [
       "Or ",
@@ -13409,7 +13404,11 @@
       "That is, about four in the afternoon"
     ],
     "1-51": [
-      "See <a href=\"Genesis.html#28-12\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 28:12</a>."
+      "See ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#28-12\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 28:12</a>"
+      },
+      "."
     ],
     "2-6": [
       "More literally ",
@@ -13420,7 +13419,9 @@
       "; that is, approximately 20.8 to 31.2 gallons (78.8 to 118.1 liters)"
     ],
     "2-17": [
-      "<a href=\"Psalms.html#69-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 69:9</a>"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#69-9\"=\"\" s<a=\"\" target=\"_blank\">Psalms 69:9</a>"
+      }
     ],
     "3-3": [
       "Or ",
@@ -13540,18 +13541,18 @@
       }
     ],
     "5-29": [
-      "See <a href=\"Daniel.html#12-2\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:2</a>."
+      "See ",
+      {
+        "html": "<a a<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l.html#12-2\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:2</a>"
+      },
+      "."
     ],
     "6-7": [
-      "A denarius was customarily a day’s wage for a laborer; see <a href=\"",
+      "A denarius was customarily a day’s wage for a laborer; see ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#20-2\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 20:2</a>"
       },
-      ".html#20-2\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Matthew"
-      },
-      " 20:2</a>."
+      "."
     ],
     "6-14": [
       "SBL, NA, NE, and WH ",
@@ -13569,18 +13570,19 @@
       "; that is, approximately 2.87 to 3.45 miles (4.62 to 5.55 kilometers)"
     ],
     "6-31": [
-      "<a href=\"Psalms.html#78-24\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 78:24</a>; see also <a href=\"Exodus.html#16-4\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 16:4</a>."
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#78-24\"=\"\" s<a=\"\" target=\"_blank\">Psalms 78:24</a>"
+      },
+      "; see also ",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#16-4\"=\"\" target=\"_blank\" x<a=\"\">Exodus 16:4</a>"
+      },
+      "."
     ],
     "6-45": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
-      },
-      ".html#54-13\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 54:13</a>"
+        "html": "<a h.html#54-13\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 54:13</a>"
+      }
     ],
     "6-69": [
       "BYZ and TR ",
@@ -13598,7 +13600,15 @@
       }
     ],
     "7-2": [
-      "That is, Sukkot, the autumn feast of pilgrimage to Jerusalem; also translated as the Feast of Booths or the Feast of Shelters and originally called the Feast of Ingathering (see <a href=\"Exodus.html#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a> and <a href=\"Exodus.html#34-22\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 34:22</a>)."
+      "That is, Sukkot, the autumn feast of pilgrimage to Jerusalem; also translated as the Feast of Booths or the Feast of Shelters and originally called the Feast of Ingathering (see ",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#23-16\"=\"\" target=\"_blank\" x<a=\"\">Exodus 23:16</a>"
+      },
+      " and ",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#34-22\"=\"\" target=\"_blank\" x<a=\"\">Exodus 34:22</a>"
+      },
+      ")."
     ],
     "7-8": [
       "NE, WH, BYZ, and TR ",
@@ -13632,26 +13642,22 @@
       }
     ],
     "7-42": [
-      "See <a href=\"Micah.html#5-2\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 5:2</a>."
+      "See ",
+      {
+        "html": "<a a<a=\"\" href=\"h.html#5-2\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 5:2</a>"
+      },
+      "."
     ],
     "7-52": [
-      "Some early manuscripts do not include <a href=\"",
+      "Some early manuscripts do not include ",
       {
-        "name": "John"
+        "html": "<a href=\"h&lt;a href=\" n.html#7-53\"=\"\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">John 7:53</a>"
       },
-      ".html#7-53\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " through ",
       {
-        "name": "John"
+        "html": "<a href=\"h&lt;a href=\" n.html#8-11\"=\"\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">John 8:11</a>"
       },
-      " 7:53</a> through <a href=\"",
-      {
-        "name": "John"
-      },
-      ".html#8-11\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "John"
-      },
-      " 8:11</a>."
+      "."
     ],
     "8-9": [
       "NE, BYZ, and TR include ",
@@ -13687,7 +13693,11 @@
       }
     ],
     "8-17": [
-      "See <a href=\"Deuteronomy.html#19-15\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 19:15</a>."
+      "See ",
+      {
+        "html": "<a e<a=\"\" href=\"y.html#19-15\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 19:15</a>"
+      },
+      "."
     ],
     "8-54": [
       "WH and TR ",
@@ -13749,7 +13759,9 @@
       "That is, Hanukkah, the historic celebration of the Maccabean Revolt and rededication of the temple"
     ],
     "10-34": [
-      "<a href=\"Psalms.html#82-6\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 82:6</a>"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#82-6\"=\"\" s<a=\"\" target=\"_blank\">Psalms 82:6</a>"
+      }
     ],
     "11-2": [
       "More literally ",
@@ -13757,15 +13769,11 @@
         "fmt": "fqa",
         "text": "was the one having anointed the Lord with fragrant oil and having wiped his feet"
       },
-      "; see <a href=\"",
+      "; see ",
       {
-        "name": "John"
+        "html": "<a href=\"h&lt;a href=\" n.html#12-3\"=\"\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">John 12:3</a>"
       },
-      ".html#12-3\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "John"
-      },
-      " 12:3</a>."
+      "."
     ],
     "11-16": [
       {
@@ -13811,18 +13819,18 @@
       "; that is, approximately 12 ounces or 340 grams"
     ],
     "12-5": [
-      "A denarius was customarily a day’s wage for a laborer; see <a href=\"",
+      "A denarius was customarily a day’s wage for a laborer; see ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#20-2\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 20:2</a>"
       },
-      ".html#20-2\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Matthew"
-      },
-      " 20:2</a>."
+      "."
     ],
     "12-8": [
-      "See <a href=\"Deuteronomy.html#15-11\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 15:11</a>."
+      "See ",
+      {
+        "html": "<a e<a=\"\" href=\"y.html#15-11\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 15:11</a>"
+      },
+      "."
     ],
     "12-13": [
       {
@@ -13844,43 +13852,31 @@
         "fmt": "fqa",
         "text": "Save now"
       },
-      ", which became a shout of praise; see <a href=\"Psalms.html#118-25\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:25</a>."
+      ", which became a shout of praise; see ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#118-25\"=\"\" s<a=\"\" target=\"_blank\">Psalms 118:25</a>"
+      },
+      "."
     ],
     "12-13b": [
-      "<a href=\"Psalms.html#118-26\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:26</a>"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#118-26\"=\"\" s<a=\"\" target=\"_blank\">Psalms 118:26</a>"
+      }
     ],
     "12-15": [
-      "<a href=\"",
       {
-        "name": "Zechariah"
-      },
-      ".html#9-9\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Zechariah"
-      },
-      " 9:9</a>"
+        "html": "<a a<a=\"\" e<a=\"\" h<a=\"\" href=\"h.html#9-9\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 9:9</a>"
+      }
     ],
     "12-38": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
-      },
-      ".html#53-1\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 53:1</a>"
+        "html": "<a h.html#53-1\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 53:1</a>"
+      }
     ],
     "12-40": [
-      "<a href=\"",
       {
-        "name": "Isaiah"
-      },
-      ".html#6-10\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 6:10</a>"
+        "html": "<a h.html#6-10\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 6:10</a>"
+      }
     ],
     "13-1": [
       "Or ",
@@ -13890,18 +13886,15 @@
       }
     ],
     "13-16": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "John"
-      },
-      ".html#15-20\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "John"
-      },
-      " 15:20</a>"
+        "html": "<a href=\"h&lt;a href=\" n.html#15-20\"=\"\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">John 15:20</a>"
+      }
     ],
     "13-18": [
-      "<a href=\"Psalms.html#41-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 41:9</a>"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#41-9\"=\"\" s<a=\"\" target=\"_blank\">Psalms 41:9</a>"
+      }
     ],
     "13-23": [
       "More literally ",
@@ -13989,18 +13982,24 @@
       }
     ],
     "15-20": [
-      "<a href=\"",
       {
-        "name": "John"
-      },
-      ".html#13-16\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "John"
-      },
-      " 13:16</a>"
+        "html": "<a href=\"h&lt;a href=\" n.html#13-16\"=\"\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">John 13:16</a>"
+      }
     ],
     "15-25": [
-      "See <a href=\"Psalms.html#35-19\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 35:19</a>, <a href=\"Psalms.html#38-19\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 38:19</a>, and <a href=\"Psalms.html#69-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 69:4</a>."
+      "See ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#35-19\"=\"\" s<a=\"\" target=\"_blank\">Psalms 35:19</a>"
+      },
+      ", ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#38-19\"=\"\" s<a=\"\" target=\"_blank\">Psalms 38:19</a>"
+      },
+      ", and ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#69-4\"=\"\" s<a=\"\" target=\"_blank\">Psalms 69:4</a>"
+      },
+      "."
     ],
     "15-26": [
       "Or ",
@@ -14088,43 +14087,37 @@
       }
     ],
     "18-9": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "John"
+        "html": "<a href=\"h&lt;a href=\" n.html#6-39\"=\"\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">John 6:39</a>"
       },
-      ".html#6-39\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "John"
+        "html": "<a href=\"h&lt;a href=\" n.html#17-12\"=\"\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">John 17:12</a>"
       },
-      " 6:39</a> and <a href=\"",
-      {
-        "name": "John"
-      },
-      ".html#17-12\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "John"
-      },
-      " 17:12</a>."
+      "."
     ],
     "18-32": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "John"
+        "html": "<a href=\"h&lt;a href=\" n.html#12-32\"=\"\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">John 12:32–33</a>"
       },
-      ".html#12-32\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "John"
-      },
-      " 12:32–33</a>."
+      "."
     ],
     "19-14": [
       "That is, about noon"
     ],
     "19-24": [
-      "<a href=\"Psalms.html#22-18\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:18</a>"
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#22-18\"=\"\" s<a=\"\" target=\"_blank\">Psalms 22:18</a>"
+      }
     ],
     "19-28": [
-      "See <a href=\"Psalms.html#22-15\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:15</a>."
+      "See ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#22-15\"=\"\" s<a=\"\" target=\"_blank\">Psalms 22:15</a>"
+      },
+      "."
     ],
     "19-29": [
       "Or ",
@@ -14135,21 +14128,30 @@
       "; similarly in verse 30"
     ],
     "19-29b": [
-      "See <a href=\"Psalms.html#69-21\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 69:21</a>."
+      "See ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#69-21\"=\"\" s<a=\"\" target=\"_blank\">Psalms 69:21</a>"
+      },
+      "."
     ],
     "19-36": [
-      "<a href=\"Psalms.html#34-20\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 34:20</a>; see also <a href=\"Exodus.html#12-46\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:46</a> and <a href=\"Numbers.html#9-12\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 9:12</a>."
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#34-20\"=\"\" s<a=\"\" target=\"_blank\">Psalms 34:20</a>"
+      },
+      "; see also ",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#12-46\"=\"\" target=\"_blank\" x<a=\"\">Exodus 12:46</a>"
+      },
+      " and ",
+      {
+        "html": "<a b<a=\"\" href=\"s.html#9-12\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Numbers 9:12</a>"
+      },
+      "."
     ],
     "19-37": [
-      "<a href=\"",
       {
-        "name": "Zechariah"
-      },
-      ".html#12-10\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Zechariah"
-      },
-      " 12:10</a>"
+        "html": "<a a<a=\"\" e<a=\"\" h<a=\"\" href=\"h.html#12-10\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 12:10</a>"
+      }
     ],
     "19-39": [
       "More literally ",

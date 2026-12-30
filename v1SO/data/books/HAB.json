@@ -2609,7 +2609,10 @@
       }
     ],
     "1-5b": [
-      "Cited in <a href=\"Acts.html#13-41\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 13:41</a>"
+      "Cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#13-41\"=\"\" target=\"_blank\">Acts 13:41</a>"
+      }
     ],
     "1-6": [
       "That is, the Babylonians"
@@ -2620,7 +2623,11 @@
         "fmt": "fqa",
         "text": "Though he lingers, wait for him, since he will surely come and will not delay"
       },
-      "; see also Septuagint Greek; cited in <a href=\"Hebrews.html#10-37\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:37</a>."
+      "; see also Septuagint Greek; cited in ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#10-37\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 10:37</a>"
+      },
+      "."
     ],
     "2-4": [
       "Septuagint Greek ",
@@ -2635,7 +2642,18 @@
         "fmt": "fqa",
         "text": "faithfulness"
       },
-      "; cited in <a href=\"Romans.html#1-17\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 1:17</a>, <a href=\"Galatians.html#3-11\" rel=\"noopener noreferrer\" target=\"_blank\">Galatians 3:11</a>, and <a href=\"Hebrews.html#10-38\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:38</a>"
+      "; cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#1-17\"=\"\" target=\"_blank\">Romans 1:17</a>"
+      },
+      ", ",
+      {
+        "html": "<a a<a=\"\" href=\"s.html#3-11\" i<a=\"\" n<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Galatians 3:11</a>"
+      },
+      ", and ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#10-38\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 10:38</a>"
+      }
     ],
     "2-5": [
       "Dead Sea Scrolls; Masoretic Hebrew ",

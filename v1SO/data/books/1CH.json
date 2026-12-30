@@ -20157,10 +20157,18 @@
         "fmt": "fq",
         "text": ":"
       },
-      "; see <a href=\"Genesis.html#5-32\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 5:32</a>."
+      "; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#5-32\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 5:32</a>"
+      },
+      "."
     ],
     "1-6": [
-      "Many Hebrew manuscripts and Vulgate (see also Septuagint Greek and <a href=\"Genesis.html#10-3\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:3</a>); most Hebrew manuscripts ",
+      "Many Hebrew manuscripts and Vulgate (see also Septuagint Greek and ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#10-3\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:3</a>"
+      },
+      "); most Hebrew manuscripts ",
       {
         "fmt": "fqa",
         "text": "Diphath"
@@ -20176,7 +20184,11 @@
         "fmt": "fqa",
         "text": "Sabtah"
       },
-      "; see <a href=\"Genesis.html#10-7\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:7</a>."
+      "; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#10-7\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:7</a>"
+      },
+      "."
     ],
     "1-10": [
       "Or ",
@@ -20191,23 +20203,15 @@
         "fmt": "fqa",
         "text": "the Casluhites, and the Caphtorites (from whom the Philistines came)"
       },
-      "; see also <a href=\"",
+      "; see also ",
       {
-        "name": "Jeremiah"
+        "html": "<a e<a=\"\" h.html#47-4\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 47:4</a>"
       },
-      ".html#47-4\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Jeremiah"
+        "html": "<a href=\"o&lt;a href=\" m<a=\"\" rel=\"noopener noreferrer\" s.html#9-7\"=\"\" target=\"_blank\">Amos 9:7</a>"
       },
-      " 47:4</a> and <a href=\"",
-      {
-        "name": "Amos"
-      },
-      ".html#9-7\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Amos"
-      },
-      " 9:7</a>."
+      "."
     ],
     "1-13": [
       "Or ",
@@ -20228,7 +20232,11 @@
       }
     ],
     "1-17": [
-      "One Hebrew manuscript and some Septuagint Greek manuscripts (see also <a href=\"Genesis.html#10-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:23</a>); most Hebrew manuscripts do not include ",
+      "One Hebrew manuscript and some Septuagint Greek manuscripts (see also ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#10-23\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:23</a>"
+      },
+      "); most Hebrew manuscripts do not include ",
       {
         "fmt": "fq",
         "text": "The sons of Aram"
@@ -20245,7 +20253,11 @@
         "fmt": "fqa",
         "text": "Mash"
       },
-      "; see <a href=\"Genesis.html#10-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:23</a>."
+      "; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#10-23\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:23</a>"
+      },
+      "."
     ],
     "1-19": [
       {
@@ -20255,7 +20267,11 @@
       " means division."
     ],
     "1-22": [
-      "Septuagint Greek and Syriac (see also <a href=\"Genesis.html#10-28\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:28</a>); Masoretic Hebrew ",
+      "Septuagint Greek and Syriac (see also ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#10-28\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:28</a>"
+      },
+      "); Masoretic Hebrew ",
       {
         "fmt": "fqa",
         "text": "Ebal"
@@ -20280,10 +20296,22 @@
         "fmt": "fqa",
         "text": ", Arphaxad, Cainan, Shelah"
       },
-      "; see also <a href=\"Genesis.html#10-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:24</a> Septuagint Greek and <a href=\"Luke.html#3-35\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:35–36</a>."
+      "; see also ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#10-24\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:24</a>"
+      },
+      " Septuagint Greek and ",
+      {
+        "html": "<a e.html#3-35\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 3:35–36</a>"
+      },
+      "."
     ],
     "1-36": [
-      "Many Hebrew manuscripts, some Septuagint Greek manuscripts, and Syriac (see also <a href=\"Genesis.html#36-11\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:11</a>); most Hebrew manuscripts ",
+      "Many Hebrew manuscripts, some Septuagint Greek manuscripts, and Syriac (see also ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#36-11\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:11</a>"
+      },
+      "); most Hebrew manuscripts ",
       {
         "fmt": "fqa",
         "text": "Zephi"
@@ -20299,17 +20327,29 @@
         "fmt": "fqa",
         "text": "Hemam"
       },
-      "; see <a href=\"Genesis.html#36-22\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:22</a>."
+      "; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#36-22\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:22</a>"
+      },
+      "."
     ],
     "1-40": [
-      "Septuagint Greek (see also <a href=\"Genesis.html#36-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:23</a>); Masoretic Hebrew ",
+      "Septuagint Greek (see also ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#36-23\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:23</a>"
+      },
+      "); Masoretic Hebrew ",
       {
         "fmt": "fqa",
         "text": "Alian"
       }
     ],
     "1-40b": [
-      "Septuagint Greek (see also <a href=\"Genesis.html#36-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:23</a>); Masoretic Hebrew ",
+      "Septuagint Greek (see also ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#36-23\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:23</a>"
+      },
+      "); Masoretic Hebrew ",
       {
         "fmt": "fqa",
         "text": "Shephi"
@@ -20323,14 +20363,22 @@
       }
     ],
     "1-41b": [
-      "Septuagint Greek (see also <a href=\"Genesis.html#36-26\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:26</a>); Masoretic Hebrew ",
+      "Septuagint Greek (see also ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#36-26\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:26</a>"
+      },
+      "); Masoretic Hebrew ",
       {
         "fmt": "fqa",
         "text": "Hamran"
       }
     ],
     "1-42": [
-      "Septuagint Greek (see also <a href=\"Genesis.html#36-27\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:27</a>); Masoretic Hebrew ",
+      "Septuagint Greek (see also ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#36-27\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:27</a>"
+      },
+      "); Masoretic Hebrew ",
       {
         "fmt": "fqa",
         "text": "Jaakan"
@@ -20351,7 +20399,11 @@
       }
     ],
     "1-50": [
-      "Many Masoretic Hebrew manuscripts, some Septuagint Greek manuscripts, Vulgate, and Syriac (see also <a href=\"Genesis.html#36-39\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:39</a>); most Masoretic Hebrew manuscripts ",
+      "Many Masoretic Hebrew manuscripts, some Septuagint Greek manuscripts, Vulgate, and Syriac (see also ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#36-39\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:39</a>"
+      },
+      "); most Masoretic Hebrew manuscripts ",
       {
         "fmt": "fqa",
         "text": "Pai"
@@ -20367,18 +20419,18 @@
         "fmt": "fqa",
         "text": "Zabdi"
       },
-      "; see <a href=\"",
+      "; see ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#7-1\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 7:1</a>"
       },
-      ".html#7-1\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 7:1</a>."
+      "."
     ],
     "2-6b": [
-      "Most Hebrew manuscripts; many Hebrew manuscripts, some Septuagint Greek manuscripts, and Syriac (see also <a href=\"1_Kings.html#4-31\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 4:31</a>) ",
+      "Most Hebrew manuscripts; many Hebrew manuscripts, some Septuagint Greek manuscripts, and Syriac (see also ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#4-31\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 4:31</a>"
+      },
+      ") ",
       {
         "fmt": "fqa",
         "text": "Darda"
@@ -20430,15 +20482,11 @@
       "; see verse 18."
     ],
     "2-11": [
-      "Septuagint Greek (see also <a href=\"",
+      "Septuagint Greek (see also ",
       {
-        "name": "Ruth"
+        "html": "<a h.html#4-20\"=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Ruth 4:20–21</a>"
       },
-      ".html#4-20\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Ruth"
-      },
-      " 4:20–21</a>); Masoretic Hebrew ",
+      "); Masoretic Hebrew ",
       {
         "fmt": "fqa",
         "text": "Salma"
@@ -20465,7 +20513,19 @@
         "name": "Shimei",
         "fmt": "fqa"
       },
-      "; see <a href=\"1_Samuel.html#16-9\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 16:9</a>, <a href=\"2_Samuel.html#13-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 13:3</a>, and <a href=\"2_Samuel.html#21-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:21</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#16-9\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">1 Samuel 16:9</a>"
+      },
+      ", ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#13-3\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 13:3</a>"
+      },
+      ", and ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#21-21\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 21:21</a>"
+      },
+      "."
     ],
     "2-17": [
       {
@@ -20477,7 +20537,11 @@
         "fmt": "fqa",
         "text": "Ithra"
       },
-      "; see <a href=\"2_Samuel.html#17-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 17:25</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#17-25\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 17:25</a>"
+      },
+      "."
     ],
     "2-19": [
       {
@@ -20597,10 +20661,22 @@
         "fmt": "fqa",
         "text": "Shammua"
       },
-      "; see <a href=\"2_Samuel.html#5-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:14</a> and <a href=\"1_Chronicles.html#14-4\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 14:4</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#5-14\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 5:14</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#14-4\"=\"\" target=\"_blank\">1 Chronicles 14:4</a>"
+      },
+      "."
     ],
     "3-5b": [
-      "One Hebrew manuscript and Vulgate (see also Septuagint Greek and <a href=\"2_Samuel.html#11-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 11:3</a>); most Hebrew manuscripts ",
+      "One Hebrew manuscript and Vulgate (see also Septuagint Greek and ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#11-3\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 11:3</a>"
+      },
+      "); most Hebrew manuscripts ",
       {
         "fmt": "fqa",
         "text": "Bath-shua"
@@ -20616,10 +20692,22 @@
         "fmt": "fqa",
         "text": "Eliam"
       },
-      "; see <a href=\"2_Samuel.html#11-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 11:3</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#11-3\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 11:3</a>"
+      },
+      "."
     ],
     "3-6": [
-      "Two Hebrew manuscripts (see also <a href=\"2_Samuel.html#5-15\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:15</a> and <a href=\"1_Chronicles.html#14-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 14:5</a>); most Hebrew manuscripts ",
+      "Two Hebrew manuscripts (see also ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#5-15\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 5:15</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#14-5\"=\"\" target=\"_blank\">1 Chronicles 14:5</a>"
+      },
+      "); most Hebrew manuscripts ",
       {
         "fmt": "fqa",
         "text": "Elishama"
@@ -20647,7 +20735,11 @@
         "name": "Uzziah",
         "fmt": "fqa"
       },
-      "; see <a href=\"2_Chronicles.html#26-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 26:1</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#26-1\"=\"\" target=\"_blank\">2 Chronicles 26:1</a>"
+      },
+      "."
     ],
     "3-15": [
       {
@@ -20671,7 +20763,11 @@
         "fmt": "fqa",
         "text": "Jehoiachin"
       },
-      "; also in verse 17; see <a href=\"2_Kings.html#24-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:6</a>."
+      "; also in verse 17; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#24-6\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:6</a>"
+      },
+      "."
     ],
     "4-3": [
       "Septuagint Greek (see also Vulgate); Masoretic Hebrew ",
@@ -20761,18 +20857,22 @@
         "fmt": "fqa",
         "text": "Zohar"
       },
-      "; see <a href=\"Genesis.html#46-10\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:10</a> and <a href=\"Exodus.html#6-15\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 6:15</a>."
+      "; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#46-10\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:10</a>"
+      },
+      " and ",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#6-15\"=\"\" target=\"_blank\" x<a=\"\">Exodus 6:15</a>"
+      },
+      "."
     ],
     "4-33": [
-      "Masoretic Hebrew; some Septuagint Greek manuscripts (see also <a href=\"",
+      "Masoretic Hebrew; some Septuagint Greek manuscripts (see also ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#19-8\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 19:8</a>"
       },
-      ".html#19-8\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 19:8</a>) ",
+      ") ",
       {
         "fmt": "fqa",
         "text": "Baalath"
@@ -20821,7 +20921,11 @@
         "fmt": "fqa",
         "text": "Jozadak"
       },
-      "; also in verse 15; see <a href=\"Ezra.html#3-2\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 3:2</a>."
+      "; also in verse 15; see ",
+      {
+        "html": "<a a.html#3-2\"=\"\" href=\"r&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" z<a=\"\">Ezra 3:2</a>"
+      },
+      "."
     ],
     "6-16": [
       {
@@ -20845,7 +20949,11 @@
         "fmt": "fqa",
         "text": "Abiasaph"
       },
-      "; also in verse 37; see <a href=\"Exodus.html#6-24\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 6:24</a>."
+      "; also in verse 37; see ",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#6-24\"=\"\" target=\"_blank\" x<a=\"\">Exodus 6:24</a>"
+      },
+      "."
     ],
     "6-26": [
       "Some Hebrew manuscripts, Septuagint Greek, and Syriac; most Hebrew manuscripts ",
@@ -20876,7 +20984,11 @@
         "fmt": "fqa",
         "text": "Eliel"
       },
-      "; see verse 34. Both of these are other names for Elihu; see <a href=\"1_Samuel.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 1:1</a>."
+      "; see verse 34. Both of these are other names for Elihu; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#1-1\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">1 Samuel 1:1</a>"
+      },
+      "."
     ],
     "6-27b": [
       "Masoretic Hebrew; some Septuagint Greek manuscripts include ",
@@ -20884,10 +20996,18 @@
         "fmt": "fqa",
         "text": "and Samuel his son"
       },
-      "; see verses 33–34 and <a href=\"1_Samuel.html#1-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 1:19–20</a>."
+      "; see verses 33–34 and ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#1-19\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">1 Samuel 1:19–20</a>"
+      },
+      "."
     ],
     "6-28": [
-      "See Syriac and some Septuagint Greek manuscripts (also verse 33 and <a href=\"1_Samuel.html#8-2\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 8:2</a>); Masoretic Hebrew ",
+      "See Syriac and some Septuagint Greek manuscripts (also verse 33 and ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#8-2\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">1 Samuel 8:2</a>"
+      },
+      "); Masoretic Hebrew ",
       {
         "fmt": "fqa",
         "text": "The sons of Samuel: the firstborn Vashni, then Abiah."
@@ -20908,7 +21028,11 @@
         "fmt": "fqa",
         "text": "Elihu"
       },
-      "; see <a href=\"1_Samuel.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 1:1</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#1-1\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">1 Samuel 1:1</a>"
+      },
+      "."
     ],
     "6-40": [
       "Most Hebrew manuscripts; some Hebrew manuscripts, one Septuagint Greek manuscript, and Syriac ",
@@ -20925,15 +21049,11 @@
       }
     ],
     "6-57": [
-      "As in the parallel text at <a href=\"",
+      "As in the parallel text at ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#21-13\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:13</a>"
       },
-      ".html#21-13\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 21:13</a>; here the Hebrew text more literally has ",
+      "; here the Hebrew text more literally has ",
       {
         "fmt": "fqa",
         "text": "were given the cities of refuge: Hebron, Libnah"
@@ -20945,15 +21065,11 @@
         "fmt": "fqa",
         "text": "Hilez"
       },
-      "; parallel text at <a href=\"",
+      "; parallel text at ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#21-15\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:15</a>"
       },
-      ".html#21-15\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 21:15</a> ",
+      " ",
       {
         "fmt": "fqa",
         "text": "Holon"
@@ -20969,41 +21085,29 @@
         "fmt": "fqa",
         "text": "Ain"
       },
-      "; see <a href=\"",
+      "; see ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#21-16\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:16</a>"
       },
-      ".html#21-16\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 21:16</a>."
+      "."
     ],
     "6-59b": [
-      "Syriac and the parallel text at <a href=\"",
+      "Syriac and the parallel text at ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#21-16\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:16</a>"
       },
-      ".html#21-16\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 21:16</a>; Masoretic Hebrew does not include ",
+      "; Masoretic Hebrew does not include ",
       {
         "fmt": "fq",
         "text": "Juttah,"
       }
     ],
     "6-60": [
-      "Septuagint Greek, Syriac, and parallel text at <a href=\"",
+      "Septuagint Greek, Syriac, and parallel text at ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#21-17\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:17</a>"
       },
-      ".html#21-17\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 21:17</a>; Masoretic Hebrew does not include ",
+      "; Masoretic Hebrew does not include ",
       {
         "fmt": "fq",
         "text": "Gibeon,"
@@ -21019,18 +21123,18 @@
         "fmt": "fqa",
         "text": "Gershonites"
       },
-      "; also in verse 71; see <a href=\"1_Chronicles.html#23-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:7</a>."
+      "; also in verse 71; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#23-7\"=\"\" target=\"_blank\">1 Chronicles 23:7</a>"
+      },
+      "."
     ],
     "6-67": [
-      "As in the parallel text at <a href=\"",
+      "As in the parallel text at ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#21-21\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:21</a>"
       },
-      ".html#21-21\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 21:21</a>; the Hebrew text here more literally has ",
+      "; the Hebrew text here more literally has ",
       {
         "fmt": "fqa",
         "text": "They were given the cities of refuge: Shechem"
@@ -21042,15 +21146,11 @@
         "fmt": "fqa",
         "text": "(they were given) Jokneam, Kartah, Rimmono, and Tabor"
       },
-      "; see <a href=\"",
+      "; see ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#21-34\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:34</a>"
       },
-      ".html#21-34\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 21:34</a>."
+      "."
     ],
     "6-78": [
       {
@@ -21062,7 +21162,11 @@
         "fmt": "fqa",
         "text": "Jahaz"
       },
-      "; see <a href=\"Numbers.html#21-23\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 21:23</a>."
+      "; see ",
+      {
+        "html": "<a b<a=\"\" href=\"s.html#21-23\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Numbers 21:23</a>"
+      },
+      "."
     ],
     "7-1": [
       {
@@ -21074,7 +21178,15 @@
         "fmt": "fqa",
         "text": "Puvah"
       },
-      "; see <a href=\"Genesis.html#46-13\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:13</a> and <a href=\"Numbers.html#26-23\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 26:23</a>."
+      "; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#46-13\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:13</a>"
+      },
+      " and ",
+      {
+        "html": "<a b<a=\"\" href=\"s.html#26-23\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Numbers 26:23</a>"
+      },
+      "."
     ],
     "7-3": [
       "More literally ",
@@ -21094,7 +21206,11 @@
         "fmt": "fqa",
         "text": "Jahzeel"
       },
-      "; see <a href=\"Genesis.html#46-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:24</a>."
+      "; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#46-24\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:24</a>"
+      },
+      "."
     ],
     "7-13b": [
       "Most Hebrew manuscripts; some Hebrew and Septuagint Greek manuscripts ",
@@ -21102,7 +21218,15 @@
         "fmt": "fqa",
         "text": "Shillem"
       },
-      "; see <a href=\"Genesis.html#46-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:24</a> and <a href=\"Numbers.html#26-49\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 26:49</a>."
+      "; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#46-24\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:24</a>"
+      },
+      " and ",
+      {
+        "html": "<a b<a=\"\" href=\"s.html#26-49\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Numbers 26:49</a>"
+      },
+      "."
     ],
     "7-23": [
       {
@@ -21158,7 +21282,15 @@
         "fmt": "fqa",
         "text": "Beth-shan"
       },
-      "; see <a href=\"1_Samuel.html#31-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 31:10</a> and <a href=\"2_Samuel.html#21-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:12</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#31-10\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">1 Samuel 31:10</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#21-12\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 21:12</a>"
+      },
+      "."
     ],
     "7-34": [
       "Or ",
@@ -21214,7 +21346,11 @@
       "Or and Gera, that is Heglam, who was the father of Uzza and Ahihud."
     ],
     "8-29": [
-      "Some Septuagint Greek manuscripts (see also <a href=\"1_Chronicles.html#9-35\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:35</a>); Masoretic Hebrew ",
+      "Some Septuagint Greek manuscripts (see also ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-35\"=\"\" target=\"_blank\">1 Chronicles 9:35</a>"
+      },
+      "); Masoretic Hebrew ",
       {
         "fmt": "fqa",
         "text": "The father of Gibeon lived"
@@ -21226,7 +21362,11 @@
         "fmt": "fqa",
         "text": "Ner"
       },
-      "; see <a href=\"1_Chronicles.html#9-36\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:36</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-36\"=\"\" target=\"_blank\">1 Chronicles 9:36</a>"
+      },
+      "."
     ],
     "8-31": [
       {
@@ -21238,7 +21378,11 @@
         "name": "Zechariah",
         "fmt": "fqa"
       },
-      "; see <a href=\"1_Chronicles.html#9-37\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:37</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-37\"=\"\" target=\"_blank\">1 Chronicles 9:37</a>"
+      },
+      "."
     ],
     "8-32": [
       {
@@ -21250,7 +21394,11 @@
         "fmt": "fqa",
         "text": "Shimeam"
       },
-      "; see <a href=\"1_Chronicles.html#9-38\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:38</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-38\"=\"\" target=\"_blank\">1 Chronicles 9:38</a>"
+      },
+      "."
     ],
     "8-33": [
       {
@@ -21262,7 +21410,11 @@
         "fmt": "fqa",
         "text": "Ish-bosheth"
       },
-      "; see <a href=\"2_Samuel.html#2-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 2:8</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#2-8\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 2:8</a>"
+      },
+      "."
     ],
     "8-34": [
       {
@@ -21274,7 +21426,11 @@
         "fmt": "fqa",
         "text": "Mephibosheth"
       },
-      "; see <a href=\"2_Samuel.html#4-4\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 4:4</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#4-4\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 4:4</a>"
+      },
+      "."
     ],
     "8-34b": [
       {
@@ -21286,7 +21442,11 @@
         "fmt": "fqa",
         "text": "Mica"
       },
-      "; see <a href=\"2_Samuel.html#9-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 9:12</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#9-12\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 9:12</a>"
+      },
+      "."
     ],
     "8-35": [
       {
@@ -21298,7 +21458,11 @@
         "fmt": "fqa",
         "text": "Tahrea"
       },
-      "; see <a href=\"1_Chronicles.html#9-41\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:41</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-41\"=\"\" target=\"_blank\">1 Chronicles 9:41</a>"
+      },
+      "."
     ],
     "8-36": [
       {
@@ -21315,7 +21479,11 @@
         "fmt": "fqa",
         "text": "Jadah"
       },
-      "; see <a href=\"1_Chronicles.html#9-42\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:42</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-42\"=\"\" target=\"_blank\">1 Chronicles 9:42</a>"
+      },
+      "."
     ],
     "8-37": [
       {
@@ -21327,7 +21495,11 @@
         "fmt": "fqa",
         "text": "Rephaiah"
       },
-      "; see <a href=\"1_Chronicles.html#9-43\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:43</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-43\"=\"\" target=\"_blank\">1 Chronicles 9:43</a>"
+      },
+      "."
     ],
     "9-2": [
       "Hebrew ",
@@ -21346,7 +21518,11 @@
         "fmt": "fqa",
         "text": "Meshillemoth"
       },
-      "; see <a href=\"Nehemiah.html#11-13\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 11:13</a>."
+      "; see ",
+      {
+        "html": "<a e<a=\"\" h.html#11-13\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 11:13</a>"
+      },
+      "."
     ],
     "9-19": [
       {
@@ -21358,7 +21534,11 @@
         "fmt": "fqa",
         "text": "Abiasaph"
       },
-      "; see <a href=\"Exodus.html#6-24\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 6:24</a>."
+      "; see ",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#6-24\"=\"\" target=\"_blank\" x<a=\"\">Exodus 6:24</a>"
+      },
+      "."
     ],
     "9-35": [
       "Or ",
@@ -21377,10 +21557,18 @@
         "fmt": "fqa",
         "text": "Shimeah"
       },
-      "; see <a href=\"1_Chronicles.html#8-32\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 8:32</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#8-32\"=\"\" target=\"_blank\">1 Chronicles 8:32</a>"
+      },
+      "."
     ],
     "9-41": [
-      "Vulgate and Syriac (see also Septuagint Greek and <a href=\"1_Chronicles.html#8-35\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 8:35</a>); Masoretic Hebrew ",
+      "Vulgate and Syriac (see also Septuagint Greek and ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#8-35\"=\"\" target=\"_blank\">1 Chronicles 8:35</a>"
+      },
+      "); Masoretic Hebrew ",
       {
         "fmt": "fqa",
         "text": "Pithon, Melech, and Tahrea"
@@ -21418,7 +21606,11 @@
         "fmt": "fqa",
         "text": "Jehoaddah"
       },
-      "; see <a href=\"1_Chronicles.html#8-36\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 8:36</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#8-36\"=\"\" target=\"_blank\">1 Chronicles 8:36</a>"
+      },
+      "."
     ],
     "9-43": [
       {
@@ -21430,7 +21622,11 @@
         "fmt": "fqa",
         "text": "Raphah"
       },
-      "; see <a href=\"1_Chronicles.html#8-37\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 8:37</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#8-37\"=\"\" target=\"_blank\">1 Chronicles 8:37</a>"
+      },
+      "."
     ],
     "10-12": [
       "Or ",
@@ -21469,7 +21665,11 @@
         "fmt": "fqa",
         "text": "of the Three"
       },
-      "; see <a href=\"2_Samuel.html#23-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:8</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#23-8\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 23:8</a>"
+      },
+      "."
     ],
     "11-12": [
       {
@@ -21481,7 +21681,11 @@
         "fmt": "fqa",
         "text": "Dodai"
       },
-      "; see <a href=\"1_Chronicles.html#27-4\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 27:4</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#27-4\"=\"\" target=\"_blank\">1 Chronicles 27:4</a>"
+      },
+      "."
     ],
     "11-20": [
       "Masoretic Hebrew; Syriac ",
@@ -21511,7 +21715,11 @@
         "fmt": "fqa",
         "text": "Shammah the Harodite"
       },
-      "; see <a href=\"2_Samuel.html#23-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:25</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#23-25\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 23:25</a>"
+      },
+      "."
     ],
     "11-31": [
       {
@@ -21523,7 +21731,11 @@
         "fmt": "fqa",
         "text": "Ittai"
       },
-      "; see <a href=\"2_Samuel.html#23-29\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:29</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#23-29\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 23:29</a>"
+      },
+      "."
     ],
     "11-32": [
       {
@@ -21535,7 +21747,11 @@
         "fmt": "fqa",
         "text": "Hiddai"
       },
-      "; see <a href=\"2_Samuel.html#23-30\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:30</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#23-30\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 23:30</a>"
+      },
+      "."
     ],
     "11-32b": [
       "Or ",
@@ -21554,7 +21770,11 @@
         "fmt": "fqa",
         "text": "Abi-albon"
       },
-      "; see <a href=\"2_Samuel.html#23-31\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:31</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#23-31\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 23:31</a>"
+      },
+      "."
     ],
     "11-33": [
       {
@@ -21566,7 +21786,11 @@
         "fmt": "fqa",
         "text": "Barhumite"
       },
-      "; see <a href=\"2_Samuel.html#23-31\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:31</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#23-31\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 23:31</a>"
+      },
+      "."
     ],
     "11-34": [
       {
@@ -21578,7 +21802,11 @@
         "fmt": "fqa",
         "text": "Jashen"
       },
-      "; see Septuagint Greek and <a href=\"2_Samuel.html#23-32\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:32</a>."
+      "; see Septuagint Greek and ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#23-32\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 23:32</a>"
+      },
+      "."
     ],
     "11-35": [
       {
@@ -21590,7 +21818,11 @@
         "fmt": "fqa",
         "text": "Sharar"
       },
-      "; see <a href=\"2_Samuel.html#23-33\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:33</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#23-33\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 23:33</a>"
+      },
+      "."
     ],
     "12-31": [
       "That is, the half-tribe of ",
@@ -21656,7 +21888,11 @@
         "fmt": "fqa",
         "text": "Nacon"
       },
-      "; see <a href=\"2_Samuel.html#6-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 6:6</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#6-6\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 6:6</a>"
+      },
+      "."
     ],
     "13-11": [
       {
@@ -21684,7 +21920,11 @@
         "fmt": "fqa",
         "text": "Shimea"
       },
-      "; see <a href=\"1_Chronicles.html#3-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 3:5</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#3-5\"=\"\" target=\"_blank\">1 Chronicles 3:5</a>"
+      },
+      "."
     ],
     "14-7": [
       {
@@ -21696,7 +21936,11 @@
         "fmt": "fqa",
         "text": "Eliada"
       },
-      "; see <a href=\"2_Samuel.html#5-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:16</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#5-16\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 5:16</a>"
+      },
+      "."
     ],
     "14-11": [
       {
@@ -21733,10 +21977,18 @@
         "fmt": "fqa",
         "text": "Gershonites"
       },
-      "; see <a href=\"1_Chronicles.html#23-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:7</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#23-7\"=\"\" target=\"_blank\">1 Chronicles 23:7</a>"
+      },
+      "."
     ],
     "15-18": [
-      "Several Hebrew manuscripts and most Septuagint Greek manuscripts (see also verse 20 and <a href=\"1_Chronicles.html#16-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 16:5</a>); most Hebrew manuscripts ",
+      "Several Hebrew manuscripts and most Septuagint Greek manuscripts (see also verse 20 and ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#16-5\"=\"\" target=\"_blank\">1 Chronicles 16:5</a>"
+      },
+      "); most Hebrew manuscripts ",
       {
         "name": "Zechariah",
         "fmt": "fqa"
@@ -21790,14 +22042,26 @@
         "fmt": "fq",
         "text": "Alamoth"
       },
-      " is probably a musical or liturgical term; here and in <a href=\"Psalms.html#46-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 46:1</a>."
+      " is probably a musical or liturgical term; here and in ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#46-1\"=\"\" s<a=\"\" target=\"_blank\">Psalms 46:1</a>"
+      },
+      "."
     ],
     "15-21": [
       {
         "fmt": "fq",
         "text": "Sheminith"
       },
-      " is probably a musical term; here and in <a href=\"Psalms.html#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 6:1</a> and <a href=\"Psalms.html#12-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 12:1</a>."
+      " is probably a musical term; here and in ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#6-1\"=\"\" s<a=\"\" target=\"_blank\">Psalms 6:1</a>"
+      },
+      " and ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#12-1\"=\"\" s<a=\"\" target=\"_blank\">Psalms 12:1</a>"
+      },
+      "."
     ],
     "15-23": [
       "More literally ",
@@ -21820,7 +22084,11 @@
         "fmt": "fqa",
         "text": "He remembers"
       },
-      "; see <a href=\"Psalms.html#105-8\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 105:8</a>."
+      "; see ",
+      {
+        "html": "<a href=\"m&lt;a href=\" l<a=\"\" rel=\"noopener noreferrer\" s.html#105-8\"=\"\" s<a=\"\" target=\"_blank\">Psalms 105:8</a>"
+      },
+      "."
     ],
     "16-34": [
       "Forms of the Hebrew ",
@@ -21847,7 +22115,11 @@
         "fmt": "fq",
         "text": "Out of Egypt"
       },
-      " is implied, but not included in the Hebrew; see <a href=\"2_Samuel.html#7-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 7:6</a>."
+      " is implied, but not included in the Hebrew; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#7-6\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 7:6</a>"
+      },
+      "."
     ],
     "17-6": [
       "Or ",
@@ -21865,7 +22137,11 @@
       }
     ],
     "17-19": [
-      "See <a href=\"2_Samuel.html#7-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 7:20</a>; many translators ",
+      "See ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#7-20\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 7:20</a>"
+      },
+      "; many translators ",
       {
         "fmt": "fqa",
         "text": "¹⁸...For you know your servant. ¹⁹O "
@@ -21887,7 +22163,11 @@
       }
     ],
     "18-6": [
-      "Septuagint Greek and Vulgate (see also <a href=\"2_Samuel.html#8-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:6</a> and Syriac); Masoretic Hebrew does not include ",
+      "Septuagint Greek and Vulgate (see also ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#8-6\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 8:6</a>"
+      },
+      " and Syriac); Masoretic Hebrew does not include ",
       {
         "fmt": "fq",
         "text": "garrisons"
@@ -21920,7 +22200,11 @@
         "fmt": "fqa",
         "text": "Tebah"
       },
-      "; see <a href=\"2_Samuel.html#8-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:8</a> Septuagint Greek."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#8-8\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 8:8</a>"
+      },
+      " Septuagint Greek."
     ],
     "18-9": [
       {
@@ -21932,7 +22216,11 @@
         "fmt": "fqa",
         "text": "Toi"
       },
-      "; also in verse 10; see <a href=\"2_Samuel.html#8-9\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:9</a>."
+      "; also in verse 10; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#8-9\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 8:9</a>"
+      },
+      "."
     ],
     "18-10": [
       {
@@ -21944,10 +22232,18 @@
         "name": "Joram",
         "fmt": "fqa"
       },
-      "; see <a href=\"2_Samuel.html#8-10\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:10</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#8-10\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 8:10</a>"
+      },
+      "."
     ],
     "18-16": [
-      "Some Hebrew manuscripts, Vulgate, and Syriac (see also <a href=\"2_Samuel.html#8-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:17</a>); most Hebrew manuscripts ",
+      "Some Hebrew manuscripts, Vulgate, and Syriac (see also ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#8-17\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 8:17</a>"
+      },
+      "); most Hebrew manuscripts ",
       {
         "fmt": "fqa",
         "text": "Abimelech"
@@ -21973,7 +22269,19 @@
         "fmt": "fqa",
         "text": "Shisha"
       },
-      "; see <a href=\"2_Samuel.html#8-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:17</a>, <a href=\"2_Samuel.html#20-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 20:25</a>, and <a href=\"1_Kings.html#4-3\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 4:3</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#8-17\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 8:17</a>"
+      },
+      ", ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#20-25\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 20:25</a>"
+      },
+      ", and ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#4-3\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 4:3</a>"
+      },
+      "."
     ],
     "19-6": [
       "1,000 talents is approximately 37.7 tons or 34.2 metric tons of silver."
@@ -21998,7 +22306,11 @@
         "fmt": "fqa",
         "text": "Shobach"
       },
-      "; also in verse 18; see <a href=\"2_Samuel.html#10-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 10:16</a>."
+      "; also in verse 18; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#10-16\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 10:16</a>"
+      },
+      "."
     ],
     "20-1": [
       "More literally ",
@@ -22013,7 +22325,15 @@
         "fmt": "fqa",
         "text": "from the head of Milcom"
       },
-      ". Milcom, also called Molech, was god of the Ammonites; see <a href=\"Leviticus.html#18-21\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:21</a> and <a href=\"1_Kings.html#11-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 11:7</a>."
+      ". Milcom, also called Molech, was god of the Ammonites; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#18-21\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Leviticus 18:21</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#11-7\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 11:7</a>"
+      },
+      "."
     ],
     "20-2b": [
       "A talent is approximately 75.4 pounds or 34.2 kilograms of gold."
@@ -22035,7 +22355,11 @@
         "fmt": "fqa",
         "text": "Saph"
       },
-      "; see <a href=\"2_Samuel.html#21-18\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:18</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#21-18\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 21:18</a>"
+      },
+      "."
     ],
     "20-4b": [
       "Or ",
@@ -22064,7 +22388,11 @@
         "fmt": "fqa",
         "text": " the Bethlehemite killed the brother"
       },
-      "; see <a href=\"2_Samuel.html#21-19\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:19</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#21-19\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 21:19</a>"
+      },
+      "."
     ],
     "21-12": [
       "Masoretic Hebrew; Septuagint Greek and Vulgate ",
@@ -22072,7 +22400,11 @@
         "fmt": "fqa",
         "text": "of fleeing"
       },
-      "; see <a href=\"2_Samuel.html#24-13\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:13</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#24-13\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 24:13</a>"
+      },
+      "."
     ],
     "21-15": [
       {
@@ -22084,7 +22416,11 @@
         "fmt": "fqa",
         "text": "Araunah"
       },
-      "; also in verses 18–28; see <a href=\"2_Samuel.html#24-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:16</a>."
+      "; also in verses 18–28; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#24-16\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 24:16</a>"
+      },
+      "."
     ],
     "21-17": [
       "Or ",
@@ -22092,7 +22428,11 @@
         "fmt": "fqa",
         "text": "I, the shepherd"
       },
-      ", see <a href=\"2_Samuel.html#24-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:17</a> Dead Sea Scrolls and Septuagint Greek."
+      ", see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#24-17\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 24:17</a>"
+      },
+      " Dead Sea Scrolls and Septuagint Greek."
     ],
     "21-25": [
       "600 shekels is approximately 15.1 pounds or 6.8 kilograms of gold."
@@ -22125,7 +22465,11 @@
         "fmt": "fqa",
         "text": "Libni"
       },
-      "; also in verses 8 and 9; see <a href=\"1_Chronicles.html#6-17\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:17</a>."
+      "; also in verses 8 and 9; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#6-17\"=\"\" target=\"_blank\">1 Chronicles 6:17</a>"
+      },
+      "."
     ],
     "23-8": [
       {
@@ -22137,7 +22481,11 @@
         "fmt": "fqa",
         "text": "Jehieli"
       },
-      "; see <a href=\"1_Chronicles.html#26-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 26:21</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#26-21\"=\"\" target=\"_blank\">1 Chronicles 26:21</a>"
+      },
+      "."
     ],
     "23-10": [
       {
@@ -22166,7 +22514,11 @@
         "fmt": "fqa",
         "text": "Jerimoth"
       },
-      "; see <a href=\"1_Chronicles.html#24-30\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 24:30</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#24-30\"=\"\" target=\"_blank\">1 Chronicles 24:30</a>"
+      },
+      "."
     ],
     "24-20": [
       {
@@ -22178,7 +22530,15 @@
         "fmt": "fqa",
         "text": "Shebuel"
       },
-      "; see <a href=\"1_Chronicles.html#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:16</a> and <a href=\"1_Chronicles.html#26-24\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 26:24</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#23-16\"=\"\" target=\"_blank\">1 Chronicles 23:16</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#26-24\"=\"\" target=\"_blank\">1 Chronicles 26:24</a>"
+      },
+      "."
     ],
     "24-21": [
       {
@@ -22190,7 +22550,11 @@
         "fmt": "fqa",
         "text": "Jeshaiah"
       },
-      "; see <a href=\"1_Chronicles.html#26-25\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 26:25</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#26-25\"=\"\" target=\"_blank\">1 Chronicles 26:25</a>"
+      },
+      "."
     ],
     "24-22": [
       {
@@ -22202,10 +22566,18 @@
         "fmt": "fqa",
         "text": "Shelomith"
       },
-      "; see <a href=\"1_Chronicles.html#23-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:18</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#23-18\"=\"\" target=\"_blank\">1 Chronicles 23:18</a>"
+      },
+      "."
     ],
     "24-23": [
-      "See <a href=\"1_Chronicles.html#23-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:19</a>."
+      "See ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#23-19\"=\"\" target=\"_blank\">1 Chronicles 23:19</a>"
+      },
+      "."
     ],
     "24-30": [
       {
@@ -22217,7 +22589,11 @@
         "fmt": "fqa",
         "text": "Jeremoth"
       },
-      "; see <a href=\"1_Chronicles.html#23-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:23</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#23-23\"=\"\" target=\"_blank\">1 Chronicles 23:23</a>"
+      },
+      "."
     ],
     "25-3": [
       "One Hebrew manuscript and some Septuagint Greek manuscripts (see also verse 17); most Hebrew manuscripts do not include ",
@@ -22350,7 +22726,11 @@
         "fmt": "fqa",
         "text": "Libni"
       },
-      "; see <a href=\"1_Chronicles.html#6-17\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:17</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#6-17\"=\"\" target=\"_blank\">1 Chronicles 6:17</a>"
+      },
+      "."
     ],
     "26-21b": [
       {
@@ -22362,7 +22742,11 @@
         "fmt": "fqa",
         "text": "Jehiel"
       },
-      "; also in verse 22; see <a href=\"1_Chronicles.html#23-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:8</a>."
+      "; also in verse 22; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#23-8\"=\"\" target=\"_blank\">1 Chronicles 23:8</a>"
+      },
+      "."
     ],
     "26-25": [
       {
@@ -22374,7 +22758,11 @@
         "fmt": "fqa",
         "text": "Isshiah"
       },
-      "; see <a href=\"1_Chronicles.html#24-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 24:21</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#24-21\"=\"\" target=\"_blank\">1 Chronicles 24:21</a>"
+      },
+      "."
     ],
     "26-29": [
       "Or ",
@@ -22398,7 +22786,11 @@
         "fmt": "fqa",
         "text": "Jeriah"
       },
-      "; see <a href=\"1_Chronicles.html#23-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:19</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#23-19\"=\"\" target=\"_blank\">1 Chronicles 23:19</a>"
+      },
+      "."
     ],
     "27-4": [
       {
@@ -22410,7 +22802,11 @@
         "fmt": "fqa",
         "text": "Dodo"
       },
-      "; see <a href=\"2_Samuel.html#23-9\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:9</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#23-9\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 23:9</a>"
+      },
+      "."
     ],
     "27-8": [
       {
@@ -22427,7 +22823,15 @@
         "fmt": "fqa",
         "text": "Shammah"
       },
-      "; see <a href=\"1_Chronicles.html#11-27\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 11:27</a> and <a href=\"2_Samuel.html#23-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:25</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#11-27\"=\"\" target=\"_blank\">1 Chronicles 11:27</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#23-25\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 23:25</a>"
+      },
+      "."
     ],
     "27-15": [
       {
@@ -22439,7 +22843,15 @@
         "fmt": "fqa",
         "text": "Heled"
       },
-      "; see <a href=\"1_Chronicles.html#11-30\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 11:30</a> and <a href=\"2_Samuel.html#23-29\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:29</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#11-30\"=\"\" target=\"_blank\">1 Chronicles 11:30</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#23-29\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 23:29</a>"
+      },
+      "."
     ],
     "27-28": [
       "Hebrew ",
@@ -22507,7 +22919,11 @@
         "fmt": "fqa",
         "text": "Jehieli"
       },
-      "; see <a href=\"1_Chronicles.html#26-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 26:21</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#26-21\"=\"\" target=\"_blank\">1 Chronicles 26:21</a>"
+      },
+      "."
     ]
   },
   "title_parts": [

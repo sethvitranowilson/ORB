@@ -1255,7 +1255,10 @@
       }
     ],
     "2-19": [
-      "<a href=\"Numbers.html#16-5\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 16:5</a> (see also Septuagint Greek)"
+      {
+        "html": "<a b<a=\"\" href=\"s.html#16-5\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Numbers 16:5</a>"
+      },
+      " (see also Septuagint Greek)"
     ],
     "2-21": [
       "More literally ",
@@ -1309,7 +1312,11 @@
         "fmt": "fqa",
         "text": "Priscilla"
       },
-      "; see <a href=\"Acts.html#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 18:2</a>."
+      "; see ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#18-2\"=\"\" target=\"_blank\">Acts 18:2</a>"
+      },
+      "."
     ],
     "4-22": [
       "BYZ and TR include ",

@@ -9359,7 +9359,10 @@
       "."
     ],
     "1-10": [
-      "Cited in <a href=\"Romans.html#9-26\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:26</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-26\"=\"\" target=\"_blank\">Romans 9:26</a>"
+      }
     ],
     "2-1": [
       "Hebrew ",
@@ -9463,7 +9466,14 @@
       }
     ],
     "2-23c": [
-      "Cited in <a href=\"Romans.html#9-25\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:25</a> and <a href=\"1_Peter.html#2-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:10</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-25\"=\"\" target=\"_blank\">Romans 9:25</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#2-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:10</a>"
+      }
     ],
     "3-1": [
       "Or ",
@@ -9528,7 +9538,11 @@
         "fmt": "fqa",
         "text": "house of God"
       },
-      "; see <a href=\"1_Kings.html#12-28\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:28–29</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#12-28\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:28–29</a>"
+      },
+      "."
     ],
     "4-17": [
       "That is, the northern kingdom of ",
@@ -9584,10 +9598,22 @@
         "fmt": "fqa",
         "text": "house of God"
       },
-      "; see <a href=\"1_Kings.html#12-28\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:28–29</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#12-28\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:28–29</a>"
+      },
+      "."
     ],
     "5-10": [
-      "See <a href=\"Proverbs.html#22-28\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 22:28</a> and <a href=\"Proverbs.html#23-10\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 23:10</a>."
+      "See ",
+      {
+        "html": "<a href=\"b&lt;a href=\" r<a=\"\" rel=\"noopener noreferrer\" s.html#22-28\"=\"\" target=\"_blank\" v<a=\"\">Proverbs 22:28</a>"
+      },
+      " and ",
+      {
+        "html": "<a href=\"b&lt;a href=\" r<a=\"\" rel=\"noopener noreferrer\" s.html#23-10\"=\"\" target=\"_blank\" v<a=\"\">Proverbs 23:10</a>"
+      },
+      "."
     ],
     "5-11": [
       "Or ",
@@ -9611,23 +9637,14 @@
       "; also in verse 10"
     ],
     "6-6": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#9-13\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 9:13</a>"
       },
-      ".html#9-13\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Matthew"
-      },
-      " 9:13</a> and <a href=\"",
-      {
-        "name": "Matthew"
-      },
-      ".html#12-7\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Matthew"
-      },
-      " 12:7</a>"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#12-7\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 12:7</a>"
+      }
     ],
     "6-7": [
       "Or ",
@@ -9673,7 +9690,11 @@
       }
     ],
     "7-14": [
-      "Some Hebrew manuscripts and Septuagint Greek; see <a href=\"1_Kings.html#18-28\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 18:28</a>. Most Hebrew manuscripts ",
+      "Some Hebrew manuscripts and Septuagint Greek; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#18-28\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 18:28</a>"
+      },
+      ". Most Hebrew manuscripts ",
       {
         "fmt": "fqa",
         "text": "They gather together"
@@ -9685,7 +9706,11 @@
         "fmt": "fqa",
         "text": "calf idol"
       },
-      "; see <a href=\"1_Kings.html#12-29\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:29</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#12-29\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:29</a>"
+      },
+      "."
     ],
     "8-9": [
       "That is, the northern kingdom of ",
@@ -9731,7 +9756,11 @@
         "fmt": "fqa",
         "text": "house of God"
       },
-      "; see <a href=\"1_Kings.html#12-28\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:28–29</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#12-28\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:28–29</a>"
+      },
+      "."
     ],
     "10-6": [
       "Or ",
@@ -9768,7 +9797,15 @@
       " is a reference to Beth-aven (a derogatory term for Bethel); see verse 5."
     ],
     "10-8b": [
-      "Cited in <a href=\"Luke.html#23-30\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:30</a>; see also <a href=\"Revelation.html#6-16\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 6:16</a>."
+      "Cited in ",
+      {
+        "html": "<a e.html#23-30\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 23:30</a>"
+      },
+      "; see also ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#6-16\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 6:16</a>"
+      },
+      "."
     ],
     "10-9": [
       "Or ",
@@ -9778,15 +9815,10 @@
       }
     ],
     "11-1": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "Matthew"
-      },
-      ".html#2-15\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Matthew"
-      },
-      " 2:15</a>"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#2-15\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 2:15</a>"
+      }
     ],
     "11-2": [
       "Septuagint Greek; Masoretic Hebrew ",
@@ -9871,7 +9903,11 @@
         "fmt": "fqa",
         "text": "“The men who sacrifice kiss the calves!”"
       },
-      " See <a href=\"1_Kings.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 19:18</a>."
+      " See ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#19-18\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 19:18</a>"
+      },
+      "."
     ],
     "13-10": [
       "Or ",
@@ -9915,7 +9951,10 @@
         "fmt": "fqa",
         "text": "Underworld, is your sting?"
       },
-      " Cited in <a href=\"1_Corinthians.html#15-55\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 15:55</a>"
+      " Cited in ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#15-55\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">1 Corinthians 15:55</a>"
+      }
     ],
     "14-2": [
       "Septuagint Greek and Syriac; Masoretic Hebrew ",

@@ -1386,13 +1386,27 @@
       }
     ],
     "2-8": [
-      "<a href=\"Leviticus.html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>"
+      {
+        "html": "<a e<a=\"\" href=\"s.html#19-18\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Leviticus 19:18</a>"
+      }
     ],
     "2-11": [
-      "<a href=\"Exodus.html#20-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:14</a>; <a href=\"Deuteronomy.html#5-18\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:18</a>"
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#20-14\"=\"\" target=\"_blank\" x<a=\"\">Exodus 20:14</a>"
+      },
+      "; ",
+      {
+        "html": "<a e<a=\"\" href=\"y.html#5-18\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 5:18</a>"
+      }
     ],
     "2-11b": [
-      "<a href=\"Exodus.html#20-13\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:13</a>; <a href=\"Deuteronomy.html#5-17\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:17</a>"
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#20-13\"=\"\" target=\"_blank\" x<a=\"\">Exodus 20:13</a>"
+      },
+      "; ",
+      {
+        "html": "<a e<a=\"\" href=\"y.html#5-17\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 5:17</a>"
+      }
     ],
     "2-17": [
       "More literally ",
@@ -1416,18 +1430,16 @@
       }
     ],
     "2-23": [
-      "<a href=\"Genesis.html#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>"
+      {
+        "html": "<a e<a=\"\" href=\"s.html#15-6\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>"
+      }
     ],
     "2-23b": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#41-8\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 41:8</a>"
       },
-      ".html#41-8\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 41:8</a>."
+      "."
     ],
     "3-11": [
       "More literally ",
@@ -1458,7 +1470,11 @@
       }
     ],
     "4-4": [
-      "See <a href=\"Hosea.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 3:1</a>."
+      "See ",
+      {
+        "html": "<a e<a=\"\" href=\"a.html#3-1\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 3:1</a>"
+      },
+      "."
     ],
     "4-4b": [
       "Or ",
@@ -1475,7 +1491,10 @@
       }
     ],
     "4-6": [
-      "<a href=\"Proverbs.html#3-34\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 3:34</a> (see also Septuagint Greek)"
+      {
+        "html": "<a href=\"b&lt;a href=\" r<a=\"\" rel=\"noopener noreferrer\" s.html#3-34\"=\"\" target=\"_blank\" v<a=\"\">Proverbs 3:34</a>"
+      },
+      " (see also Septuagint Greek)"
     ],
     "5-7": [
       "More literally ",

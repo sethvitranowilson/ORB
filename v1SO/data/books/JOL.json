@@ -3587,7 +3587,14 @@
       }
     ],
     "2-32": [
-      "Cited in <a href=\"Acts.html#2-17\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:17–21</a> and <a href=\"Romans.html#10-13\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 10:13</a>"
+      "Cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#2-17\"=\"\" target=\"_blank\">Acts 2:17–21</a>"
+      },
+      " and ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#10-13\"=\"\" target=\"_blank\">Romans 10:13</a>"
+      }
     ],
     "3-1": [
       "Or ",
@@ -3640,7 +3647,11 @@
         "fmt": "fqa",
         "text": "the harvest has come"
       },
-      "; see also <a href=\"Mark.html#4-29\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:29</a>."
+      "; see also ",
+      {
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#4-29\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:29</a>"
+      },
+      "."
     ],
     "3-18": [
       "Or ",

@@ -19169,7 +19169,15 @@
   ],
   "footnotes": {
     "1-5": [
-      "Masoretic Hebrew (see also <a href=\"Genesis.html#46-27\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:27</a>); Dead Sea Scrolls and Septuagint Greek (see also <a href=\"Acts.html#7-14\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:14</a>) ",
+      "Masoretic Hebrew (see also ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#46-27\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:27</a>"
+      },
+      "); Dead Sea Scrolls and Septuagint Greek (see also ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#7-14\"=\"\" target=\"_blank\">Acts 7:14</a>"
+      },
+      ") ",
       {
         "fmt": "fqa",
         "text": "seventy-five"
@@ -19200,7 +19208,11 @@
         "fmt": "tl",
         "text": "tebah"
       },
-      " (traditionally “ark”), also in verse 5. See note at <a href=\"Genesis.html#6-14\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 6:14</a>."
+      " (traditionally “ark”), also in verse 5. See note at ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#6-14\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 6:14</a>"
+      },
+      "."
     ],
     "2-10": [
       {
@@ -19222,7 +19234,14 @@
       }
     ],
     "2-14": [
-      "Cited in <a href=\"Acts.html#7-27\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:27</a> and <a href=\"Acts.html#7-35\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:35</a>"
+      "Cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#7-27\"=\"\" target=\"_blank\">Acts 7:27</a>"
+      },
+      " and ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#7-35\"=\"\" target=\"_blank\">Acts 7:35</a>"
+      }
     ],
     "2-14b": [
       "Septuagint Greek ",
@@ -19230,7 +19249,10 @@
         "fmt": "fqa",
         "text": "Are you planning to kill me as you killed the Egyptian yesterday?"
       },
-      " Cited in <a href=\"Acts.html#7-28\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:28</a>"
+      " Cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#7-28\"=\"\" target=\"_blank\">Acts 7:28</a>"
+      }
     ],
     "2-22": [
       "Gershom sounds like the Hebrew for ",
@@ -19251,24 +19273,40 @@
       }
     ],
     "3-5": [
-      "Cited in <a href=\"Acts.html#7-33\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:33</a>"
+      "Cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#7-33\"=\"\" target=\"_blank\">Acts 7:33</a>"
+      }
     ],
     "3-6": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#22-32\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 22:32</a>"
       },
-      ".html#22-32\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#12-26\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:26</a>"
       },
-      " 22:32</a>, <a href=\"Mark.html#12-26\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:26</a>, <a href=\"Luke.html#20-37\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:37</a>, and <a href=\"Acts.html#7-32\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:32</a>"
+      ", ",
+      {
+        "html": "<a e.html#20-37\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 20:37</a>"
+      },
+      ", and ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#7-32\"=\"\" target=\"_blank\">Acts 7:32</a>"
+      }
     ],
     "3-10": [
-      "Cited in <a href=\"Acts.html#7-34\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:34</a>"
+      "Cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#7-34\"=\"\" target=\"_blank\">Acts 7:34</a>"
+      }
     ],
     "3-12": [
-      "Cited in <a href=\"Acts.html#7-7\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:7</a>"
+      "Cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#7-7\"=\"\" target=\"_blank\">Acts 7:7</a>"
+      }
     ],
     "3-14": [
       "Or ",
@@ -19299,7 +19337,10 @@
         "fmt": "tl",
         "text": "tannin"
       },
-      " in <a href=\"Exodus.html#7-10\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 7:10</a>"
+      " in ",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#7-10\"=\"\" target=\"_blank\" x<a=\"\">Exodus 7:10</a>"
+      }
     ],
     "4-6": [
       "More literally ",
@@ -19354,7 +19395,15 @@
         "name": "Zerah",
         "fmt": "fqa"
       },
-      " (see <a href=\"Numbers.html#26-13\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 26:13</a> and <a href=\"1_Chronicles.html#4-24\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 4:24</a>)."
+      " (see ",
+      {
+        "html": "<a b<a=\"\" href=\"s.html#26-13\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Numbers 26:13</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#4-24\"=\"\" target=\"_blank\">1 Chronicles 4:24</a>"
+      },
+      ")."
     ],
     "6-22": [
       {
@@ -19366,7 +19415,11 @@
         "fmt": "fqa",
         "text": "Elizaphan"
       },
-      " (see <a href=\"Numbers.html#3-30\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 3:30</a>)."
+      " (see ",
+      {
+        "html": "<a b<a=\"\" href=\"s.html#3-30\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Numbers 3:30</a>"
+      },
+      ")."
     ],
     "6-24": [
       {
@@ -19378,7 +19431,15 @@
         "fmt": "fqa",
         "text": "Ebiasaph"
       },
-      " (see <a href=\"1_Chronicles.html#6-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:23</a> and <a href=\"1_Chronicles.html#9-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:19</a>)."
+      " (see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#6-23\"=\"\" target=\"_blank\">1 Chronicles 6:23</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-19\"=\"\" target=\"_blank\">1 Chronicles 9:19</a>"
+      },
+      ")."
     ],
     "7-9": [
       "Hebrew ",
@@ -19396,7 +19457,11 @@
         "fmt": "fq",
         "text": "snake"
       },
-      " which Moses’ staff became (<a href=\"Exodus.html#4-3\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 4:3</a>), or possibly used instead of snake and referring to some other ",
+      " which Moses’ staff became (",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#4-3\"=\"\" target=\"_blank\" x<a=\"\">Exodus 4:3</a>"
+      },
+      "), or possibly used instead of snake and referring to some other ",
       {
         "fmt": "tl",
         "text": "tannin"
@@ -19515,7 +19580,10 @@
       }
     ],
     "9-16c": [
-      "Cited in <a href=\"Romans.html#9-17\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:17</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-17\"=\"\" target=\"_blank\">Romans 9:17</a>"
+      }
     ],
     "10-1": [
       "Or ",
@@ -19632,7 +19700,10 @@
       }
     ],
     "13-2": [
-      "Cited in <a href=\"Luke.html#2-23\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 2:23</a>"
+      "Cited in ",
+      {
+        "html": "<a e.html#2-23\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 2:23</a>"
+      }
     ],
     "13-4": [
       "Abib was the first month of the ancient Hebrew lunar calendar, usually occurring within the months of March and April."
@@ -19652,7 +19723,9 @@
       }
     ],
     "13-19": [
-      "<a href=\"Genesis.html#50-25\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 50:25</a>"
+      {
+        "html": "<a e<a=\"\" href=\"s.html#50-25\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 50:25</a>"
+      }
     ],
     "14-4": [
       "Or ",
@@ -19764,7 +19837,10 @@
       "An omer is approximately 2 dry quarts or 2.2 liters; also in verses 18, 32, 33, and 36."
     ],
     "16-18": [
-      "Cited in <a href=\"2_Corinthians.html#8-15\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 8:15</a>"
+      "Cited in ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#8-15\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">2 Corinthians 8:15</a>"
+      }
     ],
     "16-22": [
       "2 omers is approximately 4 dry quarts or 4.4 liters per person."
@@ -19876,10 +19952,17 @@
       "."
     ],
     "19-1": [
-      "That is, two months after leaving Egypt; see <a href=\"Numbers.html#33-3\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 33:3</a>."
+      "That is, two months after leaving Egypt; see ",
+      {
+        "html": "<a b<a=\"\" href=\"s.html#33-3\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Numbers 33:3</a>"
+      },
+      "."
     ],
     "19-13": [
-      "Cited in <a href=\"Hebrews.html#12-20\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:20</a>"
+      "Cited in ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#12-20\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 12:20</a>"
+      }
     ],
     "19-13b": [
       "Or ",
@@ -19903,86 +19986,120 @@
       }
     ],
     "20-12": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#15-4\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 15:4</a>"
       },
-      ".html#15-4\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#19-19\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 19:19</a>"
       },
-      " 15:4</a>, <a href=\"",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#7-10\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:10</a>"
       },
-      ".html#19-19\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a e.html#18-20\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 18:20</a>"
       },
-      " 19:19</a>, <a href=\"Mark.html#7-10\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:10</a>, <a href=\"Luke.html#18-20\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:20</a>, and <a href=\"Ephesians.html#6-2\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 6:2–3</a>"
+      ", and ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#6-2\" i<a=\"\" n<a=\"\" p<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 6:2–3</a>"
+      }
     ],
     "20-13": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#5-21\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 5:21</a>"
       },
-      ".html#5-21\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#19-18\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 19:18</a>"
       },
-      " 5:21</a>, <a href=\"",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#10-19\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:19</a>"
       },
-      ".html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a e.html#18-20\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 18:20</a>"
       },
-      " 19:18</a>, <a href=\"Mark.html#10-19\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:19</a>, <a href=\"Luke.html#18-20\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:20</a>, <a href=\"Romans.html#13-9\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 13:9</a>, and <a href=\"James.html#2-11\" rel=\"noopener noreferrer\" target=\"_blank\">James 2:11</a>"
+      ", ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#13-9\"=\"\" target=\"_blank\">Romans 13:9</a>"
+      },
+      ", and ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"s.html#2-11\" rel=\"noopener noreferrer\" target=\"_blank\">James 2:11</a>"
+      }
     ],
     "20-14": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#5-27\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 5:27</a>"
       },
-      ".html#5-27\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#19-18\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 19:18</a>"
       },
-      " 5:27</a>, <a href=\"",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#10-19\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:19</a>"
       },
-      ".html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a e.html#18-20\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 18:20</a>"
       },
-      " 19:18</a>, <a href=\"Mark.html#10-19\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:19</a>, <a href=\"Luke.html#18-20\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:20</a>, <a href=\"Romans.html#13-9\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 13:9</a>, and <a href=\"James.html#2-11\" rel=\"noopener noreferrer\" target=\"_blank\">James 2:11</a>"
+      ", ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#13-9\"=\"\" target=\"_blank\">Romans 13:9</a>"
+      },
+      ", and ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"s.html#2-11\" rel=\"noopener noreferrer\" target=\"_blank\">James 2:11</a>"
+      }
     ],
     "20-15": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#19-18\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 19:18</a>"
       },
-      ".html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#10-19\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:19</a>"
       },
-      " 19:18</a>, <a href=\"Mark.html#10-19\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:19</a>, <a href=\"Luke.html#18-20\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:20</a>, and <a href=\"Romans.html#13-9\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 13:9</a>"
+      ", ",
+      {
+        "html": "<a e.html#18-20\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 18:20</a>"
+      },
+      ", and ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#13-9\"=\"\" target=\"_blank\">Romans 13:9</a>"
+      }
     ],
     "20-16": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#19-18\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 19:18</a>"
       },
-      ".html#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#10-19\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:19</a>"
       },
-      " 19:18</a>, <a href=\"Mark.html#10-19\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:19</a>, and <a href=\"Luke.html#18-20\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:20</a>"
+      ", and ",
+      {
+        "html": "<a e.html#18-20\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 18:20</a>"
+      }
     ],
     "20-17": [
-      "Cited in <a href=\"Romans.html#7-7\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 7:7</a> and <a href=\"Romans.html#13-9\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 13:9</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#7-7\"=\"\" target=\"_blank\">Romans 7:7</a>"
+      },
+      " and ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#13-9\"=\"\" target=\"_blank\">Romans 13:9</a>"
+      }
     ],
     "21-6": [
       "Or ",
@@ -20011,15 +20128,14 @@
       }
     ],
     "21-17b": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#15-4\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 15:4</a>"
       },
-      ".html#15-4\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Matthew"
-      },
-      " 15:4</a> and <a href=\"Mark.html#7-10\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:10</a>"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#7-10\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:10</a>"
+      }
     ],
     "21-22": [
       "More literally ",
@@ -20029,15 +20145,10 @@
       }
     ],
     "21-24": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "Matthew"
-      },
-      ".html#5-38\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Matthew"
-      },
-      " 5:38</a>"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#5-38\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 5:38</a>"
+      }
     ],
     "21-28": [
       "Or ",
@@ -20097,16 +20208,31 @@
         "fmt": "fqa",
         "text": "or speak evil about the ruler of your people"
       },
-      "; cited in <a href=\"Acts.html#23-5\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 23:5</a>"
+      "; cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#23-5\"=\"\" target=\"_blank\">Acts 23:5</a>"
+      }
     ],
     "23-15": [
-      "That is, the seven-day period after the Passover during which no leaven may be eaten; see <a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>."
+      "That is, the seven-day period after the Passover during which no leaven may be eaten; see ",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#12-14\"=\"\" target=\"_blank\" x<a=\"\">Exodus 12:14–20</a>"
+      },
+      "."
     ],
     "23-15b": [
       "Abib was the first month of the ancient Hebrew lunar calendar, usually occurring within the months of March and April."
     ],
     "23-16": [
-      "That is, Shavuot, the late spring feast of pilgrimage to Jerusalem; it is also known as the Feast of Weeks (see <a href=\"Exodus.html#34-22\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 34:22</a>) or the Feast of Pentecost (see <a href=\"Acts.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:1</a>)."
+      "That is, Shavuot, the late spring feast of pilgrimage to Jerusalem; it is also known as the Feast of Weeks (see ",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#34-22\"=\"\" target=\"_blank\" x<a=\"\">Exodus 34:22</a>"
+      },
+      ") or the Feast of Pentecost (see ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#2-1\"=\"\" target=\"_blank\">Acts 2:1</a>"
+      },
+      ")."
     ],
     "23-16b": [
       "That is, Sukkot, the autumn feast of pilgrimage to Jerusalem; it is later called the Feast of Tabernacles (or Booths or Shelters)."
@@ -20133,7 +20259,10 @@
       }
     ],
     "24-8": [
-      "Cited in <a href=\"Hebrews.html#9-20\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 9:20</a>"
+      "Cited in ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#9-20\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 9:20</a>"
+      }
     ],
     "25-5": [
       "Possibly the hides of large aquatic mammals"
@@ -20198,7 +20327,10 @@
       "A talent is approximately 75.4 pounds or 34.2 kilograms of gold."
     ],
     "25-40": [
-      "Cited in <a href=\"Hebrews.html#8-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 8:5</a>"
+      "Cited in ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#8-5\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 8:5</a>"
+      }
     ],
     "26-2": [
       "Each of the ten curtains was approximately 42 feet long and 6 feet wide (12.8 meters long and 1.8 meters wide)."
@@ -20347,7 +20479,10 @@
       "That is, the covenant box"
     ],
     "32-1": [
-      "Cited in <a href=\"Acts.html#7-40\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:40</a>"
+      "Cited in ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#7-40\"=\"\" target=\"_blank\">Acts 7:40</a>"
+      }
     ],
     "32-6": [
       "Or ",
@@ -20355,7 +20490,10 @@
         "fmt": "fqa",
         "text": "to play"
       },
-      "; cited in <a href=\"1_Corinthians.html#10-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 10:7</a>"
+      "; cited in ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#10-7\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">1 Corinthians 10:7</a>"
+      }
     ],
     "32-25": [
       "Or ",
@@ -20375,7 +20513,10 @@
       "That is, from Mount Sinai onward, or possibly a mountain in the range containing Mount Sinai"
     ],
     "33-19": [
-      "Cited in <a href=\"Romans.html#9-15\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:15</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-15\"=\"\" target=\"_blank\">Romans 9:15</a>"
+      }
     ],
     "34-7": [
       "More literally ",
@@ -20398,13 +20539,25 @@
       "."
     ],
     "34-18": [
-      "That is, the seven-day period after the Passover during which no leaven may be eaten; see <a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>."
+      "That is, the seven-day period after the Passover during which no leaven may be eaten; see ",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#12-14\"=\"\" target=\"_blank\" x<a=\"\">Exodus 12:14–20</a>"
+      },
+      "."
     ],
     "34-18b": [
       "Abib was the first month of the ancient Hebrew lunar calendar, usually occurring within the months of March and April; twice in this verse."
     ],
     "34-22": [
-      "That is, Shavuot, the late spring feast of pilgrimage to Jerusalem; it is also known as the Feast of Harvest (see <a href=\"Exodus.html#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a>) or the Feast of Pentecost (see <a href=\"Acts.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:1</a>)."
+      "That is, Shavuot, the late spring feast of pilgrimage to Jerusalem; it is also known as the Feast of Harvest (see ",
+      {
+        "html": "<a d<a=\"\" href=\"u&lt;a href=\" rel=\"noopener noreferrer\" s.html#23-16\"=\"\" target=\"_blank\" x<a=\"\">Exodus 23:16</a>"
+      },
+      ") or the Feast of Pentecost (see ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#2-1\"=\"\" target=\"_blank\">Acts 2:1</a>"
+      },
+      ")."
     ],
     "34-22b": [
       "That is, Sukkot, the autumn feast of pilgrimage to Jerusalem; it is later called the Feast of Tabernacles (or Booths or Shelters)."

@@ -10982,15 +10982,11 @@
         "fmt": "fqa",
         "text": "and he urged her"
       },
-      "; see <a href=\"",
+      "; see ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#15-18\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 15:18</a>"
       },
-      ".html#15-18\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 15:18</a>."
+      "."
     ],
     "1-16": [
       "That is, Jericho"
@@ -11077,23 +11073,15 @@
         "fmt": "fqa",
         "text": "Timnath-serah"
       },
-      " (see <a href=\"",
+      " (see ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#19-50\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 19:50</a>"
       },
-      ".html#19-50\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#24-30\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 24:30</a>"
       },
-      " 19:50</a> and <a href=\"",
-      {
-        "name": "Joshua"
-      },
-      ".html#24-30\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 24:30</a>)."
+      ")."
     ],
     "2-14": [
       "More literally ",
@@ -11246,7 +11234,11 @@
         "fmt": "fqa",
         "text": "let Baal contend"
       },
-      "; see <a href=\"Judges.html#6-32\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 6:32</a>."
+      "; see ",
+      {
+        "html": "<a g<a=\"\" href=\"e&lt;a href=\" rel=\"noopener noreferrer\" s.html#6-32\"=\"\" target=\"_blank\" u<a=\"\">Judges 6:32</a>"
+      },
+      "."
     ],
     "7-16": [
       "More literally ",
@@ -11279,7 +11271,11 @@
         "fmt": "fqa",
         "text": "Peniel"
       },
-      "; also in verses 9 and 17; see <a href=\"Genesis.html#32-30\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 32:30</a>."
+      "; also in verses 9 and 17; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#32-30\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 32:30</a>"
+      },
+      "."
     ],
     "8-26": [
       "1,700 shekels is approximately 42.7 pounds or 19.4 kilograms."
@@ -11294,7 +11290,11 @@
         "fmt": "fqa",
         "text": "let Baal contend"
       },
-      "; also in verse 35; see <a href=\"Judges.html#6-32\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 6:32</a>."
+      "; also in verse 35; see ",
+      {
+        "html": "<a g<a=\"\" href=\"e&lt;a href=\" rel=\"noopener noreferrer\" s.html#6-32\"=\"\" target=\"_blank\" u<a=\"\">Judges 6:32</a>"
+      },
+      "."
     ],
     "8-30": [
       "More literally ",
@@ -11313,7 +11313,11 @@
         "fmt": "fqa",
         "text": "let Baal contend"
       },
-      "; here and throughout this chapter; see <a href=\"Judges.html#6-32\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 6:32</a>."
+      "; here and throughout this chapter; see ",
+      {
+        "html": "<a g<a=\"\" href=\"e&lt;a href=\" rel=\"noopener noreferrer\" s.html#6-32\"=\"\" target=\"_blank\" u<a=\"\">Judges 6:32</a>"
+      },
+      "."
     ],
     "9-4": [
       "70 shekels is approximately 1.76 pounds or 797.8 grams of silver."

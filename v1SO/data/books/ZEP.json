@@ -3079,10 +3079,22 @@
         "fmt": "fqa",
         "text": "Molech"
       },
-      "; see <a href=\"Leviticus.html#18-21\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:21</a> and <a href=\"1_Kings.html#11-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 11:7</a>."
+      "; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#18-21\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Leviticus 18:21</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#11-7\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 11:7</a>"
+      },
+      "."
     ],
     "1-9": [
-      "See <a href=\"1_Samuel.html#5-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 5:5</a>."
+      "See ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#5-5\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">1 Samuel 5:5</a>"
+      },
+      "."
     ],
     "1-9b": [
       "Or ",

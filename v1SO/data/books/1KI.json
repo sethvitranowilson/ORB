@@ -16055,7 +16055,11 @@
         "fmt": "fqa",
         "text": "Ithra"
       },
-      "; also in verse 32; see <a href=\"2_Samuel.html#17-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 17:25</a>."
+      "; also in verse 32; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#17-25\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 17:25</a>"
+      },
+      "."
     ],
     "2-5b": [
       "Masoretic Hebrew; Septuagint Greek ",
@@ -16087,7 +16091,11 @@
         "fmt": "fqa",
         "text": "Maoch"
       },
-      "; see <a href=\"1_Samuel.html#27-2\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 27:2</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#27-2\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">1 Samuel 27:2</a>"
+      },
+      "."
     ],
     "3-10": [
       "Hebrew ",
@@ -16117,7 +16125,19 @@
         "fmt": "fqa",
         "text": "Shavsha"
       },
-      "; see <a href=\"2_Samuel.html#8-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:17</a>, <a href=\"2_Samuel.html#20-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 20:25</a>, and <a href=\"1_Chronicles.html#18-16\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 18:16</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#8-17\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 8:17</a>"
+      },
+      ", ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#20-25\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 20:25</a>"
+      },
+      ", and ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#18-16\"=\"\" target=\"_blank\">1 Chronicles 18:16</a>"
+      },
+      "."
     ],
     "4-6": [
       {
@@ -16134,7 +16154,15 @@
         "fmt": "fqa",
         "text": "Hadoram"
       },
-      "; see <a href=\"2_Samuel.html#20-24\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 20:24</a> and <a href=\"2_Chronicles.html#10-18\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 10:18</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#20-24\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 20:24</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#10-18\"=\"\" target=\"_blank\">2 Chronicles 10:18</a>"
+      },
+      "."
     ],
     "4-11": [
       "Or ",
@@ -16152,15 +16180,11 @@
         "fmt": "fqa",
         "text": "Naphoth-dor"
       },
-      "; see <a href=\"",
+      "; see ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#11-2\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 11:2</a>"
       },
-      ".html#11-2\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 11:2</a>."
+      "."
     ],
     "4-19": [
       "Some Septuagint Greek manuscripts; Masoretic Hebrew ",
@@ -16191,7 +16215,11 @@
       }
     ],
     "4-26": [
-      "Some Septuagint Greek manuscripts (see also <a href=\"2_Chronicles.html#9-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 9:25</a>); Masoretic Hebrew ",
+      "Some Septuagint Greek manuscripts (see also ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#9-25\"=\"\" target=\"_blank\">2 Chronicles 9:25</a>"
+      },
+      "); Masoretic Hebrew ",
       {
         "fmt": "fqa",
         "text": "40,000"
@@ -16283,7 +16311,11 @@
       "20,000 cors is approximately 124,800 bushels or 4.4 million liters (probably about 3,800 tons or 3,400 metric tons of wheat)."
     ],
     "5-11b": [
-      "Septuagint Greek (see also <a href=\"2_Chronicles.html#2-10\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 2:10</a>); 20,000 baths is approximately 116,000 gallons or 440,000 liters of olive oil; Hebrew twenty cors of pure oil or twenty cors of pressed oil"
+      "Septuagint Greek (see also ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#2-10\"=\"\" target=\"_blank\">2 Chronicles 2:10</a>"
+      },
+      "); 20,000 baths is approximately 116,000 gallons or 440,000 liters of olive oil; Hebrew twenty cors of pure oil or twenty cors of pressed oil"
     ],
     "5-12": [
       "Forms of the Hebrew ",
@@ -16299,7 +16331,11 @@
       "."
     ],
     "5-16": [
-      "Masoretic Hebrew; some Septuagint Greek manuscripts 3,600; see <a href=\"2_Chronicles.html#2-18\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 2:18</a>."
+      "Masoretic Hebrew; some Septuagint Greek manuscripts 3,600; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#2-18\"=\"\" target=\"_blank\">2 Chronicles 2:18</a>"
+      },
+      "."
     ],
     "6-1": [
       "Masoretic Hebrew; Septuagint Greek ",
@@ -16418,7 +16454,15 @@
         "fmt": "fqa",
         "text": "Huram"
       },
-      "; also in verses 40 and 45; see <a href=\"2_Chronicles.html#4-11\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 4:11</a>. Note that this is not Hiram king of Tyre mentioned in <a href=\"1_Kings.html#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 5:1</a>."
+      "; also in verses 40 and 45; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#4-11\"=\"\" target=\"_blank\">2 Chronicles 4:11</a>"
+      },
+      ". Note that this is not Hiram king of Tyre mentioned in ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#5-1\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 5:1</a>"
+      },
+      "."
     ],
     "7-15": [
       "Each pillar was approximately 27 feet high and 18 feet in circumference (8.2 meters high and 5.5 meters in circumference)."
@@ -16485,7 +16529,11 @@
       "40 baths is approximately 232 gallons or 880 liters."
     ],
     "7-40": [
-      "Many Hebrew manuscripts, Septuagint Greek, Syriac, and Vulgate (see also verse 45 and <a href=\"2_Chronicles.html#4-11\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 4:11</a>); many other Hebrew manuscripts ",
+      "Many Hebrew manuscripts, Septuagint Greek, Syriac, and Vulgate (see also verse 45 and ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#4-11\"=\"\" target=\"_blank\">2 Chronicles 4:11</a>"
+      },
+      "); many other Hebrew manuscripts ",
       {
         "fmt": "fqa",
         "text": "basins"
@@ -16501,7 +16549,11 @@
         "fmt": "fqa",
         "text": "Zeredah"
       },
-      "; see <a href=\"2_Chronicles.html#4-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 4:17</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#4-17\"=\"\" target=\"_blank\">2 Chronicles 4:17</a>"
+      },
+      "."
     ],
     "7-50": [
       "Or ",
@@ -16511,7 +16563,11 @@
       }
     ],
     "8-2": [
-      "That is, the Feast of Tabernacles (or Booths or Shelters); similarly in verse 65; see <a href=\"Leviticus.html#23-33\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:33–36</a>."
+      "That is, the Feast of Tabernacles (or Booths or Shelters); similarly in verse 65; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#23-33\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Leviticus 23:33–36</a>"
+      },
+      "."
     ],
     "8-2b": [
       "Ethanim was the seventh month of the ancient Hebrew lunar calendar, usually occurring within the months of September and October."
@@ -16539,7 +16595,11 @@
         "fmt": "fqa",
         "text": "On the eighth day"
       },
-      ", probably referring to the day following the seven-day feast; see <a href=\"2_Chronicles.html#7-9\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 7:9–10</a>."
+      ", probably referring to the day following the seven-day feast; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#7-9\"=\"\" target=\"_blank\">2 Chronicles 7:9–10</a>"
+      },
+      "."
     ],
     "9-7": [
       "See ",
@@ -16554,7 +16614,11 @@
         "fmt": "fqa",
         "text": "And though this temple is now exalted"
       },
-      "; see also <a href=\"2_Chronicles.html#7-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 7:21</a>."
+      "; see also ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#7-21\"=\"\" target=\"_blank\">2 Chronicles 7:21</a>"
+      },
+      "."
     ],
     "9-11": [
       "Or ",
@@ -16640,7 +16704,15 @@
         "fmt": "fqa",
         "text": "Elath"
       },
-      "; see Septuagint Greek, <a href=\"2_Kings.html#14-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:22</a>, and <a href=\"2_Kings.html#16-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:6</a>."
+      "; see Septuagint Greek, ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#14-22\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:22</a>"
+      },
+      ", and ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#16-6\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:6</a>"
+      },
+      "."
     ],
     "9-26b": [
       "Or ",
@@ -16672,7 +16744,11 @@
         "fmt": "fqa",
         "text": "algum"
       },
-      "; also in verse 12; see <a href=\"2_Chronicles.html#2-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 2:8</a>."
+      "; also in verse 12; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#2-8\"=\"\" target=\"_blank\">2 Chronicles 2:8</a>"
+      },
+      "."
     ],
     "10-14": [
       "666 talents is approximately 25.1 tons or 22.8 metric tons of gold."
@@ -16698,7 +16774,10 @@
       }
     ],
     "10-26": [
-      "See <a href=\"Deuteronomy.html#17-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 17:16</a>"
+      "See ",
+      {
+        "html": "<a e<a=\"\" href=\"y.html#17-16\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 17:16</a>"
+      }
     ],
     "10-26b": [
       "Or ",
@@ -16744,7 +16823,11 @@
         "fmt": "fqa",
         "text": "Molech"
       },
-      "; also in verse 33; see verse 7 and <a href=\"Leviticus.html#18-21\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:21</a>."
+      "; also in verse 33; see verse 7 and ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#18-21\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Leviticus 18:21</a>"
+      },
+      "."
     ],
     "11-27": [
       "Hebrew ",
@@ -16774,7 +16857,15 @@
         "fmt": "fqa",
         "text": "Adoniram"
       },
-      "; see <a href=\"1_Kings.html#4-6\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 4:6</a> and <a href=\"1_Kings.html#5-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 5:14</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#4-6\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 4:6</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#5-14\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 5:14</a>"
+      },
+      "."
     ],
     "12-25": [
       {
@@ -16786,7 +16877,11 @@
         "fmt": "fqa",
         "text": "Peniel"
       },
-      "; see <a href=\"Genesis.html#32-30\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 32:30</a>."
+      "; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#32-30\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 32:30</a>"
+      },
+      "."
     ],
     "12-30": [
       "Likely reading of the original Hebrew text; Masoretic Hebrew ",
@@ -16813,10 +16908,18 @@
       {
         "name": "Judah"
       },
-      "; see <a href=\"Leviticus.html#23-34\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:34</a>."
+      "; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#23-34\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Leviticus 23:34</a>"
+      },
+      "."
     ],
     "13-2": [
-      "See <a href=\"2_Kings.html#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 23:16</a>."
+      "See ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#23-16\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 23:16</a>"
+      },
+      "."
     ],
     "13-11": [
       "Septuagint Greek, Syriac, and Vulgate; Masoretic Hebrew ",
@@ -16880,7 +16983,11 @@
         "name": "Abijah",
         "fmt": "fqa"
       },
-      "; see <a href=\"2_Chronicles.html#12-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 12:16</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#12-16\"=\"\" target=\"_blank\">2 Chronicles 12:16</a>"
+      },
+      "."
     ],
     "15-1": [
       {
@@ -16897,7 +17004,11 @@
         "name": "Abijah",
         "fmt": "fqa"
       },
-      "; also in verses 3, 6, 7, and 8; see <a href=\"2_Chronicles.html#12-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 12:16</a>."
+      "; also in verses 3, 6, 7, and 8; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#12-16\"=\"\" target=\"_blank\">2 Chronicles 12:16</a>"
+      },
+      "."
     ],
     "15-2": [
       {
@@ -16909,7 +17020,11 @@
         "fmt": "fqa",
         "text": "Absalom"
       },
-      "; also in verse 10; see <a href=\"2_Chronicles.html#11-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 11:20</a>."
+      "; also in verse 10; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#11-20\"=\"\" target=\"_blank\">2 Chronicles 11:20</a>"
+      },
+      "."
     ],
     "15-6": [
       "Some Hebrew manuscripts and Syriac ",
@@ -16974,15 +17089,11 @@
       "2 talents is approximately 151 pounds or 68.4 kilograms of silver."
     ],
     "16-34": [
-      "See <a href=\"",
+      "See ",
       {
-        "name": "Joshua"
+        "html": "<a a.html#6-26\"=\"\" h<a=\"\" href=\"u&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 6:26</a>"
       },
-      ".html#6-26\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Joshua"
-      },
-      " 6:26</a>."
+      "."
     ],
     "17-1": [
       "Or ",
@@ -17023,7 +17134,11 @@
       "That is, Mount Sinai, or possibly a mountain in the range containing Mount Sinai"
     ],
     "19-10": [
-      "Cited in <a href=\"Romans.html#11-3\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 11:3</a>; here and in verse 14"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#11-3\"=\"\" target=\"_blank\">Romans 11:3</a>"
+      },
+      "; here and in verse 14"
     ],
     "19-16": [
       "Or ",
@@ -17031,10 +17146,17 @@
         "fmt": "fqa",
         "text": "grandson"
       },
-      "; see <a href=\"2_Kings.html#9-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 9:14</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#9-14\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 9:14</a>"
+      },
+      "."
     ],
     "19-18": [
-      "Cited in <a href=\"Romans.html#11-4\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 11:4</a>"
+      "Cited in ",
+      {
+        "html": "<a a<a=\"\" href=\"n&lt;a href=\" o<a=\"\" rel=\"noopener noreferrer\" s.html#11-4\"=\"\" target=\"_blank\">Romans 11:4</a>"
+      }
     ],
     "20-3": [
       "Some texts break verse 2 and begin verse 3 at this point."
@@ -17080,7 +17202,10 @@
       ", either by destroying them or by giving them as an offering."
     ],
     "21-19": [
-      "See <a href=\"1_Kings.html#22-38\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 22:38</a>"
+      "See ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#22-38\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 22:38</a>"
+      }
     ],
     "21-21": [
       "See Septuagint Greek; the source of the quotation is clarified in verses 17 and 23; Masoretic Hebrew ",
@@ -17091,7 +17216,11 @@
       "."
     ],
     "21-23": [
-      "Most Hebrew manuscripts; a few Hebrew manuscripts, Vulgate, and Syriac (see also <a href=\"2_Kings.html#9-36\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 9:36</a>) ",
+      "Most Hebrew manuscripts; a few Hebrew manuscripts, Vulgate, and Syriac (see also ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#9-36\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 9:36</a>"
+      },
+      ") ",
       {
         "fmt": "fqa",
         "text": "‘The dogs will devour Jezebel at the plot of ground at Jezreel.’"
@@ -17115,7 +17244,11 @@
       }
     ],
     "22-38b": [
-      "See <a href=\"1_Kings.html#21-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 21:19</a>."
+      "See ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#21-19\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 21:19</a>"
+      },
+      "."
     ],
     "22-48": [
       "Or ",

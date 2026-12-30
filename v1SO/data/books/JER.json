@@ -45494,15 +45494,18 @@
       }
     ],
     "7-11": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#21-13\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 21:13</a>"
       },
-      ".html#21-13\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      ", ",
       {
-        "name": "Matthew"
+        "html": "<a a<a=\"\" href=\"r&lt;a href=\" k.html#11-17\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:17</a>"
       },
-      " 21:13</a>, <a href=\"Mark.html#11-17\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:17</a>, and <a href=\"Luke.html#19-46\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:46</a>"
+      ", and ",
+      {
+        "html": "<a e.html#19-46\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 19:46</a>"
+      }
     ],
     "7-13": [
       "More literally ",
@@ -45563,7 +45566,14 @@
       }
     ],
     "9-24": [
-      "Cited in <a href=\"1_Corinthians.html#1-31\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 1:31</a> and <a href=\"2_Corinthians.html#10-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 10:17</a>"
+      "Cited in ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#1-31\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">1 Corinthians 1:31</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#10-17\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">2 Corinthians 10:17</a>"
+      }
     ],
     "9-24b": [
       "Forms of the Hebrew ",
@@ -45657,18 +45667,18 @@
       }
     ],
     "15-2": [
-      "See <a href=\"Revelation.html#13-10\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 13:10</a>."
+      "See ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#13-10\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 13:10</a>"
+      },
+      "."
     ],
     "15-14": [
-      "Some Hebrew manuscripts, Septuagint Greek, and Syriac (see also <a href=\"",
+      "Some Hebrew manuscripts, Septuagint Greek, and Syriac (see also ",
       {
-        "name": "Jeremiah"
+        "html": "<a e<a=\"\" h.html#17-4\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 17:4</a>"
       },
-      ".html#17-4\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Jeremiah"
-      },
-      " 17:4</a>); most Hebrew manuscripts ",
+      "); most Hebrew manuscripts ",
       {
         "fmt": "fqa",
         "text": "Then I will cause your enemies to bring you into a land"
@@ -45784,7 +45794,11 @@
       }
     ],
     "22-23": [
-      "That is, the palace in Jerusalem; see <a href=\"1_Kings.html#7-2\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:2</a>."
+      "That is, the palace in Jerusalem; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#7-2\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:2</a>"
+      },
+      "."
     ],
     "22-24": [
       {
@@ -45837,7 +45851,11 @@
         "fmt": "fqa",
         "text": "Jehoiachin"
       },
-      "; see <a href=\"2_Kings.html#24-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#24-12\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>"
+      },
+      "."
     ],
     "24-1b": [
       "Or ",
@@ -45904,23 +45922,15 @@
       }
     ],
     "25-38": [
-      "Some Hebrew manuscripts and Septuagint Greek (see also <a href=\"",
+      "Some Hebrew manuscripts and Septuagint Greek (see also ",
       {
-        "name": "Jeremiah"
+        "html": "<a e<a=\"\" h.html#46-16\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 46:16</a>"
       },
-      ".html#46-16\" rel=\"noopener noreferrer\" target=\"_blank\">",
+      " and ",
       {
-        "name": "Jeremiah"
+        "html": "<a e<a=\"\" h.html#50-16\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 50:16</a>"
       },
-      " 46:16</a> and <a href=\"",
-      {
-        "name": "Jeremiah"
-      },
-      ".html#50-16\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Jeremiah"
-      },
-      " 50:16</a>); most Hebrew manuscripts ",
+      "); most Hebrew manuscripts ",
       {
         "fmt": "fqa",
         "text": "anger"
@@ -45942,7 +45952,9 @@
       }
     ],
     "26-18": [
-      "<a href=\"Micah.html#3-12\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 3:12</a>"
+      {
+        "html": "<a a<a=\"\" href=\"h.html#3-12\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 3:12</a>"
+      }
     ],
     "26-20": [
       "More literally ",
@@ -45956,15 +45968,11 @@
       }
     ],
     "27-1": [
-      "A few Hebrew manuscripts and Syriac (see also verses 3 and 12, and <a href=\"",
+      "A few Hebrew manuscripts and Syriac (see also verses 3 and 12, and ",
       {
-        "name": "Jeremiah"
+        "html": "<a e<a=\"\" h.html#28-1\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 28:1</a>"
       },
-      ".html#28-1\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Jeremiah"
-      },
-      " 28:1</a>); most Hebrew manuscripts ",
+      "); most Hebrew manuscripts ",
       {
         "fmt": "fqa",
         "text": "Jehoiakim"
@@ -45983,7 +45991,11 @@
         "fmt": "fqa",
         "text": "Jehoiachin"
       },
-      "; see <a href=\"2_Kings.html#24-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#24-12\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>"
+      },
+      "."
     ],
     "28-4": [
       {
@@ -45995,7 +46007,11 @@
         "fmt": "fqa",
         "text": "Jehoiachin"
       },
-      "; see <a href=\"2_Kings.html#24-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#24-12\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>"
+      },
+      "."
     ],
     "29-2": [
       {
@@ -46007,7 +46023,11 @@
         "fmt": "fqa",
         "text": "Jehoiachin"
       },
-      "; see <a href=\"2_Kings.html#24-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#24-12\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>"
+      },
+      "."
     ],
     "29-9": [
       "Some translators close the written portion of this letter later in the chapter."
@@ -46056,15 +46076,10 @@
       }
     ],
     "31-15": [
-      "Cited in <a href=\"",
+      "Cited in ",
       {
-        "name": "Matthew"
-      },
-      ".html#2-18\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Matthew"
-      },
-      " 2:18</a>"
+        "html": "<a a<a=\"\" e<a=\"\" href=\"w.html#2-18\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Matthew 2:18</a>"
+      }
     ],
     "31-18": [
       "That is, the northern kingdom of ",
@@ -46108,7 +46123,14 @@
       "; see also Syriac."
     ],
     "31-34": [
-      "Cited in <a href=\"Hebrews.html#8-8\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 8:8–12</a> and <a href=\"Hebrews.html#10-16\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:16–17</a>"
+      "Cited in ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#8-8\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 8:8–12</a>"
+      },
+      " and ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#10-16\" r<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" w<a=\"\">Hebrews 10:16–17</a>"
+      }
     ],
     "31-38": [
       "More literally ",
@@ -46143,7 +46165,10 @@
       }
     ],
     "32-38": [
-      "Cited in <a href=\"2_Corinthians.html#6-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 6:16</a>"
+      "Cited in ",
+      {
+        "html": "<a _<a=\"\" href=\"s.html#6-16\" i<a=\"\" n<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">2 Corinthians 6:16</a>"
+      }
     ],
     "32-44": [
       "Hebrew ",
@@ -46247,7 +46272,11 @@
         "fmt": "fqa",
         "text": "Jehonadab"
       },
-      "; here and throughout this chapter; see <a href=\"2_Kings.html#10-15\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 10:15</a>."
+      "; here and throughout this chapter; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#10-15\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 10:15</a>"
+      },
+      "."
     ],
     "35-11": [
       "That is, the Babylonians"
@@ -46288,15 +46317,11 @@
         "fmt": "fqa",
         "text": "Jucal"
       },
-      "; see <a href=\"",
+      "; see ",
       {
-        "name": "Jeremiah"
+        "html": "<a e<a=\"\" h.html#38-1\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 38:1</a>"
       },
-      ".html#38-1\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Jeremiah"
-      },
-      " 38:1</a>."
+      "."
     ],
     "37-5": [
       "That is, the Babylonians; also in verses 8, 9, 13, and 14"
@@ -46318,15 +46343,11 @@
         "fmt": "fqa",
         "text": "Jehucal"
       },
-      "; see <a href=\"",
+      "; see ",
       {
-        "name": "Jeremiah"
+        "html": "<a e<a=\"\" h.html#37-3\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 37:3</a>"
       },
-      ".html#37-3\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Jeremiah"
-      },
-      " 37:3</a>."
+      "."
     ],
     "38-2": [
       "That is, the Babylonians; also in verses 18, 19, and 23"
@@ -46396,7 +46417,11 @@
         "fmt": "fqa",
         "text": "Jaazaniah"
       },
-      "; see <a href=\"2_Kings.html#25-23\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 25:23</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#25-23\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 25:23</a>"
+      },
+      "."
     ],
     "40-9": [
       "That is, the Babylonians; also in verse 10"
@@ -46424,15 +46449,11 @@
         "fmt": "fqa",
         "text": "Azariah"
       },
-      "; see <a href=\"",
+      "; see ",
       {
-        "name": "Jeremiah"
+        "html": "<a e<a=\"\" h.html#43-2\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 43:2</a>"
       },
-      ".html#43-2\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Jeremiah"
-      },
-      " 43:2</a>."
+      "."
     ],
     "43-3": [
       "That is, the Babylonians"
@@ -46621,15 +46642,11 @@
         "fmt": "fqa",
         "text": "Kir-hareseth"
       },
-      "; also in verse 36; see <a href=\"",
+      "; also in verse 36; see ",
       {
-        "name": "Isaiah"
+        "html": "<a h.html#16-7\"=\"\" href=\"a&lt;a href=\" i<a=\"\" rel=\"noopener noreferrer\" s<a=\"\" target=\"_blank\">Isaiah 16:7</a>"
       },
-      ".html#16-7\" rel=\"noopener noreferrer\" target=\"_blank\">",
-      {
-        "name": "Isaiah"
-      },
-      " 16:7</a>."
+      "."
     ],
     "48-32": [
       "Probably the Dead Sea"
@@ -46664,7 +46681,15 @@
         "fmt": "fqa",
         "text": "Molech"
       },
-      "; also in verse 3; see <a href=\"Leviticus.html#18-21\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:21</a> and <a href=\"1_Kings.html#11-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 11:7</a>."
+      "; also in verse 3; see ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#18-21\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Leviticus 18:21</a>"
+      },
+      " and ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#11-7\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 11:7</a>"
+      },
+      "."
     ],
     "49-4": [
       "Or ",
@@ -46853,7 +46878,11 @@
       " is a code name for Babylon."
     ],
     "51-45": [
-      "See <a href=\"Revelation.html#18-4\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 18:4</a>."
+      "See ",
+      {
+        "html": "<a a<a=\"\" e<a=\"\" href=\"o&lt;a href=\" i<a=\"\" n.html#18-4\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 18:4</a>"
+      },
+      "."
     ],
     "52-7": [
       "That is, the Babylonians; similarly in verses 8, 9, 14, and 17"

@@ -545,7 +545,11 @@
       " 1:9)."
     ],
     "1-18": [
-      "See <a href=\"2_Peter.html#3-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:3</a>."
+      "See ",
+      {
+        "html": "<a _<a=\"\" e<a=\"\" href=\"r.html#3-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:3</a>"
+      },
+      "."
     ]
   },
   "title_parts": [

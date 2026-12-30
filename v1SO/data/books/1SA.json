@@ -15396,10 +15396,18 @@
         "fmt": "fqa",
         "text": "from Ramathaim, a Zuphite"
       },
-      "; see Septuagint Greek and <a href=\"1_Chronicles.html#6-26\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:26</a>~and~35."
+      "; see Septuagint Greek and ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#6-26\"=\"\" target=\"_blank\">1 Chronicles 6:26</a>"
+      },
+      "~and~35."
     ],
     "1-1b": [
-      "Elihu is also called Eliab and Eliel; see <a href=\"1_Chronicles.html#6-27\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:27</a>~and~34."
+      "Elihu is also called Eliab and Eliel; see ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#6-27\"=\"\" target=\"_blank\">1 Chronicles 6:27</a>"
+      },
+      "~and~34."
     ],
     "1-5": [
       "Or ",
@@ -15852,7 +15860,11 @@
         "fmt": "fqa",
         "text": "let Baal contend"
       },
-      "; see <a href=\"Judges.html#6-32\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 6:32</a>."
+      "; see ",
+      {
+        "html": "<a g<a=\"\" href=\"e&lt;a href=\" rel=\"noopener noreferrer\" s.html#6-32\"=\"\" target=\"_blank\" u<a=\"\">Judges 6:32</a>"
+      },
+      "."
     ],
     "12-11b": [
       "Septuagint Greek and Syriac; Masoretic Hebrew ",
@@ -15931,7 +15943,11 @@
         "fmt": "fqa",
         "text": " forty years"
       },
-      " (see <a href=\"Acts.html#13-21\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 13:21</a>); Masoretic Hebrew ",
+      " (see ",
+      {
+        "html": "<a c<a=\"\" href=\"t&lt;a href=\" rel=\"noopener noreferrer\" s.html#13-21\"=\"\" target=\"_blank\">Acts 13:21</a>"
+      },
+      "); Masoretic Hebrew ",
       {
         "fmt": "fqa",
         "text": "over "
@@ -15992,7 +16008,19 @@
         "fmt": "fqa",
         "text": "in the pomegranate cave"
       },
-      "; see <a href=\"Judges.html#20-45\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 20:45</a>, <a href=\"Judges.html#20-47\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 20:47</a>, and <a href=\"Judges.html#21-13\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 21:13</a>."
+      "; see ",
+      {
+        "html": "<a g<a=\"\" href=\"e&lt;a href=\" rel=\"noopener noreferrer\" s.html#20-45\"=\"\" target=\"_blank\" u<a=\"\">Judges 20:45</a>"
+      },
+      ", ",
+      {
+        "html": "<a g<a=\"\" href=\"e&lt;a href=\" rel=\"noopener noreferrer\" s.html#20-47\"=\"\" target=\"_blank\" u<a=\"\">Judges 20:47</a>"
+      },
+      ", and ",
+      {
+        "html": "<a g<a=\"\" href=\"e&lt;a href=\" rel=\"noopener noreferrer\" s.html#21-13\"=\"\" target=\"_blank\" u<a=\"\">Judges 21:13</a>"
+      },
+      "."
     ],
     "14-14": [
       "More literally ",
@@ -16127,7 +16155,19 @@
         "name": "Shimei",
         "fmt": "fqa"
       },
-      "; see <a href=\"2_Samuel.html#13-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 13:3</a>, <a href=\"2_Samuel.html#21-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:21</a>, and <a href=\"1_Chronicles.html#2-13\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:13</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#13-3\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 13:3</a>"
+      },
+      ", ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#21-21\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 21:21</a>"
+      },
+      ", and ",
+      {
+        "html": "<a _<a=\"\" h<a=\"\" href=\"e&lt;a href=\" i<a=\"\" l<a=\"\" o<a=\"\" rel=\"noopener noreferrer\" s.html#2-13\"=\"\" target=\"_blank\">1 Chronicles 2:13</a>"
+      },
+      "."
     ],
     "16-14": [
       "Or ",
@@ -16347,7 +16387,11 @@
         "fmt": "fqa",
         "text": "Paltiel"
       },
-      "; see <a href=\"2_Samuel.html#3-15\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 3:15</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" a<a=\"\" href=\"e&lt;a href=\" l.html#3-15\"=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">2 Samuel 3:15</a>"
+      },
+      "."
     ],
     "27-2": [
       {
@@ -16359,7 +16403,11 @@
         "fmt": "fqa",
         "text": "Maacah"
       },
-      "; see <a href=\"1_Kings.html#2-39\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 2:39</a>."
+      "; see ",
+      {
+        "html": "<a _<a=\"\" g<a=\"\" href=\"s.html#2-39\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 2:39</a>"
+      },
+      "."
     ],
     "28-6": [
       "More literally ",

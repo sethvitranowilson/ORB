@@ -1780,10 +1780,23 @@
       "More literally at the word and teaching"
     ],
     "5-18": [
-      "<a href=\"Deuteronomy.html#25-4\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 25:4</a>"
+      {
+        "html": "<a e<a=\"\" href=\"y.html#25-4\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 25:4</a>"
+      }
     ],
     "5-18b": [
-      "<a href=\"Luke.html#10-7\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 10:7</a>; see also <a href=\"Leviticus.html#19-13\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:13</a> and <a href=\"Deuteronomy.html#24-14\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:14–15</a>."
+      {
+        "html": "<a e.html#10-7\"=\"\" href=\"k&lt;a href=\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Luke 10:7</a>"
+      },
+      "; see also ",
+      {
+        "html": "<a e<a=\"\" href=\"s.html#19-13\" i<a=\"\" rel=\"noopener noreferrer\" target=\"_blank\" u<a=\"\">Leviticus 19:13</a>"
+      },
+      " and ",
+      {
+        "html": "<a e<a=\"\" href=\"y.html#24-14\" m<a=\"\" n<a=\"\" r<a=\"\" rel=\"noopener noreferrer\" t<a=\"\" target=\"_blank\">Deuteronomy 24:14–15</a>"
+      },
+      "."
     ],
     "6-5": [
       "BYZ and TR include ",
