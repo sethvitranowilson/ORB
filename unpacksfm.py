@@ -1117,6 +1117,8 @@ def sanitize_note_html(li: Tag) -> str:
 
     html_out = "".join(str(c) for c in clone.contents).replace("\u2060", "").strip()
     html_out = re.sub(r"\s*↩\s*$", "", html_out).strip()
+    # Guard against any stray broken <a href= fragment from upstream HTML.
+    html_out = re.sub(r'(?<!<a href=")(?=[A-Za-z0-9_]+\.html#[^"]*"\s+rel=)', '<a href="', html_out)
     return html_out
 
 
@@ -1389,6 +1391,9 @@ def tag_parts(parts: list, rules: list) -> list:
         if isinstance(part, str):
             out.extend(_tag_string_with_rules(part, rules))
             continue
+        if isinstance(part, dict) and "html" in part and "fmt" not in part and "name" not in part and "slot" not in part:
+            out.append(part)
+            continue
         if isinstance(part, dict) and "fmt" in part and isinstance(part.get("text"), str):
             tagged_inner = _tag_string_with_rules(part["text"], rules)
             if any(isinstance(x, dict) for x in tagged_inner):
@@ -1426,9 +1431,9 @@ def tokenize_footnote_html(note_html: str, rules: list) -> list:
             parts.append({"note": href.split("#", 1)[1]})
             return
 
-        # Keep verse cross-reference links intact as raw HTML segments.
+        # Keep verse cross-reference links intact as raw HTML segments (never name-tagged).
         if node.name == "a" and href:
-            parts.append(str(node))
+            parts.append({"html": str(node)})
             return
 
         if node.name == "br":
