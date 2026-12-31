@@ -10,54 +10,12 @@
   <header class="page-header">
     <h1>Open Roots Bible</h1>
     <h3>Bullet Notes</h3>
-    <p class="center no-indent">
-      <a href="index.html?book=MAT">Back to Reader</a>
-      &middot;
-      <button type="button" id="openSettingsBtn">Settings</button>
-    </p>
+
   </header>
 
   <main id="bulletNotesReader">
     <p class="center">Loading bullet notes...</p>
   </main>
-
-  <dialog id="settingsModal">
-    <div class="modal-header">
-      <h2>Display Settings</h2>
-      <button type="button" id="closeSettingsBtn" aria-label="Close">&times;</button>
-    </div>
-
-    <div class="modal-body">
-      <div class="slot-row">
-        <label for="nameStyleSelect">Name style</label>
-        <select id="nameStyleSelect"></select>
-      </div>
-
-      <div id="translitOptions" class="translit-suboptions">
-        <div class="slot-row">
-          <label for="spellingConsistencySelect">Spelling variation</label>
-          <select id="spellingConsistencySelect">
-            <option value="consistent">Keep spelling of names consistent</option>
-            <option value="varying">Show when spelling varies in the text</option>
-          </select>
-        </div>
-
-        <div class="slot-row">
-          <label for="yahuPrefixSelect">Yahu- prefix</label>
-          <select id="yahuPrefixSelect">
-            <option value="yahu">Keep words starting with Yahu- consistent</option>
-            <option value="yeho">Follow Hebrew spelling (usually Yeho-)</option>
-          </select>
-        </div>
-      </div>
-
-      <div id="slotControls"></div>
-    </div>
-
-    <div class="modal-footer">
-      <button type="button" id="doneSettingsBtn">Done</button>
-    </div>
-  </dialog>
 
   <script src="bulletnotes.js"></script>
 </body>
