@@ -560,15 +560,13 @@ function resolveName(key) {
   const style = prefs.nameStyle || "transliterated";
   const isTranslit = TRANSLIT_STYLES.has(style);
 
-  // Non-transliterated styles (e.g. traditional, ot_aligned) always use the exact entry's own row.
   if (!isTranslit) {
     const entry = getNameEntry(parsed.raw);
-    if (!entry) return "(blank)";
+    if (!entry) return parsed.base || "(blank)";
     const val = pickStyleValue(entry, style);
-    return val || "(blank)";
+    return val || parsed.base || "(blank)";
   }
 
-  // Transliterated / hypertransliterated:
   let lookupKey = parsed.raw;
   if (prefs.spellingConsistency === "consistent") {
     if (parsed.base.toLowerCase() === "jesus") {
@@ -598,7 +596,7 @@ function resolveName(key) {
     const baseVal = pickStyleValue(baseEntry, style);
     if (baseVal) return baseVal;
   }
-  return "(blank)";
+  return parsed.base || "(blank)";
 }
 
 function resolveSlot(part) {
@@ -716,13 +714,6 @@ function renderParts(parts, container, fnState) {
       container.appendChild(span);
       continue;
     }
-    if (part.note) {
-      const a = document.createElement("a");
-      a.href = `BulletNotes.html#${encodeURIComponent(part.note)}`;
-      a.textContent = "•";
-      container.appendChild(a);
-      continue;
-    }
     if (part.fn) {
       const letter = FN_ALPHABET[fnState.count % FN_ALPHABET.length];
       fnState.count += 1;
@@ -752,6 +743,13 @@ function renderParts(parts, container, fnState) {
       } else {
         container.appendChild(span);
       }
+      continue;
+    }
+    if (part.note) {
+      const a = document.createElement("a");
+      a.href = `BulletNotes.html#${encodeURIComponent(part.note)}`;
+      a.textContent = "•";
+      container.appendChild(a);
       continue;
     }
     if (part.slot) {
