@@ -743,7 +743,15 @@ function renderParts(parts, container, fnState) {
         classes.push("swapped");
       }
       if (classes.length) span.className = classes.join(" ");
-      container.appendChild(span);
+
+      if (part.note) {
+        const a = document.createElement("a");
+        a.href = `BulletNotes.html#${encodeURIComponent(part.note)}`;
+        a.textContent = "•";
+        container.append(a, span);
+      } else {
+        container.appendChild(span);
+      }
       continue;
     }
     if (part.slot) {
