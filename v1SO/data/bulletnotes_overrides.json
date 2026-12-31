@@ -1,10 +1,22 @@
 {
   "entries": {
     "Miriam": {
-      "heading_name": "Miriam9"
+      "heading_name": "Miriam9",
+      "paragraph_rules": [
+        {
+          "remove": "Traditionally Mary. ",
+          "hide_styles": ["traditional"]
+        }
+      ]
     },
     "Jacob": {
-      "heading_name": "Jacob9"
+      "heading_name": "Jacob",
+      "paragraph_rules": [
+        {
+          "remove": "Traditionally James; ",
+          "hide_styles": ["traditional"]
+        }
+      ]
     }
   }
 }
