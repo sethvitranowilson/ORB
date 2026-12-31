@@ -161,6 +161,127 @@ function appendSanitizedHtmlFragment(container, htmlStr) {
   }
 }
 
+function applyParagraphRulesToParts(entry, pParts) {
+  const rules = entry?.paragraph_rules;
+  if (!Array.isArray(rules) || !rules.length) return pParts;
+
+  const style = String(prefs?.nameStyle || "").toLowerCase();
+  const activePhrases = [];
+  for (const rule of rules) {
+    if (!rule || typeof rule !== "object") continue;
+    const hideStyles = (rule.hide_styles || []).map((s) => String(s).toLowerCase());
+    if (!hideStyles.includes(style)) continue;
+    const phrase = rule.remove || rule.contains;
+    if (typeof phrase === "string" && phrase.trim()) {
+      activePhrases.push(phrase.trim());
+    }
+  }
+  if (!activePhrases.length) return pParts;
+
+  const cloned = (pParts || []).map((part) =>
+    typeof part === "object" && part !== null ? { ...part } : part
+  );
+
+  for (const phrase of activePhrases) {
+    // Build a flat character map across strings and formatted objects (e.g., fqa/it)
+    const tokens = [];
+    for (let i = 0; i < cloned.length; i++) {
+      const part = cloned[i];
+      if (typeof part === "string") {
+        for (const ch of part) tokens.push({ partIdx: i, kind: "str", ch });
+      } else if (part && typeof part === "object" && typeof part.text === "string") {
+        for (const ch of part.text) tokens.push({ partIdx: i, kind: "obj", ch });
+      } else {
+        tokens.push({ partIdx: i, kind: "other", ch: "\u0000" });
+      }
+    }
+
+    const flat = tokens.map((t) => t.ch).join("");
+    const lowerFlat = flat.toLowerCase();
+    const lowerPhrase = phrase.toLowerCase();
+    let searchFrom = 0;
+
+    while (true) {
+      const idx = lowerFlat.indexOf(lowerPhrase, searchFrom);
+      if (idx === -1) break;
+
+      let start = idx;
+      let end = idx + lowerPhrase.length;
+
+      // Expand to absorb leading/trailing punctuation/separators around the removed phrase
+      let before = start - 1;
+      while (before >= 0 && /\s/.test(tokens[before].ch)) before--;
+      const hasLeadingSep = before >= 0 && /[;,.\u2014\u2013-]/.test(tokens[before].ch);
+
+      let after = end;
+      while (after < tokens.length && /\s/.test(tokens[after].ch)) after++;
+      const hasTrailingPunct = after < tokens.length && /[;,.\u2014\u2013-]/.test(tokens[after].ch);
+
+      if (hasTrailingPunct) {
+        // e.g. "Traditionally James;" -> remove ";" and trailing spaces
+        end = after + 1;
+        while (end < tokens.length && /[ \t]/.test(tokens[end].ch)) end++;
+        // If there was a leading separator right before it, drop that too so we don't leave "foo; "
+        if (hasLeadingSep) {
+          start = before;
+        } else {
+          while (start > 0 && /[ \t]/.test(tokens[start - 1].ch)) start--;
+        }
+      } else if (hasLeadingSep) {
+        // e.g. "; Traditionally Mary" -> remove ";" and spaces between them
+        start = before;
+        while (end < tokens.length && /[ \t]/.test(tokens[end].ch)) end++;
+      } else {
+        while (end < tokens.length && /[ \t]/.test(tokens[end].ch)) end++;
+      }
+
+      for (let t = start; t < end; t++) {
+        if (tokens[t].kind !== "other") {
+          tokens[t].ch = "";
+        }
+      }
+
+      searchFrom = end;
+    }
+
+    // Write back updated text into each part
+    const byPart = new Map();
+    for (const tok of tokens) {
+      if (tok.kind === "other") continue;
+      byPart.set(tok.partIdx, (byPart.get(tok.partIdx) || "") + tok.ch);
+    }
+    for (let i = 0; i < cloned.length; i++) {
+      if (!byPart.has(i)) continue;
+      const cleaned = byPart.get(i);
+      if (typeof cloned[i] === "string") {
+        cloned[i] = cleaned;
+      } else if (cloned[i] && typeof cloned[i] === "object") {
+        cloned[i].text = cleaned;
+      }
+    }
+  }
+
+  return cloned
+    .map((part) => {
+      if (typeof part === "string") {
+        return part
+          .replace(/[ \t]{2,}/g, " ")
+          .replace(/\s+([,.;:!?])/g, "$1")
+          .replace(/^\s*[,;]\s*/gm, "");
+      }
+      if (part && typeof part === "object" && typeof part.text === "string") {
+        part.text = part.text
+          .replace(/[ \t]{2,}/g, " ")
+          .replace(/\s+([,.;:!?])/g, "$1")
+          .replace(/^\s*[,;]\s*/gm, "");
+        if (part.text.trim() === "" && part.fmt !== "br") return null;
+        return part;
+      }
+      return part;
+    })
+    .filter((part) => part !== null && part !== "");
+}
+
 function renderParts(parts, container) {
   for (const part of parts || []) {
     if (part == null) continue;
@@ -318,9 +439,11 @@ function renderNotes() {
     section.appendChild(heading);
 
     for (const pParts of entry.paragraphs || []) {
+      const filteredParts = applyParagraphRulesToParts(entry, pParts);
+      if (!filteredParts.length) continue;
       const p = document.createElement("p");
       p.className = "no-indent";
-      renderParts(pParts, p);
+      renderParts(filteredParts, p);
       section.appendChild(p);
     }
 
