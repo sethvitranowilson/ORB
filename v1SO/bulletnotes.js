@@ -173,13 +173,6 @@ function renderParts(parts, container) {
       appendSanitizedHtmlFragment(container, part.html);
       continue;
     }
-    if (part.note) {
-      const a = document.createElement("a");
-      a.href = `#${encodeURIComponent(part.note)}`;
-      a.textContent = "•";
-      container.appendChild(a);
-      continue;
-    }
     if (part.name) {
       const span = document.createElement("span");
       span.textContent = resolveName(part.name);
@@ -188,6 +181,13 @@ function renderParts(parts, container) {
       if (prefs.nameStyle !== (namesData?.defaultStyle || "transliterated")) classes.push("swapped");
       if (classes.length) span.className = classes.join(" ");
       container.appendChild(span);
+      continue;
+    }
+    if (part.note) {
+      const a = document.createElement("a");
+      a.href = `#${encodeURIComponent(part.note)}`;
+      a.textContent = "•";
+      container.appendChild(a);
       continue;
     }
     if (part.slot) {
@@ -305,14 +305,11 @@ function renderNotes() {
     const headingParts = hasHeadingParts ? entry.heading_parts : entry.title_parts;
 
     if (hasHeadingParts) {
-      const hasBullet = headingParts.some(
-        (p) => (typeof p === "string" && p.includes("•")) || (p && typeof p === "object" && p.note)
+      const startsWithBullet = headingParts.some(
+        (p) => typeof p === "string" && p.trimStart().startsWith("•")
       );
-      if (!hasBullet) {
-        const a = document.createElement("a");
-        a.href = `#${encodeURIComponent(entry.id)}`;
-        a.textContent = "•";
-        strong.appendChild(a);
+      if (!startsWithBullet) {
+        strong.appendChild(document.createTextNode("•"));
       }
     }
 
