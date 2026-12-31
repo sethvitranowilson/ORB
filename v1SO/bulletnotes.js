@@ -20,7 +20,13 @@ function parseNameKey(key) {
   const withoutAsterisk = asteriskIdx === -1 ? raw : raw.slice(0, asteriskIdx);
   const match = withoutAsterisk.match(/^(.*?)(\d+)$/);
   if (!match) {
-    return { raw, base: withoutAsterisk, variantNum: null, hasNumberSuffix: false, hasAsterisk: asteriskIdx !== -1 };
+    return {
+      raw,
+      base: withoutAsterisk,
+      variantNum: null,
+      hasNumberSuffix: false,
+      hasAsterisk: asteriskIdx !== -1
+    };
   }
   return {
     raw,
@@ -33,12 +39,12 @@ function parseNameKey(key) {
 
 function defaultPrefs() {
   const overrides = {};
-  for (const [slotKey, slotDef] of Object.entries(lexicon.slots || {})) {
+  for (const [slotKey, slotDef] of Object.entries(lexicon?.slots || {})) {
     const optionKeys = Object.keys(slotDef.options || {});
     if (optionKeys.length) overrides[slotKey] = optionKeys[0];
   }
   return {
-    nameStyle: namesData.defaultStyle || "transliterated",
+    nameStyle: namesData?.defaultStyle || "transliterated",
     spellingConsistency: "consistent",
     yahuPrefix: "yeho",
     overrides
@@ -123,7 +129,7 @@ function resolveName(key) {
 }
 
 function resolveSlot(part) {
-  const slotDef = lexicon.slots?.[part.slot];
+  const slotDef = lexicon?.slots?.[part.slot];
   if (!slotDef) return part.slot;
   const optionKeys = Object.keys(slotDef.options || {});
   const chosenKey = prefs.overrides[part.slot] || optionKeys[0];
@@ -179,13 +185,13 @@ function renderParts(parts, container) {
       span.textContent = resolveName(part.name);
       const classes = [];
       if (part.fmt) classes.push(part.fmt);
-      if (prefs.nameStyle !== (namesData.defaultStyle || "transliterated")) classes.push("swapped");
+      if (prefs.nameStyle !== (namesData?.defaultStyle || "transliterated")) classes.push("swapped");
       if (classes.length) span.className = classes.join(" ");
       container.appendChild(span);
       continue;
     }
     if (part.slot) {
-      const slotDef = lexicon.slots?.[part.slot];
+      const slotDef = lexicon?.slots?.[part.slot];
       const defaultKey = slotDef ? Object.keys(slotDef.options || {})[0] : null;
       const chosenKey = prefs.overrides[part.slot] || defaultKey;
       const span = document.createElement("span");
@@ -213,7 +219,7 @@ function wireControls() {
   const nameSelect = document.getElementById("nameStyleSelect");
   if (nameSelect) {
     nameSelect.innerHTML = "";
-    for (const style of namesData.styles || []) {
+    for (const style of namesData?.styles || []) {
       const opt = document.createElement("option");
       opt.value = style.key;
       opt.textContent = style.label;
@@ -250,7 +256,7 @@ function wireControls() {
   const slotControls = document.getElementById("slotControls");
   if (slotControls) {
     slotControls.innerHTML = "";
-    for (const [slotKey, slotDef] of Object.entries(lexicon.slots || {})) {
+    for (const [slotKey, slotDef] of Object.entries(lexicon?.slots || {})) {
       const row = document.createElement("div");
       row.className = "slot-row";
       const label = document.createElement("label");
@@ -294,7 +300,23 @@ function renderNotes() {
     const heading = document.createElement("p");
     heading.className = "section-break no-indent";
     const strong = document.createElement("b");
-    renderParts(entry.title_parts, strong);
+
+    const hasHeadingParts = Array.isArray(entry.heading_parts) && entry.heading_parts.length > 0;
+    const headingParts = hasHeadingParts ? entry.heading_parts : entry.title_parts;
+
+    if (hasHeadingParts) {
+      const hasBullet = headingParts.some(
+        (p) => (typeof p === "string" && p.includes("•")) || (p && typeof p === "object" && p.note)
+      );
+      if (!hasBullet) {
+        const a = document.createElement("a");
+        a.href = `#${encodeURIComponent(entry.id)}`;
+        a.textContent = "•";
+        strong.appendChild(a);
+      }
+    }
+
+    renderParts(headingParts, strong);
     heading.appendChild(strong);
     section.appendChild(heading);
 
@@ -316,12 +338,12 @@ function renderNotes() {
 
 async function init() {
   const [lexRes, namesRes, notesRes] = await Promise.all([
-    fetch("data/lexicon.json"),
-    fetch("data/names.json"),
+    fetch("data/lexicon.json").catch(() => null),
+    fetch("data/names.json").catch(() => null),
     fetch("data/bullet_notes.json")
   ]);
-  lexicon = await lexRes.json();
-  namesData = await namesRes.json();
+  lexicon = lexRes && lexRes.ok ? await lexRes.json() : { slots: {} };
+  namesData = namesRes && namesRes.ok ? await namesRes.json() : { names: {}, styles: [] };
   notesData = await notesRes.json();
   prefs = loadPrefs();
   if (!uiWired) {
@@ -332,4 +354,9 @@ async function init() {
   renderNotes();
 }
 
-init();
+init().catch((err) => {
+  const root = document.getElementById("bulletNotesReader");
+  if (root) {
+    root.innerHTML = `<p class="center">Could not load bullet notes: ${err.message}</p>`;
+  }
+});
