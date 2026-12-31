@@ -78,6 +78,7 @@ _BULLET_ANY = f"[{BULLET_CHARS}]"
 
 DOUBLE_BULLET_PATTERN = re.compile(rf"{_BULLET_ANY}{{2}}[ \t]*")
 SINGLE_BULLET_WORD_PATTERN: re.Pattern | None = None
+TRAILING_BULLET_RE = re.compile(rf"{_BULLET_ANY}[ \t]*$")
 
 TRAILING_AFTER_FN = ("”", '"', "’", "'", ")", ".", "!", "?")
 
@@ -1051,6 +1052,65 @@ def get_output_filename(parsed: dict) -> str:
 # HTML -> JSON Conversion & Tagging Functions
 # =====================================================================
 
+def _lookup_bullet_anchor_for_name(name_key: str) -> str | None:
+    if not BULLET_WORD_TO_ANCHOR:
+        return None
+    raw = str(name_key or "").strip().lower().replace("'", "’")
+    if not raw:
+        return None
+    if raw in BULLET_WORD_TO_ANCHOR:
+        return BULLET_WORD_TO_ANCHOR[raw]
+    base = VARIANT_KEY_SUFFIX_RE.sub("", raw).strip()
+    if base and base in BULLET_WORD_TO_ANCHOR:
+        return BULLET_WORD_TO_ANCHOR[base]
+    return None
+
+
+def attach_bullet_notes_to_names(parts: list) -> list:
+    """Fold preceding bullet-note tokens or trailing bullets onto adjacent name tokens."""
+    out: list = []
+    i = 0
+    n = len(parts)
+    while i < n:
+        cur = parts[i]
+        nxt = parts[i + 1] if i + 1 < n else None
+
+        # Case 1: {"note": anchor} immediately before {"name": ...}
+        if (
+            isinstance(cur, dict)
+            and set(cur.keys()) == {"note"}
+            and isinstance(nxt, dict)
+            and "name" in nxt
+        ):
+            merged = dict(nxt)
+            merged.setdefault("note", cur["note"])
+            out.append(merged)
+            i += 2
+            continue
+
+        # Case 2: string ending with "•" immediately before {"name": ...}
+        if (
+            isinstance(cur, str)
+            and TRAILING_BULLET_RE.search(cur)
+            and isinstance(nxt, dict)
+            and "name" in nxt
+        ):
+            anchor = _lookup_bullet_anchor_for_name(nxt["name"])
+            if anchor:
+                trimmed = TRAILING_BULLET_RE.sub("", cur)
+                if trimmed:
+                    out.append(trimmed)
+                merged = dict(nxt)
+                merged.setdefault("note", anchor)
+                out.append(merged)
+                i += 2
+                continue
+
+        out.append(cur)
+        i += 1
+    return out
+
+
 def clean_parts(parts: list) -> list:
     cleaned = []
     for p in parts:
@@ -1074,7 +1134,7 @@ def clean_parts(parts: list) -> list:
             cleaned[-1]["text"] += p["text"]
         else:
             cleaned.append(p)
-    return cleaned
+    return attach_bullet_notes_to_names(cleaned)
 
 
 def is_header_chrome(el: Tag) -> bool:
@@ -1112,7 +1172,6 @@ def sanitize_note_html(li: Tag) -> str:
     ):
         first_child.decompose()
 
-    # Unwrap any accidentally nested <a> tags inside another <a> tag.
     for outer_a in list(clone.find_all("a")):
         for inner_a in list(outer_a.find_all("a")):
             inner_a.unwrap()
@@ -1394,7 +1453,7 @@ def _tag_string_with_rules(text: str, rules: list) -> list:
 
 def tag_parts(parts: list, rules: list) -> list:
     if not rules:
-        return parts
+        return attach_bullet_notes_to_names(parts or [])
     out = []
     for part in parts or []:
         if isinstance(part, str):
@@ -1558,7 +1617,7 @@ def process_sfm_file(
                     if isinstance(style_val, str):
                         variant_map[style_key] = tokenize_footnote_html(style_val, rules)
                     elif isinstance(style_val, list):
-                        variant_map[style_key] = style_val
+                        variant_map[style_key] = attach_bullet_notes_to_names(style_val)
                 tokenized_notes[fn_id] = variant_map
             else:
                 tokenized_notes[fn_id] = parts
