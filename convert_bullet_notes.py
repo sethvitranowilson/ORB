@@ -141,7 +141,6 @@ def parse_bullet_notes_html(html_text: str) -> dict:
 
 
 def _build_heading_parts(entry_id: str, heading_name: str, existing_title_parts: list) -> list:
-    # No self-link on the heading itself; keep bullet as plain text and name as a dynamic token
     return [
         "•",
         {"name": heading_name},
@@ -167,6 +166,7 @@ def apply_overrides(data: dict, overrides_path: Path) -> dict:
         if not isinstance(rule, dict):
             continue
 
+        entry_applied = False
         heading_name = rule.get("heading_name")
         if heading_name:
             entry["heading_parts"] = _build_heading_parts(
@@ -174,10 +174,17 @@ def apply_overrides(data: dict, overrides_path: Path) -> dict:
                 heading_name=heading_name,
                 existing_title_parts=entry.get("title_parts") or [],
             )
-            applied += 1
+            entry_applied = True
 
         if isinstance(rule.get("heading_parts"), list):
             entry["heading_parts"] = rule["heading_parts"]
+            entry_applied = True
+
+        if isinstance(rule.get("paragraph_rules"), list):
+            entry["paragraph_rules"] = rule["paragraph_rules"]
+            entry_applied = True
+
+        if entry_applied:
             applied += 1
 
     print(f"Applied overrides to {applied} entries from {overrides_path}")
