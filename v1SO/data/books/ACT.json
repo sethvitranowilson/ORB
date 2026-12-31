@@ -240,9 +240,10 @@
         {
           "name": "Matthew"
         },
-        ", •",
+        ", ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         " son of ",
         {
@@ -265,9 +266,10 @@
           "c": 1,
           "v": 14
         },
-        "With one accord they all continued in prayer, along with the women and •",
+        "With one accord they all continued in prayer, along with the women and ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         " the mother of ",
         {
@@ -6277,9 +6279,10 @@
           "c": 12,
           "v": 2
         },
-        "He had •",
+        "He had ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", the brother of ",
         {
@@ -6432,9 +6435,10 @@
           "c": 12,
           "v": 12
         },
-        "And when he had realized this, he went to the house of •",
+        "And when he had realized this, he went to the house of ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         " the mother of ",
         {
@@ -7826,9 +7830,10 @@
           "c": 15,
           "v": 13
         },
-        "When they had finished speaking, •",
+        "When they had finished speaking, ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         " declared, “Brothers, listen to me! ",
         {
@@ -10759,9 +10764,10 @@
           "c": 21,
           "v": 18
         },
-        "The next day Paul went in with us to see •",
+        "The next day Paul went in with us to see ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", and all the elders were present. ",
         {
@@ -13871,10 +13877,8 @@
       },
       ". See ",
       {
+        "name": "Jacob",
         "note": "Jacob"
-      },
-      {
-        "name": "Jacob"
       },
       ". Also twice more in this verse."
     ],

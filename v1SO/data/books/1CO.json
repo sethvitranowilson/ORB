@@ -4337,9 +4337,10 @@
           "c": 15,
           "v": 7
         },
-        "Then he appeared to •",
+        "Then he appeared to ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", then to all the emissaries. ",
         {

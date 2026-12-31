@@ -267,9 +267,10 @@
           "c": 1,
           "v": 19
         },
-        "But I saw none of the other emissaries except •",
+        "But I saw none of the other emissaries except ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", the Lord’s brother. ",
         {
@@ -425,9 +426,10 @@
           "c": 2,
           "v": 9
         },
-        "And recognizing the grace that I had been given, •",
+        "And recognizing the grace that I had been given, ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", Kepha,",
         {

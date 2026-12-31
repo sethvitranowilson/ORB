@@ -6827,9 +6827,10 @@
           "c": 11,
           "v": 1
         },
-        "At this time a man named Lazarus was sick. He lived in Bethany, the village of •",
+        "At this time a man named Lazarus was sick. He lived in Bethany, the village of ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         " and her sister Martha. ",
         {
@@ -7716,9 +7717,10 @@
           "c": 12,
           "v": 3
         },
-        "Then •",
+        "Then ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         " took about a pint",
         {
@@ -11833,9 +11835,10 @@
         {
           "name": "Jesus"
         },
-        " stood his mother and her sister, as well as •",
+        " stood his mother and her sister, as well as ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         " the wife of Clopas and ",
         {
@@ -12174,9 +12177,10 @@
         {
           "fn": "20-1"
         },
-        " while it was still dark, •",
+        " while it was still dark, ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         " the Magdalene went to the tomb and saw that the stone had been removed from the entrance. ",
         {

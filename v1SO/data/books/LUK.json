@@ -419,9 +419,10 @@
           "c": 1,
           "v": 30
         },
-        "So the messenger told her, “Do not be afraid, •",
+        "So the messenger told her, “Do not be afraid, ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         ", for you have found favor with God. ",
         {
@@ -1537,9 +1538,10 @@
           "c": 2,
           "v": 5
         },
-        "He went there to register with •",
+        "He went there to register with ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         ", who was pledged to him in marriage and was expecting a child."
       ],
@@ -5094,9 +5096,10 @@
         {
           "name": "Andrew"
         },
-        "; •",
+        "; ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         " and ",
         {
@@ -6543,9 +6546,10 @@
           "c": 8,
           "v": 2
         },
-        "as well as some women who had been healed of evil spirits and infirmities: •",
+        "as well as some women who had been healed of evil spirits and infirmities: ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         " called “the Magdalene,” from whom seven demons had gone out, ",
         {
@@ -7441,9 +7445,10 @@
         {
           "name": "John"
         },
-        ", •",
+        ", ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", and the child’s father and mother. ",
         {
@@ -8031,9 +8036,10 @@
         {
           "name": "John"
         },
-        ", and •",
+        ", and ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", and went up on a mountain to pray. ",
         {
@@ -9170,9 +9176,10 @@
           "c": 10,
           "v": 39
         },
-        "She had a sister named •",
+        "She had a sister named ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         ", who sat at the Lord’s feet listening to his message. ",
         {
@@ -17876,9 +17883,10 @@
           "c": 24,
           "v": 10
         },
-        "It was •",
+        "It was ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         " the Magdalene, ",
         {
@@ -17888,9 +17896,10 @@
         {
           "name": "Miriam9"
         },
-        " the mother of •",
+        " the mother of ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", and the other women with them who told this to the emissaries. ",
         {
@@ -18438,9 +18447,10 @@
         "fmt": "fqa",
         "text": "Mary"
       },
-      "; see •",
+      "; see ",
       {
-        "name": "Miriam9"
+        "name": "Miriam9",
+        "note": "Miriam"
       },
       "."
     ],
@@ -18792,10 +18802,8 @@
       },
       ". See ",
       {
+        "name": "Jacob",
         "note": "Jacob"
-      },
-      {
-        "name": "Jacob"
       },
       "."
     ],

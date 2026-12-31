@@ -960,9 +960,10 @@
           "slot": "mashiach",
           "form": "base"
         },
-        " came about: His mother •",
+        " came about: His mother ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         " was pledged in marriage to ",
         {
@@ -1322,9 +1323,10 @@
           "c": 2,
           "v": 11
         },
-        "On coming to the house, they saw the child with his mother •",
+        "On coming to the house, they saw the child with his mother ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         ", and they fell down and worshiped him. Then they opened their treasures and presented him with gifts of gold and frankincense and myrrh."
       ],
@@ -5452,9 +5454,10 @@
         {
           "name": "Andrew"
         },
-        "; •",
+        "; ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         " son of ",
         {
@@ -5484,9 +5487,10 @@
         {
           "name": "Matthew"
         },
-        " the tax collector; •",
+        " the tax collector; ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         " son of ",
         {
@@ -8320,13 +8324,15 @@
           "c": 13,
           "v": 55
         },
-        "“Isn’t this the carpenter’s son? Isn’t his mother’s name •",
+        "“Isn’t this the carpenter’s son? Isn’t his mother’s name ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
-        ", and aren’t his brothers •",
+        ", and aren’t his brothers ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", ",
         {
@@ -10113,9 +10119,10 @@
         {
           "note": "Rock"
         },
-        "Rock, •",
+        "Rock, ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", and ",
         {
@@ -17568,17 +17575,19 @@
           "c": 27,
           "v": 56
         },
-        "Among them were •",
+        "Among them were ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         " the Magdalene, ",
         {
           "name": "Miriam9"
         },
-        " the mother of •",
+        " the mother of ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         " and ",
         {
@@ -17773,9 +17782,10 @@
         {
           "fn": "28-1"
         },
-        " •",
+        " ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         " the Magdalene and the other ",
         {
@@ -18123,9 +18133,10 @@
           "fmt": "fqa",
           "text": "Mary"
         },
-        "; see •",
+        "; see ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         "."
       ],
@@ -18145,7 +18156,11 @@
           "fmt": "tl",
           "text": "Maria(m)"
         },
-        ", which itself is the transliteration of the Hebrew name for Miriam, the sister of Moses."
+        ", which itself is the transliteration of the Hebrew name for Miriam, the sister of Moses. See ",
+        {
+          "note": "Miriam"
+        },
+        "Miriam."
       ]
     },
     "1-21": [
@@ -18360,30 +18375,52 @@
       },
       "Rock."
     ],
-    "4-21": [
-      "Traditionally ",
-      {
-        "fmt": "fqa",
-        "text": "James"
-      },
-      "; Greek ",
-      {
-        "fmt": "tl",
-        "text": "Iakobos"
-      },
-      ", the Hellenized form of ",
-      {
-        "name": "Jacob"
-      },
-      ". See ",
-      {
-        "note": "Jacob"
-      },
-      {
-        "name": "Jacob"
-      },
-      "."
-    ],
+    "4-21": {
+      "default": [
+        "Traditionally ",
+        {
+          "fmt": "fqa",
+          "text": "James"
+        },
+        "; Greek ",
+        {
+          "fmt": "tl",
+          "text": "Iakobos"
+        },
+        ", the Hellenized form of ",
+        {
+          "name": "Jacob"
+        },
+        ". See ",
+        {
+          "name": "Jacob",
+          "note": "Jacob"
+        },
+        "."
+      ],
+      "traditional": [
+        "Or ",
+        {
+          "fmt": "fqa",
+          "text": "Jacob"
+        },
+        "; the English name ",
+        {
+          "fmt": "fq",
+          "text": "James"
+        },
+        " ultimately comes from the Greek ",
+        {
+          "fmt": "tl",
+          "text": "Iakobos"
+        },
+        ", the Hellenized form of Jacob. See ",
+        {
+          "note": "Jacob"
+        },
+        "Jacob."
+      ]
+    },
     "4-25": [
       "That is, the Ten Cities"
     ],

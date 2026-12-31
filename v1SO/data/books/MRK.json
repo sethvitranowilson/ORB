@@ -1635,9 +1635,10 @@
         {
           "name": "Thomas"
         },
-        ", •",
+        ", ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         " son of ",
         {
@@ -3045,9 +3046,10 @@
         {
           "note": "Rock"
         },
-        "Rock, •",
+        "Rock, ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", and ",
         {
@@ -3165,13 +3167,15 @@
           "c": 6,
           "v": 3
         },
-        "Isn’t this the carpenter, the son of •",
+        "Isn’t this the carpenter, the son of ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
-        " and the brother of •",
+        " and the brother of ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", ",
         {
@@ -5275,9 +5279,10 @@
         {
           "note": "Rock"
         },
-        "Rock, •",
+        "Rock, ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", and ",
         {
@@ -6504,9 +6509,10 @@
           "c": 10,
           "v": 35
         },
-        "Then •",
+        "Then ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         " and ",
         {
@@ -8268,9 +8274,10 @@
         {
           "note": "Rock"
         },
-        "Rock, •",
+        "Rock, ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", ",
         {
@@ -9345,9 +9352,10 @@
           "c": 14,
           "v": 33
         },
-        "He took with him Rock, •",
+        "He took with him Rock, ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", and ",
         {
@@ -10711,17 +10719,19 @@
           "c": 15,
           "v": 40
         },
-        "And there were also women watching from a distance. Among them were •",
+        "And there were also women watching from a distance. Among them were ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         " the Magdalene, ",
         {
           "name": "Miriam9"
         },
-        " the mother of •",
+        " the mother of ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         " the younger and of ",
         {
@@ -10906,17 +10916,19 @@
           "c": 16,
           "v": 1
         },
-        "When the Sabbath was over, •",
+        "When the Sabbath was over, ",
         {
-          "name": "Miriam9"
+          "name": "Miriam9",
+          "note": "Miriam"
         },
         " the Magdalene, ",
         {
           "name": "Miriam9"
         },
-        " the mother of •",
+        " the mother of ",
         {
-          "name": "Jacob9"
+          "name": "Jacob9",
+          "note": "Jacob"
         },
         ", and ",
         {
@@ -11355,10 +11367,8 @@
       },
       ". See ",
       {
+        "name": "Jacob",
         "note": "Jacob"
-      },
-      {
-        "name": "Jacob"
       },
       "."
     ],
