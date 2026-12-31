@@ -1,14 +1,10 @@
 {
   "entries": {
-    "•Miriam": {
-      "replace_names": {
-        "•Miriam": "•Miriam9"
-      }
-    }
-      "•Jacob": {
-      "replace_names": {
-        "•Jacob": "•Jacob9"
-      }
+    "Miriam": {
+      "heading_name": "Miriam9"
+    },
+    "Jacob": {
+      "heading_name": "Jacob9"
     }
   }
 }
