@@ -141,20 +141,16 @@ def parse_bullet_notes_html(html_text: str) -> dict:
 
 
 def _build_heading_parts(entry_id: str, heading_name: str, existing_title_parts: list) -> list:
-    # Preserve any leading bullet/note token if present; otherwise keep bullet as static chrome in JS
-    leading = []
-    for p in existing_title_parts or []:
-        if isinstance(p, dict) and "note" in p:
-            leading.append(p)
-            break
-        if isinstance(p, str) and p.lstrip().startswith("•"):
-            leading.append("•")
-            break
-    return clean_parts(leading + [{"name": heading_name, "note": entry_id}])
+    # No self-link on the heading itself; keep bullet as plain text and name as a dynamic token
+    return [
+        "•",
+        {"name": heading_name},
+    ]
 
 
 def apply_overrides(data: dict, overrides_path: Path) -> dict:
     if not overrides_path.exists():
+        print(f"WARNING: overrides file not found at {overrides_path}")
         return data
 
     raw = json.loads(overrides_path.read_text(encoding="utf-8"))
@@ -162,6 +158,7 @@ def apply_overrides(data: dict, overrides_path: Path) -> dict:
     if not isinstance(rules, dict):
         return data
 
+    applied = 0
     for entry in data.get("entries", []):
         if not isinstance(entry, dict):
             continue
@@ -177,13 +174,13 @@ def apply_overrides(data: dict, overrides_path: Path) -> dict:
                 heading_name=heading_name,
                 existing_title_parts=entry.get("title_parts") or [],
             )
+            applied += 1
 
-        # Optional: allow explicit heading_parts override directly
         if isinstance(rule.get("heading_parts"), list):
             entry["heading_parts"] = rule["heading_parts"]
+            applied += 1
 
-        # Intentionally do NOT mutate entry["paragraphs"] so fixed phrases stay untouched
-
+    print(f"Applied overrides to {applied} entries from {overrides_path}")
     return data
 
 
