@@ -87,7 +87,6 @@ def parse_bullet_notes_html(html_text: str) -> dict:
         b_tag = el.find("b")
 
         if "section-break" in classes and b_tag:
-            # Flush previous
             if current:
                 entries.append(current)
 
@@ -99,7 +98,6 @@ def parse_bullet_notes_html(html_text: str) -> dict:
                 title_parts.extend(node_to_parts(child))
             title_parts = clean_parts(title_parts)
 
-            # Check if this is a short "See ..." redirect line
             full_text = re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
             after_colon = full_text.split(":", 1)[1].strip() if ":" in full_text else ""
             is_redirect = after_colon.lower().startswith("see ")
@@ -142,13 +140,67 @@ def parse_bullet_notes_html(html_text: str) -> dict:
     return {"entries": entries}
 
 
+def _build_heading_parts(entry_id: str, heading_name: str, existing_title_parts: list) -> list:
+    # Preserve any leading bullet/note token if present; otherwise keep bullet as static chrome in JS
+    leading = []
+    for p in existing_title_parts or []:
+        if isinstance(p, dict) and "note" in p:
+            leading.append(p)
+            break
+        if isinstance(p, str) and p.lstrip().startswith("•"):
+            leading.append("•")
+            break
+    return clean_parts(leading + [{"name": heading_name, "note": entry_id}])
+
+
+def apply_overrides(data: dict, overrides_path: Path) -> dict:
+    if not overrides_path.exists():
+        return data
+
+    raw = json.loads(overrides_path.read_text(encoding="utf-8"))
+    rules = raw.get("entries", raw) if isinstance(raw, dict) else {}
+    if not isinstance(rules, dict):
+        return data
+
+    for entry in data.get("entries", []):
+        if not isinstance(entry, dict):
+            continue
+        entry_id = entry.get("id")
+        rule = rules.get(entry_id)
+        if not isinstance(rule, dict):
+            continue
+
+        heading_name = rule.get("heading_name")
+        if heading_name:
+            entry["heading_parts"] = _build_heading_parts(
+                entry_id=entry_id,
+                heading_name=heading_name,
+                existing_title_parts=entry.get("title_parts") or [],
+            )
+
+        # Optional: allow explicit heading_parts override directly
+        if isinstance(rule.get("heading_parts"), list):
+            entry["heading_parts"] = rule["heading_parts"]
+
+        # Intentionally do NOT mutate entry["paragraphs"] so fixed phrases stay untouched
+
+    return data
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Convert BulletNotes.html to bullet_notes.json")
     parser.add_argument("--input", type=Path, default=Path("v1/BulletNotes.html"))
     parser.add_argument("--output", type=Path, default=Path("v1SO/data/bullet_notes.json"))
+    parser.add_argument(
+        "--overrides",
+        type=Path,
+        default=Path("v1SO/data/bulletnotes_overrides.json"),
+    )
     args = parser.parse_args()
 
     data = parse_bullet_notes_html(args.input.read_text(encoding="utf-8"))
+    data = apply_overrides(data, args.overrides)
+
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Wrote {len(data['entries'])} entries to {args.output}")
