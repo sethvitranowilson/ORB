@@ -6235,11 +6235,17 @@
       "type": "heading",
       "tag": "h4",
       "c": 12,
-      "text": "James Killed, Rock Imprisoned",
+      "text": "Jacob9 Killed, Rock Imprisoned",
       "id": "chapter12",
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Jacob9"
+        },
+        " Killed, Rock Imprisoned"
       ]
     },
     {

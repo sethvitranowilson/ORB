@@ -6,7 +6,7 @@
       "type": "heading",
       "tag": "h4",
       "c": 1,
-      "text": "The Genealogy of Jesus",
+      "text": "The Genealogy of Jesus the Anointed",
       "id": "chapter1",
       "classes": [
         "center",
@@ -16,6 +16,11 @@
         "The Genealogy of ",
         {
           "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
         }
       ]
     },
@@ -858,7 +863,11 @@
         {
           "name": "Joseph"
         },
-        ", the husband of Miriam,",
+        ", the husband of ",
+        {
+          "name": "Miriam9"
+        },
+        ",",
         {
           "fn": "1-16"
         }
@@ -926,7 +935,7 @@
       "type": "heading",
       "tag": "h4",
       "c": 1,
-      "text": "The Birth of Jesus",
+      "text": "The Birth of Jesus the Anointed",
       "classes": [
         "center",
         "add"
@@ -935,6 +944,11 @@
         "The Birth of ",
         {
           "name": "Jesus"
+        },
+        " ",
+        {
+          "slot": "mashiach",
+          "form": "base"
         }
       ]
     },
@@ -9916,7 +9930,10 @@
           "c": 16,
           "v": 19
         },
-        "I will give you the keys of the kingdom of heaven. Whatever you bind on earth will be bound in heaven, and whatever you loose on earth will be loosed in heaven.”"
+        "I will give you the keys of the kingdom of heaven. Whatever you bind on earth will be bound in heaven, and whatever you loose on earth will be loosed in heaven.”",
+        {
+          "fn": "16-19"
+        }
       ],
       "classes": [
         "m"
@@ -10128,7 +10145,11 @@
         {
           "name": "John"
         },
-        " the brother of James, and led them up a high mountain by themselves. ",
+        " the brother of ",
+        {
+          "name": "Jacob9"
+        },
+        ", and led them up a high mountain by themselves. ",
         {
           "c": 17,
           "v": 2
@@ -18160,7 +18181,7 @@
         {
           "note": "Miriam"
         },
-        "Miriam."
+        "Mary."
       ]
     },
     "1-21": [
@@ -18393,7 +18414,7 @@
         },
         ". See ",
         {
-          "name": "Jacob",
+          "name": "Jacob9",
           "note": "Jacob"
         },
         "."
@@ -18418,7 +18439,7 @@
         {
           "note": "Jacob"
         },
-        "Jacob."
+        "James."
       ]
     },
     "4-25": [
@@ -19126,6 +19147,16 @@
       {
         "name": "Jonah",
         "fmt": "fqa"
+      }
+    ],
+    "16-19": [
+      "See ",
+      {
+        "html": "<a href=\"Matthew.html#18-18\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 18:18</a>"
+      },
+      "; also ",
+      {
+        "html": "<a href=\"John.html#20-23\" rel=\"noopener noreferrer\" target=\"_blank\">John 20:23</a>"
       }
     ],
     "16-21": [

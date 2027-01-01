@@ -384,7 +384,11 @@
         {
           "name": "David"
         },
-        ". And the virgin’s name was Miriam.",
+        ". And the virgin’s name was ",
+        {
+          "name": "Miriam9"
+        },
+        ".",
         {
           "fn": "1-27"
         },

@@ -6,11 +6,17 @@
       "type": "heading",
       "tag": "h4",
       "c": 1,
-      "text": "A Greeting from James",
+      "text": "A Greeting from Jacob9",
       "id": "chapter1",
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Greeting from ",
+        {
+          "name": "Jacob9"
+        }
       ]
     },
     {
