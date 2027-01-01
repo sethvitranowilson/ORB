@@ -6,6 +6,7 @@ from pathlib import Path
 import pandas as pd
 
 DEFAULT_EXCLUDED_CODED = {"HWHI"}
+DEFAULT_ALLOWED_TYPES = ("personal", "transliterated")
 
 
 def normalize_header(col: str) -> str:
@@ -23,8 +24,11 @@ def build_names_from_ods(
     ods_path: Path,
     sheet_name: str | int | None = 0,
     exclude_coded: set[str] | None = None,
-) -> dict[str, dict[str, str]]:
+    allowed_types: tuple[str, ...] = DEFAULT_ALLOWED_TYPES,
+) -> tuple[dict[str, dict[str, str]], dict[str, dict[str, dict[str, str]]]]:
     excluded = {c.strip().upper() for c in (exclude_coded or set())}
+    allowed = [t.strip().lower() for t in allowed_types if t.strip()]
+    allowed_set = set(allowed)
 
     df = pd.read_excel(ods_path, sheet_name=sheet_name, engine="odf")
     if isinstance(df, dict):
@@ -50,11 +54,12 @@ def build_names_from_ods(
         "hypertransliterated_yahu_cons": "hypertransliterated yahu cons",
     }
 
+    categories: dict[str, dict[str, dict[str, str]]] = {t: {} for t in allowed}
     names: dict[str, dict[str, str]] = {}
 
     for _, row in df.iterrows():
         row_type = str(row[col_map["type"]] if pd.notna(row[col_map["type"]]) else "").strip().lower()
-        if row_type != "personal":
+        if row_type not in allowed_set:
             continue
 
         coded = str(row[col_map["coded"]] if pd.notna(row[col_map["coded"]]) else "").strip()
@@ -72,7 +77,8 @@ def build_names_from_ods(
             else "(blank)"
         )
 
-        names[coded] = {
+        entry = {
+            "category": row_type,
             "transliterated": clean_cell(row[col_map["transliterated"]]),
             "hyper": clean_cell(row[col_map["hypertransliterated"]]),
             "transliterated_yahu_cons": translit_yahu_cons,
@@ -81,11 +87,21 @@ def build_names_from_ods(
             "ot_aligned": clean_cell(row[col_map["ot/nt consistent"]]),
         }
 
-    return names
+        categories.setdefault(row_type, {})[coded] = entry
+
+        if coded not in names:
+            names[coded] = entry
+        else:
+            # Avoid silently clobbering an existing entry (e.g., personal) if both types share a key.
+            names[f"{row_type}:{coded}"] = entry
+
+    return names, categories
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Populate names.json personal entries from an .ods file.")
+    parser = argparse.ArgumentParser(
+        description="Populate names.json entries from an .ods file for selected Type categories."
+    )
     parser.add_argument("ods_file", type=Path, help="Path to input .ods spreadsheet")
     parser.add_argument(
         "-o",
@@ -100,6 +116,12 @@ def main() -> None:
         help="Sheet name or 0-based index (default: 0)",
     )
     parser.add_argument(
+        "--types",
+        nargs="+",
+        default=list(DEFAULT_ALLOWED_TYPES),
+        help="ODS Type values to include (default: personal transliterated)",
+    )
+    parser.add_argument(
         "--exclude",
         nargs="*",
         default=[],
@@ -109,7 +131,12 @@ def main() -> None:
 
     sheet: str | int = int(args.sheet) if args.sheet.isdigit() else args.sheet
     excluded = set(DEFAULT_EXCLUDED_CODED) | {c.strip().upper() for c in args.exclude if c.strip()}
-    personal_names = build_names_from_ods(args.ods_file, sheet_name=sheet, exclude_coded=excluded)
+    names, categories = build_names_from_ods(
+        args.ods_file,
+        sheet_name=sheet,
+        exclude_coded=excluded,
+        allowed_types=tuple(args.types),
+    )
 
     existing: dict = {}
     if args.output.exists():
@@ -132,12 +159,15 @@ def main() -> None:
     payload = {
         "defaultStyle": existing.get("defaultStyle") or "transliterated",
         "styles": styles,
-        "names": personal_names,
+        "categories": categories,
+        "names": names,
     }
 
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Wrote {len(personal_names)} personal name entries to {args.output}")
+
+    counts = ", ".join(f"{k}={len(v)}" for k, v in categories.items())
+    print(f"Wrote {len(names)} total entries ({counts}) to {args.output}")
 
 
 if __name__ == "__main__":
