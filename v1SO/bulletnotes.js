@@ -412,7 +412,6 @@ function renderNotes() {
       const filteredParts = applyParagraphRulesToParts(entry, pParts);
       if (!filteredParts.length) continue;
       const p = document.createElement("p");
-      p.className = "no-indent";
       renderParts(filteredParts, p);
       section.appendChild(p);
     }
