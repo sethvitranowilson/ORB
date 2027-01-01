@@ -18253,7 +18253,10 @@
       },
       " means ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {
@@ -19792,7 +19795,10 @@
     ],
     "24-38": [
       {
-        "fmt": "add",
+        "fmt": [
+          "fq",
+          "add"
+        ],
         "text": "shrine"
       },
       {

@@ -1146,7 +1146,10 @@
         "text": "at last the wrath "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "of God"
       },
       {

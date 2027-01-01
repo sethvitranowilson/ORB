@@ -7087,7 +7087,10 @@
         "text": "Does one plow "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "there"
       }
     ],

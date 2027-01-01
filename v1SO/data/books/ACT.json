@@ -14861,7 +14861,10 @@
         "text": "with the blood of his own "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "Son"
       },
       "."

@@ -11866,7 +11866,10 @@
         "text": "witness "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "tablets"
       },
       " refer to the stone tablets in the covenant box inscribed with the Ten Commandments."
@@ -12175,7 +12178,10 @@
         "text": "witness "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "tablets"
       },
       " refer to the stone tablets in the covenant box inscribed with the Ten Commandments."

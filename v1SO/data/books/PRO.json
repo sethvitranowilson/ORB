@@ -25188,7 +25188,10 @@
     "8-22": [
       "Or ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "The LORD"
       },
       {
@@ -25285,7 +25288,10 @@
         "text": "fears "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       }
     ],
@@ -25592,7 +25598,11 @@
         "text": "always fears "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "add",
+          "nd"
+        ],
         "text": "the LORD"
       }
     ],

@@ -3618,7 +3618,10 @@
       },
       " means ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {

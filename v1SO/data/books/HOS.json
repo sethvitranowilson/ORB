@@ -9923,7 +9923,10 @@
         "text": "Shall I ransom them from the power of "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "the"
       },
       {

@@ -5434,7 +5434,10 @@
         "text": "God’s wisdom in a "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "revealed"
       },
       {
@@ -5713,7 +5716,10 @@
       },
       ", often translated ",
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "declassified"
       },
       {

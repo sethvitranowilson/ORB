@@ -15485,7 +15485,10 @@
         "text": "in place of the one requested from "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       }
     ],
@@ -15697,7 +15700,10 @@
         "text": "“Has not "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {
@@ -15713,7 +15719,10 @@
         "text": "? And you will rule over "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {
@@ -15721,7 +15730,10 @@
         "text": "’s people and save them from their enemies around them. This will be the sign to you that "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {
@@ -15836,7 +15848,10 @@
     "12-6": [
       "Masoretic Hebrew; Septuagint Greek ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "The LORD"
       },
       {
@@ -15899,7 +15914,10 @@
         "text": "If you fear "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {
@@ -15907,7 +15925,10 @@
         "text": " and serve Him and obey His voice, and if you do not rebel against the command of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {
@@ -15915,7 +15936,10 @@
         "text": ", (then) both you and the king who rules over you will follow "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {

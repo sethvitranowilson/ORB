@@ -1668,7 +1668,10 @@
         "text": "in every place "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "of worship"
       }
     ],

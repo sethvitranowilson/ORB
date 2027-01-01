@@ -14799,7 +14799,10 @@
         "text": "before "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {
@@ -14890,7 +14893,10 @@
         "text": "And this is your instruction for mankind, O Lord "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "GOD"
       },
       {
@@ -15195,7 +15201,10 @@
         "text": "you have brought utter contempt from the enemies of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       }
     ],
@@ -15226,7 +15235,10 @@
         "text": "to name him Jedidiah because of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       "; ",
@@ -15240,7 +15252,10 @@
         "text": "beloved of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       }
     ],

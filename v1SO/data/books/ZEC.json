@@ -5476,7 +5476,10 @@
         "text": "for the eye of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {

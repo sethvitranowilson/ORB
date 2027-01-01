@@ -18478,7 +18478,10 @@
         "text": "filled your hand for "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       }
     ],
@@ -18507,7 +18510,10 @@
         "text": "day after day, with all their strength to "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       ". More literally ",
@@ -18516,7 +18522,10 @@
         "text": "day after day, with loud instruments to "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       "."
@@ -18625,7 +18634,10 @@
         "text": "the Law of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {
@@ -18723,7 +18735,10 @@
         "text": "the word of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {

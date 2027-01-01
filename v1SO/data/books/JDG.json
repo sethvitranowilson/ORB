@@ -11184,7 +11184,10 @@
         "text": "The messenger of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       " or ",
@@ -11193,7 +11196,10 @@
         "text": "The Messenger of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       "; also in verse 16"
@@ -11204,7 +11210,10 @@
     "6-24": [
       "Hebrew ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "tl",
+          "nd"
+        ],
         "text": "YHWH"
       },
       {

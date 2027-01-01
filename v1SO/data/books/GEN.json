@@ -28266,12 +28266,18 @@
     ],
     "2-4": [
       {
-        "fmt": "nd",
+        "fmt": [
+          "fq",
+          "nd"
+        ],
         "text": "LORD"
       },
       " or ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "fq",
+          "nd"
+        ],
         "text": "GOD"
       },
       ", with capital letters, represents the proper name of the God of ",
@@ -28280,7 +28286,10 @@
       },
       " and the one true God, transliterated from the Hebrew as ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "YHWH"
       },
       "; here and throughout the Scriptures."
@@ -28895,7 +28904,10 @@
         "text": "hundred years, and fathered "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fq",
+          "add"
+        ],
         "text": "other"
       },
       {
@@ -29366,7 +29378,10 @@
     "22-14": [
       "Hebrew ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "tl",
+          "nd"
+        ],
         "text": "YHWH"
       },
       {

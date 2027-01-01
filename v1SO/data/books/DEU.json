@@ -17082,7 +17082,10 @@
     "6-4": [
       "Or ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "The LORD"
       },
       {
@@ -17090,7 +17093,10 @@
         "text": " our God is One "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "LORD"
       },
       " or ",
@@ -17098,12 +17104,12 @@
         "fmt": "nd",
         "text": "The LORD"
       },
+      " is our God, ",
       {
-        "fmt": "fqa",
-        "text": " is our God, "
-      },
-      {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "The LORD"
       },
       {
@@ -17115,12 +17121,12 @@
         "fmt": "nd",
         "text": "The LORD"
       },
+      " is our God, ",
       {
-        "fmt": "fqa",
-        "text": " is our God, "
-      },
-      {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "The LORD"
       },
       {

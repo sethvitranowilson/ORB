@@ -5476,17 +5476,26 @@
       },
       "~and~18, ",
       {
-        "fmt": "add",
+        "fmt": [
+          "fq",
+          "add"
+        ],
         "text": "covenant"
       },
       " is included for clarity but is not contained in the Greek. A broader interpretation could also include ",
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "priesthood"
       },
       " or ",
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "tabernacle"
       },
       "."
@@ -5674,7 +5683,10 @@
     ],
     "11-7": [
       {
-        "fmt": "add",
+        "fmt": [
+          "fq",
+          "add"
+        ],
         "text": "shrine"
       },
       {

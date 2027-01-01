@@ -57786,7 +57786,10 @@
         "text": "For "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "he says"
       },
       " or ",
@@ -57795,7 +57798,10 @@
         "text": "For "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "it is"
       }
     ],
@@ -57958,7 +57964,10 @@
         "text": "of recompense for "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "Edom’s"
       },
       {
@@ -58084,7 +58093,10 @@
         "text": "you alone are "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       }
     ],
@@ -58178,7 +58190,10 @@
         "text": "A voice of one calling in the wilderness: “Prepare the way for "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       }
     ],
@@ -58247,7 +58262,10 @@
         "text": "mind of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       "; see also Septuagint Greek."
@@ -58838,7 +58856,10 @@
         "text": "When the enemy comes like a raging flood, the Spirit of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {
@@ -58937,7 +58958,10 @@
         "text": "to proclaim the acceptable year of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       "; cited in ",

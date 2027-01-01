@@ -20391,7 +20391,10 @@
         "text": "witness "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fq",
+          "add"
+        ],
         "text": "tablets"
       },
       " refer to the stone tablets in the covenant box (traditionally “ark of the covenant”) inscribed with the Ten Commandments, which act as a witness to the covenant contract between ",
@@ -20450,7 +20453,10 @@
     "17-15": [
       "Hebrew ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "tl",
+          "nd"
+        ],
         "text": "YHWH"
       },
       {
@@ -20808,7 +20814,10 @@
         "text": "witness "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fq",
+          "add"
+        ],
         "text": "tablets"
       },
       " refer to the stone tablets in the covenant box (traditionally “ark of the covenant”) inscribed with the Ten Commandments, which act as a witness to the covenant contract between ",
@@ -21165,7 +21174,10 @@
         "text": "witness "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fq",
+          "add"
+        ],
         "text": "tablets"
       },
       " were the stone tablets on which God wrote the Ten Commandments, which served as a witness to God’s covenant with ",

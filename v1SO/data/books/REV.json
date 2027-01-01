@@ -7831,27 +7831,42 @@
       },
       ", where the phrase ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "fq",
+          "nd"
+        ],
         "text": "I am who I am"
       },
       " is translated in the Greek Septuagint as ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "I am the one who is"
       },
       ", and where ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "fq",
+          "nd"
+        ],
         "text": "I am"
       },
       " in Hebrew could also be understood as ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "I will be"
       },
       " or ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "I was"
       },
       ", or as an expression of timeless existence). Also in verse 8. Here in verse 4, the effect is heightened by the unusual Greek case used, making it more obviously a name-like title, similarly to the way ",
@@ -8279,7 +8294,10 @@
         "text": "King of the holy "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "people"
       }
     ],
@@ -8338,7 +8356,10 @@
         "text": "Hallelu "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "tl",
+          "nd"
+        ],
         "text": "YAH"
       },
       ", meaning ",
@@ -8347,7 +8368,10 @@
         "text": "Praise "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       "; also in verses 3, 4, and 6."
@@ -8489,7 +8513,10 @@
         "text": "his holy "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fq",
+          "add"
+        ],
         "text": "people"
       },
       "."

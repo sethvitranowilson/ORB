@@ -25854,7 +25854,10 @@
         "text": "sound behind me as the glory of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {
@@ -25890,7 +25893,10 @@
         "text": "“Ah, Lord "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "GOD"
       },
       {
@@ -26405,7 +26411,10 @@
         "text": " and Javan from Uzal "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "traded"
       },
       {
@@ -27198,7 +27207,10 @@
     "48-35b": [
       "Hebrew ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "tl",
+          "nd"
+        ],
         "text": "YHWH"
       },
       {

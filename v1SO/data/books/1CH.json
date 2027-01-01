@@ -21861,7 +21861,10 @@
         "text": "God’s box, which is called by the Name of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {
@@ -21874,7 +21877,10 @@
         "text": "the box of God, "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {
@@ -22151,7 +22157,10 @@
         "text": "¹⁸...For you know your servant. ¹⁹O "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "LORD"
       },
       {
@@ -22181,7 +22190,10 @@
     "18-6b": [
       "Or ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {

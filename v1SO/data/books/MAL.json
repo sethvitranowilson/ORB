@@ -1290,7 +1290,10 @@
         "text": "“For the man who hates his wife and divorces her,” says "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       {

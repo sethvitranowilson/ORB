@@ -27824,7 +27824,10 @@
     "26-6": [
       "More literally ",
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "The"
       },
       {

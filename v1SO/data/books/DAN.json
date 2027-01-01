@@ -5596,7 +5596,10 @@
     "5-1": [
       "Some translators include ",
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "Many years later"
       },
       " to account for the time elapsed, probably about 30 years, since the previous chapter."
@@ -5833,7 +5836,10 @@
         "text": "And on the wing of abominations "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "will come"
       },
       {

@@ -15849,7 +15849,10 @@
         "text": "“Go and say, ‘You will surely not recover.’ And "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       }
     ],
@@ -16455,7 +16458,10 @@
         "text": "The zeal of "
       },
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "the LORD"
       },
       "."

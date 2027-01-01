@@ -45563,7 +45563,10 @@
         "text": "I have sent you all my servants the prophets daily, rising up early and sending "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "them"
       },
       {
@@ -45875,7 +45878,10 @@
     "23-6": [
       "Hebrew ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "tl",
+          "nd"
+        ],
         "text": "YHWH"
       },
       {
@@ -45930,7 +45936,10 @@
         "text": "to you, rising up early and sending "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "them"
       },
       {
@@ -45985,7 +45994,10 @@
         "text": "I have sent you, rising up early and sending "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "them"
       },
       {
@@ -46088,7 +46100,10 @@
         "text": "I sent to them, rising up early and sending "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "to them"
       }
     ],
@@ -46109,7 +46124,10 @@
     "31-3": [
       "Or ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "fqa",
+          "nd"
+        ],
         "text": "The LORD"
       },
       {
@@ -46289,7 +46307,10 @@
     "33-16": [
       "Hebrew ",
       {
-        "fmt": "nd",
+        "fmt": [
+          "tl",
+          "nd"
+        ],
         "text": "YHWH"
       },
       {
@@ -46557,7 +46578,10 @@
         "text": "the prophets, rising up early and sending "
       },
       {
-        "fmt": "add",
+        "fmt": [
+          "fqa",
+          "add"
+        ],
         "text": "them"
       },
       {
