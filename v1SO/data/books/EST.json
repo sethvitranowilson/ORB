@@ -2324,7 +2324,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2KI-24-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>"
+        "html": "<a href=\"index.html?book=2KI#24-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:12</a>"
       },
       "."
     ],
@@ -2357,7 +2357,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EST-6-2\" rel=\"noopener noreferrer\" target=\"_blank\">Esther 6:2</a>"
+        "html": "<a href=\"index.html?book=EST#6-2\" rel=\"noopener noreferrer\" target=\"_blank\">Esther 6:2</a>"
       },
       "."
     ],
@@ -2441,7 +2441,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EST-2-21\" rel=\"noopener noreferrer\" target=\"_blank\">Esther 2:21</a>"
+        "html": "<a href=\"index.html?book=EST#2-21\" rel=\"noopener noreferrer\" target=\"_blank\">Esther 2:21</a>"
       },
       "."
     ],

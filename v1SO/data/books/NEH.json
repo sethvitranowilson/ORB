@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#DEU-30-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:1–10</a>)"
+      "html": "(<a href=\"index.html?book=DEU#30-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:1–10</a>)"
     },
     {
       "type": "p",
@@ -1946,7 +1946,7 @@
     {
       "type": "ref",
       "c": 7,
-      "html": "(<a href=\"index.html#EZR-2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:1–67</a>)"
+      "html": "(<a href=\"index.html?book=EZR#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:1–67</a>)"
     },
     {
       "type": "p",
@@ -3502,7 +3502,7 @@
     {
       "type": "ref",
       "c": 7,
-      "html": "(<a href=\"index.html#EXO-38-21\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 38:21–31</a>; <a href=\"index.html#EZR-2-68\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:68–70</a>)"
+      "html": "(<a href=\"index.html?book=EXO#38-21\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 38:21–31</a>; <a href=\"index.html?book=EZR#2-68\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:68–70</a>)"
     },
     {
       "type": "p",
@@ -3572,7 +3572,7 @@
     {
       "type": "ref",
       "c": 8,
-      "html": "(<a href=\"index.html#DEU-31-9\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 31:9–13</a>)"
+      "html": "(<a href=\"index.html?book=DEU#31-9\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 31:9–13</a>)"
     },
     {
       "type": "p",
@@ -3806,7 +3806,7 @@
     {
       "type": "ref",
       "c": 8,
-      "html": "(<a href=\"index.html#LEV-23-33\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:33–44</a>; <a href=\"index.html#ZEC-14-16\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 14:16–21</a>)"
+      "html": "(<a href=\"index.html?book=LEV#23-33\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:33–44</a>; <a href=\"index.html?book=ZEC#14-16\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 14:16–21</a>)"
     },
     {
       "type": "p",
@@ -8096,7 +8096,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#LEV-27-30\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 27:30–34</a>; <a href=\"index.html#DEU-14-22\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 14:22–29</a>; <a href=\"index.html#DEU-26-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 26:1–15</a>)"
+      "html": "(<a href=\"index.html?book=LEV#27-30\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 27:30–34</a>; <a href=\"index.html?book=DEU#14-22\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 14:22–29</a>; <a href=\"index.html?book=DEU#26-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 26:1–15</a>)"
     },
     {
       "type": "p",
@@ -8172,7 +8172,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#JER-17-19\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 17:19–27</a>)"
+      "html": "(<a href=\"index.html?book=JER#17-19\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 17:19–27</a>)"
     },
     {
       "type": "p",
@@ -8294,7 +8294,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#EZR-9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 9:1–4</a>)"
+      "html": "(<a href=\"index.html?book=EZR#9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 9:1–4</a>)"
     },
     {
       "type": "p",
@@ -8444,7 +8444,7 @@
     ],
     "1-9b": [
       {
-        "html": "<a href=\"index.html#DEU-30-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:1–4</a>"
+        "html": "<a href=\"index.html?book=DEU#30-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 30:1–4</a>"
       }
     ],
     "1-11": [
@@ -8523,7 +8523,7 @@
     "3-18": [
       "Two Hebrew manuscripts and Syriac (see also Septuagint Greek and ",
       {
-        "html": "<a href=\"index.html#NEH-3-24\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 3:24</a>"
+        "html": "<a href=\"index.html?book=NEH#3-24\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 3:24</a>"
       },
       "); most Hebrew manuscripts ",
       {
@@ -8611,7 +8611,7 @@
     "7-7": [
       "Parallel text at ",
       {
-        "html": "<a href=\"index.html#EZR-2-2\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:2</a>"
+        "html": "<a href=\"index.html?book=EZR#2-2\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:2</a>"
       },
       " ",
       {
@@ -8647,7 +8647,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EZR-2-10\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:10</a>"
+        "html": "<a href=\"index.html?book=EZR#2-10\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:10</a>"
       },
       "."
     ],
@@ -8663,7 +8663,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EZR-2-18\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:18</a>"
+        "html": "<a href=\"index.html?book=EZR#2-18\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:18</a>"
       },
       "."
     ],
@@ -8679,7 +8679,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EZR-2-20\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:20</a>"
+        "html": "<a href=\"index.html?book=EZR#2-20\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:20</a>"
       },
       "."
     ],
@@ -8695,7 +8695,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EZR-2-24\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:24</a>"
+        "html": "<a href=\"index.html?book=EZR#2-24\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:24</a>"
       },
       "."
     ],
@@ -8733,7 +8733,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EZR-2-40\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:40</a>"
+        "html": "<a href=\"index.html?book=EZR#2-40\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:40</a>"
       },
       "."
     ],
@@ -8757,7 +8757,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EZR-2-44\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:44</a>"
+        "html": "<a href=\"index.html?book=EZR#2-44\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:44</a>"
       },
       "."
     ],
@@ -8773,7 +8773,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EZR-2-50\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:50</a>"
+        "html": "<a href=\"index.html?book=EZR#2-50\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:50</a>"
       },
       "."
     ],
@@ -8789,7 +8789,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EZR-2-52\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:52</a>"
+        "html": "<a href=\"index.html?book=EZR#2-52\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:52</a>"
       },
       "."
     ],
@@ -8805,7 +8805,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EZR-2-55\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:55</a>"
+        "html": "<a href=\"index.html?book=EZR#2-55\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:55</a>"
       },
       "."
     ],
@@ -8821,7 +8821,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EZR-2-57\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:57</a>"
+        "html": "<a href=\"index.html?book=EZR#2-57\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:57</a>"
       },
       "."
     ],
@@ -8837,7 +8837,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EZR-2-59\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:59</a>"
+        "html": "<a href=\"index.html?book=EZR#2-59\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:59</a>"
       },
       "."
     ],
@@ -8851,7 +8851,7 @@
     "7-68": [
       "Some Hebrew manuscripts (see also ",
       {
-        "html": "<a href=\"index.html#EZR-2-66\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:66</a>"
+        "html": "<a href=\"index.html?book=EZR#2-66\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:66</a>"
       },
       "); most Hebrew manuscripts do not include this verse."
     ],
@@ -8907,7 +8907,7 @@
     "8-15b": [
       "See ",
       {
-        "html": "<a href=\"index.html#LEV-23-37\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:37–40</a>"
+        "html": "<a href=\"index.html?book=LEV#23-37\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:37–40</a>"
       },
       "."
     ],
@@ -8963,7 +8963,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-12-5\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 12:5</a>"
+        "html": "<a href=\"index.html?book=NEH#12-5\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 12:5</a>"
       },
       "."
     ],
@@ -9037,7 +9037,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-12-35\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 12:35</a>"
+        "html": "<a href=\"index.html?book=NEH#12-35\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 12:35</a>"
       },
       "."
     ],
@@ -9079,11 +9079,11 @@
       },
       "; see verse 15, ",
       {
-        "html": "<a href=\"index.html#NEH-7-42\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:42</a>"
+        "html": "<a href=\"index.html?book=NEH#7-42\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:42</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#EZR-2-39\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:39</a>"
+        "html": "<a href=\"index.html?book=EZR#2-39\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:39</a>"
       },
       "."
     ],
@@ -9130,7 +9130,7 @@
       },
       "; also in verse 18; see ",
       {
-        "html": "<a href=\"index.html#NEH-10-8\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 10:8</a>"
+        "html": "<a href=\"index.html?book=NEH#10-8\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 10:8</a>"
       },
       "."
     ],
@@ -9257,7 +9257,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-6-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:14</a>"
+        "html": "<a href=\"index.html?book=1CH#6-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:14</a>"
       },
       "."
     ],
@@ -9281,7 +9281,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-11-22\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 11:22</a>"
+        "html": "<a href=\"index.html?book=NEH#11-22\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 11:22</a>"
       },
       "."
     ],
@@ -9295,7 +9295,7 @@
     "13-1": [
       "See ",
       {
-        "html": "<a href=\"index.html#DEU-23-3\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 23:3–6</a>"
+        "html": "<a href=\"index.html?book=DEU#23-3\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 23:3–6</a>"
       },
       "."
     ],

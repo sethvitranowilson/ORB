@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#EPH-5-22\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 5:22–33</a>; <a href=\"index.html#1PE-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 3:1–7</a>)"
+      "html": "(<a href=\"index.html?book=EPH#5-22\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 5:22–33</a>; <a href=\"index.html?book=1PE#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 3:1–7</a>)"
     },
     {
       "type": "p",

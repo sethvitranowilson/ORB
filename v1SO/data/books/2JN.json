@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#3JN-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">3 John 1:1–4</a>)"
+      "html": "(<a href=\"index.html?book=3JN#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">3 John 1:1–4</a>)"
     },
     {
       "type": "p",
@@ -93,7 +93,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#JHN-8-30\" rel=\"noopener noreferrer\" target=\"_blank\">John 8:30–47</a>)"
+      "html": "(<a href=\"index.html?book=JHN#8-30\" rel=\"noopener noreferrer\" target=\"_blank\">John 8:30–47</a>)"
     },
     {
       "type": "p",
@@ -208,7 +208,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#3JN-1-13\" rel=\"noopener noreferrer\" target=\"_blank\">3 John 1:13–14</a>)"
+      "html": "(<a href=\"index.html?book=3JN#1-13\" rel=\"noopener noreferrer\" target=\"_blank\">3 John 1:13–14</a>)"
     },
     {
       "type": "p",

@@ -22,7 +22,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#1KI-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 3:1–15</a>; <a href=\"index.html#PSA-45-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 45:1–17</a>; <a href=\"index.html#PSA-72-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 72:1–20</a>)"
+      "html": "(<a href=\"index.html?book=1KI#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 3:1–15</a>; <a href=\"index.html?book=PSA#45-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 45:1–17</a>; <a href=\"index.html?book=PSA#72-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 72:1–20</a>)"
     },
     {
       "type": "p",
@@ -292,7 +292,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#1KI-10-26\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:26–29</a>)"
+      "html": "(<a href=\"index.html?book=1KI#10-26\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:26–29</a>)"
     },
     {
       "type": "p",
@@ -375,7 +375,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#1KI-5-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 5:1–6</a>)"
+      "html": "(<a href=\"index.html?book=1KI#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 5:1–6</a>)"
     },
     {
       "type": "p",
@@ -576,7 +576,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#1KI-5-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 5:7–12</a>)"
+      "html": "(<a href=\"index.html?book=1KI#5-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 5:7–12</a>)"
     },
     {
       "type": "p",
@@ -755,7 +755,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"index.html#1KI-6-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 6:1–4</a>)"
+      "html": "(<a href=\"index.html?book=1KI#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 6:1–4</a>)"
     },
     {
       "type": "p",
@@ -866,7 +866,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"index.html#1KI-6-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 6:14–22</a>)"
+      "html": "(<a href=\"index.html?book=1KI#6-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 6:14–22</a>)"
     },
     {
       "type": "p",
@@ -944,7 +944,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"index.html#1KI-6-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 6:23–30</a>)"
+      "html": "(<a href=\"index.html?book=1KI#6-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 6:23–30</a>)"
     },
     {
       "type": "p",
@@ -992,7 +992,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"index.html#1KI-7-13\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:13–22</a>)"
+      "html": "(<a href=\"index.html?book=1KI#7-13\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:13–22</a>)"
     },
     {
       "type": "p",
@@ -1074,7 +1074,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"index.html#1KI-7-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:23–26</a>)"
+      "html": "(<a href=\"index.html?book=1KI#7-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:23–26</a>)"
     },
     {
       "type": "p",
@@ -1160,7 +1160,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"index.html#1KI-7-38\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:38–39</a>)"
+      "html": "(<a href=\"index.html?book=1KI#7-38\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:38–39</a>)"
     },
     {
       "type": "p",
@@ -1255,7 +1255,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"index.html#1KI-7-40\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:40–47</a>)"
+      "html": "(<a href=\"index.html?book=1KI#7-40\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:40–47</a>)"
     },
     {
       "type": "p",
@@ -1453,7 +1453,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"index.html#1KI-7-48\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:48–51</a>)"
+      "html": "(<a href=\"index.html?book=1KI#7-48\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:48–51</a>)"
     },
     {
       "type": "p",
@@ -1568,7 +1568,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"index.html#1KI-8-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 8:1–11</a>)"
+      "html": "(<a href=\"index.html?book=1KI#8-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 8:1–11</a>)"
     },
     {
       "type": "p",
@@ -1886,7 +1886,7 @@
     {
       "type": "ref",
       "c": 6,
-      "html": "(<a href=\"index.html#1KI-8-12\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 8:12–21</a>)"
+      "html": "(<a href=\"index.html?book=1KI#8-12\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 8:12–21</a>)"
     },
     {
       "type": "p",
@@ -2160,7 +2160,7 @@
     {
       "type": "ref",
       "c": 6,
-      "html": "(<a href=\"index.html#1KI-8-22\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 8:22–53</a>)"
+      "html": "(<a href=\"index.html?book=1KI#8-22\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 8:22–53</a>)"
     },
     {
       "type": "p",
@@ -2640,7 +2640,7 @@
     {
       "type": "ref",
       "c": 7,
-      "html": "(<a href=\"index.html#PSA-136-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 136:1–26</a>)"
+      "html": "(<a href=\"index.html?book=PSA#136-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 136:1–26</a>)"
     },
     {
       "type": "p",
@@ -2743,7 +2743,7 @@
     {
       "type": "ref",
       "c": 7,
-      "html": "(<a href=\"index.html#1KI-8-62\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 8:62–66</a>)"
+      "html": "(<a href=\"index.html?book=1KI#8-62\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 8:62–66</a>)"
     },
     {
       "type": "p",
@@ -2917,7 +2917,7 @@
     {
       "type": "ref",
       "c": 7,
-      "html": "(<a href=\"index.html#1KI-9-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 9:1–9</a>)"
+      "html": "(<a href=\"index.html?book=1KI#9-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 9:1–9</a>)"
     },
     {
       "type": "p",
@@ -3111,7 +3111,7 @@
     {
       "type": "ref",
       "c": 8,
-      "html": "(<a href=\"index.html#1KI-9-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 9:10–28</a>)"
+      "html": "(<a href=\"index.html?book=1KI#9-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 9:10–28</a>)"
     },
     {
       "type": "p",
@@ -3442,7 +3442,7 @@
     {
       "type": "ref",
       "c": 9,
-      "html": "(<a href=\"index.html#1KI-10-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:1–13</a>)"
+      "html": "(<a href=\"index.html?book=1KI#10-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:1–13</a>)"
     },
     {
       "type": "p",
@@ -3668,7 +3668,7 @@
     {
       "type": "ref",
       "c": 9,
-      "html": "(<a href=\"index.html#1KI-10-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:14–29</a>)"
+      "html": "(<a href=\"index.html?book=1KI#10-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:14–29</a>)"
     },
     {
       "type": "p",
@@ -3892,7 +3892,7 @@
     {
       "type": "ref",
       "c": 9,
-      "html": "(<a href=\"index.html#1KI-11-41\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 11:41–43</a>)"
+      "html": "(<a href=\"index.html?book=1KI#11-41\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 11:41–43</a>)"
     },
     {
       "type": "p",
@@ -3965,7 +3965,7 @@
     {
       "type": "ref",
       "c": 10,
-      "html": "(<a href=\"index.html#1KI-12-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:1–15</a>)"
+      "html": "(<a href=\"index.html?book=1KI#12-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:1–15</a>)"
     },
     {
       "type": "p",
@@ -4184,7 +4184,7 @@
     {
       "type": "ref",
       "c": 10,
-      "html": "(<a href=\"index.html#1KI-12-16\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:16–19</a>)"
+      "html": "(<a href=\"index.html?book=1KI#12-16\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:16–19</a>)"
     },
     {
       "type": "p",
@@ -4341,7 +4341,7 @@
     {
       "type": "ref",
       "c": 11,
-      "html": "(<a href=\"index.html#1KI-12-20\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:20–24</a>)"
+      "html": "(<a href=\"index.html?book=1KI#12-20\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:20–24</a>)"
     },
     {
       "type": "p",
@@ -4761,7 +4761,7 @@
     {
       "type": "ref",
       "c": 12,
-      "html": "(<a href=\"index.html#1KI-14-25\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 14:25–28</a>)"
+      "html": "(<a href=\"index.html?book=1KI#14-25\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 14:25–28</a>)"
     },
     {
       "type": "p",
@@ -5010,7 +5010,7 @@
     {
       "type": "ref",
       "c": 12,
-      "html": "(<a href=\"index.html#1KI-14-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 14:21–24</a>)"
+      "html": "(<a href=\"index.html?book=1KI#14-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 14:21–24</a>)"
     },
     {
       "type": "p",
@@ -5118,7 +5118,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#1KI-15-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:1–8</a>)"
+      "html": "(<a href=\"index.html?book=1KI#15-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:1–8</a>)"
     },
     {
       "type": "p",
@@ -5573,7 +5573,7 @@
     {
       "type": "ref",
       "c": 14,
-      "html": "(<a href=\"index.html#1KI-15-9\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:9–15</a>)"
+      "html": "(<a href=\"index.html?book=1KI#15-9\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:9–15</a>)"
     },
     {
       "type": "p",
@@ -5968,7 +5968,7 @@
     {
       "type": "ref",
       "c": 15,
-      "html": "(<a href=\"index.html#1KI-15-9\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:9–15</a>)"
+      "html": "(<a href=\"index.html?book=1KI#15-9\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:9–15</a>)"
     },
     {
       "type": "p",
@@ -6207,7 +6207,7 @@
     {
       "type": "ref",
       "c": 16,
-      "html": "(<a href=\"index.html#1KI-15-16\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:16–22</a>)"
+      "html": "(<a href=\"index.html?book=1KI#15-16\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:16–22</a>)"
     },
     {
       "type": "p",
@@ -6534,7 +6534,7 @@
     {
       "type": "ref",
       "c": 17,
-      "html": "(<a href=\"index.html#1KI-15-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:23–24</a>)"
+      "html": "(<a href=\"index.html?book=1KI#15-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:23–24</a>)"
     },
     {
       "type": "p",
@@ -6931,7 +6931,7 @@
     {
       "type": "ref",
       "c": 18,
-      "html": "(<a href=\"index.html#1KI-22-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 22:1–12</a>)"
+      "html": "(<a href=\"index.html?book=1KI#22-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 22:1–12</a>)"
     },
     {
       "type": "p",
@@ -7211,7 +7211,7 @@
     {
       "type": "ref",
       "c": 18,
-      "html": "(<a href=\"index.html#1KI-22-13\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 22:13–28</a>)"
+      "html": "(<a href=\"index.html?book=1KI#22-13\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 22:13–28</a>)"
     },
     {
       "type": "p",
@@ -7611,7 +7611,7 @@
     {
       "type": "ref",
       "c": 18,
-      "html": "(<a href=\"index.html#1KI-22-29\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 22:29–40</a>)"
+      "html": "(<a href=\"index.html?book=1KI#22-29\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 22:29–40</a>)"
     },
     {
       "type": "p",
@@ -8638,7 +8638,7 @@
     {
       "type": "ref",
       "c": 20,
-      "html": "(<a href=\"index.html#1KI-22-41\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 22:41–50</a>)"
+      "html": "(<a href=\"index.html?book=1KI#22-41\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 22:41–50</a>)"
     },
     {
       "type": "p",
@@ -8843,7 +8843,7 @@
     {
       "type": "ref",
       "c": 21,
-      "html": "(<a href=\"index.html#2KI-8-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 8:16–19</a>)"
+      "html": "(<a href=\"index.html?book=2KI#8-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 8:16–19</a>)"
     },
     {
       "type": "p",
@@ -9018,7 +9018,7 @@
     {
       "type": "ref",
       "c": 21,
-      "html": "(<a href=\"index.html#2KI-8-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 8:20–24</a>)"
+      "html": "(<a href=\"index.html?book=2KI#8-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 8:20–24</a>)"
     },
     {
       "type": "p",
@@ -9350,7 +9350,7 @@
     {
       "type": "ref",
       "c": 22,
-      "html": "(<a href=\"index.html#2KI-8-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 8:25–29</a>)"
+      "html": "(<a href=\"index.html?book=2KI#8-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 8:25–29</a>)"
     },
     {
       "type": "p",
@@ -9541,7 +9541,7 @@
     {
       "type": "ref",
       "c": 22,
-      "html": "(<a href=\"index.html#2KI-9-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 9:14–29</a>)"
+      "html": "(<a href=\"index.html?book=2KI#9-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 9:14–29</a>)"
     },
     {
       "type": "p",
@@ -9613,7 +9613,7 @@
     {
       "type": "ref",
       "c": 22,
-      "html": "(<a href=\"index.html#2KI-11-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 11:1–3</a>)"
+      "html": "(<a href=\"index.html?book=2KI#11-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 11:1–3</a>)"
     },
     {
       "type": "p",
@@ -9696,7 +9696,7 @@
     {
       "type": "ref",
       "c": 23,
-      "html": "(<a href=\"index.html#2KI-11-4\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 11:4–12</a>)"
+      "html": "(<a href=\"index.html?book=2KI#11-4\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 11:4–12</a>)"
     },
     {
       "type": "p",
@@ -9875,7 +9875,7 @@
     {
       "type": "ref",
       "c": 23,
-      "html": "(<a href=\"index.html#2KI-11-13\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 11:13–16</a>)"
+      "html": "(<a href=\"index.html?book=2KI#11-13\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 11:13–16</a>)"
     },
     {
       "type": "p",
@@ -9973,7 +9973,7 @@
     {
       "type": "ref",
       "c": 23,
-      "html": "(<a href=\"index.html#2KI-11-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 11:17–21</a>)"
+      "html": "(<a href=\"index.html?book=2KI#11-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 11:17–21</a>)"
     },
     {
       "type": "p",
@@ -10088,7 +10088,7 @@
     {
       "type": "ref",
       "c": 24,
-      "html": "(<a href=\"index.html#2KI-12-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 12:1–16</a>)"
+      "html": "(<a href=\"index.html?book=2KI#12-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 12:1–16</a>)"
     },
     {
       "type": "p",
@@ -10520,7 +10520,7 @@
     {
       "type": "ref",
       "c": 24,
-      "html": "(<a href=\"index.html#2KI-12-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 12:17–21</a>)"
+      "html": "(<a href=\"index.html?book=2KI#12-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 12:17–21</a>)"
     },
     {
       "type": "p",
@@ -10640,7 +10640,7 @@
     {
       "type": "ref",
       "c": 25,
-      "html": "(<a href=\"index.html#2KI-14-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:1–7</a>)"
+      "html": "(<a href=\"index.html?book=2KI#14-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:1–7</a>)"
     },
     {
       "type": "p",
@@ -10946,7 +10946,7 @@
     {
       "type": "ref",
       "c": 25,
-      "html": "(<a href=\"index.html#2KI-14-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:8–14</a>)"
+      "html": "(<a href=\"index.html?book=2KI#14-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:8–14</a>)"
     },
     {
       "type": "p",
@@ -11114,7 +11114,7 @@
     {
       "type": "ref",
       "c": 25,
-      "html": "(<a href=\"index.html#2KI-14-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:17–20</a>)"
+      "html": "(<a href=\"index.html?book=2KI#14-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:17–20</a>)"
     },
     {
       "type": "p",
@@ -11205,7 +11205,7 @@
     {
       "type": "ref",
       "c": 26,
-      "html": "(<a href=\"index.html#2KI-14-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:21–22</a>; <a href=\"index.html#2KI-15-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 15:1–7</a>)"
+      "html": "(<a href=\"index.html?book=2KI#14-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:21–22</a>; <a href=\"index.html?book=2KI#15-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 15:1–7</a>)"
     },
     {
       "type": "p",
@@ -11621,7 +11621,7 @@
     {
       "type": "ref",
       "c": 27,
-      "html": "(<a href=\"index.html#2KI-15-32\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 15:32–38</a>)"
+      "html": "(<a href=\"index.html?book=2KI#15-32\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 15:32–38</a>)"
     },
     {
       "type": "p",
@@ -11820,7 +11820,7 @@
     {
       "type": "ref",
       "c": 28,
-      "html": "(<a href=\"index.html#2KI-16-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:1–9</a>)"
+      "html": "(<a href=\"index.html?book=2KI#16-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:1–9</a>)"
     },
     {
       "type": "p",
@@ -11913,7 +11913,7 @@
     {
       "type": "ref",
       "c": 28,
-      "html": "(<a href=\"index.html#ISA-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 1:1–9</a>)"
+      "html": "(<a href=\"index.html?book=ISA#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 1:1–9</a>)"
     },
     {
       "type": "p",
@@ -12121,7 +12121,7 @@
     {
       "type": "ref",
       "c": 28,
-      "html": "(<a href=\"index.html#2KI-16-10\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:10–20</a>)"
+      "html": "(<a href=\"index.html?book=2KI#16-10\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:10–20</a>)"
     },
     {
       "type": "p",
@@ -12373,7 +12373,7 @@
     {
       "type": "ref",
       "c": 29,
-      "html": "(<a href=\"index.html#2KI-18-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:1–12</a>)"
+      "html": "(<a href=\"index.html?book=2KI#18-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:1–12</a>)"
     },
     {
       "type": "p",
@@ -14090,7 +14090,7 @@
     {
       "type": "ref",
       "c": 32,
-      "html": "(<a href=\"index.html#2KI-18-13\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:13–16</a>; <a href=\"index.html#PSA-46-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 46:1–11</a>)"
+      "html": "(<a href=\"index.html?book=2KI#18-13\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:13–16</a>; <a href=\"index.html?book=PSA#46-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 46:1–11</a>)"
     },
     {
       "type": "p",
@@ -14240,7 +14240,7 @@
     {
       "type": "ref",
       "c": 32,
-      "html": "(<a href=\"index.html#2KI-18-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:17–37</a>; <a href=\"index.html#ISA-36-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 36:1–22</a>)"
+      "html": "(<a href=\"index.html?book=2KI#18-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:17–37</a>; <a href=\"index.html?book=ISA#36-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 36:1–22</a>)"
     },
     {
       "type": "p",
@@ -14418,7 +14418,7 @@
     {
       "type": "ref",
       "c": 32,
-      "html": "(<a href=\"index.html#2KI-19-35\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 19:35–37</a>; <a href=\"index.html#ISA-37-36\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 37:36–38</a>)"
+      "html": "(<a href=\"index.html?book=2KI#19-35\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 19:35–37</a>; <a href=\"index.html?book=ISA#37-36\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 37:36–38</a>)"
     },
     {
       "type": "p",
@@ -14516,7 +14516,7 @@
     {
       "type": "ref",
       "c": 32,
-      "html": "(<a href=\"index.html#2KI-20-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 20:1–11</a>; <a href=\"index.html#ISA-38-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 38:1–8</a>)"
+      "html": "(<a href=\"index.html?book=2KI#20-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 20:1–11</a>; <a href=\"index.html?book=ISA#38-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 38:1–8</a>)"
     },
     {
       "type": "p",
@@ -14737,7 +14737,7 @@
     {
       "type": "ref",
       "c": 33,
-      "html": "(<a href=\"index.html#2KI-21-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 21:1–9</a>)"
+      "html": "(<a href=\"index.html?book=2KI#21-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 21:1–9</a>)"
     },
     {
       "type": "p",
@@ -14916,7 +14916,7 @@
     {
       "type": "ref",
       "c": 33,
-      "html": "(<a href=\"index.html#2KI-21-10\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 21:10–18</a>)"
+      "html": "(<a href=\"index.html?book=2KI#21-10\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 21:10–18</a>)"
     },
     {
       "type": "p",
@@ -15150,7 +15150,7 @@
     {
       "type": "ref",
       "c": 33,
-      "html": "(<a href=\"index.html#2KI-21-19\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 21:19–26</a>)"
+      "html": "(<a href=\"index.html?book=2KI#21-19\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 21:19–26</a>)"
     },
     {
       "type": "p",
@@ -15272,7 +15272,7 @@
     {
       "type": "ref",
       "c": 34,
-      "html": "(<a href=\"index.html#2KI-22-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:1–2</a>)"
+      "html": "(<a href=\"index.html?book=2KI#22-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:1–2</a>)"
     },
     {
       "type": "p",
@@ -15329,7 +15329,7 @@
     {
       "type": "ref",
       "c": 34,
-      "html": "(<a href=\"index.html#1KI-13-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 13:1–10</a>; <a href=\"index.html#2KI-23-4\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 23:4–20</a>)"
+      "html": "(<a href=\"index.html?book=1KI#13-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 13:1–10</a>; <a href=\"index.html?book=2KI#23-4\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 23:4–20</a>)"
     },
     {
       "type": "p",
@@ -15441,7 +15441,7 @@
     {
       "type": "ref",
       "c": 34,
-      "html": "(<a href=\"index.html#2KI-22-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:3–7</a>)"
+      "html": "(<a href=\"index.html?book=2KI#22-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:3–7</a>)"
     },
     {
       "type": "p",
@@ -15565,7 +15565,7 @@
     {
       "type": "ref",
       "c": 34,
-      "html": "(<a href=\"index.html#2KI-22-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:8–13</a>)"
+      "html": "(<a href=\"index.html?book=2KI#22-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:8–13</a>)"
     },
     {
       "type": "p",
@@ -15711,7 +15711,7 @@
     {
       "type": "ref",
       "c": 34,
-      "html": "(<a href=\"index.html#2KI-22-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:14–20</a>)"
+      "html": "(<a href=\"index.html?book=2KI#22-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:14–20</a>)"
     },
     {
       "type": "p",
@@ -15869,7 +15869,7 @@
     {
       "type": "ref",
       "c": 34,
-      "html": "(<a href=\"index.html#2KI-23-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 23:1–3</a>)"
+      "html": "(<a href=\"index.html?book=2KI#23-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 23:1–3</a>)"
     },
     {
       "type": "p",
@@ -16005,7 +16005,7 @@
     {
       "type": "ref",
       "c": 35,
-      "html": "(<a href=\"index.html#2KI-23-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 23:21–27</a>)"
+      "html": "(<a href=\"index.html?book=2KI#23-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 23:21–27</a>)"
     },
     {
       "type": "p",
@@ -16399,7 +16399,7 @@
     {
       "type": "ref",
       "c": 35,
-      "html": "(<a href=\"index.html#2KI-23-28\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 23:28–30</a>)"
+      "html": "(<a href=\"index.html?book=2KI#23-28\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 23:28–30</a>)"
     },
     {
       "type": "p",
@@ -16582,7 +16582,7 @@
     {
       "type": "ref",
       "c": 36,
-      "html": "(<a href=\"index.html#2KI-23-31\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 23:31–35</a>)"
+      "html": "(<a href=\"index.html?book=2KI#23-31\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 23:31–35</a>)"
     },
     {
       "type": "p",
@@ -16690,7 +16690,7 @@
     {
       "type": "ref",
       "c": 36,
-      "html": "(<a href=\"index.html#2KI-23-36\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 23:36–37</a>)"
+      "html": "(<a href=\"index.html?book=2KI#23-36\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 23:36–37</a>)"
     },
     {
       "type": "p",
@@ -16780,7 +16780,7 @@
     {
       "type": "ref",
       "c": 36,
-      "html": "(<a href=\"index.html#2KI-24-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:6–9</a>)"
+      "html": "(<a href=\"index.html?book=2KI#24-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:6–9</a>)"
     },
     {
       "type": "p",
@@ -16855,7 +16855,7 @@
     {
       "type": "ref",
       "c": 36,
-      "html": "(<a href=\"index.html#2KI-24-18\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:18–20</a>; <a href=\"index.html#JER-52-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 52:1–3</a>)"
+      "html": "(<a href=\"index.html?book=2KI#24-18\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:18–20</a>; <a href=\"index.html?book=JER#52-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 52:1–3</a>)"
     },
     {
       "type": "p",
@@ -16940,7 +16940,7 @@
     {
       "type": "ref",
       "c": 36,
-      "html": "(<a href=\"index.html#2KI-25-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 25:1–7</a>)"
+      "html": "(<a href=\"index.html?book=2KI#25-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 25:1–7</a>)"
     },
     {
       "type": "p",
@@ -17061,7 +17061,7 @@
     {
       "type": "ref",
       "c": 36,
-      "html": "(<a href=\"index.html#EZR-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 1:1–4</a>; <a href=\"index.html#ISA-45-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 45:1–25</a>)"
+      "html": "(<a href=\"index.html?book=EZR#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 1:1–4</a>; <a href=\"index.html?book=ISA#45-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 45:1–25</a>)"
     },
     {
       "type": "p",
@@ -17179,7 +17179,7 @@
     "1-14": [
       "See ",
       {
-        "html": "<a href=\"index.html#DEU-17-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 17:16</a>"
+        "html": "<a href=\"index.html?book=DEU#17-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 17:16</a>"
       }
     ],
     "1-14b": [
@@ -17258,7 +17258,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1KI-10-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:11</a>"
+        "html": "<a href=\"index.html?book=1KI#10-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:11</a>"
       },
       "."
     ],
@@ -17300,7 +17300,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-24-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:16</a>"
+        "html": "<a href=\"index.html?book=2SA#24-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:16</a>"
       },
       "."
     ],
@@ -17408,7 +17408,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1KI-7-46\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:46</a>"
+        "html": "<a href=\"index.html?book=1KI#7-46\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 7:46</a>"
       },
       "."
     ],
@@ -17422,7 +17422,7 @@
     "5-3": [
       "That is, the Feast of Tabernacles (or Booths or Shelters); see ",
       {
-        "html": "<a href=\"index.html#LEV-23-33\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:33–36</a>"
+        "html": "<a href=\"index.html?book=LEV#23-33\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:33–36</a>"
       },
       "."
     ],
@@ -17441,7 +17441,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1KI-8-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 8:8</a>"
+        "html": "<a href=\"index.html?book=1KI#8-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 8:8</a>"
       },
       "."
     ],
@@ -17454,7 +17454,7 @@
     "7-8": [
       "That is, the Feast of Tabernacles (or Booths or Shelters); see ",
       {
-        "html": "<a href=\"index.html#LEV-23-33\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:33–36</a>"
+        "html": "<a href=\"index.html?book=LEV#23-33\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 23:33–36</a>"
       },
       "."
     ],
@@ -17473,7 +17473,7 @@
       },
       "; see also ",
       {
-        "html": "<a href=\"index.html#1KI-9-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 9:8</a>"
+        "html": "<a href=\"index.html?book=1KI#9-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 9:8</a>"
       },
       "."
     ],
@@ -17509,29 +17509,29 @@
       },
       " during which no leaven may be eaten; see ",
       {
-        "html": "<a href=\"index.html#EXO-12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
+        "html": "<a href=\"index.html?book=EXO#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
       },
       "."
     ],
     "8-13b": [
       "That is, Shavuot, the late spring feast of pilgrimage to Jerusalem; it is also known as the Feast of Harvest (see ",
       {
-        "html": "<a href=\"index.html#EXO-23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a>"
+        "html": "<a href=\"index.html?book=EXO#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a>"
       },
       ") or the Feast of Pentecost (see ",
       {
-        "html": "<a href=\"index.html#ACT-2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:1</a>"
+        "html": "<a href=\"index.html?book=ACT#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:1</a>"
       },
       ")."
     ],
     "8-13c": [
       "That is, Sukkot, the autumn feast of pilgrimage to Jerusalem; also translated as the Feast of Booths or the Feast of Shelters and originally called the Feast of Ingathering (see ",
       {
-        "html": "<a href=\"index.html#EXO-23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a>"
+        "html": "<a href=\"index.html?book=EXO#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#EXO-34-22\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 34:22</a>"
+        "html": "<a href=\"index.html?book=EXO#34-22\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 34:22</a>"
       },
       ")."
     ],
@@ -17547,11 +17547,11 @@
       },
       "; see Septuagint Greek, ",
       {
-        "html": "<a href=\"index.html#2KI-14-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:22</a>"
+        "html": "<a href=\"index.html?book=2KI#14-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:22</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#2KI-16-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:6</a>"
+        "html": "<a href=\"index.html?book=2KI#16-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:6</a>"
       },
       "."
     ],
@@ -17564,7 +17564,7 @@
     "9-4": [
       "Septuagint Greek and Syriac (see also ",
       {
-        "html": "<a href=\"index.html#1KI-10-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:5</a>"
+        "html": "<a href=\"index.html?book=1KI#10-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:5</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -17594,7 +17594,7 @@
       },
       "; also in verse 11; see ",
       {
-        "html": "<a href=\"index.html#1KI-10-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:11</a>"
+        "html": "<a href=\"index.html?book=1KI#10-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 10:11</a>"
       },
       "."
     ],
@@ -17675,7 +17675,7 @@
     "10-14": [
       "Septuagint Greek and many Hebrew manuscripts (see also ",
       {
-        "html": "<a href=\"index.html#1KI-12-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:14</a>"
+        "html": "<a href=\"index.html?book=1KI#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 12:14</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -17715,11 +17715,11 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-20-24\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 20:24</a>"
+        "html": "<a href=\"index.html?book=2SA#20-24\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 20:24</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#1KI-4-6\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 4:6</a>"
+        "html": "<a href=\"index.html?book=1KI#4-6\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 4:6</a>"
       },
       "."
     ],
@@ -17764,7 +17764,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1KI-14-31\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 14:31</a>"
+        "html": "<a href=\"index.html?book=1KI#14-31\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 14:31</a>"
       },
       "."
     ],
@@ -17780,7 +17780,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1KI-14-31\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 14:31</a>"
+        "html": "<a href=\"index.html?book=1KI#14-31\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 14:31</a>"
       },
       "."
     ],
@@ -17792,11 +17792,11 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2CH-11-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 11:20</a>"
+        "html": "<a href=\"index.html?book=2CH#11-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 11:20</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#1KI-15-2\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:2</a>"
+        "html": "<a href=\"index.html?book=1KI#15-2\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:2</a>"
       },
       "."
     ],
@@ -17884,7 +17884,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1KI-15-20\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:20</a>"
+        "html": "<a href=\"index.html?book=1KI#15-20\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 15:20</a>"
       },
       "."
     ],
@@ -17915,7 +17915,7 @@
     "20-1": [
       "Some Septuagint Greek manuscripts (see also ",
       {
-        "html": "<a href=\"index.html#2CH-26-7\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 26:7</a>"
+        "html": "<a href=\"index.html?book=2CH#26-7\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 26:7</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -18037,7 +18037,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2CH-22-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 22:1</a>"
+        "html": "<a href=\"index.html?book=2CH#22-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 22:1</a>"
       },
       "."
     ],
@@ -18051,7 +18051,7 @@
     "22-2": [
       "Some Septuagint Greek manuscripts and Syriac (see also ",
       {
-        "html": "<a href=\"index.html#2KI-8-26\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 8:26</a>"
+        "html": "<a href=\"index.html?book=2KI#8-26\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 8:26</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -18094,7 +18094,7 @@
     "22-6b": [
       "Some Hebrew manuscripts, Septuagint Greek, Vulgate, and Syriac (see also ",
       {
-        "html": "<a href=\"index.html#2KI-8-29\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 8:29</a>"
+        "html": "<a href=\"index.html?book=2KI#8-29\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 8:29</a>"
       },
       "); most Hebrew manuscripts ",
       {
@@ -18110,7 +18110,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2KI-9-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 9:14</a>"
+        "html": "<a href=\"index.html?book=2KI#9-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 9:14</a>"
       },
       "."
     ],
@@ -18126,7 +18126,7 @@
       },
       "; twice in this verse; see ",
       {
-        "html": "<a href=\"index.html#2KI-11-2\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 11:2</a>"
+        "html": "<a href=\"index.html?book=2KI#11-2\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 11:2</a>"
       },
       "."
     ],
@@ -18163,7 +18163,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2KI-12-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 12:21</a>"
+        "html": "<a href=\"index.html?book=2KI#12-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 12:21</a>"
       },
       "."
     ],
@@ -18179,7 +18179,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2KI-12-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 12:21</a>"
+        "html": "<a href=\"index.html?book=2KI#12-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 12:21</a>"
       },
       "."
     ],
@@ -18204,7 +18204,7 @@
     ],
     "25-4": [
       {
-        "html": "<a href=\"index.html#DEU-24-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:16</a>"
+        "html": "<a href=\"index.html?book=DEU#24-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:16</a>"
       }
     ],
     "25-6": [
@@ -18249,7 +18249,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2KI-14-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:20</a>"
+        "html": "<a href=\"index.html?book=2KI#14-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:20</a>"
       },
       "."
     ],
@@ -18265,7 +18265,7 @@
       },
       "; throughout this chapter; see ",
       {
-        "html": "<a href=\"index.html#2KI-14-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:21</a>"
+        "html": "<a href=\"index.html?book=2KI#14-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:21</a>"
       },
       "."
     ],
@@ -18281,11 +18281,11 @@
       },
       "; see Septuagint Greek, ",
       {
-        "html": "<a href=\"index.html#2KI-14-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:22</a>"
+        "html": "<a href=\"index.html?book=2KI#14-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:22</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#2KI-16-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:6</a>"
+        "html": "<a href=\"index.html?book=2KI#16-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:6</a>"
       },
       "."
     ],
@@ -18342,7 +18342,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2KI-15-33\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 15:33</a>"
+        "html": "<a href=\"index.html?book=2KI#15-33\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 15:33</a>"
       },
       "."
     ],
@@ -18358,7 +18358,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2KI-14-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:21</a>"
+        "html": "<a href=\"index.html?book=2KI#14-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 14:21</a>"
       },
       "."
     ],
@@ -18396,14 +18396,14 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-9-12\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:12</a>"
+        "html": "<a href=\"index.html?book=1CH#9-12\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:12</a>"
       },
       "."
     ],
     "28-16": [
       "Septuagint Greek, Syriac, and Vulgate (see also ",
       {
-        "html": "<a href=\"index.html#2KI-16-7\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:7</a>"
+        "html": "<a href=\"index.html?book=2KI#16-7\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 16:7</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -18467,7 +18467,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2KI-18-2\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:2</a>"
+        "html": "<a href=\"index.html?book=2KI#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:2</a>"
       },
       "."
     ],
@@ -18485,7 +18485,7 @@
     "30-2": [
       "See ",
       {
-        "html": "<a href=\"index.html#NUM-9-9\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 9:9–12</a>"
+        "html": "<a href=\"index.html?book=NUM#9-9\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 9:9–12</a>"
       },
       "."
     ],
@@ -18496,7 +18496,7 @@
       },
       " during which no leaven may be eaten; see ",
       {
-        "html": "<a href=\"index.html#EXO-12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
+        "html": "<a href=\"index.html?book=EXO#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
       },
       "."
     ],
@@ -18645,7 +18645,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2KI-22-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:12</a>"
+        "html": "<a href=\"index.html?book=2KI#22-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:12</a>"
       },
       "."
     ],
@@ -18661,7 +18661,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2KI-22-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:12</a>"
+        "html": "<a href=\"index.html?book=2KI#22-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:12</a>"
       },
       "."
     ],
@@ -18684,7 +18684,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2KI-22-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:14</a>"
+        "html": "<a href=\"index.html?book=2KI#22-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:14</a>"
       },
       "."
     ],
@@ -18700,7 +18700,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2KI-22-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:14</a>"
+        "html": "<a href=\"index.html?book=2KI#22-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 22:14</a>"
       },
       "."
     ],
@@ -18738,7 +18738,7 @@
       },
       " during which no leaven may be eaten; see ",
       {
-        "html": "<a href=\"index.html#EXO-12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
+        "html": "<a href=\"index.html?book=EXO#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
       },
       "."
     ],
@@ -18771,7 +18771,7 @@
     "36-9": [
       "One Hebrew manuscript, some Septuagint Greek manuscripts, and Syriac (see also ",
       {
-        "html": "<a href=\"index.html#2KI-24-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:8</a>"
+        "html": "<a href=\"index.html?book=2KI#24-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:8</a>"
       },
       "); most Hebrew manuscripts ",
       {
@@ -18823,11 +18823,11 @@
     "36-21": [
       "See ",
       {
-        "html": "<a href=\"index.html#JER-25-12\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 25:12</a>"
+        "html": "<a href=\"index.html?book=JER#25-12\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 25:12</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#JER-29-10\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 29:10</a>"
+        "html": "<a href=\"index.html?book=JER#29-10\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 29:10</a>"
       },
       "."
     ]

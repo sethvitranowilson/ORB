@@ -22,7 +22,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#JUD-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jude 1:1–2</a>)"
+      "html": "(<a href=\"index.html?book=JUD#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jude 1:1–2</a>)"
     },
     {
       "type": "p",
@@ -95,7 +95,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#PHP-1-12\" rel=\"noopener noreferrer\" target=\"_blank\">Philippians 1:12–20</a>)"
+      "html": "(<a href=\"index.html?book=PHP#1-12\" rel=\"noopener noreferrer\" target=\"_blank\">Philippians 1:12–20</a>)"
     },
     {
       "type": "p",
@@ -511,7 +511,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#GAL-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Galatians 3:1–9</a>)"
+      "html": "(<a href=\"index.html?book=GAL#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Galatians 3:1–9</a>)"
     },
     {
       "type": "p",
@@ -660,7 +660,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"index.html#PSA-64-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 64:1–10</a>)"
+      "html": "(<a href=\"index.html?book=PSA#64-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 64:1–10</a>)"
     },
     {
       "type": "p",
@@ -1025,7 +1025,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"index.html#PRO-27-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 27:1</a>)"
+      "html": "(<a href=\"index.html?book=PRO#27-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 27:1</a>)"
     },
     {
       "type": "p",
@@ -1084,7 +1084,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"index.html#PRO-23-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 23:1–5</a>; <a href=\"index.html#1TI-6-17\" rel=\"noopener noreferrer\" target=\"_blank\">1 Timothy 6:17–19</a>)"
+      "html": "(<a href=\"index.html?book=PRO#23-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 23:1–5</a>; <a href=\"index.html?book=1TI#6-17\" rel=\"noopener noreferrer\" target=\"_blank\">1 Timothy 6:17–19</a>)"
     },
     {
       "type": "p",
@@ -1162,7 +1162,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"index.html#JOB-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Job 1:1–5</a>)"
+      "html": "(<a href=\"index.html?book=JOB#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Job 1:1–5</a>)"
     },
     {
       "type": "p",
@@ -1391,25 +1391,25 @@
     ],
     "2-8": [
       {
-        "html": "<a href=\"index.html#LEV-19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>"
+        "html": "<a href=\"index.html?book=LEV#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>"
       }
     ],
     "2-11": [
       {
-        "html": "<a href=\"index.html#EXO-20-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:14</a>"
+        "html": "<a href=\"index.html?book=EXO#20-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:14</a>"
       },
       "; ",
       {
-        "html": "<a href=\"index.html#DEU-5-18\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:18</a>"
+        "html": "<a href=\"index.html?book=DEU#5-18\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:18</a>"
       }
     ],
     "2-11b": [
       {
-        "html": "<a href=\"index.html#EXO-20-13\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:13</a>"
+        "html": "<a href=\"index.html?book=EXO#20-13\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:13</a>"
       },
       "; ",
       {
-        "html": "<a href=\"index.html#DEU-5-17\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:17</a>"
+        "html": "<a href=\"index.html?book=DEU#5-17\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:17</a>"
       }
     ],
     "2-17": [
@@ -1435,13 +1435,13 @@
     ],
     "2-23": [
       {
-        "html": "<a href=\"index.html#GEN-15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>"
+        "html": "<a href=\"index.html?book=GEN#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 15:6</a>"
       }
     ],
     "2-23b": [
       "See ",
       {
-        "html": "<a href=\"index.html#ISA-41-8\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 41:8</a>"
+        "html": "<a href=\"index.html?book=ISA#41-8\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 41:8</a>"
       },
       "."
     ],
@@ -1476,7 +1476,7 @@
     "4-4": [
       "See ",
       {
-        "html": "<a href=\"index.html#HOS-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 3:1</a>"
+        "html": "<a href=\"index.html?book=HOS#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 3:1</a>"
       },
       "."
     ],
@@ -1496,7 +1496,7 @@
     ],
     "4-6": [
       {
-        "html": "<a href=\"index.html#PRO-3-34\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 3:34</a>"
+        "html": "<a href=\"index.html?book=PRO#3-34\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 3:34</a>"
       },
       " (see also Septuagint Greek)"
     ],

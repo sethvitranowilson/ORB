@@ -27,7 +27,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#RUT-4-18\" rel=\"noopener noreferrer\" target=\"_blank\">Ruth 4:18–22</a>; <a href=\"index.html#LUK-3-23\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:23–38</a>)"
+      "html": "(<a href=\"index.html?book=RUT#4-18\" rel=\"noopener noreferrer\" target=\"_blank\">Ruth 4:18–22</a>; <a href=\"index.html?book=LUK#3-23\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:23–38</a>)"
     },
     {
       "type": "p",
@@ -955,7 +955,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#ISA-7-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 7:10–16</a>; <a href=\"index.html#LUK-2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 2:1–7</a>)"
+      "html": "(<a href=\"index.html?book=ISA#7-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 7:10–16</a>; <a href=\"index.html?book=LUK#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 2:1–7</a>)"
     },
     {
       "type": "p",
@@ -1156,7 +1156,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#MIC-5-1\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 5:1–6</a>)"
+      "html": "(<a href=\"index.html?book=MIC#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 5:1–6</a>)"
     },
     {
       "type": "p",
@@ -1383,7 +1383,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#HOS-11-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 11:1–7</a>)"
+      "html": "(<a href=\"index.html?book=HOS#11-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 11:1–7</a>)"
     },
     {
       "type": "p",
@@ -1446,7 +1446,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#JER-31-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 31:1–25</a>)"
+      "html": "(<a href=\"index.html?book=JER#31-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 31:1–25</a>)"
     },
     {
       "type": "p",
@@ -1549,7 +1549,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#LUK-2-39\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 2:39–40</a>)"
+      "html": "(<a href=\"index.html?book=LUK#2-39\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 2:39–40</a>)"
     },
     {
       "type": "p",
@@ -1643,7 +1643,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"index.html#ISA-40-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:1–5</a>; <a href=\"index.html#MRK-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:1–8</a>; <a href=\"index.html#LUK-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:1–20</a>; <a href=\"index.html#JHN-1-19\" rel=\"noopener noreferrer\" target=\"_blank\">John 1:19–28</a>)"
+      "html": "(<a href=\"index.html?book=ISA#40-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:1–5</a>; <a href=\"index.html?book=MRK#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:1–8</a>; <a href=\"index.html?book=LUK#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:1–20</a>; <a href=\"index.html?book=JHN#1-19\" rel=\"noopener noreferrer\" target=\"_blank\">John 1:19–28</a>)"
     },
     {
       "type": "p",
@@ -1852,7 +1852,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"index.html#MRK-1-9\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:9–11</a>; <a href=\"index.html#LUK-3-21\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:21–22</a>; <a href=\"index.html#JHN-1-29\" rel=\"noopener noreferrer\" target=\"_blank\">John 1:29–34</a>)"
+      "html": "(<a href=\"index.html?book=MRK#1-9\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:9–11</a>; <a href=\"index.html?book=LUK#3-21\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:21–22</a>; <a href=\"index.html?book=JHN#1-29\" rel=\"noopener noreferrer\" target=\"_blank\">John 1:29–34</a>)"
     },
     {
       "type": "p",
@@ -1958,7 +1958,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"index.html#MRK-1-12\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:12–13</a>; <a href=\"index.html#LUK-4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 4:1–13</a>)"
+      "html": "(<a href=\"index.html?book=MRK#1-12\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:12–13</a>; <a href=\"index.html?book=LUK#4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 4:1–13</a>)"
     },
     {
       "type": "p",
@@ -2217,7 +2217,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"index.html#ISA-9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 9:1–7</a>; <a href=\"index.html#MRK-1-14\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:14–15</a>; <a href=\"index.html#LUK-4-14\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 4:14–15</a>)"
+      "html": "(<a href=\"index.html?book=ISA#9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 9:1–7</a>; <a href=\"index.html?book=MRK#1-14\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:14–15</a>; <a href=\"index.html?book=LUK#4-14\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 4:14–15</a>)"
     },
     {
       "type": "p",
@@ -2393,7 +2393,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"index.html#MRK-1-16\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:16–20</a>; <a href=\"index.html#LUK-5-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 5:1–11</a>; <a href=\"index.html#JHN-1-35\" rel=\"noopener noreferrer\" target=\"_blank\">John 1:35–42</a>)"
+      "html": "(<a href=\"index.html?book=MRK#1-16\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:16–20</a>; <a href=\"index.html?book=LUK#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 5:1–11</a>; <a href=\"index.html?book=JHN#1-35\" rel=\"noopener noreferrer\" target=\"_blank\">John 1:35–42</a>)"
     },
     {
       "type": "p",
@@ -2500,7 +2500,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"index.html#MRK-3-7\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 3:7–12</a>; <a href=\"index.html#LUK-6-17\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:17–19</a>)"
+      "html": "(<a href=\"index.html?book=MRK#3-7\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 3:7–12</a>; <a href=\"index.html?book=LUK#6-17\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:17–19</a>)"
     },
     {
       "type": "p",
@@ -2594,7 +2594,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"index.html#PSA-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 1:1–6</a>; <a href=\"index.html#LUK-6-20\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:20–23</a>)"
+      "html": "(<a href=\"index.html?book=PSA#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 1:1–6</a>; <a href=\"index.html?book=LUK#6-20\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:20–23</a>)"
     },
     {
       "type": "p",
@@ -2824,7 +2824,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"index.html#MRK-9-49\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:49–50</a>; <a href=\"index.html#LUK-14-34\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 14:34–35</a>; <a href=\"index.html#PHP-2-12\" rel=\"noopener noreferrer\" target=\"_blank\">Philippians 2:12–18</a>)"
+      "html": "(<a href=\"index.html?book=MRK#9-49\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:49–50</a>; <a href=\"index.html?book=LUK#14-34\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 14:34–35</a>; <a href=\"index.html?book=PHP#2-12\" rel=\"noopener noreferrer\" target=\"_blank\">Philippians 2:12–18</a>)"
     },
     {
       "type": "p",
@@ -2929,7 +2929,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"index.html#LUK-12-57\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:57–59</a>)"
+      "html": "(<a href=\"index.html?book=LUK#12-57\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:57–59</a>)"
     },
     {
       "type": "p",
@@ -3019,7 +3019,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"index.html#LEV-18-1\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:1–30</a>)"
+      "html": "(<a href=\"index.html?book=LEV#18-1\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:1–30</a>)"
     },
     {
       "type": "p",
@@ -3067,7 +3067,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"index.html#DEU-24-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:1–5</a>; <a href=\"index.html#LUK-16-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 16:18</a>)"
+      "html": "(<a href=\"index.html?book=DEU#24-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:1–5</a>; <a href=\"index.html?book=LUK#16-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 16:18</a>)"
     },
     {
       "type": "p",
@@ -3109,7 +3109,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"index.html#NUM-30-1\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 30:1–16</a>)"
+      "html": "(<a href=\"index.html?book=NUM#30-1\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 30:1–16</a>)"
     },
     {
       "type": "p",
@@ -3165,7 +3165,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"index.html#LEV-24-17\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 24:17–23</a>; <a href=\"index.html#LUK-6-27\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:27–36</a>)"
+      "html": "(<a href=\"index.html?book=LEV#24-17\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 24:17–23</a>; <a href=\"index.html?book=LUK#6-27\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:27–36</a>)"
     },
     {
       "type": "p",
@@ -3279,7 +3279,7 @@
     {
       "type": "ref",
       "c": 6,
-      "html": "(<a href=\"index.html#DEU-15-7\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 15:7–11</a>)"
+      "html": "(<a href=\"index.html?book=DEU#15-7\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 15:7–11</a>)"
     },
     {
       "type": "p",
@@ -3341,7 +3341,7 @@
     {
       "type": "ref",
       "c": 6,
-      "html": "(<a href=\"index.html#LUK-11-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 11:1–4</a>)"
+      "html": "(<a href=\"index.html?book=LUK#11-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 11:1–4</a>)"
     },
     {
       "type": "p",
@@ -3581,7 +3581,7 @@
     {
       "type": "ref",
       "c": 6,
-      "html": "(<a href=\"index.html#LUK-12-32\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:32–34</a>)"
+      "html": "(<a href=\"index.html?book=LUK#12-32\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:32–34</a>)"
     },
     {
       "type": "p",
@@ -3624,7 +3624,7 @@
     {
       "type": "ref",
       "c": 6,
-      "html": "(<a href=\"index.html#LUK-11-33\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 11:33–36</a>)"
+      "html": "(<a href=\"index.html?book=LUK#11-33\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 11:33–36</a>)"
     },
     {
       "type": "p",
@@ -3680,7 +3680,7 @@
     {
       "type": "ref",
       "c": 6,
-      "html": "(<a href=\"index.html#LUK-12-22\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:22–31</a>)"
+      "html": "(<a href=\"index.html?book=LUK#12-22\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:22–31</a>)"
     },
     {
       "type": "p",
@@ -3793,7 +3793,7 @@
     {
       "type": "ref",
       "c": 7,
-      "html": "(<a href=\"index.html#LUK-6-37\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:37–42</a>; <a href=\"index.html#ROM-14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 14:1–12</a>)"
+      "html": "(<a href=\"index.html?book=LUK#6-37\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:37–42</a>; <a href=\"index.html?book=ROM#14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 14:1–12</a>)"
     },
     {
       "type": "p",
@@ -3870,7 +3870,7 @@
     {
       "type": "ref",
       "c": 7,
-      "html": "(<a href=\"index.html#LUK-11-5\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 11:5–13</a>)"
+      "html": "(<a href=\"index.html?book=LUK#11-5\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 11:5–13</a>)"
     },
     {
       "type": "p",
@@ -3942,7 +3942,7 @@
     {
       "type": "ref",
       "c": 7,
-      "html": "(<a href=\"index.html#LUK-13-22\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 13:22–30</a>)"
+      "html": "(<a href=\"index.html?book=LUK#13-22\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 13:22–30</a>)"
     },
     {
       "type": "p",
@@ -3976,7 +3976,7 @@
     {
       "type": "ref",
       "c": 7,
-      "html": "(<a href=\"index.html#LUK-6-43\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:43–45</a>)"
+      "html": "(<a href=\"index.html?book=LUK#6-43\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:43–45</a>)"
     },
     {
       "type": "p",
@@ -4063,7 +4063,7 @@
     {
       "type": "ref",
       "c": 7,
-      "html": "(<a href=\"index.html#LUK-6-46\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:46–49</a>)"
+      "html": "(<a href=\"index.html?book=LUK#6-46\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:46–49</a>)"
     },
     {
       "type": "p",
@@ -4156,7 +4156,7 @@
     {
       "type": "ref",
       "c": 8,
-      "html": "(<a href=\"index.html#LEV-14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 14:1–32</a>; <a href=\"index.html#MRK-1-40\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:40–45</a>; <a href=\"index.html#LUK-5-12\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 5:12–16</a>)"
+      "html": "(<a href=\"index.html?book=LEV#14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 14:1–32</a>; <a href=\"index.html?book=MRK#1-40\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:40–45</a>; <a href=\"index.html?book=LUK#5-12\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 5:12–16</a>)"
     },
     {
       "type": "p",
@@ -4241,7 +4241,7 @@
     {
       "type": "ref",
       "c": 8,
-      "html": "(<a href=\"index.html#LUK-7-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 7:1–10</a>; <a href=\"index.html#JHN-4-43\" rel=\"noopener noreferrer\" target=\"_blank\">John 4:43–54</a>)"
+      "html": "(<a href=\"index.html?book=LUK#7-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 7:1–10</a>; <a href=\"index.html?book=JHN#4-43\" rel=\"noopener noreferrer\" target=\"_blank\">John 4:43–54</a>)"
     },
     {
       "type": "p",
@@ -4388,7 +4388,7 @@
     {
       "type": "ref",
       "c": 8,
-      "html": "(<a href=\"index.html#MRK-1-29\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:29–34</a>; <a href=\"index.html#LUK-4-38\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 4:38–41</a>)"
+      "html": "(<a href=\"index.html?book=MRK#1-29\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:29–34</a>; <a href=\"index.html?book=LUK#4-38\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 4:38–41</a>)"
     },
     {
       "type": "p",
@@ -4486,7 +4486,7 @@
     {
       "type": "ref",
       "c": 8,
-      "html": "(<a href=\"index.html#LUK-9-57\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:57–62</a>; <a href=\"index.html#LUK-14-25\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 14:25–33</a>; <a href=\"index.html#JHN-6-59\" rel=\"noopener noreferrer\" target=\"_blank\">John 6:59–66</a>)"
+      "html": "(<a href=\"index.html?book=LUK#9-57\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:57–62</a>; <a href=\"index.html?book=LUK#14-25\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 14:25–33</a>; <a href=\"index.html?book=JHN#6-59\" rel=\"noopener noreferrer\" target=\"_blank\">John 6:59–66</a>)"
     },
     {
       "type": "p",
@@ -4583,7 +4583,7 @@
     {
       "type": "ref",
       "c": 8,
-      "html": "(<a href=\"index.html#PSA-107-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 107:1–43</a>; <a href=\"index.html#MRK-4-35\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:35–41</a>; <a href=\"index.html#LUK-8-22\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:22–25</a>)"
+      "html": "(<a href=\"index.html?book=PSA#107-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 107:1–43</a>; <a href=\"index.html?book=MRK#4-35\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:35–41</a>; <a href=\"index.html?book=LUK#8-22\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:22–25</a>)"
     },
     {
       "type": "p",
@@ -4658,7 +4658,7 @@
     {
       "type": "ref",
       "c": 8,
-      "html": "(<a href=\"index.html#MRK-5-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 5:1–20</a>; <a href=\"index.html#LUK-8-26\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:26–39</a>)"
+      "html": "(<a href=\"index.html?book=MRK#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 5:1–20</a>; <a href=\"index.html?book=LUK#8-26\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:26–39</a>)"
     },
     {
       "type": "p",
@@ -4776,7 +4776,7 @@
     {
       "type": "ref",
       "c": 9,
-      "html": "(<a href=\"index.html#MRK-2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 2:1–12</a>; <a href=\"index.html#LUK-5-17\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 5:17–26</a>)"
+      "html": "(<a href=\"index.html?book=MRK#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 2:1–12</a>; <a href=\"index.html?book=LUK#5-17\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 5:17–26</a>)"
     },
     {
       "type": "p",
@@ -4901,7 +4901,7 @@
     {
       "type": "ref",
       "c": 9,
-      "html": "(<a href=\"index.html#MRK-2-13\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 2:13–17</a>; <a href=\"index.html#LUK-5-27\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 5:27–32</a>)"
+      "html": "(<a href=\"index.html?book=MRK#2-13\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 2:13–17</a>; <a href=\"index.html?book=LUK#5-27\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 5:27–32</a>)"
     },
     {
       "type": "p",
@@ -4999,7 +4999,7 @@
     {
       "type": "ref",
       "c": 9,
-      "html": "(<a href=\"index.html#MRK-2-18\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 2:18–20</a>; <a href=\"index.html#LUK-5-33\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 5:33–35</a>)"
+      "html": "(<a href=\"index.html?book=MRK#2-18\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 2:18–20</a>; <a href=\"index.html?book=LUK#5-33\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 5:33–35</a>)"
     },
     {
       "type": "p",
@@ -5057,7 +5057,7 @@
     {
       "type": "ref",
       "c": 9,
-      "html": "(<a href=\"index.html#MRK-2-21\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 2:21–22</a>; <a href=\"index.html#LUK-5-36\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 5:36–39</a>)"
+      "html": "(<a href=\"index.html?book=MRK#2-21\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 2:21–22</a>; <a href=\"index.html?book=LUK#5-36\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 5:36–39</a>)"
     },
     {
       "type": "p",
@@ -5106,7 +5106,7 @@
     {
       "type": "ref",
       "c": 9,
-      "html": "(<a href=\"index.html#MRK-5-21\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 5:21–43</a>; <a href=\"index.html#LUK-8-40\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:40–56</a>)"
+      "html": "(<a href=\"index.html?book=MRK#5-21\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 5:21–43</a>; <a href=\"index.html?book=LUK#8-40\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:40–56</a>)"
     },
     {
       "type": "p",
@@ -5236,7 +5236,7 @@
     {
       "type": "ref",
       "c": 9,
-      "html": "(<a href=\"index.html#MRK-7-31\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:31–37</a>)"
+      "html": "(<a href=\"index.html?book=MRK#7-31\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:31–37</a>)"
     },
     {
       "type": "p",
@@ -5370,7 +5370,7 @@
     {
       "type": "ref",
       "c": 9,
-      "html": "(<a href=\"index.html#LUK-10-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 10:1–12</a>)"
+      "html": "(<a href=\"index.html?book=LUK#10-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 10:1–12</a>)"
     },
     {
       "type": "p",
@@ -5427,7 +5427,7 @@
     {
       "type": "ref",
       "c": 10,
-      "html": "(<a href=\"index.html#MRK-3-13\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 3:13–19</a>; <a href=\"index.html#LUK-6-12\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:12–16</a>)"
+      "html": "(<a href=\"index.html?book=MRK#3-13\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 3:13–19</a>; <a href=\"index.html?book=LUK#6-12\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:12–16</a>)"
     },
     {
       "type": "p",
@@ -5564,7 +5564,7 @@
     {
       "type": "ref",
       "c": 10,
-      "html": "(<a href=\"index.html#MRK-6-7\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:7–13</a>; <a href=\"index.html#LUK-9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:1–6</a>)"
+      "html": "(<a href=\"index.html?book=MRK#6-7\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:7–13</a>; <a href=\"index.html?book=LUK#9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:1–6</a>)"
     },
     {
       "type": "p",
@@ -5686,7 +5686,7 @@
     {
       "type": "ref",
       "c": 10,
-      "html": "(<a href=\"index.html#2TI-1-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Timothy 1:3–12</a>)"
+      "html": "(<a href=\"index.html?book=2TI#1-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Timothy 1:3–12</a>)"
     },
     {
       "type": "p",
@@ -5795,7 +5795,7 @@
     {
       "type": "ref",
       "c": 10,
-      "html": "(<a href=\"index.html#LUK-12-4\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:4–7</a>)"
+      "html": "(<a href=\"index.html?book=LUK#12-4\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:4–7</a>)"
     },
     {
       "type": "p",
@@ -5878,7 +5878,7 @@
     {
       "type": "ref",
       "c": 10,
-      "html": "(<a href=\"index.html#LUK-12-8\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:8–12</a>)"
+      "html": "(<a href=\"index.html?book=LUK#12-8\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:8–12</a>)"
     },
     {
       "type": "p",
@@ -5912,7 +5912,7 @@
     {
       "type": "ref",
       "c": 10,
-      "html": "(<a href=\"index.html#MIC-7-1\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 7:1–6</a>; <a href=\"index.html#LUK-12-49\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:49–53</a>)"
+      "html": "(<a href=\"index.html?book=MIC#7-1\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 7:1–6</a>; <a href=\"index.html?book=LUK#12-49\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:49–53</a>)"
     },
     {
       "type": "p",
@@ -6028,7 +6028,7 @@
     {
       "type": "ref",
       "c": 10,
-      "html": "(<a href=\"index.html#2KI-4-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 4:8–17</a>)"
+      "html": "(<a href=\"index.html?book=2KI#4-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 4:8–17</a>)"
     },
     {
       "type": "p",
@@ -6074,7 +6074,7 @@
     {
       "type": "ref",
       "c": 11,
-      "html": "(<a href=\"index.html#LUK-7-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 7:18–23</a>)"
+      "html": "(<a href=\"index.html?book=LUK#7-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 7:18–23</a>)"
     },
     {
       "type": "p",
@@ -6194,7 +6194,7 @@
     {
       "type": "ref",
       "c": 11,
-      "html": "(<a href=\"index.html#MAL-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 3:1–5</a>; <a href=\"index.html#LUK-7-24\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 7:24–35</a>)"
+      "html": "(<a href=\"index.html?book=MAL#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 3:1–5</a>; <a href=\"index.html?book=LUK#7-24\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 7:24–35</a>)"
     },
     {
       "type": "p",
@@ -6430,7 +6430,7 @@
     {
       "type": "ref",
       "c": 11,
-      "html": "(<a href=\"index.html#LUK-10-13\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 10:13–16</a>)"
+      "html": "(<a href=\"index.html?book=LUK#10-13\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 10:13–16</a>)"
     },
     {
       "type": "p",
@@ -6501,7 +6501,7 @@
     {
       "type": "ref",
       "c": 11,
-      "html": "(<a href=\"index.html#LUK-10-21\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 10:21–24</a>)"
+      "html": "(<a href=\"index.html?book=LUK#10-21\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 10:21–24</a>)"
     },
     {
       "type": "p",
@@ -6578,7 +6578,7 @@
     {
       "type": "ref",
       "c": 12,
-      "html": "(<a href=\"index.html#1SA-21-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 21:1–7</a>; <a href=\"index.html#MRK-2-23\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 2:23–28</a>; <a href=\"index.html#LUK-6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:1–5</a>)"
+      "html": "(<a href=\"index.html?book=1SA#21-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 21:1–7</a>; <a href=\"index.html?book=MRK#2-23\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 2:23–28</a>; <a href=\"index.html?book=LUK#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:1–5</a>)"
     },
     {
       "type": "p",
@@ -6699,7 +6699,7 @@
     {
       "type": "ref",
       "c": 12,
-      "html": "(<a href=\"index.html#MRK-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 3:1–6</a>; <a href=\"index.html#LUK-6-6\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:6–11</a>)"
+      "html": "(<a href=\"index.html?book=MRK#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 3:1–6</a>; <a href=\"index.html?book=LUK#6-6\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:6–11</a>)"
     },
     {
       "type": "p",
@@ -6787,7 +6787,7 @@
     {
       "type": "ref",
       "c": 12,
-      "html": "(<a href=\"index.html#ISA-42-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 42:1–9</a>)"
+      "html": "(<a href=\"index.html?book=ISA#42-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 42:1–9</a>)"
     },
     {
       "type": "p",
@@ -6974,7 +6974,7 @@
     {
       "type": "ref",
       "c": 12,
-      "html": "(<a href=\"index.html#MRK-3-20\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 3:20–27</a>; <a href=\"index.html#LUK-11-14\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 11:14–23</a>)"
+      "html": "(<a href=\"index.html?book=MRK#3-20\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 3:20–27</a>; <a href=\"index.html?book=LUK#11-14\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 11:14–23</a>)"
     },
     {
       "type": "p",
@@ -7103,7 +7103,7 @@
     {
       "type": "ref",
       "c": 12,
-      "html": "(<a href=\"index.html#MRK-3-28\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 3:28–30</a>)"
+      "html": "(<a href=\"index.html?book=MRK#3-28\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 3:28–30</a>)"
     },
     {
       "type": "p",
@@ -7137,7 +7137,7 @@
     {
       "type": "ref",
       "c": 12,
-      "html": "(<a href=\"index.html#LUK-6-43\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:43–45</a>)"
+      "html": "(<a href=\"index.html?book=LUK#6-43\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:43–45</a>)"
     },
     {
       "type": "p",
@@ -7192,7 +7192,7 @@
     {
       "type": "ref",
       "c": 12,
-      "html": "(<a href=\"index.html#JON-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jonah 3:1–10</a>; <a href=\"index.html#LUK-11-29\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 11:29–32</a>)"
+      "html": "(<a href=\"index.html?book=JON#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jonah 3:1–10</a>; <a href=\"index.html?book=LUK#11-29\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 11:29–32</a>)"
     },
     {
       "type": "p",
@@ -7286,7 +7286,7 @@
     {
       "type": "ref",
       "c": 12,
-      "html": "(<a href=\"index.html#LUK-11-24\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 11:24–26</a>)"
+      "html": "(<a href=\"index.html?book=LUK#11-24\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 11:24–26</a>)"
     },
     {
       "type": "p",
@@ -7331,7 +7331,7 @@
     {
       "type": "ref",
       "c": 12,
-      "html": "(<a href=\"index.html#MRK-3-31\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 3:31–35</a>; <a href=\"index.html#LUK-8-19\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:19–21</a>)"
+      "html": "(<a href=\"index.html?book=MRK#3-31\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 3:31–35</a>; <a href=\"index.html?book=LUK#8-19\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:19–21</a>)"
     },
     {
       "type": "p",
@@ -7401,7 +7401,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#MRK-4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:1–9</a>; <a href=\"index.html#LUK-8-4\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:4–8</a>)"
+      "html": "(<a href=\"index.html?book=MRK#4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:1–9</a>; <a href=\"index.html?book=LUK#8-4\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:4–8</a>)"
     },
     {
       "type": "p",
@@ -7539,7 +7539,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#ISA-6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 6:1–13</a>; <a href=\"index.html#MRK-4-10\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:10–12</a>; <a href=\"index.html#LUK-8-9\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:9–10</a>)"
+      "html": "(<a href=\"index.html?book=ISA#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 6:1–13</a>; <a href=\"index.html?book=MRK#4-10\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:10–12</a>; <a href=\"index.html?book=LUK#8-9\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:9–10</a>)"
     },
     {
       "type": "p",
@@ -7777,7 +7777,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#MRK-4-13\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:13–20</a>; <a href=\"index.html#LUK-8-11\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:11–15</a>)"
+      "html": "(<a href=\"index.html?book=MRK#4-13\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:13–20</a>; <a href=\"index.html?book=LUK#8-11\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:11–15</a>)"
     },
     {
       "type": "p",
@@ -7862,7 +7862,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#EZK-17-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 17:1–10</a>)"
+      "html": "(<a href=\"index.html?book=EZK#17-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 17:1–10</a>)"
     },
     {
       "type": "p",
@@ -7961,7 +7961,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#MRK-4-30\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:30–34</a>; <a href=\"index.html#LUK-13-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 13:18–19</a>)"
+      "html": "(<a href=\"index.html?book=MRK#4-30\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:30–34</a>; <a href=\"index.html?book=LUK#13-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 13:18–19</a>)"
     },
     {
       "type": "p",
@@ -7995,7 +7995,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#LUK-13-20\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 13:20–21</a>)"
+      "html": "(<a href=\"index.html?book=LUK#13-20\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 13:20–21</a>)"
     },
     {
       "type": "p",
@@ -8024,7 +8024,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#PSA-78-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 78:1–72</a>)"
+      "html": "(<a href=\"index.html?book=PSA#78-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 78:1–72</a>)"
     },
     {
       "type": "p",
@@ -8085,7 +8085,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#ZEP-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Zephaniah 1:1–6</a>)"
+      "html": "(<a href=\"index.html?book=ZEP#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Zephaniah 1:1–6</a>)"
     },
     {
       "type": "p",
@@ -8322,7 +8322,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#MRK-6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:1–6</a>; <a href=\"index.html#LUK-4-16\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 4:16–30</a>)"
+      "html": "(<a href=\"index.html?book=MRK#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:1–6</a>; <a href=\"index.html?book=LUK#4-16\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 4:16–30</a>)"
     },
     {
       "type": "p",
@@ -8427,7 +8427,7 @@
     {
       "type": "ref",
       "c": 14,
-      "html": "(<a href=\"index.html#MRK-6-14\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:14–29</a>; <a href=\"index.html#LUK-9-7\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:7–9</a>)"
+      "html": "(<a href=\"index.html?book=MRK#6-14\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:14–29</a>; <a href=\"index.html?book=LUK#9-7\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:7–9</a>)"
     },
     {
       "type": "p",
@@ -8645,7 +8645,7 @@
     {
       "type": "ref",
       "c": 14,
-      "html": "(<a href=\"index.html#MRK-6-30\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:30–44</a>; <a href=\"index.html#LUK-9-10\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:10–17</a>; <a href=\"index.html#JHN-6-1\" rel=\"noopener noreferrer\" target=\"_blank\">John 6:1–15</a>)"
+      "html": "(<a href=\"index.html?book=MRK#6-30\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:30–44</a>; <a href=\"index.html?book=LUK#9-10\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:10–17</a>; <a href=\"index.html?book=JHN#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">John 6:1–15</a>)"
     },
     {
       "type": "p",
@@ -8781,7 +8781,7 @@
     {
       "type": "ref",
       "c": 14,
-      "html": "(<a href=\"index.html#MRK-6-45\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:45–52</a>; <a href=\"index.html#JHN-6-16\" rel=\"noopener noreferrer\" target=\"_blank\">John 6:16–21</a>)"
+      "html": "(<a href=\"index.html?book=MRK#6-45\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:45–52</a>; <a href=\"index.html?book=JHN#6-16\" rel=\"noopener noreferrer\" target=\"_blank\">John 6:16–21</a>)"
     },
     {
       "type": "p",
@@ -8975,7 +8975,7 @@
     {
       "type": "ref",
       "c": 14,
-      "html": "(<a href=\"index.html#MRK-6-53\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:53–56</a>)"
+      "html": "(<a href=\"index.html?book=MRK#6-53\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:53–56</a>)"
     },
     {
       "type": "p",
@@ -9019,7 +9019,7 @@
     {
       "type": "ref",
       "c": 15,
-      "html": "(<a href=\"index.html#MRK-7-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:1–13</a>)"
+      "html": "(<a href=\"index.html?book=MRK#7-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:1–13</a>)"
     },
     {
       "type": "p",
@@ -9167,7 +9167,7 @@
     {
       "type": "ref",
       "c": 15,
-      "html": "(<a href=\"index.html#MRK-7-14\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:14–23</a>)"
+      "html": "(<a href=\"index.html?book=MRK#7-14\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:14–23</a>)"
     },
     {
       "type": "p",
@@ -9304,7 +9304,7 @@
     {
       "type": "ref",
       "c": 15,
-      "html": "(<a href=\"index.html#MRK-7-24\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:24–30</a>)"
+      "html": "(<a href=\"index.html?book=MRK#7-24\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:24–30</a>)"
     },
     {
       "type": "p",
@@ -9450,7 +9450,7 @@
     {
       "type": "ref",
       "c": 15,
-      "html": "(<a href=\"index.html#2KI-4-42\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 4:42–44</a>; <a href=\"index.html#MRK-8-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 8:1–10</a>)"
+      "html": "(<a href=\"index.html?book=2KI#4-42\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 4:42–44</a>; <a href=\"index.html?book=MRK#8-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 8:1–10</a>)"
     },
     {
       "type": "p",
@@ -9614,7 +9614,7 @@
     {
       "type": "ref",
       "c": 16,
-      "html": "(<a href=\"index.html#MRK-8-11\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 8:11–13</a>; <a href=\"index.html#LUK-12-54\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:54–56</a>)"
+      "html": "(<a href=\"index.html?book=MRK#8-11\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 8:11–13</a>; <a href=\"index.html?book=LUK#12-54\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:54–56</a>)"
     },
     {
       "type": "p",
@@ -9684,7 +9684,7 @@
     {
       "type": "ref",
       "c": 16,
-      "html": "(<a href=\"index.html#MRK-8-14\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 8:14–21</a>; <a href=\"index.html#LUK-12-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:1–3</a>)"
+      "html": "(<a href=\"index.html?book=MRK#8-14\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 8:14–21</a>; <a href=\"index.html?book=LUK#12-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:1–3</a>)"
     },
     {
       "type": "p",
@@ -9793,7 +9793,7 @@
     {
       "type": "ref",
       "c": 16,
-      "html": "(<a href=\"index.html#MRK-8-27\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 8:27–30</a>; <a href=\"index.html#LUK-9-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:18–20</a>; <a href=\"index.html#JHN-6-67\" rel=\"noopener noreferrer\" target=\"_blank\">John 6:67–71</a>)"
+      "html": "(<a href=\"index.html?book=MRK#8-27\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 8:27–30</a>; <a href=\"index.html?book=LUK#9-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:18–20</a>; <a href=\"index.html?book=JHN#6-67\" rel=\"noopener noreferrer\" target=\"_blank\">John 6:67–71</a>)"
     },
     {
       "type": "p",
@@ -9987,7 +9987,7 @@
     {
       "type": "ref",
       "c": 16,
-      "html": "(<a href=\"index.html#MRK-8-31\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 8:31–33</a>; <a href=\"index.html#LUK-9-21\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:21–22</a>)"
+      "html": "(<a href=\"index.html?book=MRK#8-31\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 8:31–33</a>; <a href=\"index.html?book=LUK#9-21\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:21–22</a>)"
     },
     {
       "type": "p",
@@ -10059,7 +10059,7 @@
     {
       "type": "ref",
       "c": 16,
-      "html": "(<a href=\"index.html#MRK-8-34\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 8:34–38</a>; <a href=\"index.html#LUK-9-23\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:23–27</a>)"
+      "html": "(<a href=\"index.html?book=MRK#8-34\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 8:34–38</a>; <a href=\"index.html?book=LUK#9-23\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:23–27</a>)"
     },
     {
       "type": "p",
@@ -10122,7 +10122,7 @@
     {
       "type": "ref",
       "c": 17,
-      "html": "(<a href=\"index.html#MRK-9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:1–13</a>; <a href=\"index.html#LUK-9-28\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:28–36</a>; <a href=\"index.html#2PE-1-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 1:16–21</a>)"
+      "html": "(<a href=\"index.html?book=MRK#9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:1–13</a>; <a href=\"index.html?book=LUK#9-28\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:28–36</a>; <a href=\"index.html?book=2PE#1-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 1:16–21</a>)"
     },
     {
       "type": "p",
@@ -10358,7 +10358,7 @@
     {
       "type": "ref",
       "c": 17,
-      "html": "(<a href=\"index.html#MRK-9-14\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:14–29</a>; <a href=\"index.html#LUK-9-37\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:37–42</a>)"
+      "html": "(<a href=\"index.html?book=MRK#9-14\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:14–29</a>; <a href=\"index.html?book=LUK#9-37\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:37–42</a>)"
     },
     {
       "type": "p",
@@ -10428,7 +10428,7 @@
     {
       "type": "ref",
       "c": 17,
-      "html": "(<a href=\"index.html#LUK-17-5\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 17:5–10</a>)"
+      "html": "(<a href=\"index.html?book=LUK#17-5\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 17:5–10</a>)"
     },
     {
       "type": "p",
@@ -10478,7 +10478,7 @@
     {
       "type": "ref",
       "c": 17,
-      "html": "(<a href=\"index.html#MRK-9-30\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:30–32</a>; <a href=\"index.html#LUK-9-43\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:43–45</a>)"
+      "html": "(<a href=\"index.html?book=MRK#9-30\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:30–32</a>; <a href=\"index.html?book=LUK#9-43\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:43–45</a>)"
     },
     {
       "type": "p",
@@ -10614,7 +10614,7 @@
     {
       "type": "ref",
       "c": 18,
-      "html": "(<a href=\"index.html#MRK-9-33\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:33–41</a>; <a href=\"index.html#LUK-9-46\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:46–50</a>)"
+      "html": "(<a href=\"index.html?book=MRK#9-33\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:33–41</a>; <a href=\"index.html?book=LUK#9-46\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:46–50</a>)"
     },
     {
       "type": "p",
@@ -10684,7 +10684,7 @@
     {
       "type": "ref",
       "c": 18,
-      "html": "(<a href=\"index.html#MRK-9-42\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:42–48</a>; <a href=\"index.html#LUK-17-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 17:1–4</a>)"
+      "html": "(<a href=\"index.html?book=MRK#9-42\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:42–48</a>; <a href=\"index.html?book=LUK#17-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 17:1–4</a>)"
     },
     {
       "type": "p",
@@ -10749,7 +10749,7 @@
     {
       "type": "ref",
       "c": 18,
-      "html": "(<a href=\"index.html#LUK-15-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 15:1–7</a>)"
+      "html": "(<a href=\"index.html?book=LUK#15-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 15:1–7</a>)"
     },
     {
       "type": "p",
@@ -10805,7 +10805,7 @@
     {
       "type": "ref",
       "c": 18,
-      "html": "(<a href=\"index.html#DEU-19-15\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 19:15–21</a>)"
+      "html": "(<a href=\"index.html?book=DEU#19-15\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 19:15–21</a>)"
     },
     {
       "type": "p",
@@ -10874,7 +10874,7 @@
     {
       "type": "ref",
       "c": 18,
-      "html": "(<a href=\"index.html#JHN-16-23\" rel=\"noopener noreferrer\" target=\"_blank\">John 16:23–33</a>)"
+      "html": "(<a href=\"index.html?book=JHN#16-23\" rel=\"noopener noreferrer\" target=\"_blank\">John 16:23–33</a>)"
     },
     {
       "type": "p",
@@ -10908,7 +10908,7 @@
     {
       "type": "ref",
       "c": 18,
-      "html": "(<a href=\"index.html#ROM-12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 12:14–21</a>)"
+      "html": "(<a href=\"index.html?book=ROM#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 12:14–21</a>)"
     },
     {
       "type": "p",
@@ -11120,7 +11120,7 @@
     {
       "type": "ref",
       "c": 19,
-      "html": "(<a href=\"index.html#MRK-10-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:1–12</a>)"
+      "html": "(<a href=\"index.html?book=MRK#10-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:1–12</a>)"
     },
     {
       "type": "p",
@@ -11293,7 +11293,7 @@
     {
       "type": "ref",
       "c": 19,
-      "html": "(<a href=\"index.html#MRK-10-13\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:13–16</a>; <a href=\"index.html#LUK-18-15\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:15–17</a>)"
+      "html": "(<a href=\"index.html?book=MRK#10-13\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:13–16</a>; <a href=\"index.html?book=LUK#18-15\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:15–17</a>)"
     },
     {
       "type": "p",
@@ -11340,7 +11340,7 @@
     {
       "type": "ref",
       "c": 19,
-      "html": "(<a href=\"index.html#MRK-10-17\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:17–31</a>; <a href=\"index.html#LUK-18-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:18–30</a>)"
+      "html": "(<a href=\"index.html?book=MRK#10-17\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:17–31</a>; <a href=\"index.html?book=LUK#18-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:18–30</a>)"
     },
     {
       "type": "p",
@@ -11805,7 +11805,7 @@
     {
       "type": "ref",
       "c": 20,
-      "html": "(<a href=\"index.html#MRK-10-32\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:32–34</a>; <a href=\"index.html#LUK-18-31\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:31–34</a>)"
+      "html": "(<a href=\"index.html?book=MRK#10-32\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:32–34</a>; <a href=\"index.html?book=LUK#18-31\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:31–34</a>)"
     },
     {
       "type": "p",
@@ -11848,7 +11848,7 @@
     {
       "type": "ref",
       "c": 20,
-      "html": "(<a href=\"index.html#MRK-10-35\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:35–45</a>)"
+      "html": "(<a href=\"index.html?book=MRK#10-35\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:35–45</a>)"
     },
     {
       "type": "p",
@@ -12000,7 +12000,7 @@
     {
       "type": "ref",
       "c": 20,
-      "html": "(<a href=\"index.html#MRK-10-46\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:46–52</a>; <a href=\"index.html#LUK-18-35\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:35–43</a>)"
+      "html": "(<a href=\"index.html?book=MRK#10-46\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:46–52</a>; <a href=\"index.html?book=LUK#18-35\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:35–43</a>)"
     },
     {
       "type": "p",
@@ -12110,7 +12110,7 @@
     {
       "type": "ref",
       "c": 21,
-      "html": "(<a href=\"index.html#ZEC-9-9\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 9:9–13</a>; <a href=\"index.html#MRK-11-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:1–11</a>; <a href=\"index.html#LUK-19-28\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:28–40</a>; <a href=\"index.html#JHN-12-12\" rel=\"noopener noreferrer\" target=\"_blank\">John 12:12–19</a>)"
+      "html": "(<a href=\"index.html?book=ZEC#9-9\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 9:9–13</a>; <a href=\"index.html?book=MRK#11-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:1–11</a>; <a href=\"index.html?book=LUK#19-28\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:28–40</a>; <a href=\"index.html?book=JHN#12-12\" rel=\"noopener noreferrer\" target=\"_blank\">John 12:12–19</a>)"
     },
     {
       "type": "p",
@@ -12371,7 +12371,7 @@
     {
       "type": "ref",
       "c": 21,
-      "html": "(<a href=\"index.html#MRK-11-15\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:15–19</a>; <a href=\"index.html#LUK-19-45\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:45–48</a>; <a href=\"index.html#JHN-2-12\" rel=\"noopener noreferrer\" target=\"_blank\">John 2:12–25</a>)"
+      "html": "(<a href=\"index.html?book=MRK#11-15\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:15–19</a>; <a href=\"index.html?book=LUK#19-45\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:45–48</a>; <a href=\"index.html?book=JHN#2-12\" rel=\"noopener noreferrer\" target=\"_blank\">John 2:12–25</a>)"
     },
     {
       "type": "p",
@@ -12513,7 +12513,7 @@
     {
       "type": "ref",
       "c": 21,
-      "html": "(<a href=\"index.html#MRK-11-12\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:12–14</a>; <a href=\"index.html#MRK-11-20\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:20–25</a>)"
+      "html": "(<a href=\"index.html?book=MRK#11-12\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:12–14</a>; <a href=\"index.html?book=MRK#11-20\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:20–25</a>)"
     },
     {
       "type": "p",
@@ -12594,7 +12594,7 @@
     {
       "type": "ref",
       "c": 21,
-      "html": "(<a href=\"index.html#MRK-11-27\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:27–33</a>; <a href=\"index.html#LUK-20-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:1–8</a>)"
+      "html": "(<a href=\"index.html?book=MRK#11-27\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:27–33</a>; <a href=\"index.html?book=LUK#20-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:1–8</a>)"
     },
     {
       "type": "p",
@@ -12811,7 +12811,7 @@
     {
       "type": "ref",
       "c": 21,
-      "html": "(<a href=\"index.html#MRK-12-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:1–12</a>; <a href=\"index.html#LUK-20-9\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:9–18</a>)"
+      "html": "(<a href=\"index.html?book=MRK#12-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:1–12</a>; <a href=\"index.html?book=LUK#20-9\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:9–18</a>)"
     },
     {
       "type": "p",
@@ -13045,7 +13045,7 @@
     {
       "type": "ref",
       "c": 22,
-      "html": "(<a href=\"index.html#LUK-14-15\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 14:15–24</a>)"
+      "html": "(<a href=\"index.html?book=LUK#14-15\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 14:15–24</a>)"
     },
     {
       "type": "p",
@@ -13231,7 +13231,7 @@
     {
       "type": "ref",
       "c": 22,
-      "html": "(<a href=\"index.html#MRK-12-13\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:13–17</a>; <a href=\"index.html#LUK-20-19\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:19–26</a>)"
+      "html": "(<a href=\"index.html?book=MRK#12-13\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:13–17</a>; <a href=\"index.html?book=LUK#20-19\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:19–26</a>)"
     },
     {
       "type": "p",
@@ -13382,7 +13382,7 @@
     {
       "type": "ref",
       "c": 22,
-      "html": "(<a href=\"index.html#MRK-12-18\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:18–27</a>; <a href=\"index.html#LUK-20-27\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:27–40</a>)"
+      "html": "(<a href=\"index.html?book=MRK#12-18\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:18–27</a>; <a href=\"index.html?book=LUK#20-27\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:27–40</a>)"
     },
     {
       "type": "p",
@@ -13510,7 +13510,7 @@
     {
       "type": "ref",
       "c": 22,
-      "html": "(<a href=\"index.html#DEU-6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 6:1–19</a>; <a href=\"index.html#MRK-12-28\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:28–34</a>)"
+      "html": "(<a href=\"index.html?book=DEU#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 6:1–19</a>; <a href=\"index.html?book=MRK#12-28\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:28–34</a>)"
     },
     {
       "type": "p",
@@ -13601,7 +13601,7 @@
     {
       "type": "ref",
       "c": 22,
-      "html": "(<a href=\"index.html#MRK-12-35\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:35–37</a>; <a href=\"index.html#LUK-20-41\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:41–44</a>)"
+      "html": "(<a href=\"index.html?book=MRK#12-35\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:35–37</a>; <a href=\"index.html?book=LUK#20-41\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:41–44</a>)"
     },
     {
       "type": "p",
@@ -13764,7 +13764,7 @@
     {
       "type": "ref",
       "c": 23,
-      "html": "(<a href=\"index.html#LUK-11-37\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 11:37–54</a>)"
+      "html": "(<a href=\"index.html?book=LUK#11-37\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 11:37–54</a>)"
     },
     {
       "type": "p",
@@ -14118,7 +14118,7 @@
     {
       "type": "ref",
       "c": 23,
-      "html": "(<a href=\"index.html#LUK-13-31\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 13:31–35</a>)"
+      "html": "(<a href=\"index.html?book=LUK#13-31\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 13:31–35</a>)"
     },
     {
       "type": "p",
@@ -14165,7 +14165,7 @@
     {
       "type": "ref",
       "c": 24,
-      "html": "(<a href=\"index.html#MRK-13-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 13:1–8</a>; <a href=\"index.html#LUK-21-5\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 21:5–9</a>)"
+      "html": "(<a href=\"index.html?book=MRK#13-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 13:1–8</a>; <a href=\"index.html?book=LUK#21-5\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 21:5–9</a>)"
     },
     {
       "type": "p",
@@ -14277,7 +14277,7 @@
     {
       "type": "ref",
       "c": 24,
-      "html": "(<a href=\"index.html#MRK-13-9\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 13:9–13</a>; <a href=\"index.html#LUK-21-10\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 21:10–19</a>)"
+      "html": "(<a href=\"index.html?book=MRK#13-9\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 13:9–13</a>; <a href=\"index.html?book=LUK#21-10\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 21:10–19</a>)"
     },
     {
       "type": "p",
@@ -14349,7 +14349,7 @@
     {
       "type": "ref",
       "c": 24,
-      "html": "(<a href=\"index.html#MRK-13-14\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 13:14–23</a>; <a href=\"index.html#LUK-21-20\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 21:20–24</a>)"
+      "html": "(<a href=\"index.html?book=MRK#13-14\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 13:14–23</a>; <a href=\"index.html?book=LUK#21-20\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 21:20–24</a>)"
     },
     {
       "type": "p",
@@ -14455,7 +14455,7 @@
     {
       "type": "ref",
       "c": 24,
-      "html": "(<a href=\"index.html#MRK-13-24\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 13:24–27</a>; <a href=\"index.html#LUK-21-25\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 21:25–28</a>)"
+      "html": "(<a href=\"index.html?book=MRK#13-24\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 13:24–27</a>; <a href=\"index.html?book=LUK#21-25\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 21:25–28</a>)"
     },
     {
       "type": "p",
@@ -14579,7 +14579,7 @@
     {
       "type": "ref",
       "c": 24,
-      "html": "(<a href=\"index.html#MRK-13-28\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 13:28–31</a>; <a href=\"index.html#LUK-21-29\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 21:29–33</a>)"
+      "html": "(<a href=\"index.html?book=MRK#13-28\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 13:28–31</a>; <a href=\"index.html?book=LUK#21-29\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 21:29–33</a>)"
     },
     {
       "type": "p",
@@ -14631,7 +14631,7 @@
     {
       "type": "ref",
       "c": 24,
-      "html": "(<a href=\"index.html#GEN-6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 6:1–7</a>; <a href=\"index.html#MRK-13-32\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 13:32–37</a>; <a href=\"index.html#LUK-12-35\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:35–48</a>)"
+      "html": "(<a href=\"index.html?book=GEN#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 6:1–7</a>; <a href=\"index.html?book=MRK#13-32\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 13:32–37</a>; <a href=\"index.html?book=LUK#12-35\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:35–48</a>)"
     },
     {
       "type": "p",
@@ -14939,7 +14939,7 @@
     {
       "type": "ref",
       "c": 25,
-      "html": "(<a href=\"index.html#LUK-19-11\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:11–27</a>)"
+      "html": "(<a href=\"index.html?book=LUK#19-11\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:11–27</a>)"
     },
     {
       "type": "p",
@@ -15297,7 +15297,7 @@
     {
       "type": "ref",
       "c": 26,
-      "html": "(<a href=\"index.html#MRK-14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:1–2</a>; <a href=\"index.html#LUK-22-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:1–2</a>; <a href=\"index.html#JHN-11-45\" rel=\"noopener noreferrer\" target=\"_blank\">John 11:45–57</a>)"
+      "html": "(<a href=\"index.html?book=MRK#14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:1–2</a>; <a href=\"index.html?book=LUK#22-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:1–2</a>; <a href=\"index.html?book=JHN#11-45\" rel=\"noopener noreferrer\" target=\"_blank\">John 11:45–57</a>)"
     },
     {
       "type": "p",
@@ -15382,7 +15382,7 @@
     {
       "type": "ref",
       "c": 26,
-      "html": "(<a href=\"index.html#MRK-14-3\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:3–9</a>; <a href=\"index.html#LUK-7-36\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 7:36–50</a>; <a href=\"index.html#JHN-12-1\" rel=\"noopener noreferrer\" target=\"_blank\">John 12:1–8</a>)"
+      "html": "(<a href=\"index.html?book=MRK#14-3\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:3–9</a>; <a href=\"index.html?book=LUK#7-36\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 7:36–50</a>; <a href=\"index.html?book=JHN#12-1\" rel=\"noopener noreferrer\" target=\"_blank\">John 12:1–8</a>)"
     },
     {
       "type": "p",
@@ -15489,7 +15489,7 @@
     {
       "type": "ref",
       "c": 26,
-      "html": "(<a href=\"index.html#MRK-14-10\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:10–11</a>; <a href=\"index.html#LUK-22-3\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:3–6</a>)"
+      "html": "(<a href=\"index.html?book=MRK#14-10\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:10–11</a>; <a href=\"index.html?book=LUK#22-3\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:3–6</a>)"
     },
     {
       "type": "p",
@@ -15550,7 +15550,7 @@
     {
       "type": "ref",
       "c": 26,
-      "html": "(<a href=\"index.html#MRK-14-12\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:12–16</a>; <a href=\"index.html#LUK-22-7\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:7–13</a>)"
+      "html": "(<a href=\"index.html?book=MRK#14-12\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:12–16</a>; <a href=\"index.html?book=LUK#22-7\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:7–13</a>)"
     },
     {
       "type": "p",
@@ -15632,7 +15632,7 @@
     {
       "type": "ref",
       "c": 26,
-      "html": "(<a href=\"index.html#MRK-14-17\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:17–26</a>; <a href=\"index.html#LUK-22-14\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:14–23</a>; <a href=\"index.html#1CO-11-17\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 11:17–34</a>)"
+      "html": "(<a href=\"index.html?book=MRK#14-17\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:17–26</a>; <a href=\"index.html?book=LUK#22-14\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:14–23</a>; <a href=\"index.html?book=1CO#11-17\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 11:17–34</a>)"
     },
     {
       "type": "p",
@@ -15811,7 +15811,7 @@
     {
       "type": "ref",
       "c": 26,
-      "html": "(<a href=\"index.html#ZEC-13-7\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 13:7–9</a>; <a href=\"index.html#MRK-14-27\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:27–31</a>; <a href=\"index.html#LUK-22-31\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:31–38</a>; <a href=\"index.html#JHN-13-36\" rel=\"noopener noreferrer\" target=\"_blank\">John 13:36–38</a>)"
+      "html": "(<a href=\"index.html?book=ZEC#13-7\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 13:7–9</a>; <a href=\"index.html?book=MRK#14-27\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:27–31</a>; <a href=\"index.html?book=LUK#22-31\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:31–38</a>; <a href=\"index.html?book=JHN#13-36\" rel=\"noopener noreferrer\" target=\"_blank\">John 13:36–38</a>)"
     },
     {
       "type": "p",
@@ -15937,7 +15937,7 @@
     {
       "type": "ref",
       "c": 26,
-      "html": "(<a href=\"index.html#MRK-14-32\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:32–42</a>; <a href=\"index.html#LUK-22-39\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:39–46</a>)"
+      "html": "(<a href=\"index.html?book=MRK#14-32\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:32–42</a>; <a href=\"index.html?book=LUK#22-39\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:39–46</a>)"
     },
     {
       "type": "p",
@@ -16083,7 +16083,7 @@
     {
       "type": "ref",
       "c": 26,
-      "html": "(<a href=\"index.html#MRK-14-43\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:43–52</a>; <a href=\"index.html#LUK-22-47\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:47–53</a>; <a href=\"index.html#JHN-18-1\" rel=\"noopener noreferrer\" target=\"_blank\">John 18:1–14</a>)"
+      "html": "(<a href=\"index.html?book=MRK#14-43\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:43–52</a>; <a href=\"index.html?book=LUK#22-47\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:47–53</a>; <a href=\"index.html?book=JHN#18-1\" rel=\"noopener noreferrer\" target=\"_blank\">John 18:1–14</a>)"
     },
     {
       "type": "p",
@@ -16263,7 +16263,7 @@
     {
       "type": "ref",
       "c": 26,
-      "html": "(<a href=\"index.html#MRK-14-53\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:53–65</a>; <a href=\"index.html#LUK-22-66\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:66–71</a>; <a href=\"index.html#JHN-18-19\" rel=\"noopener noreferrer\" target=\"_blank\">John 18:19–24</a>)"
+      "html": "(<a href=\"index.html?book=MRK#14-53\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:53–65</a>; <a href=\"index.html?book=LUK#22-66\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:66–71</a>; <a href=\"index.html?book=JHN#18-19\" rel=\"noopener noreferrer\" target=\"_blank\">John 18:19–24</a>)"
     },
     {
       "type": "p",
@@ -16469,7 +16469,7 @@
     {
       "type": "ref",
       "c": 26,
-      "html": "(<a href=\"index.html#MRK-14-66\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:66–72</a>; <a href=\"index.html#LUK-22-54\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:54–62</a>; <a href=\"index.html#JHN-18-15\" rel=\"noopener noreferrer\" target=\"_blank\">John 18:15–18</a>)"
+      "html": "(<a href=\"index.html?book=MRK#14-66\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 14:66–72</a>; <a href=\"index.html?book=LUK#22-54\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:54–62</a>; <a href=\"index.html?book=JHN#18-15\" rel=\"noopener noreferrer\" target=\"_blank\">John 18:15–18</a>)"
     },
     {
       "type": "p",
@@ -16614,7 +16614,7 @@
     {
       "type": "ref",
       "c": 27,
-      "html": "(<a href=\"index.html#MRK-15-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:1–5</a>)"
+      "html": "(<a href=\"index.html?book=MRK#15-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:1–5</a>)"
     },
     {
       "type": "p",
@@ -16667,7 +16667,7 @@
     {
       "type": "ref",
       "c": 27,
-      "html": "(<a href=\"index.html#ZEC-11-10\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 11:10–17</a>)"
+      "html": "(<a href=\"index.html?book=ZEC#11-10\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 11:10–17</a>)"
     },
     {
       "type": "p",
@@ -16831,7 +16831,7 @@
     {
       "type": "ref",
       "c": 27,
-      "html": "(<a href=\"index.html#LUK-23-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:1–5</a>; <a href=\"index.html#JHN-18-28\" rel=\"noopener noreferrer\" target=\"_blank\">John 18:28–40</a>)"
+      "html": "(<a href=\"index.html?book=LUK#23-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:1–5</a>; <a href=\"index.html?book=JHN#18-28\" rel=\"noopener noreferrer\" target=\"_blank\">John 18:28–40</a>)"
     },
     {
       "type": "p",
@@ -16931,7 +16931,7 @@
     {
       "type": "ref",
       "c": 27,
-      "html": "(<a href=\"index.html#MRK-15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:6–11</a>; <a href=\"index.html#LUK-23-13\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:13–25</a>)"
+      "html": "(<a href=\"index.html?book=MRK#15-6\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:6–11</a>; <a href=\"index.html?book=LUK#23-13\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:13–25</a>)"
     },
     {
       "type": "p",
@@ -17127,7 +17127,7 @@
     {
       "type": "ref",
       "c": 27,
-      "html": "(<a href=\"index.html#MRK-15-12\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:12–15</a>)"
+      "html": "(<a href=\"index.html?book=MRK#15-12\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:12–15</a>)"
     },
     {
       "type": "p",
@@ -17206,7 +17206,7 @@
     {
       "type": "ref",
       "c": 27,
-      "html": "(<a href=\"index.html#ISA-50-4\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 50:4–11</a>; <a href=\"index.html#MRK-15-16\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:16–20</a>; <a href=\"index.html#LUK-22-63\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:63–65</a>; <a href=\"index.html#JHN-19-1\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:1–15</a>)"
+      "html": "(<a href=\"index.html?book=ISA#50-4\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 50:4–11</a>; <a href=\"index.html?book=MRK#15-16\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:16–20</a>; <a href=\"index.html?book=LUK#22-63\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 22:63–65</a>; <a href=\"index.html?book=JHN#19-1\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:1–15</a>)"
     },
     {
       "type": "p",
@@ -17272,7 +17272,7 @@
     {
       "type": "ref",
       "c": 27,
-      "html": "(<a href=\"index.html#PSA-22-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:1–31</a>; <a href=\"index.html#MRK-15-21\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:21–32</a>; <a href=\"index.html#LUK-23-26\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:26–43</a>; <a href=\"index.html#JHN-19-16\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:16–27</a>)"
+      "html": "(<a href=\"index.html?book=PSA#22-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:1–31</a>; <a href=\"index.html?book=MRK#15-21\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:21–32</a>; <a href=\"index.html?book=LUK#23-26\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:26–43</a>; <a href=\"index.html?book=JHN#19-16\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:16–27</a>)"
     },
     {
       "type": "p",
@@ -17478,7 +17478,7 @@
     {
       "type": "ref",
       "c": 27,
-      "html": "(<a href=\"index.html#PSA-22-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:1–31</a>; <a href=\"index.html#MRK-15-33\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:33–41</a>; <a href=\"index.html#LUK-23-44\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:44–49</a>; <a href=\"index.html#JHN-19-28\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:28–30</a>)"
+      "html": "(<a href=\"index.html?book=PSA#22-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:1–31</a>; <a href=\"index.html?book=MRK#15-33\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:33–41</a>; <a href=\"index.html?book=LUK#23-44\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:44–49</a>; <a href=\"index.html?book=JHN#19-28\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:28–30</a>)"
     },
     {
       "type": "p",
@@ -17705,7 +17705,7 @@
     {
       "type": "ref",
       "c": 27,
-      "html": "(<a href=\"index.html#ISA-53-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:9–12</a>; <a href=\"index.html#MRK-15-42\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:42–47</a>; <a href=\"index.html#LUK-23-50\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:50–56</a>; <a href=\"index.html#JHN-19-38\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:38–42</a>)"
+      "html": "(<a href=\"index.html?book=ISA#53-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:9–12</a>; <a href=\"index.html?book=MRK#15-42\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:42–47</a>; <a href=\"index.html?book=LUK#23-50\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:50–56</a>; <a href=\"index.html?book=JHN#19-38\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:38–42</a>)"
     },
     {
       "type": "p",
@@ -17847,7 +17847,7 @@
     {
       "type": "ref",
       "c": 28,
-      "html": "(<a href=\"index.html#MRK-16-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 16:1–8</a>; <a href=\"index.html#LUK-24-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 24:1–12</a>; <a href=\"index.html#JHN-20-1\" rel=\"noopener noreferrer\" target=\"_blank\">John 20:1–9</a>)"
+      "html": "(<a href=\"index.html?book=MRK#16-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 16:1–8</a>; <a href=\"index.html?book=LUK#24-1\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 24:1–12</a>; <a href=\"index.html?book=JHN#20-1\" rel=\"noopener noreferrer\" target=\"_blank\">John 20:1–9</a>)"
     },
     {
       "type": "p",
@@ -18043,7 +18043,7 @@
     {
       "type": "ref",
       "c": 28,
-      "html": "(<a href=\"index.html#MRK-16-14\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 16:14–18</a>)"
+      "html": "(<a href=\"index.html?book=MRK#16-14\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 16:14–18</a>)"
     },
     {
       "type": "p",
@@ -18119,7 +18119,7 @@
       },
       "; also in verse 4; see ",
       {
-        "html": "<a href=\"index.html#1CH-2-9\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:9–10</a>"
+        "html": "<a href=\"index.html?book=1CH#2-9\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:9–10</a>"
       },
       "."
     ],
@@ -18152,7 +18152,7 @@
         },
         "; see for example ",
         {
-          "html": "<a href=\"index.html#PSA-89-10\" rel=\"noopener noreferrer\" target=\"_blank\">Psalm 89:10</a>"
+          "html": "<a href=\"index.html?book=PSA#89-10\" rel=\"noopener noreferrer\" target=\"_blank\">Psalm 89:10</a>"
         },
         ")"
       ],
@@ -18188,7 +18188,7 @@
       },
       "; also in verse 8; see ",
       {
-        "html": "<a href=\"index.html#1CH-3-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 3:10</a>"
+        "html": "<a href=\"index.html?book=1CH#3-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 3:10</a>"
       },
       "."
     ],
@@ -18205,7 +18205,7 @@
       },
       "; twice in this verse; see ",
       {
-        "html": "<a href=\"index.html#1CH-3-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 3:14</a>"
+        "html": "<a href=\"index.html?book=1CH#3-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 3:14</a>"
       },
       "."
     ],
@@ -18274,22 +18274,22 @@
       },
       "; ",
       {
-        "html": "<a href=\"index.html#ISA-7-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 7:14</a>"
+        "html": "<a href=\"index.html?book=ISA#7-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 7:14</a>"
       },
       " (see also Dead Sea Scrolls)"
     ],
     "1-23b": [
       "See ",
       {
-        "html": "<a href=\"index.html#ISA-7-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 7:14</a>"
+        "html": "<a href=\"index.html?book=ISA#7-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 7:14</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#ISA-8-8\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:8</a>"
+        "html": "<a href=\"index.html?book=ISA#8-8\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:8</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#ISA-8-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:10</a>"
+        "html": "<a href=\"index.html?book=ISA#8-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:10</a>"
       },
       "."
     ],
@@ -18321,22 +18321,22 @@
     ],
     "2-6": [
       {
-        "html": "<a href=\"index.html#MIC-5-2\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 5:2</a>"
+        "html": "<a href=\"index.html?book=MIC#5-2\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 5:2</a>"
       },
       "; see also ",
       {
-        "html": "<a href=\"index.html#2SA-5-2\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:2</a>"
+        "html": "<a href=\"index.html?book=2SA#5-2\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:2</a>"
       },
       "."
     ],
     "2-15": [
       {
-        "html": "<a href=\"index.html#HOS-11-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 11:1</a>"
+        "html": "<a href=\"index.html?book=HOS#11-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 11:1</a>"
       }
     ],
     "2-18": [
       {
-        "html": "<a href=\"index.html#JER-31-15\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 31:15</a>"
+        "html": "<a href=\"index.html?book=JER#31-15\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 31:15</a>"
       }
     ],
     "3-1": [
@@ -18367,7 +18367,7 @@
     ],
     "3-3": [
       {
-        "html": "<a href=\"index.html#ISA-40-3\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:3</a>"
+        "html": "<a href=\"index.html?book=ISA#40-3\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:3</a>"
       },
       " (see also Septuagint Greek)"
     ],
@@ -18400,7 +18400,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#JHN-1-32\" rel=\"noopener noreferrer\" target=\"_blank\">John 1:32–33</a>"
+        "html": "<a href=\"index.html?book=JHN#1-32\" rel=\"noopener noreferrer\" target=\"_blank\">John 1:32–33</a>"
       },
       "."
     ],
@@ -18423,27 +18423,27 @@
     ],
     "4-4": [
       {
-        "html": "<a href=\"index.html#DEU-8-3\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 8:3</a>"
+        "html": "<a href=\"index.html?book=DEU#8-3\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 8:3</a>"
       }
     ],
     "4-6": [
       {
-        "html": "<a href=\"index.html#PSA-91-11\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 91:11–12</a>"
+        "html": "<a href=\"index.html?book=PSA#91-11\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 91:11–12</a>"
       }
     ],
     "4-7": [
       {
-        "html": "<a href=\"index.html#DEU-6-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 6:16</a>"
+        "html": "<a href=\"index.html?book=DEU#6-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 6:16</a>"
       }
     ],
     "4-10": [
       {
-        "html": "<a href=\"index.html#DEU-6-13\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 6:13</a>"
+        "html": "<a href=\"index.html?book=DEU#6-13\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 6:13</a>"
       }
     ],
     "4-16": [
       {
-        "html": "<a href=\"index.html#ISA-9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 9:1–2</a>"
+        "html": "<a href=\"index.html?book=ISA#9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 9:1–2</a>"
       }
     ],
     "4-18": [
@@ -18515,7 +18515,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#PSA-37-11\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 37:11</a>"
+        "html": "<a href=\"index.html?book=PSA#37-11\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 37:11</a>"
       },
       "."
     ],
@@ -18528,11 +18528,11 @@
     ],
     "5-21": [
       {
-        "html": "<a href=\"index.html#EXO-20-13\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:13</a>"
+        "html": "<a href=\"index.html?book=EXO#20-13\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:13</a>"
       },
       "; ",
       {
-        "html": "<a href=\"index.html#DEU-5-17\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:17</a>"
+        "html": "<a href=\"index.html?book=DEU#5-17\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:17</a>"
       }
     ],
     "5-22": [
@@ -18567,16 +18567,16 @@
     ],
     "5-27": [
       {
-        "html": "<a href=\"index.html#EXO-20-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:14</a>"
+        "html": "<a href=\"index.html?book=EXO#20-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:14</a>"
       },
       "; ",
       {
-        "html": "<a href=\"index.html#DEU-5-18\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:18</a>"
+        "html": "<a href=\"index.html?book=DEU#5-18\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:18</a>"
       }
     ],
     "5-31": [
       {
-        "html": "<a href=\"index.html#DEU-24-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:1</a>"
+        "html": "<a href=\"index.html?book=DEU#24-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:1</a>"
       }
     ],
     "5-32": [
@@ -18588,7 +18588,7 @@
     ],
     "5-33": [
       {
-        "html": "<a href=\"index.html#NUM-30-2\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 30:2</a>"
+        "html": "<a href=\"index.html?book=NUM#30-2\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 30:2</a>"
       }
     ],
     "5-37": [
@@ -18600,15 +18600,15 @@
     ],
     "5-38": [
       {
-        "html": "<a href=\"index.html#EXO-21-24\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 21:24</a>"
+        "html": "<a href=\"index.html?book=EXO#21-24\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 21:24</a>"
       },
       "; ",
       {
-        "html": "<a href=\"index.html#LEV-24-20\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 24:20</a>"
+        "html": "<a href=\"index.html?book=LEV#24-20\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 24:20</a>"
       },
       "; ",
       {
-        "html": "<a href=\"index.html#DEU-19-21\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 19:21</a>"
+        "html": "<a href=\"index.html?book=DEU#19-21\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 19:21</a>"
       }
     ],
     "5-41": [
@@ -18621,7 +18621,7 @@
     ],
     "5-43": [
       {
-        "html": "<a href=\"index.html#LEV-19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>"
+        "html": "<a href=\"index.html?book=LEV#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>"
       }
     ],
     "5-44": [
@@ -18632,7 +18632,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#LUK-6-27\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:27–28</a>"
+        "html": "<a href=\"index.html?book=LUK#6-27\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:27–28</a>"
       },
       "."
     ],
@@ -18676,7 +18676,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#PRO-22-9\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 22:9</a>"
+        "html": "<a href=\"index.html?book=PRO#22-9\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 22:9</a>"
       }
     ],
     "6-23": [
@@ -18687,11 +18687,11 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#PRO-23-6\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 23:6</a>"
+        "html": "<a href=\"index.html?book=PRO#23-6\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 23:6</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#PRO-28-22\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 28:22</a>"
+        "html": "<a href=\"index.html?book=PRO#28-22\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 28:22</a>"
       }
     ],
     "6-27": [
@@ -18710,7 +18710,7 @@
       },
       "; see also ",
       {
-        "html": "<a href=\"index.html#LUK-12-31\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:31</a>"
+        "html": "<a href=\"index.html?book=LUK#12-31\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:31</a>"
       },
       "."
     ],
@@ -18725,7 +18725,7 @@
     "8-4": [
       "See ",
       {
-        "html": "<a href=\"index.html#LEV-14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 14:1–32</a>"
+        "html": "<a href=\"index.html?book=LEV#14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 14:1–32</a>"
       },
       "."
     ],
@@ -18739,7 +18739,7 @@
     ],
     "8-17": [
       {
-        "html": "<a href=\"index.html#ISA-53-4\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:4</a>"
+        "html": "<a href=\"index.html?book=ISA#53-4\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:4</a>"
       }
     ],
     "8-18": [
@@ -18766,7 +18766,7 @@
     ],
     "9-13": [
       {
-        "html": "<a href=\"index.html#HOS-6-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 6:6</a>"
+        "html": "<a href=\"index.html?book=HOS#6-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 6:6</a>"
       }
     ],
     "9-13b": [
@@ -18777,7 +18777,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#LUK-5-32\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 5:32</a>"
+        "html": "<a href=\"index.html?book=LUK#5-32\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 5:32</a>"
       },
       "."
     ],
@@ -18851,7 +18851,7 @@
     ],
     "10-36": [
       {
-        "html": "<a href=\"index.html#MIC-7-6\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 7:6</a>"
+        "html": "<a href=\"index.html?book=MIC#7-6\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 7:6</a>"
       }
     ],
     "11-1": [
@@ -18881,7 +18881,7 @@
     ],
     "11-10": [
       {
-        "html": "<a href=\"index.html#MAL-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 3:1</a>"
+        "html": "<a href=\"index.html?book=MAL#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 3:1</a>"
       }
     ],
     "11-11": [
@@ -18909,7 +18909,7 @@
     "11-14": [
       "See ",
       {
-        "html": "<a href=\"index.html#MAL-4-5\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 4:5</a>"
+        "html": "<a href=\"index.html?book=MAL#4-5\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 4:5</a>"
       },
       "."
     ],
@@ -18929,12 +18929,12 @@
     ],
     "12-7": [
       {
-        "html": "<a href=\"index.html#HOS-6-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 6:6</a>"
+        "html": "<a href=\"index.html?book=HOS#6-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 6:6</a>"
       }
     ],
     "12-21": [
       {
-        "html": "<a href=\"index.html#ISA-42-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 42:1–4</a>"
+        "html": "<a href=\"index.html?book=ISA#42-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 42:1–4</a>"
       },
       " (see also Septuagint Greek)"
     ],
@@ -19002,25 +19002,25 @@
     "13-13": [
       "See ",
       {
-        "html": "<a href=\"index.html#DEU-29-4\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 29:4</a>"
+        "html": "<a href=\"index.html?book=DEU#29-4\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 29:4</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#ISA-42-20\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 42:20</a>"
+        "html": "<a href=\"index.html?book=ISA#42-20\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 42:20</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#JER-5-21\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 5:21</a>"
+        "html": "<a href=\"index.html?book=JER#5-21\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 5:21</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#EZK-12-2\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 12:2</a>"
+        "html": "<a href=\"index.html?book=EZK#12-2\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 12:2</a>"
       },
       "."
     ],
     "13-15": [
       {
-        "html": "<a href=\"index.html#ISA-6-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 6:9–10</a>"
+        "html": "<a href=\"index.html?book=ISA#6-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 6:9–10</a>"
       },
       " (see also Septuagint Greek)"
     ],
@@ -19034,7 +19034,7 @@
     ],
     "13-35": [
       {
-        "html": "<a href=\"index.html#PSA-78-2\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 78:2</a>"
+        "html": "<a href=\"index.html?book=PSA#78-2\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 78:2</a>"
       },
       " (see also Septuagint Greek); SBL, NE, and WH do not include ",
       {
@@ -19046,14 +19046,14 @@
     "13-43": [
       "See ",
       {
-        "html": "<a href=\"index.html#DAN-12-3\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:3</a>"
+        "html": "<a href=\"index.html?book=DAN#12-3\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:3</a>"
       },
       "."
     ],
     "13-55": [
       "BYZ and TR Joses; see ",
       {
-        "html": "<a href=\"index.html#MRK-6-3\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:3</a>"
+        "html": "<a href=\"index.html?book=MRK#6-3\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 6:3</a>"
       },
       "."
     ],
@@ -19098,26 +19098,26 @@
     ],
     "15-4": [
       {
-        "html": "<a href=\"index.html#EXO-20-12\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:12</a>"
+        "html": "<a href=\"index.html?book=EXO#20-12\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:12</a>"
       },
       "; ",
       {
-        "html": "<a href=\"index.html#DEU-5-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:16</a>"
+        "html": "<a href=\"index.html?book=DEU#5-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:16</a>"
       }
     ],
     "15-4b": [
       {
-        "html": "<a href=\"index.html#EXO-21-17\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 21:17</a>"
+        "html": "<a href=\"index.html?book=EXO#21-17\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 21:17</a>"
       },
       "; ",
       {
-        "html": "<a href=\"index.html#LEV-20-9\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 20:9</a>"
+        "html": "<a href=\"index.html?book=LEV#20-9\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 20:9</a>"
       }
     ],
     "15-6": [
       "NE and TR (see also ",
       {
-        "html": "<a href=\"index.html#MRK-7-12\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:12</a>"
+        "html": "<a href=\"index.html?book=MRK#7-12\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 7:12</a>"
       },
       "); more literally ",
       {
@@ -19133,7 +19133,7 @@
     ],
     "15-9": [
       {
-        "html": "<a href=\"index.html#ISA-29-13\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 29:13</a>"
+        "html": "<a href=\"index.html?book=ISA#29-13\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 29:13</a>"
       },
       " (see also Septuagint Greek)"
     ],
@@ -19214,11 +19214,11 @@
     "16-19": [
       "See ",
       {
-        "html": "<a href=\"index.html#MAT-18-18\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 18:18</a>"
+        "html": "<a href=\"index.html?book=MAT#18-18\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 18:18</a>"
       },
       "; also ",
       {
-        "html": "<a href=\"index.html#JHN-20-23\" rel=\"noopener noreferrer\" target=\"_blank\">John 20:23</a>"
+        "html": "<a href=\"index.html?book=JHN#20-23\" rel=\"noopener noreferrer\" target=\"_blank\">John 20:23</a>"
       }
     ],
     "16-21": [
@@ -19263,7 +19263,7 @@
     "17-5": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#2PE-1-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 1:17</a>"
+        "html": "<a href=\"index.html?book=2PE#1-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 1:17</a>"
       }
     ],
     "17-13": [
@@ -19289,7 +19289,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#MRK-9-29\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:29</a>"
+        "html": "<a href=\"index.html?book=MRK#9-29\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:29</a>"
       },
       "."
     ],
@@ -19324,7 +19324,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#LUK-19-10\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:10</a>"
+        "html": "<a href=\"index.html?book=LUK#19-10\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:10</a>"
       },
       "."
     ],
@@ -19338,7 +19338,7 @@
     ],
     "18-16": [
       {
-        "html": "<a href=\"index.html#DEU-19-15\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 19:15</a>"
+        "html": "<a href=\"index.html?book=DEU#19-15\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 19:15</a>"
       }
     ],
     "18-22": [
@@ -19349,7 +19349,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#GEN-4-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 4:24</a>"
+        "html": "<a href=\"index.html?book=GEN#4-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 4:24</a>"
       },
       " Septuagint Greek"
     ],
@@ -19359,29 +19359,29 @@
     "18-28": [
       "A denarius was customarily a day’s wage for a laborer; see ",
       {
-        "html": "<a href=\"index.html#MAT-20-2\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 20:2</a>"
+        "html": "<a href=\"index.html?book=MAT#20-2\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 20:2</a>"
       },
       "."
     ],
     "19-4": [
       {
-        "html": "<a href=\"index.html#GEN-1-27\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 1:27</a>"
+        "html": "<a href=\"index.html?book=GEN#1-27\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 1:27</a>"
       },
       "; ",
       {
-        "html": "<a href=\"index.html#GEN-5-2\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 5:2</a>"
+        "html": "<a href=\"index.html?book=GEN#5-2\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 5:2</a>"
       }
     ],
     "19-5": [
       {
-        "html": "<a href=\"index.html#GEN-2-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 2:24</a>"
+        "html": "<a href=\"index.html?book=GEN#2-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 2:24</a>"
       },
       " (see also Septuagint Greek)"
     ],
     "19-7": [
       "See ",
       {
-        "html": "<a href=\"index.html#DEU-24-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:1</a>"
+        "html": "<a href=\"index.html?book=DEU#24-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:1</a>"
       },
       "."
     ],
@@ -19393,7 +19393,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#MAT-5-32\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 5:32</a>"
+        "html": "<a href=\"index.html?book=MAT#5-32\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 5:32</a>"
       },
       "."
     ],
@@ -19405,25 +19405,25 @@
       },
       " See ",
       {
-        "html": "<a href=\"index.html#MRK-10-17\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:17–18</a>"
+        "html": "<a href=\"index.html?book=MRK#10-17\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 10:17–18</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#LUK-18-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:18–19</a>"
+        "html": "<a href=\"index.html?book=LUK#18-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 18:18–19</a>"
       },
       "."
     ],
     "19-19": [
       {
-        "html": "<a href=\"index.html#EXO-20-12\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:12–16</a>"
+        "html": "<a href=\"index.html?book=EXO#20-12\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 20:12–16</a>"
       },
       "; ",
       {
-        "html": "<a href=\"index.html#LEV-19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>"
+        "html": "<a href=\"index.html?book=LEV#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>"
       },
       "; ",
       {
-        "html": "<a href=\"index.html#DEU-5-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:16–20</a>"
+        "html": "<a href=\"index.html?book=DEU#5-16\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 5:16–20</a>"
       }
     ],
     "19-28": [
@@ -19501,7 +19501,7 @@
     ],
     "21-5": [
       {
-        "html": "<a href=\"index.html#ZEC-9-9\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 9:9</a>"
+        "html": "<a href=\"index.html?book=ZEC#9-9\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 9:9</a>"
       }
     ],
     "21-9": [
@@ -19526,13 +19526,13 @@
       },
       ", which became a shout of praise; see ",
       {
-        "html": "<a href=\"index.html#PSA-118-25\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:25</a>"
+        "html": "<a href=\"index.html?book=PSA#118-25\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:25</a>"
       },
       "; also in verse 15."
     ],
     "21-9b": [
       {
-        "html": "<a href=\"index.html#PSA-118-26\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:26</a>"
+        "html": "<a href=\"index.html?book=PSA#118-26\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:26</a>"
       }
     ],
     "21-9c": [
@@ -19551,11 +19551,11 @@
       },
       " See ",
       {
-        "html": "<a href=\"index.html#PSA-118-25\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:25</a>"
+        "html": "<a href=\"index.html?book=PSA#118-25\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:25</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#PSA-148-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 148:1</a>"
+        "html": "<a href=\"index.html?book=PSA#148-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 148:1</a>"
       },
       "."
     ],
@@ -19568,17 +19568,17 @@
     ],
     "21-13": [
       {
-        "html": "<a href=\"index.html#ISA-56-7\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 56:7</a>"
+        "html": "<a href=\"index.html?book=ISA#56-7\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 56:7</a>"
       }
     ],
     "21-13b": [
       {
-        "html": "<a href=\"index.html#JER-7-11\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 7:11</a>"
+        "html": "<a href=\"index.html?book=JER#7-11\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 7:11</a>"
       }
     ],
     "21-16": [
       {
-        "html": "<a href=\"index.html#PSA-8-2\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 8:2</a>"
+        "html": "<a href=\"index.html?book=PSA#8-2\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 8:2</a>"
       },
       " (see also Septuagint Greek)"
     ],
@@ -19599,26 +19599,26 @@
     ],
     "21-42": [
       {
-        "html": "<a href=\"index.html#PSA-118-22\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:22–23</a>"
+        "html": "<a href=\"index.html?book=PSA#118-22\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:22–23</a>"
       }
     ],
     "21-44": [
       "Tischendorf and some early manuscripts do not include verse 44; see also ",
       {
-        "html": "<a href=\"index.html#LUK-20-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:18</a>"
+        "html": "<a href=\"index.html?book=LUK#20-18\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:18</a>"
       },
       "."
     ],
     "22-19": [
       "A denarius was customarily a day’s wage for a laborer; see ",
       {
-        "html": "<a href=\"index.html#MAT-20-2\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 20:2</a>"
+        "html": "<a href=\"index.html?book=MAT#20-2\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 20:2</a>"
       },
       "."
     ],
     "22-24": [
       {
-        "html": "<a href=\"index.html#DEU-25-5\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 25:5</a>"
+        "html": "<a href=\"index.html?book=DEU#25-5\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 25:5</a>"
       }
     ],
     "22-30": [
@@ -19630,22 +19630,22 @@
     ],
     "22-32": [
       {
-        "html": "<a href=\"index.html#EXO-3-6\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 3:6</a>"
+        "html": "<a href=\"index.html?book=EXO#3-6\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 3:6</a>"
       }
     ],
     "22-37": [
       {
-        "html": "<a href=\"index.html#DEU-6-5\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 6:5</a>"
+        "html": "<a href=\"index.html?book=DEU#6-5\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 6:5</a>"
       }
     ],
     "22-39": [
       {
-        "html": "<a href=\"index.html#LEV-19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>"
+        "html": "<a href=\"index.html?book=LEV#19-18\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:18</a>"
       }
     ],
     "22-44": [
       {
-        "html": "<a href=\"index.html#PSA-110-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 110:1</a>"
+        "html": "<a href=\"index.html?book=PSA#110-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 110:1</a>"
       }
     ],
     "23-4": [
@@ -19678,22 +19678,22 @@
       },
       " See ",
       {
-        "html": "<a href=\"index.html#MRK-12-40\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:40</a>"
+        "html": "<a href=\"index.html?book=MRK#12-40\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:40</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#LUK-20-47\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:47</a>"
+        "html": "<a href=\"index.html?book=LUK#20-47\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:47</a>"
       },
       "."
     ],
     "23-24": [
       "See ",
       {
-        "html": "<a href=\"index.html#LEV-11-4\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 11:4</a>"
+        "html": "<a href=\"index.html?book=LEV#11-4\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 11:4</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#LEV-11-23\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 11:23</a>"
+        "html": "<a href=\"index.html?book=LEV#11-23\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 11:23</a>"
       },
       ", where camels and gnats are both forbidden as food."
     ],
@@ -19722,21 +19722,21 @@
     ],
     "23-39": [
       {
-        "html": "<a href=\"index.html#PSA-118-26\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:26</a>"
+        "html": "<a href=\"index.html?book=PSA#118-26\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:26</a>"
       }
     ],
     "24-15": [
       "See ",
       {
-        "html": "<a href=\"index.html#DAN-9-27\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 9:27</a>"
+        "html": "<a href=\"index.html?book=DAN#9-27\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 9:27</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#DAN-11-31\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 11:31</a>"
+        "html": "<a href=\"index.html?book=DAN#11-31\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 11:31</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#DAN-12-11\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:11</a>"
+        "html": "<a href=\"index.html?book=DAN#12-11\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:11</a>"
       },
       "."
     ],
@@ -19748,15 +19748,15 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#ISA-13-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 13:10</a>"
+        "html": "<a href=\"index.html?book=ISA#13-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 13:10</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#ISA-34-4\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 34:4</a>"
+        "html": "<a href=\"index.html?book=ISA#34-4\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 34:4</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#JOL-2-10\" rel=\"noopener noreferrer\" target=\"_blank\">Joel 2:10</a>"
+        "html": "<a href=\"index.html?book=JOL#2-10\" rel=\"noopener noreferrer\" target=\"_blank\">Joel 2:10</a>"
       },
       "."
     ],
@@ -19771,7 +19771,7 @@
     "24-30b": [
       "See ",
       {
-        "html": "<a href=\"index.html#DAN-7-13\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:13–14</a>"
+        "html": "<a href=\"index.html?book=DAN#7-13\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:13–14</a>"
       },
       "."
     ],
@@ -19806,7 +19806,7 @@
       },
       "; see footnote at ",
       {
-        "html": "<a href=\"index.html#GEN-6-14\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 6:14</a>"
+        "html": "<a href=\"index.html?book=GEN#6-14\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 6:14</a>"
       },
       "."
     ],
@@ -19842,14 +19842,14 @@
     "26-11": [
       "See ",
       {
-        "html": "<a href=\"index.html#DEU-15-11\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 15:11</a>"
+        "html": "<a href=\"index.html?book=DEU#15-11\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 15:11</a>"
       },
       "."
     ],
     "26-17": [
       "See ",
       {
-        "html": "<a href=\"index.html#EXO-12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
+        "html": "<a href=\"index.html?book=EXO#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
       },
       "."
     ],
@@ -19869,7 +19869,7 @@
     ],
     "26-31": [
       {
-        "html": "<a href=\"index.html#ZEC-13-7\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 13:7</a>"
+        "html": "<a href=\"index.html?book=ZEC#13-7\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 13:7</a>"
       }
     ],
     "26-50": [
@@ -19897,26 +19897,26 @@
     "26-64b": [
       "See ",
       {
-        "html": "<a href=\"index.html#PSA-110-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 110:1</a>"
+        "html": "<a href=\"index.html?book=PSA#110-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 110:1</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#DAN-7-13\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:13</a>"
+        "html": "<a href=\"index.html?book=DAN#7-13\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:13</a>"
       },
       "."
     ],
     "27-10": [
       "See ",
       {
-        "html": "<a href=\"index.html#JER-19-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 19:1–15</a>"
+        "html": "<a href=\"index.html?book=JER#19-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 19:1–15</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#JER-32-6\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 32:6–9</a>"
+        "html": "<a href=\"index.html?book=JER#32-6\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 32:6–9</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#ZEC-11-12\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 11:12–13</a>"
+        "html": "<a href=\"index.html?book=ZEC#11-12\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 11:12–13</a>"
       },
       "."
     ],
@@ -19964,7 +19964,7 @@
     "27-35": [
       "See ",
       {
-        "html": "<a href=\"index.html#PSA-22-18\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:18</a>"
+        "html": "<a href=\"index.html?book=PSA#22-18\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:18</a>"
       },
       "; TR includes ",
       {
@@ -19982,7 +19982,7 @@
     ],
     "27-43": [
       {
-        "html": "<a href=\"index.html#PSA-22-8\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:8</a>"
+        "html": "<a href=\"index.html?book=PSA#22-8\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:8</a>"
       }
     ],
     "27-45": [
@@ -19997,7 +19997,7 @@
     ],
     "27-46b": [
       {
-        "html": "<a href=\"index.html#PSA-22-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:1</a>"
+        "html": "<a href=\"index.html?book=PSA#22-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 22:1</a>"
       }
     ],
     "27-48": [
@@ -20010,7 +20010,7 @@
     "27-48b": [
       "See ",
       {
-        "html": "<a href=\"index.html#PSA-69-21\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 69:21</a>"
+        "html": "<a href=\"index.html?book=PSA#69-21\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 69:21</a>"
       },
       "."
     ],
@@ -20022,7 +20022,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#JHN-19-34\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:34</a>"
+        "html": "<a href=\"index.html?book=JHN#19-34\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:34</a>"
       },
       "."
     ],

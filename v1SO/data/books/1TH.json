@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#2TH-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Thessalonians 1:1–4</a>)"
+      "html": "(<a href=\"index.html?book=2TH#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Thessalonians 1:1–4</a>)"
     },
     {
       "type": "p",
@@ -761,7 +761,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"index.html#ZEP-1-7\" rel=\"noopener noreferrer\" target=\"_blank\">Zephaniah 1:7–18</a>; <a href=\"index.html#MAL-4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 4:1–6</a>; <a href=\"index.html#2PE-3-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:8–13</a>)"
+      "html": "(<a href=\"index.html?book=ZEP#1-7\" rel=\"noopener noreferrer\" target=\"_blank\">Zephaniah 1:7–18</a>; <a href=\"index.html?book=MAL#4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 4:1–6</a>; <a href=\"index.html?book=2PE#3-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:8–13</a>)"
     },
     {
       "type": "p",

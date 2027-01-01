@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#1TH-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Thessalonians 1:1–10</a>)"
+      "html": "(<a href=\"index.html?book=1TH#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Thessalonians 1:1–10</a>)"
     },
     {
       "type": "p",
@@ -594,7 +594,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"index.html#1CO-16-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 16:19–24</a>; <a href=\"index.html#COL-4-15\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 4:15–18</a>)"
+      "html": "(<a href=\"index.html?book=1CO#16-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 16:19–24</a>; <a href=\"index.html?book=COL#4-15\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 4:15–18</a>)"
     },
     {
       "type": "p",

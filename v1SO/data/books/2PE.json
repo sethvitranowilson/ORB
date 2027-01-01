@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#1PE-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 1:1–2</a>)"
+      "html": "(<a href=\"index.html?book=1PE#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 1:1–2</a>)"
     },
     {
       "type": "p",
@@ -252,7 +252,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#MAT-17-1\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 17:1–13</a>; <a href=\"index.html#MRK-9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:1–13</a>; <a href=\"index.html#LUK-9-28\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:28–36</a>)"
+      "html": "(<a href=\"index.html?book=MAT#17-1\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 17:1–13</a>; <a href=\"index.html?book=MRK#9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:1–13</a>; <a href=\"index.html?book=LUK#9-28\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:28–36</a>)"
     },
     {
       "type": "p",
@@ -329,7 +329,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#JUD-1-3\" rel=\"noopener noreferrer\" target=\"_blank\">Jude 1:3–16</a>)"
+      "html": "(<a href=\"index.html?book=JUD#1-3\" rel=\"noopener noreferrer\" target=\"_blank\">Jude 1:3–16</a>)"
     },
     {
       "type": "p",
@@ -583,7 +583,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"index.html#GEN-7-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 7:1–24</a>; <a href=\"index.html#JUD-1-17\" rel=\"noopener noreferrer\" target=\"_blank\">Jude 1:17–23</a>)"
+      "html": "(<a href=\"index.html?book=GEN#7-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 7:1–24</a>; <a href=\"index.html?book=JUD#1-17\" rel=\"noopener noreferrer\" target=\"_blank\">Jude 1:17–23</a>)"
     },
     {
       "type": "p",
@@ -673,7 +673,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"index.html#ZEP-1-7\" rel=\"noopener noreferrer\" target=\"_blank\">Zephaniah 1:7–18</a>; <a href=\"index.html#MAL-4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 4:1–6</a>; <a href=\"index.html#1TH-5-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Thessalonians 5:1–11</a>)"
+      "html": "(<a href=\"index.html?book=ZEP#1-7\" rel=\"noopener noreferrer\" target=\"_blank\">Zephaniah 1:7–18</a>; <a href=\"index.html?book=MAL#4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Malachi 4:1–6</a>; <a href=\"index.html?book=1TH#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Thessalonians 5:1–11</a>)"
     },
     {
       "type": "p",
@@ -862,15 +862,15 @@
     ],
     "1-17": [
       {
-        "html": "<a href=\"index.html#MAT-17-5\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 17:5</a>"
+        "html": "<a href=\"index.html?book=MAT#17-5\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 17:5</a>"
       },
       "; see also ",
       {
-        "html": "<a href=\"index.html#MRK-9-7\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:7</a>"
+        "html": "<a href=\"index.html?book=MRK#9-7\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 9:7</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#LUK-9-35\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:35</a>"
+        "html": "<a href=\"index.html?book=LUK#9-35\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 9:35</a>"
       },
       "."
     ],
@@ -939,13 +939,13 @@
     ],
     "2-22": [
       {
-        "html": "<a href=\"index.html#PRO-26-11\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 26:11</a>"
+        "html": "<a href=\"index.html?book=PRO#26-11\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 26:11</a>"
       }
     ],
     "3-3": [
       "See ",
       {
-        "html": "<a href=\"index.html#JUD-1-18\" rel=\"noopener noreferrer\" target=\"_blank\">Jude 1:18</a>"
+        "html": "<a href=\"index.html?book=JUD#1-18\" rel=\"noopener noreferrer\" target=\"_blank\">Jude 1:18</a>"
       },
       "."
     ],
@@ -959,7 +959,7 @@
     "3-8": [
       "See ",
       {
-        "html": "<a href=\"index.html#PSA-90-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 90:4</a>"
+        "html": "<a href=\"index.html?book=PSA#90-4\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 90:4</a>"
       },
       "."
     ],

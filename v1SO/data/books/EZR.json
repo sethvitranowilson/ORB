@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#2CH-36-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 36:22–23</a>; <a href=\"index.html#ISA-45-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 45:1–25</a>)"
+      "html": "(<a href=\"index.html?book=2CH#36-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 36:22–23</a>; <a href=\"index.html?book=ISA#45-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 45:1–25</a>)"
     },
     {
       "type": "p",
@@ -308,7 +308,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#NEH-7-4\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:4–69</a>)"
+      "html": "(<a href=\"index.html?book=NEH#7-4\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:4–69</a>)"
     },
     {
       "type": "p",
@@ -1912,7 +1912,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#EXO-38-21\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 38:21–31</a>; <a href=\"index.html#NEH-7-70\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:70–73</a>)"
+      "html": "(<a href=\"index.html?book=EXO#38-21\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 38:21–31</a>; <a href=\"index.html?book=NEH#7-70\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:70–73</a>)"
     },
     {
       "type": "p",
@@ -2724,7 +2724,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"index.html#HAG-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Haggai 1:1–11</a>)"
+      "html": "(<a href=\"index.html?book=HAG#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Haggai 1:1–11</a>)"
     },
     {
       "type": "p",
@@ -4557,7 +4557,7 @@
     {
       "type": "ref",
       "c": 9,
-      "html": "(<a href=\"index.html#NEH-13-23\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 13:23–31</a>)"
+      "html": "(<a href=\"index.html?book=NEH#13-23\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 13:23–31</a>)"
     },
     {
       "type": "p",
@@ -5651,7 +5651,7 @@
     "2-2": [
       "Parallel text at ",
       {
-        "html": "<a href=\"index.html#NEH-7-7\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:7</a>"
+        "html": "<a href=\"index.html?book=NEH#7-7\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:7</a>"
       },
       " ",
       {
@@ -5687,7 +5687,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-7-15\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:15</a>"
+        "html": "<a href=\"index.html?book=NEH#7-15\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:15</a>"
       },
       "."
     ],
@@ -5703,7 +5703,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-7-24\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:24</a>"
+        "html": "<a href=\"index.html?book=NEH#7-24\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:24</a>"
       },
       "."
     ],
@@ -5719,7 +5719,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-7-25\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:25</a>"
+        "html": "<a href=\"index.html?book=NEH#7-25\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:25</a>"
       },
       "."
     ],
@@ -5743,14 +5743,14 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-7-28\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:28</a>"
+        "html": "<a href=\"index.html?book=NEH#7-28\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:28</a>"
       },
       "."
     ],
     "2-25": [
       "Septuagint Greek (see also ",
       {
-        "html": "<a href=\"index.html#NEH-7-29\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:29</a>"
+        "html": "<a href=\"index.html?book=NEH#7-29\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:29</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -5777,7 +5777,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-7-43\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:43</a>"
+        "html": "<a href=\"index.html?book=NEH#7-43\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:43</a>"
       },
       "."
     ],
@@ -5801,14 +5801,14 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-7-47\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:47</a>"
+        "html": "<a href=\"index.html?book=NEH#7-47\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:47</a>"
       },
       "."
     ],
     "2-46": [
       "Alternate Masoretic Hebrew reading (see also ",
       {
-        "html": "<a href=\"index.html#NEH-7-48\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:48</a>"
+        "html": "<a href=\"index.html?book=NEH#7-48\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:48</a>"
       },
       "); the other alternate reads ",
       {
@@ -5828,7 +5828,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-7-52\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:52</a>"
+        "html": "<a href=\"index.html?book=NEH#7-52\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:52</a>"
       },
       "."
     ],
@@ -5844,7 +5844,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-7-54\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:54</a>"
+        "html": "<a href=\"index.html?book=NEH#7-54\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:54</a>"
       },
       "."
     ],
@@ -5860,7 +5860,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-7-57\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:57</a>"
+        "html": "<a href=\"index.html?book=NEH#7-57\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:57</a>"
       },
       "."
     ],
@@ -5876,7 +5876,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-7-59\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:59</a>"
+        "html": "<a href=\"index.html?book=NEH#7-59\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:59</a>"
       },
       "."
     ],
@@ -5892,7 +5892,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-7-61\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:61</a>"
+        "html": "<a href=\"index.html?book=NEH#7-61\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:61</a>"
       },
       "."
     ],
@@ -5937,18 +5937,18 @@
       },
       "; also in verse 8; see ",
       {
-        "html": "<a href=\"index.html#1CH-6-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:14</a>"
+        "html": "<a href=\"index.html?book=1CH#6-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:14</a>"
       },
       "."
     ],
     "3-4": [
       "That is, Sukkot, the autumn feast of pilgrimage to Jerusalem; also translated as the Feast of Booths or the Feast of Shelters and originally called the Feast of Ingathering (see ",
       {
-        "html": "<a href=\"index.html#EXO-23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a>"
+        "html": "<a href=\"index.html?book=EXO#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 23:16</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#EXO-34-22\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 34:22</a>"
+        "html": "<a href=\"index.html?book=EXO#34-22\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 34:22</a>"
       },
       ")."
     ],
@@ -5974,11 +5974,11 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EZR-2-40\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:40</a>"
+        "html": "<a href=\"index.html?book=EZR#2-40\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 2:40</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#NEH-7-43\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:43</a>"
+        "html": "<a href=\"index.html?book=NEH#7-43\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 7:43</a>"
       },
       "."
     ],
@@ -6005,11 +6005,11 @@
     "4-7": [
       "The original text of ",
       {
-        "html": "<a href=\"index.html#EZR-4-8\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 4:8</a>"
+        "html": "<a href=\"index.html?book=EZR#4-8\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 4:8</a>"
       },
       " through ",
       {
-        "html": "<a href=\"index.html#EZR-6-18\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 6:18</a>"
+        "html": "<a href=\"index.html?book=EZR#6-18\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 6:18</a>"
       },
       " is in Aramaic."
     ],
@@ -6052,7 +6052,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-6-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:14</a>"
+        "html": "<a href=\"index.html?book=1CH#6-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:14</a>"
       },
       "."
     ],
@@ -6088,7 +6088,7 @@
     "6-3": [
       "The house was to be approximately 90 feet or 27.4 meters in height and width; Syriac (see also ",
       {
-        "html": "<a href=\"index.html#1KI-6-2\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 6:2</a>"
+        "html": "<a href=\"index.html?book=1KI#6-2\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 6:2</a>"
       },
       ") It is to be sixty cubits long, twenty cubits wide, and thirty cubits high."
     ],
@@ -6117,7 +6117,7 @@
       },
       " during which no leaven may be eaten; see ",
       {
-        "html": "<a href=\"index.html#EXO-12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
+        "html": "<a href=\"index.html?book=EXO#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
       },
       "."
     ],
@@ -6139,7 +6139,7 @@
     "7-11": [
       "The original text of ",
       {
-        "html": "<a href=\"index.html#EZR-7-12\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 7:12–26</a>"
+        "html": "<a href=\"index.html?book=EZR#7-12\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 7:12–26</a>"
       },
       " is in Aramaic."
     ],
@@ -6268,7 +6268,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-6-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:14</a>"
+        "html": "<a href=\"index.html?book=1CH#6-14\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:14</a>"
       },
       "."
     ],

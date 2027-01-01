@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#JOS-13-1\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 13:1–7</a>)"
+      "html": "(<a href=\"index.html?book=JOS#13-1\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 13:1–7</a>)"
     },
     {
       "type": "p",
@@ -147,7 +147,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#JOS-15-13\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 15:13–19</a>)"
+      "html": "(<a href=\"index.html?book=JOS#15-13\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 15:13–19</a>)"
     },
     {
       "type": "p",
@@ -683,7 +683,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#JOS-24-29\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 24:29–33</a>)"
+      "html": "(<a href=\"index.html?book=JOS#24-29\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 24:29–33</a>)"
     },
     {
       "type": "p",
@@ -781,7 +781,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#ISA-43-22\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 43:22–28</a>; <a href=\"index.html#JER-2-23\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 2:23–37</a>)"
+      "html": "(<a href=\"index.html?book=ISA#43-22\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 43:22–28</a>; <a href=\"index.html?book=JER#2-23\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 2:23–37</a>)"
     },
     {
       "type": "p",
@@ -1894,7 +1894,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"index.html#EXO-15-1\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 15:1–21</a>)"
+      "html": "(<a href=\"index.html?book=EXO#15-1\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 15:1–21</a>)"
     },
     {
       "type": "p",
@@ -7095,7 +7095,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#NUM-6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 6:1–21</a>)"
+      "html": "(<a href=\"index.html?book=NUM#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 6:1–21</a>)"
     },
     {
       "type": "p",
@@ -9536,7 +9536,7 @@
     {
       "type": "ref",
       "c": 19,
-      "html": "(<a href=\"index.html#GEN-19-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 19:1–11</a>)"
+      "html": "(<a href=\"index.html?book=GEN#19-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 19:1–11</a>)"
     },
     {
       "type": "p",
@@ -10984,7 +10984,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#JOS-15-18\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 15:18</a>"
+        "html": "<a href=\"index.html?book=JOS#15-18\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 15:18</a>"
       },
       "."
     ],
@@ -11075,11 +11075,11 @@
       },
       " (see ",
       {
-        "html": "<a href=\"index.html#JOS-19-50\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 19:50</a>"
+        "html": "<a href=\"index.html?book=JOS#19-50\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 19:50</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#JOS-24-30\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 24:30</a>"
+        "html": "<a href=\"index.html?book=JOS#24-30\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 24:30</a>"
       },
       ")."
     ],
@@ -11236,7 +11236,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#JDG-6-32\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 6:32</a>"
+        "html": "<a href=\"index.html?book=JDG#6-32\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 6:32</a>"
       },
       "."
     ],
@@ -11273,7 +11273,7 @@
       },
       "; also in verses 9 and 17; see ",
       {
-        "html": "<a href=\"index.html#GEN-32-30\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 32:30</a>"
+        "html": "<a href=\"index.html?book=GEN#32-30\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 32:30</a>"
       },
       "."
     ],
@@ -11292,7 +11292,7 @@
       },
       "; also in verse 35; see ",
       {
-        "html": "<a href=\"index.html#JDG-6-32\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 6:32</a>"
+        "html": "<a href=\"index.html?book=JDG#6-32\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 6:32</a>"
       },
       "."
     ],
@@ -11315,7 +11315,7 @@
       },
       "; here and throughout this chapter; see ",
       {
-        "html": "<a href=\"index.html#JDG-6-32\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 6:32</a>"
+        "html": "<a href=\"index.html?book=JDG#6-32\" rel=\"noopener noreferrer\" target=\"_blank\">Judges 6:32</a>"
       },
       "."
     ],

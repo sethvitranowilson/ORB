@@ -512,7 +512,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#PSA-11-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 11:1–7</a>)"
+      "html": "(<a href=\"index.html?book=PSA#11-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 11:1–7</a>)"
     },
     {
       "type": "p",
@@ -2611,7 +2611,7 @@
     "1-5b": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ACT-13-41\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 13:41</a>"
+        "html": "<a href=\"index.html?book=ACT#13-41\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 13:41</a>"
       }
     ],
     "1-6": [
@@ -2625,7 +2625,7 @@
       },
       "; see also Septuagint Greek; cited in ",
       {
-        "html": "<a href=\"index.html#HEB-10-37\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:37</a>"
+        "html": "<a href=\"index.html?book=HEB#10-37\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:37</a>"
       },
       "."
     ],
@@ -2644,15 +2644,15 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"index.html#ROM-1-17\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 1:17</a>"
+        "html": "<a href=\"index.html?book=ROM#1-17\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 1:17</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#GAL-3-11\" rel=\"noopener noreferrer\" target=\"_blank\">Galatians 3:11</a>"
+        "html": "<a href=\"index.html?book=GAL#3-11\" rel=\"noopener noreferrer\" target=\"_blank\">Galatians 3:11</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#HEB-10-38\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:38</a>"
+        "html": "<a href=\"index.html?book=HEB#10-38\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:38</a>"
       }
     ],
     "2-5": [

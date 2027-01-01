@@ -36,7 +36,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#MAT-5-3\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 5:3–12</a>; <a href=\"index.html#LUK-6-20\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:20–23</a>)"
+      "html": "(<a href=\"index.html?book=MAT#5-3\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 5:3–12</a>; <a href=\"index.html?book=LUK#6-20\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 6:20–23</a>)"
     },
     {
       "type": "p",
@@ -253,7 +253,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#ACT-4-23\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 4:23–31</a>)"
+      "html": "(<a href=\"index.html?book=ACT#4-23\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 4:23–31</a>)"
     },
     {
       "type": "p",
@@ -656,7 +656,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"index.html#2SA-15-13\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 15:13–29</a>)"
+      "html": "(<a href=\"index.html?book=2SA#15-13\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 15:13–29</a>)"
     },
     {
       "type": "p",
@@ -1729,7 +1729,7 @@
     {
       "type": "ref",
       "c": 6,
-      "html": "(<a href=\"index.html#PSA-38-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 38:1–22</a>)"
+      "html": "(<a href=\"index.html?book=PSA#38-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 38:1–22</a>)"
     },
     {
       "type": "p",
@@ -4150,7 +4150,7 @@
     {
       "type": "ref",
       "c": 11,
-      "html": "(<a href=\"index.html#HAB-1-12\" rel=\"noopener noreferrer\" target=\"_blank\">Habakkuk 1:12–17</a>)"
+      "html": "(<a href=\"index.html?book=HAB#1-12\" rel=\"noopener noreferrer\" target=\"_blank\">Habakkuk 1:12–17</a>)"
     },
     {
       "type": "p",
@@ -4918,7 +4918,7 @@
     {
       "type": "ref",
       "c": 14,
-      "html": "(<a href=\"index.html#PSA-53-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 53:1–6</a>; <a href=\"index.html#ISA-59-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 59:1–17</a>; <a href=\"index.html#ROM-3-9\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:9–20</a>)"
+      "html": "(<a href=\"index.html?book=PSA#53-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 53:1–6</a>; <a href=\"index.html?book=ISA#59-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 59:1–17</a>; <a href=\"index.html?book=ROM#3-9\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:9–20</a>)"
     },
     {
       "type": "p",
@@ -5462,7 +5462,7 @@
     {
       "type": "ref",
       "c": 16,
-      "html": "(<a href=\"index.html#ACT-2-14\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:14–36</a>)"
+      "html": "(<a href=\"index.html?book=ACT#2-14\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:14–36</a>)"
     },
     {
       "type": "p",
@@ -6401,7 +6401,7 @@
     {
       "type": "ref",
       "c": 18,
-      "html": "(<a href=\"index.html#2SA-22-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 22:1–51</a>)"
+      "html": "(<a href=\"index.html?book=2SA#22-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 22:1–51</a>)"
     },
     {
       "type": "p",
@@ -8790,7 +8790,7 @@
     {
       "type": "ref",
       "c": 21,
-      "html": "(<a href=\"index.html#PRO-21-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 21:1–31</a>)"
+      "html": "(<a href=\"index.html?book=PRO#21-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 21:1–31</a>)"
     },
     {
       "type": "p",
@@ -9203,7 +9203,7 @@
     {
       "type": "ref",
       "c": 22,
-      "html": "(<a href=\"index.html#MAT-27-32\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 27:32–56</a>; <a href=\"index.html#MRK-15-21\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:21–41</a>; <a href=\"index.html#LUK-23-26\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:26–43</a>; <a href=\"index.html#JHN-19-16\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:16–30</a>)"
+      "html": "(<a href=\"index.html?book=MAT#27-32\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 27:32–56</a>; <a href=\"index.html?book=MRK#15-21\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:21–41</a>; <a href=\"index.html?book=LUK#23-26\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:26–43</a>; <a href=\"index.html?book=JHN#19-16\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:16–30</a>)"
     },
     {
       "type": "p",
@@ -10260,7 +10260,7 @@
     {
       "type": "ref",
       "c": 23,
-      "html": "(<a href=\"index.html#EZK-34-11\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 34:11–24</a>; <a href=\"index.html#JHN-10-1\" rel=\"noopener noreferrer\" target=\"_blank\">John 10:1–21</a>)"
+      "html": "(<a href=\"index.html?book=EZK#34-11\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 34:11–24</a>; <a href=\"index.html?book=JHN#10-1\" rel=\"noopener noreferrer\" target=\"_blank\">John 10:1–21</a>)"
     },
     {
       "type": "p",
@@ -13844,7 +13844,7 @@
     {
       "type": "ref",
       "c": 31,
-      "html": "(<a href=\"index.html#LUK-23-44\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:44–49</a>)"
+      "html": "(<a href=\"index.html?book=LUK#23-44\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:44–49</a>)"
     },
     {
       "type": "p",
@@ -14769,7 +14769,7 @@
     {
       "type": "ref",
       "c": 32,
-      "html": "(<a href=\"index.html#ROM-4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 4:1–12</a>)"
+      "html": "(<a href=\"index.html?book=ROM#4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 4:1–12</a>)"
     },
     {
       "type": "p",
@@ -15233,7 +15233,7 @@
     {
       "type": "ref",
       "c": 33,
-      "html": "(<a href=\"index.html#PSA-148-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 148:1–14</a>)"
+      "html": "(<a href=\"index.html?book=PSA#148-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 148:1–14</a>)"
     },
     {
       "type": "p",
@@ -15854,7 +15854,7 @@
     {
       "type": "ref",
       "c": 34,
-      "html": "(<a href=\"index.html#1SA-21-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 21:8–15</a>)"
+      "html": "(<a href=\"index.html?book=1SA#21-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 21:8–15</a>)"
     },
     {
       "type": "p",
@@ -17871,7 +17871,7 @@
     {
       "type": "ref",
       "c": 37,
-      "html": "(<a href=\"index.html#1KI-2-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 2:1–9</a>)"
+      "html": "(<a href=\"index.html?book=1KI#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 2:1–9</a>)"
     },
     {
       "type": "p",
@@ -19087,7 +19087,7 @@
     {
       "type": "ref",
       "c": 38,
-      "html": "(<a href=\"index.html#PSA-6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 6:1–10</a>)"
+      "html": "(<a href=\"index.html?book=PSA#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 6:1–10</a>)"
     },
     {
       "type": "p",
@@ -20233,7 +20233,7 @@
     {
       "type": "ref",
       "c": 40,
-      "html": "(<a href=\"index.html#PSA-70-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 70:1–5</a>; <a href=\"index.html#HEB-10-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:1–18</a>)"
+      "html": "(<a href=\"index.html?book=PSA#70-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 70:1–5</a>; <a href=\"index.html?book=HEB#10-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:1–18</a>)"
     },
     {
       "type": "p",
@@ -20975,7 +20975,7 @@
     {
       "type": "ref",
       "c": 41,
-      "html": "(<a href=\"index.html#JHN-13-18\" rel=\"noopener noreferrer\" target=\"_blank\">John 13:18–30</a>)"
+      "html": "(<a href=\"index.html?book=JHN#13-18\" rel=\"noopener noreferrer\" target=\"_blank\">John 13:18–30</a>)"
     },
     {
       "type": "p",
@@ -22140,7 +22140,7 @@
     {
       "type": "ref",
       "c": 44,
-      "html": "(<a href=\"index.html#ROM-8-35\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 8:35–39</a>)"
+      "html": "(<a href=\"index.html?book=ROM#8-35\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 8:35–39</a>)"
     },
     {
       "type": "p",
@@ -22916,7 +22916,7 @@
     {
       "type": "ref",
       "c": 45,
-      "html": "(<a href=\"index.html#1KI-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 3:1–15</a>; <a href=\"index.html#2CH-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 1:1–13</a>; <a href=\"index.html#PSA-72-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 72:1–20</a>)"
+      "html": "(<a href=\"index.html?book=1KI#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 3:1–15</a>; <a href=\"index.html?book=2CH#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 1:1–13</a>; <a href=\"index.html?book=PSA#72-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 72:1–20</a>)"
     },
     {
       "type": "p",
@@ -23441,7 +23441,7 @@
     {
       "type": "ref",
       "c": 46,
-      "html": "(<a href=\"index.html#2KI-18-13\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:13–16</a>; <a href=\"index.html#2CH-32-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 32:1–8</a>)"
+      "html": "(<a href=\"index.html?book=2KI#18-13\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 18:13–16</a>; <a href=\"index.html?book=2CH#32-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 32:1–8</a>)"
     },
     {
       "type": "p",
@@ -24621,7 +24621,7 @@
     {
       "type": "ref",
       "c": 49,
-      "html": "(<a href=\"index.html#ECC-5-8\" rel=\"noopener noreferrer\" target=\"_blank\">Ecclesiastes 5:8–20</a>)"
+      "html": "(<a href=\"index.html?book=ECC#5-8\" rel=\"noopener noreferrer\" target=\"_blank\">Ecclesiastes 5:8–20</a>)"
     },
     {
       "type": "p",
@@ -25945,7 +25945,7 @@
     {
       "type": "ref",
       "c": 51,
-      "html": "(<a href=\"index.html#2SA-12-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 12:1–12</a>)"
+      "html": "(<a href=\"index.html?book=2SA#12-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 12:1–12</a>)"
     },
     {
       "type": "p",
@@ -26531,7 +26531,7 @@
     {
       "type": "ref",
       "c": 52,
-      "html": "(<a href=\"index.html#1SA-22-6\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 22:6–23</a>)"
+      "html": "(<a href=\"index.html?book=1SA#22-6\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 22:6–23</a>)"
     },
     {
       "type": "p",
@@ -26902,7 +26902,7 @@
     {
       "type": "ref",
       "c": 53,
-      "html": "(<a href=\"index.html#PSA-14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 14:1–7</a>; <a href=\"index.html#ISA-59-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 59:1–17</a>; <a href=\"index.html#ROM-3-9\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:9–20</a>)"
+      "html": "(<a href=\"index.html?book=PSA#14-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 14:1–7</a>; <a href=\"index.html?book=ISA#59-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 59:1–17</a>; <a href=\"index.html?book=ROM#3-9\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:9–20</a>)"
     },
     {
       "type": "p",
@@ -27237,7 +27237,7 @@
     {
       "type": "ref",
       "c": 54,
-      "html": "(<a href=\"index.html#1SA-23-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 23:7–29</a>)"
+      "html": "(<a href=\"index.html?book=1SA#23-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 23:7–29</a>)"
     },
     {
       "type": "p",
@@ -27474,7 +27474,7 @@
     {
       "type": "ref",
       "c": 55,
-      "html": "(<a href=\"index.html#2SA-17-15\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 17:15–29</a>)"
+      "html": "(<a href=\"index.html?book=2SA#17-15\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 17:15–29</a>)"
     },
     {
       "type": "p",
@@ -28252,7 +28252,7 @@
     {
       "type": "ref",
       "c": 56,
-      "html": "(<a href=\"index.html#1SA-21-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 21:8–15</a>)"
+      "html": "(<a href=\"index.html?book=1SA#21-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 21:8–15</a>)"
     },
     {
       "type": "p",
@@ -28700,7 +28700,7 @@
     {
       "type": "ref",
       "c": 57,
-      "html": "(<a href=\"index.html#1SA-22-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 22:1–5</a>; <a href=\"index.html#PSA-108-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 108:1–13</a>; <a href=\"index.html#PSA-142-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 142:1–7</a>)"
+      "html": "(<a href=\"index.html?book=1SA#22-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 22:1–5</a>; <a href=\"index.html?book=PSA#108-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 108:1–13</a>; <a href=\"index.html?book=PSA#142-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 142:1–7</a>)"
     },
     {
       "type": "p",
@@ -29503,7 +29503,7 @@
     {
       "type": "ref",
       "c": 59,
-      "html": "(<a href=\"index.html#1SA-19-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 19:1–24</a>)"
+      "html": "(<a href=\"index.html?book=1SA#19-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 19:1–24</a>)"
     },
     {
       "type": "p",
@@ -30151,7 +30151,7 @@
     {
       "type": "ref",
       "c": 60,
-      "html": "(<a href=\"index.html#2SA-8-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:1–14</a>; <a href=\"index.html#1CH-18-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 18:1–13</a>; <a href=\"index.html#PSA-108-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 108:1–13</a>)"
+      "html": "(<a href=\"index.html?book=2SA#8-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:1–14</a>; <a href=\"index.html?book=1CH#18-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 18:1–13</a>; <a href=\"index.html?book=PSA#108-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 108:1–13</a>)"
     },
     {
       "type": "p",
@@ -31315,7 +31315,7 @@
     {
       "type": "ref",
       "c": 63,
-      "html": "(<a href=\"index.html#2SA-15-30\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 15:30–37</a>)"
+      "html": "(<a href=\"index.html?book=2SA#15-30\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 15:30–37</a>)"
     },
     {
       "type": "p",
@@ -31662,7 +31662,7 @@
     {
       "type": "ref",
       "c": 64,
-      "html": "(<a href=\"index.html#JAS-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">James 3:1–12</a>)"
+      "html": "(<a href=\"index.html?book=JAS#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">James 3:1–12</a>)"
     },
     {
       "type": "p",
@@ -32449,7 +32449,7 @@
     {
       "type": "ref",
       "c": 66,
-      "html": "(<a href=\"index.html#PSA-100-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 100:1–5</a>)"
+      "html": "(<a href=\"index.html?book=PSA#100-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 100:1–5</a>)"
     },
     {
       "type": "p",
@@ -35688,7 +35688,7 @@
     {
       "type": "ref",
       "c": 70,
-      "html": "(<a href=\"index.html#PSA-40-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 40:1–17</a>; <a href=\"index.html#PSA-141-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 141:1–10</a>)"
+      "html": "(<a href=\"index.html?book=PSA#40-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 40:1–17</a>; <a href=\"index.html?book=PSA#141-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 141:1–10</a>)"
     },
     {
       "type": "p",
@@ -36717,7 +36717,7 @@
     {
       "type": "ref",
       "c": 72,
-      "html": "(<a href=\"index.html#1KI-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 3:1–15</a>; <a href=\"index.html#2CH-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 1:1–13</a>; <a href=\"index.html#PSA-45-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 45:1–17</a>)"
+      "html": "(<a href=\"index.html?book=1KI#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 3:1–15</a>; <a href=\"index.html?book=2CH#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 1:1–13</a>; <a href=\"index.html?book=PSA#45-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 45:1–17</a>)"
     },
     {
       "type": "p",
@@ -38134,7 +38134,7 @@
     {
       "type": "ref",
       "c": 74,
-      "html": "(<a href=\"index.html#PSA-79-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 79:1–13</a>; <a href=\"index.html#JER-52-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 52:1–11</a>)"
+      "html": "(<a href=\"index.html?book=PSA#79-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 79:1–13</a>; <a href=\"index.html?book=JER#52-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 52:1–11</a>)"
     },
     {
       "type": "p",
@@ -38791,7 +38791,7 @@
     {
       "type": "ref",
       "c": 75,
-      "html": "(<a href=\"index.html#ROM-2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 2:1–16</a>)"
+      "html": "(<a href=\"index.html?book=ROM#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 2:1–16</a>)"
     },
     {
       "type": "p",
@@ -40135,7 +40135,7 @@
     {
       "type": "ref",
       "c": 78,
-      "html": "(<a href=\"index.html#MAT-13-34\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 13:34–35</a>)"
+      "html": "(<a href=\"index.html?book=MAT#13-34\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 13:34–35</a>)"
     },
     {
       "type": "p",
@@ -42218,7 +42218,7 @@
     {
       "type": "ref",
       "c": 79,
-      "html": "(<a href=\"index.html#PSA-74-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 74:1–23</a>; <a href=\"index.html#JER-52-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 52:1–11</a>)"
+      "html": "(<a href=\"index.html?book=PSA#74-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 74:1–23</a>; <a href=\"index.html?book=JER#52-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 52:1–11</a>)"
     },
     {
       "type": "p",
@@ -44595,7 +44595,7 @@
     {
       "type": "ref",
       "c": 84,
-      "html": "(<a href=\"index.html#JHN-1-14\" rel=\"noopener noreferrer\" target=\"_blank\">John 1:14–18</a>)"
+      "html": "(<a href=\"index.html?book=JHN#1-14\" rel=\"noopener noreferrer\" target=\"_blank\">John 1:14–18</a>)"
     },
     {
       "type": "p",
@@ -49745,7 +49745,7 @@
     {
       "type": "ref",
       "c": 93,
-      "html": "(<a href=\"index.html#PSA-99-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 99:1–9</a>)"
+      "html": "(<a href=\"index.html?book=PSA#99-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 99:1–9</a>)"
     },
     {
       "type": "p",
@@ -50606,7 +50606,7 @@
     {
       "type": "ref",
       "c": 95,
-      "html": "(<a href=\"index.html#HEB-3-7\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 3:7–11</a>)"
+      "html": "(<a href=\"index.html?book=HEB#3-7\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 3:7–11</a>)"
     },
     {
       "type": "p",
@@ -50961,7 +50961,7 @@
     {
       "type": "ref",
       "c": 96,
-      "html": "(<a href=\"index.html#1CH-16-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 16:23–36</a>)"
+      "html": "(<a href=\"index.html?book=1CH#16-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 16:23–36</a>)"
     },
     {
       "type": "p",
@@ -51808,7 +51808,7 @@
     {
       "type": "ref",
       "c": 98,
-      "html": "(<a href=\"index.html#PSA-149-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 149:1–9</a>; <a href=\"index.html#ISA-42-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 42:10–17</a>)"
+      "html": "(<a href=\"index.html?book=PSA#149-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 149:1–9</a>; <a href=\"index.html?book=ISA#42-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 42:10–17</a>)"
     },
     {
       "type": "p",
@@ -52155,7 +52155,7 @@
     {
       "type": "ref",
       "c": 99,
-      "html": "(<a href=\"index.html#PSA-93-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 93:1–5</a>)"
+      "html": "(<a href=\"index.html?book=PSA#93-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 93:1–5</a>)"
     },
     {
       "type": "p",
@@ -52527,7 +52527,7 @@
     {
       "type": "ref",
       "c": 100,
-      "html": "(<a href=\"index.html#PSA-66-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 66:1–20</a>)"
+      "html": "(<a href=\"index.html?book=PSA#66-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 66:1–20</a>)"
     },
     {
       "type": "p",
@@ -55630,7 +55630,7 @@
     {
       "type": "ref",
       "c": 105,
-      "html": "(<a href=\"index.html#1CH-16-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 16:7–22</a>)"
+      "html": "(<a href=\"index.html?book=1CH#16-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 16:7–22</a>)"
     },
     {
       "type": "p",
@@ -58278,7 +58278,7 @@
     {
       "type": "ref",
       "c": 107,
-      "html": "(<a href=\"index.html#MAT-8-23\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 8:23–27</a>; <a href=\"index.html#MRK-4-35\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:35–41</a>; <a href=\"index.html#LUK-8-22\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:22–25</a>)"
+      "html": "(<a href=\"index.html?book=MAT#8-23\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 8:23–27</a>; <a href=\"index.html?book=MRK#4-35\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 4:35–41</a>; <a href=\"index.html?book=LUK#8-22\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 8:22–25</a>)"
     },
     {
       "type": "p",
@@ -59422,7 +59422,7 @@
     {
       "type": "ref",
       "c": 108,
-      "html": "(<a href=\"index.html#PSA-57-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 57:1–11</a>; <a href=\"index.html#PSA-60-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 60:1–12</a>)"
+      "html": "(<a href=\"index.html?book=PSA#57-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 57:1–11</a>; <a href=\"index.html?book=PSA#60-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 60:1–12</a>)"
     },
     {
       "type": "p",
@@ -60705,7 +60705,7 @@
     {
       "type": "ref",
       "c": 110,
-      "html": "(<a href=\"index.html#GEN-14-17\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 14:17–24</a>; <a href=\"index.html#HEB-5-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 5:1–10</a>)"
+      "html": "(<a href=\"index.html?book=GEN#14-17\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 14:17–24</a>; <a href=\"index.html?book=HEB#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 5:1–10</a>)"
     },
     {
       "type": "p",
@@ -61307,7 +61307,7 @@
     {
       "type": "ref",
       "c": 112,
-      "html": "(<a href=\"index.html#PSA-128-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 128:1–6</a>)"
+      "html": "(<a href=\"index.html?book=PSA#128-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 128:1–6</a>)"
     },
     {
       "type": "p",
@@ -61617,7 +61617,7 @@
     {
       "type": "ref",
       "c": 113,
-      "html": "(<a href=\"index.html#1SA-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 1:1–8</a>)"
+      "html": "(<a href=\"index.html?book=1SA#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 1:1–8</a>)"
     },
     {
       "type": "p",
@@ -62137,7 +62137,7 @@
     {
       "type": "ref",
       "c": 115,
-      "html": "(<a href=\"index.html#PSA-135-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 135:1–21</a>)"
+      "html": "(<a href=\"index.html?book=PSA#135-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 135:1–21</a>)"
     },
     {
       "type": "p",
@@ -70846,7 +70846,7 @@
     {
       "type": "ref",
       "c": 128,
-      "html": "(<a href=\"index.html#PSA-112-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 112:1–10</a>)"
+      "html": "(<a href=\"index.html?book=PSA#112-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 112:1–10</a>)"
     },
     {
       "type": "p",
@@ -72325,7 +72325,7 @@
     {
       "type": "ref",
       "c": 133,
-      "html": "(<a href=\"index.html#1CO-1-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 1:10–17</a>; <a href=\"index.html#EPH-4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 4:1–16</a>)"
+      "html": "(<a href=\"index.html?book=1CO#1-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 1:10–17</a>; <a href=\"index.html?book=EPH#4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 4:1–16</a>)"
     },
     {
       "type": "p",
@@ -72626,7 +72626,7 @@
     {
       "type": "ref",
       "c": 135,
-      "html": "(<a href=\"index.html#PSA-115-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 115:1–18</a>)"
+      "html": "(<a href=\"index.html?book=PSA#115-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 115:1–18</a>)"
     },
     {
       "type": "p",
@@ -73334,7 +73334,7 @@
     {
       "type": "ref",
       "c": 136,
-      "html": "(<a href=\"index.html#2CH-7-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 7:1–3</a>)"
+      "html": "(<a href=\"index.html?book=2CH#7-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 7:1–3</a>)"
     },
     {
       "type": "p",
@@ -74008,7 +74008,7 @@
     {
       "type": "ref",
       "c": 137,
-      "html": "(<a href=\"index.html#EZK-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 1:1–3</a>)"
+      "html": "(<a href=\"index.html?book=EZK#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 1:1–3</a>)"
     },
     {
       "type": "p",
@@ -75867,7 +75867,7 @@
     {
       "type": "ref",
       "c": 141,
-      "html": "(<a href=\"index.html#PSA-70-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 70:1–5</a>)"
+      "html": "(<a href=\"index.html?book=PSA#70-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 70:1–5</a>)"
     },
     {
       "type": "p",
@@ -76243,7 +76243,7 @@
     {
       "type": "ref",
       "c": 142,
-      "html": "(<a href=\"index.html#1SA-22-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 22:1–5</a>; <a href=\"index.html#PSA-57-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 57:1–11</a>)"
+      "html": "(<a href=\"index.html?book=1SA#22-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 22:1–5</a>; <a href=\"index.html?book=PSA#57-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 57:1–11</a>)"
     },
     {
       "type": "p",
@@ -79154,7 +79154,7 @@
     {
       "type": "ref",
       "c": 148,
-      "html": "(<a href=\"index.html#PSA-33-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 33:1–22</a>)"
+      "html": "(<a href=\"index.html?book=PSA#33-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 33:1–22</a>)"
     },
     {
       "type": "p",
@@ -79598,7 +79598,7 @@
     {
       "type": "ref",
       "c": 149,
-      "html": "(<a href=\"index.html#PSA-98-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 98:1–9</a>; <a href=\"index.html#ISA-42-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 42:10–17</a>)"
+      "html": "(<a href=\"index.html?book=PSA#98-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 98:1–9</a>; <a href=\"index.html?book=ISA#42-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 42:10–17</a>)"
     },
     {
       "type": "p",
@@ -80060,14 +80060,14 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#REV-11-18\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 11:18</a>"
+        "html": "<a href=\"index.html?book=REV#11-18\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 11:18</a>"
       },
       "."
     ],
     "2-2": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ACT-4-25\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 4:25–26</a>"
+        "html": "<a href=\"index.html?book=ACT#4-25\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 4:25–26</a>"
       }
     ],
     "2-7": [
@@ -80078,15 +80078,15 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"index.html#ACT-13-33\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 13:33</a>"
+        "html": "<a href=\"index.html?book=ACT#13-33\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 13:33</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#HEB-1-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 1:5</a>"
+        "html": "<a href=\"index.html?book=HEB#1-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 1:5</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#HEB-5-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 5:5</a>"
+        "html": "<a href=\"index.html?book=HEB#5-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 5:5</a>"
       }
     ],
     "2-9": [
@@ -80104,15 +80104,15 @@
     "2-9b": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#REV-2-27\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 2:27</a>"
+        "html": "<a href=\"index.html?book=REV#2-27\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 2:27</a>"
       },
       "; see also ",
       {
-        "html": "<a href=\"index.html#REV-12-5\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 12:5</a>"
+        "html": "<a href=\"index.html?book=REV#12-5\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 12:5</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#REV-19-15\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 19:15</a>"
+        "html": "<a href=\"index.html?book=REV#19-15\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 19:15</a>"
       },
       "."
     ],
@@ -80148,7 +80148,7 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"index.html#EPH-4-26\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 4:26</a>"
+        "html": "<a href=\"index.html?book=EPH#4-26\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 4:26</a>"
       }
     ],
     "5-7": [
@@ -80172,7 +80172,7 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"index.html#ROM-3-13\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:13</a>"
+        "html": "<a href=\"index.html?book=ROM#3-13\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:13</a>"
       }
     ],
     "6-6:0": [
@@ -80187,11 +80187,11 @@
       },
       " is probably a musical term; here and in ",
       {
-        "html": "<a href=\"index.html#1CH-15-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 15:21</a>"
+        "html": "<a href=\"index.html?book=1CH#15-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 15:21</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#PSA-12-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 12:1</a>"
+        "html": "<a href=\"index.html?book=PSA#12-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 12:1</a>"
       },
       "."
     ],
@@ -80246,7 +80246,7 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"index.html#MAT-21-16\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:16</a>"
+        "html": "<a href=\"index.html?book=MAT#21-16\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:16</a>"
       }
     ],
     "8-5": [
@@ -80265,11 +80265,11 @@
     "8-6": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#1CO-15-27\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 15:27</a>"
+        "html": "<a href=\"index.html?book=1CO#15-27\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 15:27</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#HEB-2-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 2:6–8</a>"
+        "html": "<a href=\"index.html?book=HEB#2-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 2:6–8</a>"
       }
     ],
     "9-9:0": [
@@ -80299,7 +80299,7 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"index.html#ROM-3-14\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:14</a>"
+        "html": "<a href=\"index.html?book=ROM#3-14\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:14</a>"
       }
     ],
     "10-10": [
@@ -80321,11 +80321,11 @@
       },
       " is probably a musical term; here and in ",
       {
-        "html": "<a href=\"index.html#1CH-15-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 15:21</a>"
+        "html": "<a href=\"index.html?book=1CH#15-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 15:21</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#PSA-6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 6:1</a>"
+        "html": "<a href=\"index.html?book=PSA#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 6:1</a>"
       },
       "."
     ],
@@ -80354,7 +80354,7 @@
     "14-3b": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ROM-3-10\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:10–12</a>"
+        "html": "<a href=\"index.html?book=ROM#3-10\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:10–12</a>"
       }
     ],
     "16-16:0": [
@@ -80398,13 +80398,13 @@
     "16-10": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ACT-13-35\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 13:35</a>"
+        "html": "<a href=\"index.html?book=ACT#13-35\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 13:35</a>"
       }
     ],
     "16-11": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ACT-2-25\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:25–28</a>"
+        "html": "<a href=\"index.html?book=ACT#2-25\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:25–28</a>"
       }
     ],
     "17-8": [
@@ -80437,7 +80437,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-22-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 22:14</a>"
+        "html": "<a href=\"index.html?book=2SA#22-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 22:14</a>"
       },
       "."
     ],
@@ -80456,7 +80456,7 @@
     "18-42": [
       "Some Hebrew manuscripts, Septuagint Greek, and Syriac (see also ",
       {
-        "html": "<a href=\"index.html#2SA-22-43\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 22:43</a>"
+        "html": "<a href=\"index.html?book=2SA#22-43\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 22:43</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -80467,7 +80467,7 @@
     "18-49": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ROM-15-9\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 15:9</a>"
+        "html": "<a href=\"index.html?book=ROM#15-9\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 15:9</a>"
       }
     ],
     "19-3": [
@@ -80487,7 +80487,7 @@
     "19-4b": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ROM-10-18\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 10:18</a>"
+        "html": "<a href=\"index.html?book=ROM#10-18\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 10:18</a>"
       }
     ],
     "20-9": [
@@ -80500,17 +80500,17 @@
     "22-1": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#MAT-27-46\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 27:46</a>"
+        "html": "<a href=\"index.html?book=MAT#27-46\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 27:46</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#MRK-15-34\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:34</a>"
+        "html": "<a href=\"index.html?book=MRK#15-34\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:34</a>"
       }
     ],
     "22-8": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#MAT-27-43\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 27:43</a>"
+        "html": "<a href=\"index.html?book=MAT#27-43\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 27:43</a>"
       }
     ],
     "22-15": [
@@ -80531,19 +80531,19 @@
     "22-18": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#JHN-19-24\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:24</a>"
+        "html": "<a href=\"index.html?book=JHN#19-24\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:24</a>"
       },
       "; see also ",
       {
-        "html": "<a href=\"index.html#MAT-27-35\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 27:35</a>"
+        "html": "<a href=\"index.html?book=MAT#27-35\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 27:35</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#MRK-15-24\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:24</a>"
+        "html": "<a href=\"index.html?book=MRK#15-24\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 15:24</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#LUK-23-34\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:34</a>"
+        "html": "<a href=\"index.html?book=LUK#23-34\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:34</a>"
       }
     ],
     "22-22": [
@@ -80561,14 +80561,14 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"index.html#HEB-2-12\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 2:12</a>"
+        "html": "<a href=\"index.html?book=HEB#2-12\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 2:12</a>"
       },
       "."
     ],
     "23-1": [
       "See ",
       {
-        "html": "<a href=\"index.html#REV-7-17\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 7:17</a>"
+        "html": "<a href=\"index.html?book=REV#7-17\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 7:17</a>"
       },
       "."
     ],
@@ -80589,7 +80589,7 @@
     "24-1": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#1CO-10-26\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 10:26</a>"
+        "html": "<a href=\"index.html?book=1CO#10-26\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 10:26</a>"
       }
     ],
     "24-4": [
@@ -80706,7 +80706,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EXO-3-15\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 3:15</a>"
+        "html": "<a href=\"index.html?book=EXO#3-15\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 3:15</a>"
       },
       "."
     ],
@@ -80727,7 +80727,7 @@
     "31-5": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#LUK-23-46\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:46</a>"
+        "html": "<a href=\"index.html?book=LUK#23-46\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 23:46</a>"
       }
     ],
     "31-6": [
@@ -80757,7 +80757,7 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"index.html#ROM-4-7\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 4:7</a>"
+        "html": "<a href=\"index.html?book=ROM#4-7\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 4:7</a>"
       }
     ],
     "32-2": [
@@ -80776,7 +80776,7 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"index.html#ROM-4-8\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 4:8</a>"
+        "html": "<a href=\"index.html?book=ROM#4-8\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 4:8</a>"
       }
     ],
     "32-4": [
@@ -80793,7 +80793,7 @@
       },
       " Abimelech is another name for Achish; see 1 Samuel 21–29 and ",
       {
-        "html": "<a href=\"index.html#1KI-2-39\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 2:39</a>"
+        "html": "<a href=\"index.html?book=1KI#2-39\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 2:39</a>"
       },
       "."
     ],
@@ -80814,13 +80814,13 @@
     "34-16": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#1PE-3-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 3:10–12</a>"
+        "html": "<a href=\"index.html?book=1PE#3-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 3:10–12</a>"
       }
     ],
     "34-20": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#JHN-19-36\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:36</a>"
+        "html": "<a href=\"index.html?book=JHN#19-36\" rel=\"noopener noreferrer\" target=\"_blank\">John 19:36</a>"
       }
     ],
     "35-3": [
@@ -80847,14 +80847,14 @@
     "35-19": [
       "See ",
       {
-        "html": "<a href=\"index.html#JHN-15-25\" rel=\"noopener noreferrer\" target=\"_blank\">John 15:25</a>"
+        "html": "<a href=\"index.html?book=JHN#15-25\" rel=\"noopener noreferrer\" target=\"_blank\">John 15:25</a>"
       },
       "."
     ],
     "36-1": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ROM-3-18\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:18</a>"
+        "html": "<a href=\"index.html?book=ROM#3-18\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:18</a>"
       }
     ],
     "37-37:0": [
@@ -80872,7 +80872,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#MAT-5-5\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 5:5</a>"
+        "html": "<a href=\"index.html?book=MAT#5-5\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 5:5</a>"
       },
       "."
     ],
@@ -80900,7 +80900,7 @@
     "38-19b": [
       "See ",
       {
-        "html": "<a href=\"index.html#JHN-15-25\" rel=\"noopener noreferrer\" target=\"_blank\">John 15:25</a>"
+        "html": "<a href=\"index.html?book=JHN#15-25\" rel=\"noopener noreferrer\" target=\"_blank\">John 15:25</a>"
       }
     ],
     "40-4": [
@@ -80920,13 +80920,13 @@
     "40-8": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#HEB-10-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:5–7</a>"
+        "html": "<a href=\"index.html?book=HEB#10-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:5–7</a>"
       }
     ],
     "41-9": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#JHN-13-18\" rel=\"noopener noreferrer\" target=\"_blank\">John 13:18</a>"
+        "html": "<a href=\"index.html?book=JHN#13-18\" rel=\"noopener noreferrer\" target=\"_blank\">John 13:18</a>"
       }
     ],
     "42-42:0": [
@@ -80997,7 +80997,7 @@
     "44-22": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ROM-8-36\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 8:36</a>"
+        "html": "<a href=\"index.html?book=ROM#8-36\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 8:36</a>"
       }
     ],
     "45-45:0": [
@@ -81023,7 +81023,7 @@
     "45-7": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#HEB-1-8\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 1:8–9</a>"
+        "html": "<a href=\"index.html?book=HEB#1-8\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 1:8–9</a>"
       }
     ],
     "46-46:0": [
@@ -81038,7 +81038,7 @@
       },
       " is probably a musical or liturgical term; here and in ",
       {
-        "html": "<a href=\"index.html#1CH-15-20\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 15:20</a>"
+        "html": "<a href=\"index.html?book=1CH#15-20\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 15:20</a>"
       },
       "."
     ],
@@ -81155,7 +81155,7 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"index.html#ROM-3-4\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:4</a>"
+        "html": "<a href=\"index.html?book=ROM#3-4\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:4</a>"
       }
     ],
     "52-52:0": [
@@ -81182,7 +81182,7 @@
       },
       " is probably a musical or liturgical term; see also ",
       {
-        "html": "<a href=\"index.html#PSA-88-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 88:1</a>"
+        "html": "<a href=\"index.html?book=PSA#88-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 88:1</a>"
       },
       "."
     ],
@@ -81208,7 +81208,7 @@
     "53-3b": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ROM-3-10\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:10–12</a>"
+        "html": "<a href=\"index.html?book=ROM#3-10\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:10–12</a>"
       }
     ],
     "53-6": [
@@ -81382,7 +81382,7 @@
     "62-12": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ROM-2-6\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 2:6</a>"
+        "html": "<a href=\"index.html?book=ROM#2-6\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 2:6</a>"
       }
     ],
     "65-8": [
@@ -81437,7 +81437,7 @@
     "68-18": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#EPH-4-8\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 4:8</a>"
+        "html": "<a href=\"index.html?book=EPH#4-8\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 4:8</a>"
       }
     ],
     "68-28": [
@@ -81453,19 +81453,19 @@
     "69-4": [
       "See ",
       {
-        "html": "<a href=\"index.html#JHN-15-25\" rel=\"noopener noreferrer\" target=\"_blank\">John 15:25</a>"
+        "html": "<a href=\"index.html?book=JHN#15-25\" rel=\"noopener noreferrer\" target=\"_blank\">John 15:25</a>"
       }
     ],
     "69-9": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#JHN-2-17\" rel=\"noopener noreferrer\" target=\"_blank\">John 2:17</a>"
+        "html": "<a href=\"index.html?book=JHN#2-17\" rel=\"noopener noreferrer\" target=\"_blank\">John 2:17</a>"
       }
     ],
     "69-9b": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ROM-15-3\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 15:3</a>"
+        "html": "<a href=\"index.html?book=ROM#15-3\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 15:3</a>"
       }
     ],
     "69-11": [
@@ -81483,7 +81483,7 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"index.html#ROM-11-9\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 11:9</a>"
+        "html": "<a href=\"index.html?book=ROM#11-9\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 11:9</a>"
       }
     ],
     "69-23": [
@@ -81494,13 +81494,13 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"index.html#ROM-11-10\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 11:10</a>"
+        "html": "<a href=\"index.html?book=ROM#11-10\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 11:10</a>"
       }
     ],
     "69-25": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ACT-1-20\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 1:20</a>"
+        "html": "<a href=\"index.html?book=ACT#1-20\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 1:20</a>"
       }
     ],
     "72-5": [
@@ -81632,13 +81632,13 @@
       },
       "; see also Septuagint Greek; cited in ",
       {
-        "html": "<a href=\"index.html#MAT-13-35\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 13:35</a>"
+        "html": "<a href=\"index.html?book=MAT#13-35\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 13:35</a>"
       }
     ],
     "78-24": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#JHN-6-31\" rel=\"noopener noreferrer\" target=\"_blank\">John 6:31</a>"
+        "html": "<a href=\"index.html?book=JHN#6-31\" rel=\"noopener noreferrer\" target=\"_blank\">John 6:31</a>"
       }
     ],
     "78-33": [
@@ -81715,7 +81715,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EXO-17-7\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 17:7</a>"
+        "html": "<a href=\"index.html?book=EXO#17-7\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 17:7</a>"
       },
       "."
     ],
@@ -81729,7 +81729,7 @@
     "82-6": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#JHN-10-34\" rel=\"noopener noreferrer\" target=\"_blank\">John 10:34</a>"
+        "html": "<a href=\"index.html?book=JHN#10-34\" rel=\"noopener noreferrer\" target=\"_blank\">John 10:34</a>"
       }
     ],
     "83-1": [
@@ -81805,7 +81805,7 @@
       },
       " is probably a musical or liturgical term; see also ",
       {
-        "html": "<a href=\"index.html#PSA-53-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 53:1</a>"
+        "html": "<a href=\"index.html?book=PSA#53-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 53:1</a>"
       },
       "."
     ],
@@ -81855,7 +81855,7 @@
     "90-4": [
       "See ",
       {
-        "html": "<a href=\"index.html#2PE-3-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:8</a>"
+        "html": "<a href=\"index.html?book=2PE#3-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:8</a>"
       },
       "."
     ],
@@ -81876,11 +81876,11 @@
     "91-12": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#MAT-4-6\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 4:6</a>"
+        "html": "<a href=\"index.html?book=MAT#4-6\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 4:6</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#LUK-4-10\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 4:10–11</a>"
+        "html": "<a href=\"index.html?book=LUK#4-10\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 4:10–11</a>"
       }
     ],
     "92-11": [
@@ -81893,7 +81893,7 @@
     "94-11": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#1CO-3-20\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 3:20</a>"
+        "html": "<a href=\"index.html?book=1CO#3-20\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 3:20</a>"
       }
     ],
     "94-21": [
@@ -81921,15 +81921,15 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EXO-17-7\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 17:7</a>"
+        "html": "<a href=\"index.html?book=EXO#17-7\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 17:7</a>"
       },
       "; cited in ",
       {
-        "html": "<a href=\"index.html#HEB-3-15\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 3:15</a>"
+        "html": "<a href=\"index.html?book=HEB#3-15\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 3:15</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#HEB-4-7\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 4:7</a>"
+        "html": "<a href=\"index.html?book=HEB#4-7\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 4:7</a>"
       },
       "."
     ],
@@ -81951,7 +81951,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EXO-17-7\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 17:7</a>"
+        "html": "<a href=\"index.html?book=EXO#17-7\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 17:7</a>"
       },
       "."
     ],
@@ -81965,15 +81965,15 @@
     "95-11": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#HEB-3-7\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 3:7–11</a>"
+        "html": "<a href=\"index.html?book=HEB#3-7\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 3:7–11</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#HEB-4-3\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 4:3</a>"
+        "html": "<a href=\"index.html?book=HEB#4-3\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 4:3</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#HEB-4-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 4:5</a>"
+        "html": "<a href=\"index.html?book=HEB#4-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 4:5</a>"
       }
     ],
     "97-11": [
@@ -82007,7 +82007,7 @@
     "102-27": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#HEB-1-10\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 1:10–12</a>"
+        "html": "<a href=\"index.html?book=HEB#1-10\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 1:10–12</a>"
       }
     ],
     "104-4": [
@@ -82018,7 +82018,7 @@
       },
       " Cited in ",
       {
-        "html": "<a href=\"index.html#HEB-1-7\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 1:7</a>"
+        "html": "<a href=\"index.html?book=HEB#1-7\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 1:7</a>"
       }
     ],
     "104-17": [
@@ -82181,7 +82181,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EXO-17-7\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 17:7</a>"
+        "html": "<a href=\"index.html?book=EXO#17-7\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 17:7</a>"
       },
       "."
     ],
@@ -82235,7 +82235,7 @@
     "109-8": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ACT-1-20\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 1:20</a>"
+        "html": "<a href=\"index.html?book=ACT#1-20\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 1:20</a>"
       }
     ],
     "109-10": [
@@ -82248,37 +82248,37 @@
     "110-1": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#MAT-22-44\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 22:44</a>"
+        "html": "<a href=\"index.html?book=MAT#22-44\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 22:44</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#MRK-12-36\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:36</a>"
+        "html": "<a href=\"index.html?book=MRK#12-36\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:36</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#LUK-20-42\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:42–43</a>"
+        "html": "<a href=\"index.html?book=LUK#20-42\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:42–43</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#ACT-2-34\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:34–35</a>"
+        "html": "<a href=\"index.html?book=ACT#2-34\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:34–35</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#HEB-1-13\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 1:13</a>"
+        "html": "<a href=\"index.html?book=HEB#1-13\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 1:13</a>"
       }
     ],
     "110-4": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#HEB-5-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 5:6</a>"
+        "html": "<a href=\"index.html?book=HEB#5-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 5:6</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#HEB-7-17\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 7:17</a>"
+        "html": "<a href=\"index.html?book=HEB#7-17\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 7:17</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#HEB-7-21\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 7:21</a>"
+        "html": "<a href=\"index.html?book=HEB#7-21\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 7:21</a>"
       }
     ],
     "111-1": [
@@ -82326,7 +82326,7 @@
     "112-9": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#2CO-9-9\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 9:9</a>"
+        "html": "<a href=\"index.html?book=2CO#9-9\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 9:9</a>"
       }
     ],
     "113-1": [
@@ -82391,7 +82391,7 @@
     "116-10": [
       "Septuagint Greek therefore I have spoken; cited in ",
       {
-        "html": "<a href=\"index.html#2CO-4-13\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 4:13</a>"
+        "html": "<a href=\"index.html?book=2CO#4-13\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 4:13</a>"
       }
     ],
     "116-19": [
@@ -82417,7 +82417,7 @@
     "117-1": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ROM-15-11\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 15:11</a>"
+        "html": "<a href=\"index.html?book=ROM#15-11\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 15:11</a>"
       }
     ],
     "117-2": [
@@ -82465,7 +82465,7 @@
     "118-6b": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#HEB-13-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 13:6</a>"
+        "html": "<a href=\"index.html?book=HEB#13-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 13:6</a>"
       }
     ],
     "118-22": [
@@ -82476,33 +82476,33 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"index.html#MAT-21-42\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:42</a>"
+        "html": "<a href=\"index.html?book=MAT#21-42\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:42</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#MRK-12-10\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:10</a>"
+        "html": "<a href=\"index.html?book=MRK#12-10\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:10</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#LUK-20-17\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:17</a>"
+        "html": "<a href=\"index.html?book=LUK#20-17\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 20:17</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#ACT-4-11\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 4:11</a>"
+        "html": "<a href=\"index.html?book=ACT#4-11\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 4:11</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#1PE-2-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:7</a>"
+        "html": "<a href=\"index.html?book=1PE#2-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 2:7</a>"
       }
     ],
     "118-23": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#MAT-21-42\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:42</a>"
+        "html": "<a href=\"index.html?book=MAT#21-42\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:42</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#MRK-12-11\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:11</a>"
+        "html": "<a href=\"index.html?book=MRK#12-11\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 12:11</a>"
       }
     ],
     "118-25": [
@@ -82523,46 +82523,46 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#MAT-21-9\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:9</a>"
+        "html": "<a href=\"index.html?book=MAT#21-9\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:9</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#MAT-21-15\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:15</a>"
+        "html": "<a href=\"index.html?book=MAT#21-15\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:15</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#MRK-11-9\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:9</a>"
+        "html": "<a href=\"index.html?book=MRK#11-9\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:9</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#JHN-12-13\" rel=\"noopener noreferrer\" target=\"_blank\">John 12:13</a>"
+        "html": "<a href=\"index.html?book=JHN#12-13\" rel=\"noopener noreferrer\" target=\"_blank\">John 12:13</a>"
       },
       "."
     ],
     "118-26": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#MAT-21-9\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:9</a>"
+        "html": "<a href=\"index.html?book=MAT#21-9\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:9</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#MAT-23-39\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 23:39</a>"
+        "html": "<a href=\"index.html?book=MAT#23-39\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 23:39</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#MRK-11-9\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:9</a>"
+        "html": "<a href=\"index.html?book=MRK#11-9\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:9</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#LUK-13-35\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 13:35</a>"
+        "html": "<a href=\"index.html?book=LUK#13-35\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 13:35</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#LUK-19-38\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:38</a>"
+        "html": "<a href=\"index.html?book=LUK#19-38\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:38</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#JHN-12-13\" rel=\"noopener noreferrer\" target=\"_blank\">John 12:13</a>"
+        "html": "<a href=\"index.html?book=JHN#12-13\" rel=\"noopener noreferrer\" target=\"_blank\">John 12:13</a>"
       }
     ],
     "118-27": [
@@ -82662,7 +82662,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#ACT-7-46\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:46</a>"
+        "html": "<a href=\"index.html?book=ACT#7-46\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 7:46</a>"
       },
       "."
     ],
@@ -82689,7 +82689,7 @@
       },
       " Cited in ",
       {
-        "html": "<a href=\"index.html#ACT-2-30\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:30</a>"
+        "html": "<a href=\"index.html?book=ACT#2-30\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 2:30</a>"
       }
     ],
     "135-1": [
@@ -82721,7 +82721,7 @@
       },
       "; see also Septuagint Greek; cited in ",
       {
-        "html": "<a href=\"index.html#HEB-10-30\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:30</a>"
+        "html": "<a href=\"index.html?book=HEB#10-30\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:30</a>"
       },
       "."
     ],
@@ -82788,7 +82788,7 @@
     "140-3": [
       "Cited in ",
       {
-        "html": "<a href=\"index.html#ROM-3-13\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:13</a>"
+        "html": "<a href=\"index.html?book=ROM#3-13\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:13</a>"
       }
     ],
     "141-8": [
@@ -82931,15 +82931,15 @@
     "148-1b": [
       "See ",
       {
-        "html": "<a href=\"index.html#MAT-21-9\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:9</a>"
+        "html": "<a href=\"index.html?book=MAT#21-9\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 21:9</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#MRK-11-10\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:10</a>"
+        "html": "<a href=\"index.html?book=MRK#11-10\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 11:10</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#LUK-19-38\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:38</a>"
+        "html": "<a href=\"index.html?book=LUK#19-38\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 19:38</a>"
       },
       "."
     ],
@@ -82998,7 +82998,7 @@
       },
       "; see also ",
       {
-        "html": "<a href=\"index.html#GEN-1-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 1:6–8</a>"
+        "html": "<a href=\"index.html?book=GEN#1-6\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 1:6–8</a>"
       },
       "."
     ]

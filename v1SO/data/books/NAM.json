@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#JON-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jonah 1:1–3</a>)"
+      "html": "(<a href=\"index.html?book=JON#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Jonah 1:1–3</a>)"
     },
     {
       "type": "p",

@@ -26,7 +26,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#GEN-5-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 5:1–32</a>; <a href=\"index.html#GEN-10-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:1–32</a>; <a href=\"index.html#GEN-11-10\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 11:10–26</a>)"
+      "html": "(<a href=\"index.html?book=GEN#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 5:1–32</a>; <a href=\"index.html?book=GEN#10-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:1–32</a>; <a href=\"index.html?book=GEN#11-10\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 11:10–26</a>)"
     },
     {
       "type": "p",
@@ -607,7 +607,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#GEN-25-12\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 25:12–18</a>)"
+      "html": "(<a href=\"index.html?book=GEN#25-12\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 25:12–18</a>)"
     },
     {
       "type": "p",
@@ -821,7 +821,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#GEN-36-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:1–19</a>)"
+      "html": "(<a href=\"index.html?book=GEN#36-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:1–19</a>)"
     },
     {
       "type": "p",
@@ -908,7 +908,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#GEN-36-20\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:20–30</a>)"
+      "html": "(<a href=\"index.html?book=GEN#36-20\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:20–30</a>)"
     },
     {
       "type": "p",
@@ -1065,7 +1065,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#GEN-36-31\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:31–43</a>)"
+      "html": "(<a href=\"index.html?book=GEN#36-31\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:31–43</a>)"
     },
     {
       "type": "p",
@@ -1280,7 +1280,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#GEN-35-21\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 35:21–26</a>; <a href=\"index.html#GEN-38-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 38:1–30</a>)"
+      "html": "(<a href=\"index.html?book=GEN#35-21\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 35:21–26</a>; <a href=\"index.html?book=GEN#38-1\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 38:1–30</a>)"
     },
     {
       "type": "p",
@@ -2480,7 +2480,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"index.html#2SA-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 3:1–5</a>)"
+      "html": "(<a href=\"index.html?book=2SA#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 3:1–5</a>)"
     },
     {
       "type": "p",
@@ -5568,7 +5568,7 @@
     {
       "type": "ref",
       "c": 6,
-      "html": "(<a href=\"index.html#NUM-35-1\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 35:1–8</a>; <a href=\"index.html#JOS-21-1\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:1–45</a>)"
+      "html": "(<a href=\"index.html?book=NUM#35-1\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 35:1–8</a>; <a href=\"index.html?book=JOS#21-1\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:1–45</a>)"
     },
     {
       "type": "p",
@@ -8523,7 +8523,7 @@
     {
       "type": "ref",
       "c": 10,
-      "html": "(<a href=\"index.html#1SA-31-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 31:1–6</a>; <a href=\"index.html#2SA-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 1:1–16</a>)"
+      "html": "(<a href=\"index.html?book=1SA#31-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 31:1–6</a>; <a href=\"index.html?book=2SA#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 1:1–16</a>)"
     },
     {
       "type": "p",
@@ -8627,7 +8627,7 @@
     {
       "type": "ref",
       "c": 10,
-      "html": "(<a href=\"index.html#1SA-31-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 31:7–10</a>)"
+      "html": "(<a href=\"index.html?book=1SA#31-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 31:7–10</a>)"
     },
     {
       "type": "p",
@@ -8680,7 +8680,7 @@
     {
       "type": "ref",
       "c": 10,
-      "html": "(<a href=\"index.html#1SA-31-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 31:11–13</a>)"
+      "html": "(<a href=\"index.html?book=1SA#31-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 31:11–13</a>)"
     },
     {
       "type": "p",
@@ -8775,7 +8775,7 @@
     {
       "type": "ref",
       "c": 11,
-      "html": "(<a href=\"index.html#2SA-5-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:1–5</a>)"
+      "html": "(<a href=\"index.html?book=2SA#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:1–5</a>)"
     },
     {
       "type": "p",
@@ -8881,7 +8881,7 @@
     {
       "type": "ref",
       "c": 11,
-      "html": "(<a href=\"index.html#2SA-5-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:6–11</a>)"
+      "html": "(<a href=\"index.html?book=2SA#5-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:6–11</a>)"
     },
     {
       "type": "p",
@@ -9038,7 +9038,7 @@
     {
       "type": "ref",
       "c": 11,
-      "html": "(<a href=\"index.html#2SA-23-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:8–39</a>)"
+      "html": "(<a href=\"index.html?book=2SA#23-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:8–39</a>)"
     },
     {
       "type": "p",
@@ -10750,7 +10750,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#2SA-6-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 6:1–4</a>)"
+      "html": "(<a href=\"index.html?book=2SA#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 6:1–4</a>)"
     },
     {
       "type": "p",
@@ -10890,7 +10890,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#2SA-6-5\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 6:5–11</a>)"
+      "html": "(<a href=\"index.html?book=2SA#6-5\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 6:5–11</a>)"
     },
     {
       "type": "p",
@@ -11033,7 +11033,7 @@
     {
       "type": "ref",
       "c": 14,
-      "html": "(<a href=\"index.html#2SA-5-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:12–16</a>)"
+      "html": "(<a href=\"index.html?book=2SA#5-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:12–16</a>)"
     },
     {
       "type": "p",
@@ -11151,7 +11151,7 @@
     {
       "type": "ref",
       "c": 14,
-      "html": "(<a href=\"index.html#2SA-5-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:17–25</a>)"
+      "html": "(<a href=\"index.html?book=2SA#5-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:17–25</a>)"
     },
     {
       "type": "p",
@@ -11326,7 +11326,7 @@
     {
       "type": "ref",
       "c": 15,
-      "html": "(<a href=\"index.html#2SA-6-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 6:12–15</a>)"
+      "html": "(<a href=\"index.html?book=2SA#6-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 6:12–15</a>)"
     },
     {
       "type": "p",
@@ -11861,7 +11861,7 @@
     {
       "type": "ref",
       "c": 15,
-      "html": "(<a href=\"index.html#2SA-6-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 6:16</a>)"
+      "html": "(<a href=\"index.html?book=2SA#6-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 6:16</a>)"
     },
     {
       "type": "p",
@@ -11904,7 +11904,7 @@
     {
       "type": "ref",
       "c": 16,
-      "html": "(<a href=\"index.html#2SA-6-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 6:17–19</a>)"
+      "html": "(<a href=\"index.html?book=2SA#6-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 6:17–19</a>)"
     },
     {
       "type": "p",
@@ -12035,7 +12035,7 @@
     {
       "type": "ref",
       "c": 16,
-      "html": "(<a href=\"index.html#PSA-105-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 105:1–15</a>)"
+      "html": "(<a href=\"index.html?book=PSA#105-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 105:1–15</a>)"
     },
     {
       "type": "p",
@@ -12488,7 +12488,7 @@
     {
       "type": "ref",
       "c": 16,
-      "html": "(<a href=\"index.html#PSA-96-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 96:1–13</a>)"
+      "html": "(<a href=\"index.html?book=PSA#96-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 96:1–13</a>)"
     },
     {
       "type": "p",
@@ -13156,7 +13156,7 @@
     {
       "type": "ref",
       "c": 17,
-      "html": "(<a href=\"index.html#2SA-7-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 7:1–17</a>)"
+      "html": "(<a href=\"index.html?book=2SA#7-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 7:1–17</a>)"
     },
     {
       "type": "p",
@@ -13405,7 +13405,7 @@
     {
       "type": "ref",
       "c": 17,
-      "html": "(<a href=\"index.html#2SA-7-18\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 7:18–29</a>)"
+      "html": "(<a href=\"index.html?book=2SA#7-18\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 7:18–29</a>)"
     },
     {
       "type": "p",
@@ -13609,7 +13609,7 @@
     {
       "type": "ref",
       "c": 18,
-      "html": "(<a href=\"index.html#2SA-8-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:1–14</a>; <a href=\"index.html#PSA-60-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 60:1–12</a>)"
+      "html": "(<a href=\"index.html?book=2SA#8-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:1–14</a>; <a href=\"index.html?book=PSA#60-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 60:1–12</a>)"
     },
     {
       "type": "p",
@@ -13864,7 +13864,7 @@
     {
       "type": "ref",
       "c": 18,
-      "html": "(<a href=\"index.html#2SA-8-15\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:15–18</a>)"
+      "html": "(<a href=\"index.html?book=2SA#8-15\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:15–18</a>)"
     },
     {
       "type": "p",
@@ -14008,7 +14008,7 @@
     {
       "type": "ref",
       "c": 19,
-      "html": "(<a href=\"index.html#2SA-10-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 10:1–8</a>)"
+      "html": "(<a href=\"index.html?book=2SA#10-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 10:1–8</a>)"
     },
     {
       "type": "p",
@@ -14174,7 +14174,7 @@
     {
       "type": "ref",
       "c": 19,
-      "html": "(<a href=\"index.html#2SA-10-9\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 10:9–19</a>)"
+      "html": "(<a href=\"index.html?book=2SA#10-9\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 10:9–19</a>)"
     },
     {
       "type": "p",
@@ -14343,7 +14343,7 @@
     {
       "type": "ref",
       "c": 20,
-      "html": "(<a href=\"index.html#2SA-12-26\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 12:26–31</a>)"
+      "html": "(<a href=\"index.html?book=2SA#12-26\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 12:26–31</a>)"
     },
     {
       "type": "p",
@@ -14444,7 +14444,7 @@
     {
       "type": "ref",
       "c": 20,
-      "html": "(<a href=\"index.html#2SA-21-15\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:15–22</a>)"
+      "html": "(<a href=\"index.html?book=2SA#21-15\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:15–22</a>)"
     },
     {
       "type": "p",
@@ -14559,7 +14559,7 @@
     {
       "type": "ref",
       "c": 21,
-      "html": "(<a href=\"index.html#EXO-30-11\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 30:11–16</a>; <a href=\"index.html#2SA-24-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:1–9</a>)"
+      "html": "(<a href=\"index.html?book=EXO#30-11\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 30:11–16</a>; <a href=\"index.html?book=2SA#24-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:1–9</a>)"
     },
     {
       "type": "p",
@@ -14696,7 +14696,7 @@
     {
       "type": "ref",
       "c": 21,
-      "html": "(<a href=\"index.html#2SA-24-10\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:10–14</a>)"
+      "html": "(<a href=\"index.html?book=2SA#24-10\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:10–14</a>)"
     },
     {
       "type": "p",
@@ -14858,7 +14858,7 @@
     {
       "type": "ref",
       "c": 21,
-      "html": "(<a href=\"index.html#2SA-24-15\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:15–17</a>)"
+      "html": "(<a href=\"index.html?book=2SA#24-15\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:15–17</a>)"
     },
     {
       "type": "p",
@@ -14989,7 +14989,7 @@
     {
       "type": "ref",
       "c": 21,
-      "html": "(<a href=\"index.html#2SA-24-18\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:18–25</a>)"
+      "html": "(<a href=\"index.html?book=2SA#24-18\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:18–25</a>)"
     },
     {
       "type": "p",
@@ -15784,7 +15784,7 @@
     {
       "type": "ref",
       "c": 23,
-      "html": "(<a href=\"index.html#NUM-3-21\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 3:21–26</a>; <a href=\"index.html#NUM-4-21\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 4:21–28</a>)"
+      "html": "(<a href=\"index.html?book=NUM#3-21\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 3:21–26</a>; <a href=\"index.html?book=NUM#4-21\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 4:21–28</a>)"
     },
     {
       "type": "p",
@@ -15896,7 +15896,7 @@
     {
       "type": "ref",
       "c": 23,
-      "html": "(<a href=\"index.html#NUM-3-27\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 3:27–32</a>; <a href=\"index.html#NUM-4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 4:1–20</a>)"
+      "html": "(<a href=\"index.html?book=NUM#3-27\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 3:27–32</a>; <a href=\"index.html?book=NUM#4-1\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 4:1–20</a>)"
     },
     {
       "type": "p",
@@ -16065,7 +16065,7 @@
     {
       "type": "ref",
       "c": 23,
-      "html": "(<a href=\"index.html#NUM-3-33\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 3:33–37</a>; <a href=\"index.html#NUM-4-29\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 4:29–33</a>)"
+      "html": "(<a href=\"index.html?book=NUM#3-33\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 3:33–37</a>; <a href=\"index.html?book=NUM#4-29\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 4:29–33</a>)"
     },
     {
       "type": "p",
@@ -19910,7 +19910,7 @@
     {
       "type": "ref",
       "c": 29,
-      "html": "(<a href=\"index.html#1KI-1-32\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 1:32–40</a>)"
+      "html": "(<a href=\"index.html?book=1KI#1-32\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 1:32–40</a>)"
     },
     {
       "type": "p",
@@ -20065,7 +20065,7 @@
     {
       "type": "ref",
       "c": 29,
-      "html": "(<a href=\"index.html#1KI-2-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 2:10–12</a>)"
+      "html": "(<a href=\"index.html?book=1KI#2-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 2:10–12</a>)"
     },
     {
       "type": "p",
@@ -20163,14 +20163,14 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#GEN-5-32\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 5:32</a>"
+        "html": "<a href=\"index.html?book=GEN#5-32\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 5:32</a>"
       },
       "."
     ],
     "1-6": [
       "Many Hebrew manuscripts and Vulgate (see also Septuagint Greek and ",
       {
-        "html": "<a href=\"index.html#GEN-10-3\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:3</a>"
+        "html": "<a href=\"index.html?book=GEN#10-3\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:3</a>"
       },
       "); most Hebrew manuscripts ",
       {
@@ -20190,7 +20190,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#GEN-10-7\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:7</a>"
+        "html": "<a href=\"index.html?book=GEN#10-7\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:7</a>"
       },
       "."
     ],
@@ -20209,11 +20209,11 @@
       },
       "; see also ",
       {
-        "html": "<a href=\"index.html#JER-47-4\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 47:4</a>"
+        "html": "<a href=\"index.html?book=JER#47-4\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 47:4</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#AMO-9-7\" rel=\"noopener noreferrer\" target=\"_blank\">Amos 9:7</a>"
+        "html": "<a href=\"index.html?book=AMO#9-7\" rel=\"noopener noreferrer\" target=\"_blank\">Amos 9:7</a>"
       },
       "."
     ],
@@ -20238,7 +20238,7 @@
     "1-17": [
       "One Hebrew manuscript and some Septuagint Greek manuscripts (see also ",
       {
-        "html": "<a href=\"index.html#GEN-10-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:23</a>"
+        "html": "<a href=\"index.html?book=GEN#10-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:23</a>"
       },
       "); most Hebrew manuscripts do not include ",
       {
@@ -20259,7 +20259,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#GEN-10-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:23</a>"
+        "html": "<a href=\"index.html?book=GEN#10-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:23</a>"
       },
       "."
     ],
@@ -20273,7 +20273,7 @@
     "1-22": [
       "Septuagint Greek and Syriac (see also ",
       {
-        "html": "<a href=\"index.html#GEN-10-28\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:28</a>"
+        "html": "<a href=\"index.html?book=GEN#10-28\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:28</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -20302,18 +20302,18 @@
       },
       "; see also ",
       {
-        "html": "<a href=\"index.html#GEN-10-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:24</a>"
+        "html": "<a href=\"index.html?book=GEN#10-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 10:24</a>"
       },
       " Septuagint Greek and ",
       {
-        "html": "<a href=\"index.html#LUK-3-35\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:35–36</a>"
+        "html": "<a href=\"index.html?book=LUK#3-35\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:35–36</a>"
       },
       "."
     ],
     "1-36": [
       "Many Hebrew manuscripts, some Septuagint Greek manuscripts, and Syriac (see also ",
       {
-        "html": "<a href=\"index.html#GEN-36-11\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:11</a>"
+        "html": "<a href=\"index.html?book=GEN#36-11\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:11</a>"
       },
       "); most Hebrew manuscripts ",
       {
@@ -20333,14 +20333,14 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#GEN-36-22\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:22</a>"
+        "html": "<a href=\"index.html?book=GEN#36-22\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:22</a>"
       },
       "."
     ],
     "1-40": [
       "Septuagint Greek (see also ",
       {
-        "html": "<a href=\"index.html#GEN-36-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:23</a>"
+        "html": "<a href=\"index.html?book=GEN#36-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:23</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -20351,7 +20351,7 @@
     "1-40b": [
       "Septuagint Greek (see also ",
       {
-        "html": "<a href=\"index.html#GEN-36-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:23</a>"
+        "html": "<a href=\"index.html?book=GEN#36-23\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:23</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -20369,7 +20369,7 @@
     "1-41b": [
       "Septuagint Greek (see also ",
       {
-        "html": "<a href=\"index.html#GEN-36-26\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:26</a>"
+        "html": "<a href=\"index.html?book=GEN#36-26\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:26</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -20380,7 +20380,7 @@
     "1-42": [
       "Septuagint Greek (see also ",
       {
-        "html": "<a href=\"index.html#GEN-36-27\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:27</a>"
+        "html": "<a href=\"index.html?book=GEN#36-27\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:27</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -20405,7 +20405,7 @@
     "1-50": [
       "Many Masoretic Hebrew manuscripts, some Septuagint Greek manuscripts, Vulgate, and Syriac (see also ",
       {
-        "html": "<a href=\"index.html#GEN-36-39\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:39</a>"
+        "html": "<a href=\"index.html?book=GEN#36-39\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 36:39</a>"
       },
       "); most Masoretic Hebrew manuscripts ",
       {
@@ -20425,14 +20425,14 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#JOS-7-1\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 7:1</a>"
+        "html": "<a href=\"index.html?book=JOS#7-1\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 7:1</a>"
       },
       "."
     ],
     "2-6b": [
       "Most Hebrew manuscripts; many Hebrew manuscripts, some Septuagint Greek manuscripts, and Syriac (see also ",
       {
-        "html": "<a href=\"index.html#1KI-4-31\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 4:31</a>"
+        "html": "<a href=\"index.html?book=1KI#4-31\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 4:31</a>"
       },
       ") ",
       {
@@ -20488,7 +20488,7 @@
     "2-11": [
       "Septuagint Greek (see also ",
       {
-        "html": "<a href=\"index.html#RUT-4-20\" rel=\"noopener noreferrer\" target=\"_blank\">Ruth 4:20–21</a>"
+        "html": "<a href=\"index.html?book=RUT#4-20\" rel=\"noopener noreferrer\" target=\"_blank\">Ruth 4:20–21</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -20519,15 +20519,15 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1SA-16-9\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 16:9</a>"
+        "html": "<a href=\"index.html?book=1SA#16-9\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 16:9</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#2SA-13-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 13:3</a>"
+        "html": "<a href=\"index.html?book=2SA#13-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 13:3</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#2SA-21-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:21</a>"
+        "html": "<a href=\"index.html?book=2SA#21-21\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:21</a>"
       },
       "."
     ],
@@ -20543,7 +20543,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-17-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 17:25</a>"
+        "html": "<a href=\"index.html?book=2SA#17-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 17:25</a>"
       },
       "."
     ],
@@ -20667,18 +20667,18 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-5-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:14</a>"
+        "html": "<a href=\"index.html?book=2SA#5-14\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:14</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#1CH-14-4\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 14:4</a>"
+        "html": "<a href=\"index.html?book=1CH#14-4\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 14:4</a>"
       },
       "."
     ],
     "3-5b": [
       "One Hebrew manuscript and Vulgate (see also Septuagint Greek and ",
       {
-        "html": "<a href=\"index.html#2SA-11-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 11:3</a>"
+        "html": "<a href=\"index.html?book=2SA#11-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 11:3</a>"
       },
       "); most Hebrew manuscripts ",
       {
@@ -20698,18 +20698,18 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-11-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 11:3</a>"
+        "html": "<a href=\"index.html?book=2SA#11-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 11:3</a>"
       },
       "."
     ],
     "3-6": [
       "Two Hebrew manuscripts (see also ",
       {
-        "html": "<a href=\"index.html#2SA-5-15\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:15</a>"
+        "html": "<a href=\"index.html?book=2SA#5-15\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:15</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#1CH-14-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 14:5</a>"
+        "html": "<a href=\"index.html?book=1CH#14-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 14:5</a>"
       },
       "); most Hebrew manuscripts ",
       {
@@ -20741,7 +20741,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2CH-26-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 26:1</a>"
+        "html": "<a href=\"index.html?book=2CH#26-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Chronicles 26:1</a>"
       },
       "."
     ],
@@ -20769,7 +20769,7 @@
       },
       "; also in verse 17; see ",
       {
-        "html": "<a href=\"index.html#2KI-24-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:6</a>"
+        "html": "<a href=\"index.html?book=2KI#24-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Kings 24:6</a>"
       },
       "."
     ],
@@ -20863,18 +20863,18 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#GEN-46-10\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:10</a>"
+        "html": "<a href=\"index.html?book=GEN#46-10\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:10</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#EXO-6-15\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 6:15</a>"
+        "html": "<a href=\"index.html?book=EXO#6-15\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 6:15</a>"
       },
       "."
     ],
     "4-33": [
       "Masoretic Hebrew; some Septuagint Greek manuscripts (see also ",
       {
-        "html": "<a href=\"index.html#JOS-19-8\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 19:8</a>"
+        "html": "<a href=\"index.html?book=JOS#19-8\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 19:8</a>"
       },
       ") ",
       {
@@ -20927,7 +20927,7 @@
       },
       "; also in verse 15; see ",
       {
-        "html": "<a href=\"index.html#EZR-3-2\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 3:2</a>"
+        "html": "<a href=\"index.html?book=EZR#3-2\" rel=\"noopener noreferrer\" target=\"_blank\">Ezra 3:2</a>"
       },
       "."
     ],
@@ -20955,7 +20955,7 @@
       },
       "; also in verse 37; see ",
       {
-        "html": "<a href=\"index.html#EXO-6-24\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 6:24</a>"
+        "html": "<a href=\"index.html?book=EXO#6-24\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 6:24</a>"
       },
       "."
     ],
@@ -20990,7 +20990,7 @@
       },
       "; see verse 34. Both of these are other names for Elihu; see ",
       {
-        "html": "<a href=\"index.html#1SA-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 1:1</a>"
+        "html": "<a href=\"index.html?book=1SA#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 1:1</a>"
       },
       "."
     ],
@@ -21002,14 +21002,14 @@
       },
       "; see verses 33–34 and ",
       {
-        "html": "<a href=\"index.html#1SA-1-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 1:19–20</a>"
+        "html": "<a href=\"index.html?book=1SA#1-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 1:19–20</a>"
       },
       "."
     ],
     "6-28": [
       "See Syriac and some Septuagint Greek manuscripts (also verse 33 and ",
       {
-        "html": "<a href=\"index.html#1SA-8-2\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 8:2</a>"
+        "html": "<a href=\"index.html?book=1SA#8-2\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 8:2</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -21034,7 +21034,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1SA-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 1:1</a>"
+        "html": "<a href=\"index.html?book=1SA#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 1:1</a>"
       },
       "."
     ],
@@ -21055,7 +21055,7 @@
     "6-57": [
       "As in the parallel text at ",
       {
-        "html": "<a href=\"index.html#JOS-21-13\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:13</a>"
+        "html": "<a href=\"index.html?book=JOS#21-13\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:13</a>"
       },
       "; here the Hebrew text more literally has ",
       {
@@ -21071,7 +21071,7 @@
       },
       "; parallel text at ",
       {
-        "html": "<a href=\"index.html#JOS-21-15\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:15</a>"
+        "html": "<a href=\"index.html?book=JOS#21-15\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:15</a>"
       },
       " ",
       {
@@ -21091,14 +21091,14 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#JOS-21-16\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:16</a>"
+        "html": "<a href=\"index.html?book=JOS#21-16\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:16</a>"
       },
       "."
     ],
     "6-59b": [
       "Syriac and the parallel text at ",
       {
-        "html": "<a href=\"index.html#JOS-21-16\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:16</a>"
+        "html": "<a href=\"index.html?book=JOS#21-16\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:16</a>"
       },
       "; Masoretic Hebrew does not include ",
       {
@@ -21109,7 +21109,7 @@
     "6-60": [
       "Septuagint Greek, Syriac, and parallel text at ",
       {
-        "html": "<a href=\"index.html#JOS-21-17\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:17</a>"
+        "html": "<a href=\"index.html?book=JOS#21-17\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:17</a>"
       },
       "; Masoretic Hebrew does not include ",
       {
@@ -21129,14 +21129,14 @@
       },
       "; also in verse 71; see ",
       {
-        "html": "<a href=\"index.html#1CH-23-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:7</a>"
+        "html": "<a href=\"index.html?book=1CH#23-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:7</a>"
       },
       "."
     ],
     "6-67": [
       "As in the parallel text at ",
       {
-        "html": "<a href=\"index.html#JOS-21-21\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:21</a>"
+        "html": "<a href=\"index.html?book=JOS#21-21\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:21</a>"
       },
       "; the Hebrew text here more literally has ",
       {
@@ -21152,7 +21152,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#JOS-21-34\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:34</a>"
+        "html": "<a href=\"index.html?book=JOS#21-34\" rel=\"noopener noreferrer\" target=\"_blank\">Joshua 21:34</a>"
       },
       "."
     ],
@@ -21168,7 +21168,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NUM-21-23\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 21:23</a>"
+        "html": "<a href=\"index.html?book=NUM#21-23\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 21:23</a>"
       },
       "."
     ],
@@ -21184,11 +21184,11 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#GEN-46-13\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:13</a>"
+        "html": "<a href=\"index.html?book=GEN#46-13\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:13</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#NUM-26-23\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 26:23</a>"
+        "html": "<a href=\"index.html?book=NUM#26-23\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 26:23</a>"
       },
       "."
     ],
@@ -21212,7 +21212,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#GEN-46-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:24</a>"
+        "html": "<a href=\"index.html?book=GEN#46-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:24</a>"
       },
       "."
     ],
@@ -21224,11 +21224,11 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#GEN-46-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:24</a>"
+        "html": "<a href=\"index.html?book=GEN#46-24\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 46:24</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#NUM-26-49\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 26:49</a>"
+        "html": "<a href=\"index.html?book=NUM#26-49\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 26:49</a>"
       },
       "."
     ],
@@ -21288,11 +21288,11 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1SA-31-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 31:10</a>"
+        "html": "<a href=\"index.html?book=1SA#31-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Samuel 31:10</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#2SA-21-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:12</a>"
+        "html": "<a href=\"index.html?book=2SA#21-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:12</a>"
       },
       "."
     ],
@@ -21352,7 +21352,7 @@
     "8-29": [
       "Some Septuagint Greek manuscripts (see also ",
       {
-        "html": "<a href=\"index.html#1CH-9-35\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:35</a>"
+        "html": "<a href=\"index.html?book=1CH#9-35\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:35</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -21368,7 +21368,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-9-36\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:36</a>"
+        "html": "<a href=\"index.html?book=1CH#9-36\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:36</a>"
       },
       "."
     ],
@@ -21384,7 +21384,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-9-37\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:37</a>"
+        "html": "<a href=\"index.html?book=1CH#9-37\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:37</a>"
       },
       "."
     ],
@@ -21400,7 +21400,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-9-38\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:38</a>"
+        "html": "<a href=\"index.html?book=1CH#9-38\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:38</a>"
       },
       "."
     ],
@@ -21416,7 +21416,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-2-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 2:8</a>"
+        "html": "<a href=\"index.html?book=2SA#2-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 2:8</a>"
       },
       "."
     ],
@@ -21432,7 +21432,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-4-4\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 4:4</a>"
+        "html": "<a href=\"index.html?book=2SA#4-4\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 4:4</a>"
       },
       "."
     ],
@@ -21448,7 +21448,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-9-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 9:12</a>"
+        "html": "<a href=\"index.html?book=2SA#9-12\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 9:12</a>"
       },
       "."
     ],
@@ -21464,7 +21464,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-9-41\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:41</a>"
+        "html": "<a href=\"index.html?book=1CH#9-41\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:41</a>"
       },
       "."
     ],
@@ -21485,7 +21485,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-9-42\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:42</a>"
+        "html": "<a href=\"index.html?book=1CH#9-42\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:42</a>"
       },
       "."
     ],
@@ -21501,7 +21501,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-9-43\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:43</a>"
+        "html": "<a href=\"index.html?book=1CH#9-43\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 9:43</a>"
       },
       "."
     ],
@@ -21524,7 +21524,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#NEH-11-13\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 11:13</a>"
+        "html": "<a href=\"index.html?book=NEH#11-13\" rel=\"noopener noreferrer\" target=\"_blank\">Nehemiah 11:13</a>"
       },
       "."
     ],
@@ -21540,7 +21540,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#EXO-6-24\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 6:24</a>"
+        "html": "<a href=\"index.html?book=EXO#6-24\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 6:24</a>"
       },
       "."
     ],
@@ -21563,14 +21563,14 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-8-32\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 8:32</a>"
+        "html": "<a href=\"index.html?book=1CH#8-32\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 8:32</a>"
       },
       "."
     ],
     "9-41": [
       "Vulgate and Syriac (see also Septuagint Greek and ",
       {
-        "html": "<a href=\"index.html#1CH-8-35\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 8:35</a>"
+        "html": "<a href=\"index.html?book=1CH#8-35\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 8:35</a>"
       },
       "); Masoretic Hebrew ",
       {
@@ -21612,7 +21612,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-8-36\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 8:36</a>"
+        "html": "<a href=\"index.html?book=1CH#8-36\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 8:36</a>"
       },
       "."
     ],
@@ -21628,7 +21628,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-8-37\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 8:37</a>"
+        "html": "<a href=\"index.html?book=1CH#8-37\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 8:37</a>"
       },
       "."
     ],
@@ -21671,7 +21671,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-23-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:8</a>"
+        "html": "<a href=\"index.html?book=2SA#23-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:8</a>"
       },
       "."
     ],
@@ -21687,7 +21687,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-27-4\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 27:4</a>"
+        "html": "<a href=\"index.html?book=1CH#27-4\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 27:4</a>"
       },
       "."
     ],
@@ -21721,7 +21721,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-23-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:25</a>"
+        "html": "<a href=\"index.html?book=2SA#23-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:25</a>"
       },
       "."
     ],
@@ -21737,7 +21737,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-23-29\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:29</a>"
+        "html": "<a href=\"index.html?book=2SA#23-29\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:29</a>"
       },
       "."
     ],
@@ -21753,7 +21753,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-23-30\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:30</a>"
+        "html": "<a href=\"index.html?book=2SA#23-30\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:30</a>"
       },
       "."
     ],
@@ -21776,7 +21776,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-23-31\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:31</a>"
+        "html": "<a href=\"index.html?book=2SA#23-31\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:31</a>"
       },
       "."
     ],
@@ -21792,7 +21792,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-23-31\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:31</a>"
+        "html": "<a href=\"index.html?book=2SA#23-31\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:31</a>"
       },
       "."
     ],
@@ -21808,7 +21808,7 @@
       },
       "; see Septuagint Greek and ",
       {
-        "html": "<a href=\"index.html#2SA-23-32\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:32</a>"
+        "html": "<a href=\"index.html?book=2SA#23-32\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:32</a>"
       },
       "."
     ],
@@ -21824,7 +21824,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-23-33\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:33</a>"
+        "html": "<a href=\"index.html?book=2SA#23-33\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:33</a>"
       },
       "."
     ],
@@ -21894,7 +21894,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-6-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 6:6</a>"
+        "html": "<a href=\"index.html?book=2SA#6-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 6:6</a>"
       },
       "."
     ],
@@ -21926,7 +21926,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-3-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 3:5</a>"
+        "html": "<a href=\"index.html?book=1CH#3-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 3:5</a>"
       },
       "."
     ],
@@ -21942,7 +21942,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-5-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:16</a>"
+        "html": "<a href=\"index.html?book=2SA#5-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 5:16</a>"
       },
       "."
     ],
@@ -21983,14 +21983,14 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-23-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:7</a>"
+        "html": "<a href=\"index.html?book=1CH#23-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:7</a>"
       },
       "."
     ],
     "15-18": [
       "Several Hebrew manuscripts and most Septuagint Greek manuscripts (see also verse 20 and ",
       {
-        "html": "<a href=\"index.html#1CH-16-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 16:5</a>"
+        "html": "<a href=\"index.html?book=1CH#16-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 16:5</a>"
       },
       "); most Hebrew manuscripts ",
       {
@@ -22048,7 +22048,7 @@
       },
       " is probably a musical or liturgical term; here and in ",
       {
-        "html": "<a href=\"index.html#PSA-46-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 46:1</a>"
+        "html": "<a href=\"index.html?book=PSA#46-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 46:1</a>"
       },
       "."
     ],
@@ -22059,11 +22059,11 @@
       },
       " is probably a musical term; here and in ",
       {
-        "html": "<a href=\"index.html#PSA-6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 6:1</a>"
+        "html": "<a href=\"index.html?book=PSA#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 6:1</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#PSA-12-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 12:1</a>"
+        "html": "<a href=\"index.html?book=PSA#12-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 12:1</a>"
       },
       "."
     ],
@@ -22090,7 +22090,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#PSA-105-8\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 105:8</a>"
+        "html": "<a href=\"index.html?book=PSA#105-8\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 105:8</a>"
       },
       "."
     ],
@@ -22121,7 +22121,7 @@
       },
       " is implied, but not included in the Hebrew; see ",
       {
-        "html": "<a href=\"index.html#2SA-7-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 7:6</a>"
+        "html": "<a href=\"index.html?book=2SA#7-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 7:6</a>"
       },
       "."
     ],
@@ -22143,7 +22143,7 @@
     "17-19": [
       "See ",
       {
-        "html": "<a href=\"index.html#2SA-7-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 7:20</a>"
+        "html": "<a href=\"index.html?book=2SA#7-20\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 7:20</a>"
       },
       "; many translators ",
       {
@@ -22169,7 +22169,7 @@
     "18-6": [
       "Septuagint Greek and Vulgate (see also ",
       {
-        "html": "<a href=\"index.html#2SA-8-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:6</a>"
+        "html": "<a href=\"index.html?book=2SA#8-6\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:6</a>"
       },
       " and Syriac); Masoretic Hebrew does not include ",
       {
@@ -22206,7 +22206,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-8-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:8</a>"
+        "html": "<a href=\"index.html?book=2SA#8-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:8</a>"
       },
       " Septuagint Greek."
     ],
@@ -22222,7 +22222,7 @@
       },
       "; also in verse 10; see ",
       {
-        "html": "<a href=\"index.html#2SA-8-9\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:9</a>"
+        "html": "<a href=\"index.html?book=2SA#8-9\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:9</a>"
       },
       "."
     ],
@@ -22238,14 +22238,14 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-8-10\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:10</a>"
+        "html": "<a href=\"index.html?book=2SA#8-10\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:10</a>"
       },
       "."
     ],
     "18-16": [
       "Some Hebrew manuscripts, Vulgate, and Syriac (see also ",
       {
-        "html": "<a href=\"index.html#2SA-8-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:17</a>"
+        "html": "<a href=\"index.html?book=2SA#8-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:17</a>"
       },
       "); most Hebrew manuscripts ",
       {
@@ -22275,15 +22275,15 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-8-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:17</a>"
+        "html": "<a href=\"index.html?book=2SA#8-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 8:17</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#2SA-20-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 20:25</a>"
+        "html": "<a href=\"index.html?book=2SA#20-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 20:25</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"index.html#1KI-4-3\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 4:3</a>"
+        "html": "<a href=\"index.html?book=1KI#4-3\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 4:3</a>"
       },
       "."
     ],
@@ -22312,7 +22312,7 @@
       },
       "; also in verse 18; see ",
       {
-        "html": "<a href=\"index.html#2SA-10-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 10:16</a>"
+        "html": "<a href=\"index.html?book=2SA#10-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 10:16</a>"
       },
       "."
     ],
@@ -22331,11 +22331,11 @@
       },
       ". Milcom, also called Molech, was god of the Ammonites; see ",
       {
-        "html": "<a href=\"index.html#LEV-18-21\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:21</a>"
+        "html": "<a href=\"index.html?book=LEV#18-21\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 18:21</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#1KI-11-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 11:7</a>"
+        "html": "<a href=\"index.html?book=1KI#11-7\" rel=\"noopener noreferrer\" target=\"_blank\">1 Kings 11:7</a>"
       },
       "."
     ],
@@ -22361,7 +22361,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-21-18\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:18</a>"
+        "html": "<a href=\"index.html?book=2SA#21-18\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:18</a>"
       },
       "."
     ],
@@ -22394,7 +22394,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-21-19\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:19</a>"
+        "html": "<a href=\"index.html?book=2SA#21-19\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 21:19</a>"
       },
       "."
     ],
@@ -22406,7 +22406,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-24-13\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:13</a>"
+        "html": "<a href=\"index.html?book=2SA#24-13\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:13</a>"
       },
       "."
     ],
@@ -22422,7 +22422,7 @@
       },
       "; also in verses 18–28; see ",
       {
-        "html": "<a href=\"index.html#2SA-24-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:16</a>"
+        "html": "<a href=\"index.html?book=2SA#24-16\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:16</a>"
       },
       "."
     ],
@@ -22434,7 +22434,7 @@
       },
       ", see ",
       {
-        "html": "<a href=\"index.html#2SA-24-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:17</a>"
+        "html": "<a href=\"index.html?book=2SA#24-17\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 24:17</a>"
       },
       " Dead Sea Scrolls and Septuagint Greek."
     ],
@@ -22471,7 +22471,7 @@
       },
       "; also in verses 8 and 9; see ",
       {
-        "html": "<a href=\"index.html#1CH-6-17\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:17</a>"
+        "html": "<a href=\"index.html?book=1CH#6-17\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:17</a>"
       },
       "."
     ],
@@ -22487,7 +22487,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-26-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 26:21</a>"
+        "html": "<a href=\"index.html?book=1CH#26-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 26:21</a>"
       },
       "."
     ],
@@ -22520,7 +22520,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-24-30\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 24:30</a>"
+        "html": "<a href=\"index.html?book=1CH#24-30\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 24:30</a>"
       },
       "."
     ],
@@ -22536,11 +22536,11 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-23-16\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:16</a>"
+        "html": "<a href=\"index.html?book=1CH#23-16\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:16</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#1CH-26-24\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 26:24</a>"
+        "html": "<a href=\"index.html?book=1CH#26-24\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 26:24</a>"
       },
       "."
     ],
@@ -22556,7 +22556,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-26-25\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 26:25</a>"
+        "html": "<a href=\"index.html?book=1CH#26-25\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 26:25</a>"
       },
       "."
     ],
@@ -22572,14 +22572,14 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-23-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:18</a>"
+        "html": "<a href=\"index.html?book=1CH#23-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:18</a>"
       },
       "."
     ],
     "24-23": [
       "See ",
       {
-        "html": "<a href=\"index.html#1CH-23-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:19</a>"
+        "html": "<a href=\"index.html?book=1CH#23-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:19</a>"
       },
       "."
     ],
@@ -22595,7 +22595,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-23-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:23</a>"
+        "html": "<a href=\"index.html?book=1CH#23-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:23</a>"
       },
       "."
     ],
@@ -22732,7 +22732,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-6-17\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:17</a>"
+        "html": "<a href=\"index.html?book=1CH#6-17\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 6:17</a>"
       },
       "."
     ],
@@ -22748,7 +22748,7 @@
       },
       "; also in verse 22; see ",
       {
-        "html": "<a href=\"index.html#1CH-23-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:8</a>"
+        "html": "<a href=\"index.html?book=1CH#23-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:8</a>"
       },
       "."
     ],
@@ -22764,7 +22764,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-24-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 24:21</a>"
+        "html": "<a href=\"index.html?book=1CH#24-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 24:21</a>"
       },
       "."
     ],
@@ -22792,7 +22792,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-23-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:19</a>"
+        "html": "<a href=\"index.html?book=1CH#23-19\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 23:19</a>"
       },
       "."
     ],
@@ -22808,7 +22808,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#2SA-23-9\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:9</a>"
+        "html": "<a href=\"index.html?book=2SA#23-9\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:9</a>"
       },
       "."
     ],
@@ -22829,11 +22829,11 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-11-27\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 11:27</a>"
+        "html": "<a href=\"index.html?book=1CH#11-27\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 11:27</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#2SA-23-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:25</a>"
+        "html": "<a href=\"index.html?book=2SA#23-25\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:25</a>"
       },
       "."
     ],
@@ -22849,11 +22849,11 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-11-30\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 11:30</a>"
+        "html": "<a href=\"index.html?book=1CH#11-30\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 11:30</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#2SA-23-29\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:29</a>"
+        "html": "<a href=\"index.html?book=2SA#23-29\" rel=\"noopener noreferrer\" target=\"_blank\">2 Samuel 23:29</a>"
       },
       "."
     ],
@@ -22925,7 +22925,7 @@
       },
       "; see ",
       {
-        "html": "<a href=\"index.html#1CH-26-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 26:21</a>"
+        "html": "<a href=\"index.html?book=1CH#26-21\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 26:21</a>"
       },
       "."
     ]

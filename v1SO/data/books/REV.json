@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#DAN-12-1\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:1–13</a>)"
+      "html": "(<a href=\"index.html?book=DAN#12-1\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:1–13</a>)"
     },
     {
       "type": "p",
@@ -395,7 +395,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#ACT-19-8\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 19:8–12</a>; <a href=\"index.html#EPH-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 1:1–2</a>)"
+      "html": "(<a href=\"index.html?book=ACT#19-8\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 19:8–12</a>; <a href=\"index.html?book=EPH#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 1:1–2</a>)"
     },
     {
       "type": "p",
@@ -719,7 +719,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"index.html#ACT-16-11\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 16:11–15</a>)"
+      "html": "(<a href=\"index.html?book=ACT#16-11\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 16:11–15</a>)"
     },
     {
       "type": "p",
@@ -1110,7 +1110,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"index.html#COL-2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 2:1–5</a>)"
+      "html": "(<a href=\"index.html?book=COL#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 2:1–5</a>)"
     },
     {
       "type": "p",
@@ -2969,7 +2969,7 @@
     {
       "type": "ref",
       "c": 10,
-      "html": "(<a href=\"index.html#EZK-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 3:1–15</a>)"
+      "html": "(<a href=\"index.html?book=EZK#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 3:1–15</a>)"
     },
     {
       "type": "p",
@@ -3875,7 +3875,7 @@
     {
       "type": "ref",
       "c": 13,
-      "html": "(<a href=\"index.html#DAN-7-1\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:1–8</a>)"
+      "html": "(<a href=\"index.html?book=DAN#7-1\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:1–8</a>)"
     },
     {
       "type": "p",
@@ -4451,7 +4451,7 @@
     {
       "type": "ref",
       "c": 15,
-      "html": "(<a href=\"index.html#DEU-32-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:1–47</a>)"
+      "html": "(<a href=\"index.html?book=DEU#32-1\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:1–47</a>)"
     },
     {
       "type": "p",
@@ -5266,7 +5266,7 @@
     {
       "type": "ref",
       "c": 18,
-      "html": "(<a href=\"index.html#ISA-21-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 21:1–10</a>)"
+      "html": "(<a href=\"index.html?book=ISA#21-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 21:1–10</a>)"
     },
     {
       "type": "p",
@@ -6982,7 +6982,7 @@
     {
       "type": "ref",
       "c": 21,
-      "html": "(<a href=\"index.html#ISA-65-17\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 65:17–25</a>)"
+      "html": "(<a href=\"index.html?book=ISA#65-17\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 65:17–25</a>)"
     },
     {
       "type": "p",
@@ -7827,7 +7827,7 @@
       },
       " (see ",
       {
-        "html": "<a href=\"index.html#EXO-3-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 3:14–16</a>"
+        "html": "<a href=\"index.html?book=EXO#3-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 3:14–16</a>"
       },
       ", where the phrase ",
       {
@@ -7871,11 +7871,11 @@
       },
       " evokes the coming Messiah (see for example ",
       {
-        "html": "<a href=\"index.html#PSA-118-26\" rel=\"noopener noreferrer\" target=\"_blank\">Psalm 118:26</a>"
+        "html": "<a href=\"index.html?book=PSA#118-26\" rel=\"noopener noreferrer\" target=\"_blank\">Psalm 118:26</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#DEU-18-15\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 18:15–19</a>"
+        "html": "<a href=\"index.html?book=DEU#18-15\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 18:15–19</a>"
       },
       ") as well as the coming of the Lord ",
       {
@@ -7907,13 +7907,13 @@
     "1-13": [
       "See ",
       {
-        "html": "<a href=\"index.html#DAN-7-13\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:13</a>"
+        "html": "<a href=\"index.html?book=DAN#7-13\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:13</a>"
       },
       "."
     ],
     "2-27": [
       {
-        "html": "<a href=\"index.html#PSA-2-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:9</a>"
+        "html": "<a href=\"index.html?book=PSA#2-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:9</a>"
       },
       " (see also Septuagint Greek)"
     ],
@@ -7934,7 +7934,7 @@
     "3-7": [
       "See ",
       {
-        "html": "<a href=\"index.html#ISA-22-22\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 22:22</a>"
+        "html": "<a href=\"index.html?book=ISA#22-22\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 22:22</a>"
       },
       "."
     ],
@@ -7982,7 +7982,7 @@
       },
       " (see ",
       {
-        "html": "<a href=\"index.html#EXO-3-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 3:14–16</a>"
+        "html": "<a href=\"index.html?book=EXO#3-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 3:14–16</a>"
       },
       ", where the phrase ",
       {
@@ -8016,11 +8016,11 @@
       },
       " evokes the coming Messiah (see for example ",
       {
-        "html": "<a href=\"index.html#PSA-118-26\" rel=\"noopener noreferrer\" target=\"_blank\">Psalm 118:26</a>"
+        "html": "<a href=\"index.html?book=PSA#118-26\" rel=\"noopener noreferrer\" target=\"_blank\">Psalm 118:26</a>"
       },
       ", ",
       {
-        "html": "<a href=\"index.html#DEU-18-15\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 18:15–19</a>"
+        "html": "<a href=\"index.html?book=DEU#18-15\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 18:15–19</a>"
       },
       ") as well as the coming of the Lord ",
       {
@@ -8063,14 +8063,14 @@
       },
       ". A choenix was a Greek dry measure equivalent to 1.92 pints or 0.91 liters. A denarius was customarily a day’s wage for a laborer; see ",
       {
-        "html": "<a href=\"index.html#MAT-20-2\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 20:2</a>"
+        "html": "<a href=\"index.html?book=MAT#20-2\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 20:2</a>"
       },
       "."
     ],
     "6-16": [
       "See ",
       {
-        "html": "<a href=\"index.html#HOS-10-8\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 10:8</a>"
+        "html": "<a href=\"index.html?book=HOS#10-8\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 10:8</a>"
       },
       "."
     ],
@@ -8083,24 +8083,24 @@
     ],
     "7-16": [
       {
-        "html": "<a href=\"index.html#ISA-49-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 49:10</a>"
+        "html": "<a href=\"index.html?book=ISA#49-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 49:10</a>"
       }
     ],
     "7-17": [
       "See ",
       {
-        "html": "<a href=\"index.html#PSA-23-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 23:1</a>"
+        "html": "<a href=\"index.html?book=PSA#23-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 23:1</a>"
       },
       "."
     ],
     "7-17b": [
       {
-        "html": "<a href=\"index.html#ISA-49-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 49:10</a>"
+        "html": "<a href=\"index.html?book=ISA#49-10\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 49:10</a>"
       }
     ],
     "7-17c": [
       {
-        "html": "<a href=\"index.html#ISA-25-8\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 25:8</a>"
+        "html": "<a href=\"index.html?book=ISA#25-8\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 25:8</a>"
       }
     ],
     "8-11": [
@@ -8137,18 +8137,18 @@
     "10-9": [
       "See ",
       {
-        "html": "<a href=\"index.html#NUM-5-24\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 5:24</a>"
+        "html": "<a href=\"index.html?book=NUM#5-24\" rel=\"noopener noreferrer\" target=\"_blank\">Numbers 5:24</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#EZK-3-3\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 3:3</a>"
+        "html": "<a href=\"index.html?book=EZK#3-3\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 3:3</a>"
       },
       "."
     ],
     "11-4": [
       "See ",
       {
-        "html": "<a href=\"index.html#ZEC-4-14\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 4:14</a>"
+        "html": "<a href=\"index.html?book=ZEC#4-14\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 4:14</a>"
       },
       "."
     ],
@@ -8163,14 +8163,14 @@
     "11-18": [
       "See ",
       {
-        "html": "<a href=\"index.html#PSA-2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:1</a>"
+        "html": "<a href=\"index.html?book=PSA#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:1</a>"
       },
       "."
     ],
     "11-18b": [
       "See ",
       {
-        "html": "<a href=\"index.html#DAN-12-2\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:2</a>"
+        "html": "<a href=\"index.html?book=DAN#12-2\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 12:2</a>"
       },
       "."
     ],
@@ -8194,7 +8194,7 @@
     "12-5": [
       "See ",
       {
-        "html": "<a href=\"index.html#PSA-2-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:9</a>"
+        "html": "<a href=\"index.html?book=PSA#2-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:9</a>"
       },
       " (see also Septuagint Greek)."
     ],
@@ -8211,7 +8211,7 @@
       },
       ". Some texts number this sentence as verse 18; others include it with ",
       {
-        "html": "<a href=\"index.html#REV-13-1\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 13:1</a>"
+        "html": "<a href=\"index.html?book=REV#13-1\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 13:1</a>"
       },
       "."
     ],
@@ -8232,7 +8232,7 @@
     "13-10b": [
       "See ",
       {
-        "html": "<a href=\"index.html#JER-15-2\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 15:2</a>"
+        "html": "<a href=\"index.html?book=JER#15-2\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 15:2</a>"
       },
       "."
     ],
@@ -8249,18 +8249,18 @@
     "14-8": [
       "See ",
       {
-        "html": "<a href=\"index.html#ISA-21-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 21:9</a>"
+        "html": "<a href=\"index.html?book=ISA#21-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 21:9</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#REV-18-2\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 18:2</a>"
+        "html": "<a href=\"index.html?book=REV#18-2\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 18:2</a>"
       },
       "."
     ],
     "14-14": [
       "See ",
       {
-        "html": "<a href=\"index.html#DAN-7-13\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:13</a>"
+        "html": "<a href=\"index.html?book=DAN#7-13\" rel=\"noopener noreferrer\" target=\"_blank\">Daniel 7:13</a>"
       },
       "."
     ],
@@ -8289,11 +8289,11 @@
     "18-2": [
       "See ",
       {
-        "html": "<a href=\"index.html#ISA-21-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 21:9</a>"
+        "html": "<a href=\"index.html?book=ISA#21-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 21:9</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#REV-14-8\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 14:8</a>"
+        "html": "<a href=\"index.html?book=REV#14-8\" rel=\"noopener noreferrer\" target=\"_blank\">Revelation 14:8</a>"
       },
       "."
     ],
@@ -8315,7 +8315,7 @@
     "18-4": [
       "See ",
       {
-        "html": "<a href=\"index.html#JER-51-45\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 51:45</a>"
+        "html": "<a href=\"index.html?book=JER#51-45\" rel=\"noopener noreferrer\" target=\"_blank\">Jeremiah 51:45</a>"
       },
       "."
     ],
@@ -8369,7 +8369,7 @@
     "19-15": [
       "See ",
       {
-        "html": "<a href=\"index.html#PSA-2-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:9</a>"
+        "html": "<a href=\"index.html?book=PSA#2-9\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 2:9</a>"
       },
       " (see also Septuagint Greek)."
     ],
@@ -8383,11 +8383,11 @@
     "21-1": [
       "See ",
       {
-        "html": "<a href=\"index.html#ISA-65-17\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 65:17</a>"
+        "html": "<a href=\"index.html?book=ISA#65-17\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 65:17</a>"
       },
       " and ",
       {
-        "html": "<a href=\"index.html#ISA-66-22\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 66:22</a>"
+        "html": "<a href=\"index.html?book=ISA#66-22\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 66:22</a>"
       },
       " (see also Septuagint Greek)."
     ],
@@ -8400,7 +8400,7 @@
     ],
     "21-4": [
       {
-        "html": "<a href=\"index.html#ISA-25-8\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 25:8</a>"
+        "html": "<a href=\"index.html?book=ISA#25-8\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 25:8</a>"
       },
       "."
     ],

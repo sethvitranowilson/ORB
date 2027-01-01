@@ -22,7 +22,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"index.html#1TI-5-3\" rel=\"noopener noreferrer\" target=\"_blank\">1 Timothy 5:3–16</a>)"
+      "html": "(<a href=\"index.html?book=1TI#5-3\" rel=\"noopener noreferrer\" target=\"_blank\">1 Timothy 5:3–16</a>)"
     },
     {
       "type": "p",
@@ -1731,7 +1731,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"index.html#MAT-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 1:1–17</a>; <a href=\"index.html#LUK-3-23\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:23–38</a>)"
+      "html": "(<a href=\"index.html?book=MAT#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 1:1–17</a>; <a href=\"index.html?book=LUK#3-23\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 3:23–38</a>)"
     },
     {
       "type": "p",
@@ -1996,7 +1996,7 @@
       },
       " is a legal term for the kinsman who redeems or vindicates a relative; see ",
       {
-        "html": "<a href=\"index.html#LEV-25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>"
+        "html": "<a href=\"index.html?book=LEV#25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>"
       },
       "."
     ],
@@ -2013,7 +2013,7 @@
       },
       " can also mean the corner of a garment (see ",
       {
-        "html": "<a href=\"index.html#RUT-2-12\" rel=\"noopener noreferrer\" target=\"_blank\">Ruth 2:12</a>"
+        "html": "<a href=\"index.html?book=RUT#2-12\" rel=\"noopener noreferrer\" target=\"_blank\">Ruth 2:12</a>"
       },
       ")."
     ],
@@ -2030,7 +2030,7 @@
       },
       " is a legal term for the kinsman who redeems or vindicates a relative; similarly in verses 12 and 13; see ",
       {
-        "html": "<a href=\"index.html#LEV-25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>"
+        "html": "<a href=\"index.html?book=LEV#25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>"
       },
       "."
     ],
@@ -2060,7 +2060,7 @@
       },
       " is a legal term for the kinsman who redeems or vindicates a relative; also in verses 3, 6, 8, and 14; see ",
       {
-        "html": "<a href=\"index.html#LEV-25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>"
+        "html": "<a href=\"index.html?book=LEV#25-25\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 25:25–55</a>"
       },
       "."
     ],
@@ -2074,7 +2074,7 @@
     "4-20": [
       "A few Hebrew manuscripts, some Septuagint Greek manuscripts, and Vulgate (see also verse 21 and Septuagint Greek of ",
       {
-        "html": "<a href=\"index.html#1CH-2-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:11</a>"
+        "html": "<a href=\"index.html?book=1CH#2-11\" rel=\"noopener noreferrer\" target=\"_blank\">1 Chronicles 2:11</a>"
       },
       "); most Hebrew manuscripts ",
       {
