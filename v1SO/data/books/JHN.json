@@ -673,7 +673,11 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "They said to him, “Rabbi” (which means Teacher), “where are you staying?”"
+        "They said to him, “",
+        {
+          "name": "Rabbi"
+        },
+        "” (which means Teacher), “where are you staying?”"
       ],
       "classes": [
         "m"
@@ -766,7 +770,11 @@
         {
           "name": "John"
         },
-        ". You will be called Kepha” (which means “Rock”)."
+        ". You will be called ",
+        {
+          "name": "Kepha"
+        },
+        "” (which means “Rock”)."
       ],
       "classes": [
         "m"
@@ -937,7 +945,11 @@
           "c": 1,
           "v": 49
         },
-        "“Rabbi,” Nathanael answered, “You are the Son of God! You are the King of ",
+        "“",
+        {
+          "name": "Rabbi"
+        },
+        ",” Nathanael answered, “You are the Son of God! You are the King of ",
         {
           "name": "Israel"
         },
@@ -1190,7 +1202,11 @@
           "c": 2,
           "v": 13
         },
-        "When the Jewish Passover was near, ",
+        "When the Jewish ",
+        {
+          "name": "Passover"
+        },
+        " was near, ",
         {
           "name": "Jesus"
         },
@@ -1322,7 +1338,11 @@
           "c": 2,
           "v": 23
         },
-        "While he was in Jerusalem at the Passover Feast, many people saw the signs he was doing and believed in his name. ",
+        "While he was in Jerusalem at the ",
+        {
+          "name": "Passover"
+        },
+        " Feast, many people saw the signs he was doing and believed in his name. ",
         {
           "c": 2,
           "v": 24
@@ -1389,7 +1409,11 @@
         {
           "name": "Jesus"
         },
-        " at night and said, “Rabbi, we know that you are a teacher who has come from God. For no one could perform the signs you are doing if God were not with him.”"
+        " at night and said, “",
+        {
+          "name": "Rabbi"
+        },
+        ", we know that you are a teacher who has come from God. For no one could perform the signs you are doing if God were not with him.”"
       ],
       "classes": [
         "m",
@@ -1695,7 +1719,11 @@
         {
           "name": "John"
         },
-        "’s disciples came to him and said, “Look, Rabbi, the One who was with you beyond the Jordan, the One you testified about—he is cleansing, and everyone is going to him.”"
+        "’s disciples came to him and said, “Look, ",
+        {
+          "name": "Rabbi"
+        },
+        ", the One who was with you beyond the Jordan, the One you testified about—he is cleansing, and everyone is going to him.”"
       ],
       "classes": [
         "m"
@@ -2229,7 +2257,11 @@
           "c": 4,
           "v": 31
         },
-        "Meanwhile the disciples urged him, “Rabbi, eat something.”"
+        "Meanwhile the disciples urged him, “",
+        {
+          "name": "Rabbi"
+        },
+        ", eat something.”"
       ],
       "classes": [
         "m"
@@ -3231,7 +3263,11 @@
         {
           "note": "Jews"
         },
-        "Jewish Feast of the Passover was near. ",
+        "Jewish Feast of the ",
+        {
+          "name": "Passover"
+        },
+        " was near. ",
         {
           "c": 6,
           "v": 5
@@ -3543,7 +3579,11 @@
           "c": 6,
           "v": 25
         },
-        "When they found him on the other side of the sea, they asked him, “Rabbi, when did you get here?”"
+        "When they found him on the other side of the sea, they asked him, “",
+        {
+          "name": "Rabbi"
+        },
+        ", when did you get here?”"
       ],
       "classes": [
         "m"
@@ -5734,7 +5774,11 @@
           "c": 9,
           "v": 2
         },
-        "and his disciples asked him, “Rabbi, who sinned, this man or his parents, that he was born blind?”"
+        "and his disciples asked him, “",
+        {
+          "name": "Rabbi"
+        },
+        ", who sinned, this man or his parents, that he was born blind?”"
       ],
       "classes": [
         "m",
@@ -6915,7 +6959,11 @@
           "c": 11,
           "v": 8
         },
-        "“Rabbi,” they replied, “the ",
+        "“",
+        {
+          "name": "Rabbi"
+        },
+        ",” they replied, “the ",
         {
           "note": "Jews"
         },
@@ -7640,12 +7688,20 @@
         {
           "note": "Jews"
         },
-        "Jewish Passover was near, and many people went up from the country to Jerusalem to ",
+        "Jewish ",
+        {
+          "name": "Passover"
+        },
+        " was near, and many people went up from the country to Jerusalem to ",
         {
           "slot": "baptizo",
           "form": "base"
         },
-        " themselves before the Passover. ",
+        " themselves before the ",
+        {
+          "name": "Passover"
+        },
+        ". ",
         {
           "c": 11,
           "v": 56
@@ -7699,7 +7755,11 @@
           "c": 12,
           "v": 1
         },
-        "Six days before the Passover, ",
+        "Six days before the ",
+        {
+          "name": "Passover"
+        },
+        ", ",
         {
           "name": "Jesus"
         },
@@ -7891,7 +7951,11 @@
       "type": "p",
       "c": 12,
       "parts": [
-        "“Hosanna!”",
+        "“",
+        {
+          "name": "Hosanna"
+        },
+        "!”",
         {
           "fn": "12-13"
         }
@@ -8543,7 +8607,11 @@
           "c": 13,
           "v": 1
         },
-        "It was now just before the Passover Feast, and ",
+        "It was now just before the ",
+        {
+          "name": "Passover"
+        },
+        " Feast, and ",
         {
           "name": "Jesus"
         },
@@ -11046,7 +11114,11 @@
         {
           "name": "Caiaphas"
         },
-        " into the Praetorium. By now it was early morning, and the Jews did not enter the Praetorium, to avoid being defiled and unable to eat the Passover."
+        " into the Praetorium. By now it was early morning, and the Jews did not enter the Praetorium, to avoid being defiled and unable to eat the ",
+        {
+          "name": "Passover"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -11272,7 +11344,11 @@
           "c": 18,
           "v": 39
         },
-        "But it is your custom that I release to you one prisoner at the Passover. So then, do you want me to release to you the King of the Jews?”"
+        "But it is your custom that I release to you one prisoner at the ",
+        {
+          "name": "Passover"
+        },
+        ". So then, do you want me to release to you the King of the Jews?”"
       ],
       "classes": [
         "m"
@@ -11561,7 +11637,11 @@
           "c": 19,
           "v": 14
         },
-        "It was the day of Preparation for the Passover, about the sixth hour.",
+        "It was the day of Preparation for the ",
+        {
+          "name": "Passover"
+        },
+        ", about the sixth hour.",
         {
           "fn": "19-14"
         },
@@ -13838,8 +13918,8 @@
     ],
     "12-13": [
       {
-        "fmt": "fq",
-        "text": "Hosanna"
+        "name": "Hosanna",
+        "fmt": "fq"
       },
       " is a transliteration of the Hebrew ",
       {

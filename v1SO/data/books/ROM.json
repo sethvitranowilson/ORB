@@ -3182,7 +3182,11 @@
           "c": 9,
           "v": 17
         },
-        "For the Scripture says to Pharaoh: “I raised you up for this very purpose, that I might display my power in you, and that my name might be proclaimed in all the earth.”",
+        "For the Scripture says to ",
+        {
+          "name": "Pharaoh"
+        },
+        ": “I raised you up for this very purpose, that I might display my power in you, and that my name might be proclaimed in all the earth.”",
         {
           "fn": "9-17"
         },

@@ -7038,7 +7038,11 @@
         {
           "note": "Accuser"
         },
-        "Satan drives out the Satan, he is divided against himself. How then can his kingdom stand? ",
+        "Satan drives out ",
+        {
+          "name": "the Satan"
+        },
+        ", he is divided against himself. How then can his kingdom stand? ",
         {
           "c": 12,
           "v": 27
@@ -12258,7 +12262,11 @@
       "type": "p",
       "c": 21,
       "parts": [
-        "“Hosanna to the Son of ",
+        "“",
+        {
+          "name": "Hosanna"
+        },
+        " to the Son of ",
         {
           "name": "David"
         },
@@ -12290,7 +12298,11 @@
       "type": "p",
       "c": 21,
       "parts": [
-        "“Hosanna in the highest!”",
+        "“",
+        {
+          "name": "Hosanna"
+        },
+        " in the highest!”",
         {
           "fn": "21-9c"
         }
@@ -12404,7 +12416,11 @@
           "c": 21,
           "v": 15
         },
-        "But the chief priests and scribes were indignant when they saw the wonders he performed and the children shouting in the temple courts, “Hosanna to the Son of ",
+        "But the chief priests and scribes were indignant when they saw the wonders he performed and the children shouting in the temple courts, “",
+        {
+          "name": "Hosanna"
+        },
+        " to the Son of ",
         {
           "name": "David"
         },
@@ -13806,7 +13822,11 @@
           "c": 23,
           "v": 7
         },
-        "the greetings in the marketplaces, and the title of ‘Rabbi’ by which they are addressed.",
+        "the greetings in the marketplaces, and the title of ‘",
+        {
+          "name": "Rabbi"
+        },
+        "’ by which they are addressed.",
         {
           "fn": "23-7"
         }
@@ -13823,7 +13843,11 @@
           "c": 23,
           "v": 8
         },
-        "But you are not to be called ‘Rabbi,’ for you have one Teacher, and you are all brothers. ",
+        "But you are not to be called ‘",
+        {
+          "name": "Rabbi"
+        },
+        ",’ for you have one Teacher, and you are all brothers. ",
         {
           "c": 23,
           "v": 9
@@ -15292,7 +15316,11 @@
           "c": 26,
           "v": 2
         },
-        "“You know that the Passover is two days away, and the Son of Man will be handed over to be crucified.”"
+        "“You know that the ",
+        {
+          "name": "Passover"
+        },
+        " is two days away, and the Son of Man will be handed over to be crucified.”"
       ],
       "classes": [
         "m",
@@ -15507,6 +15535,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Preparing the ",
+        {
+          "name": "Passover"
+        }
       ]
     },
     {
@@ -15540,7 +15574,11 @@
         {
           "name": "Jesus"
         },
-        " and asked, “Where do you want us to prepare for you to eat the Passover?”"
+        " and asked, “Where do you want us to prepare for you to eat the ",
+        {
+          "name": "Passover"
+        },
+        "?”"
       ],
       "classes": [
         "m"
@@ -15554,7 +15592,11 @@
           "c": 26,
           "v": 18
         },
-        "He answered, “Go into the city to a certain man and tell him that the Teacher says, ‘My time is near. I will keep the Passover with my disciples at your house.’” ",
+        "He answered, “Go into the city to a certain man and tell him that the Teacher says, ‘My time is near. I will keep the ",
+        {
+          "name": "Passover"
+        },
+        " with my disciples at your house.’” ",
         {
           "c": 26,
           "v": 19
@@ -15563,7 +15605,11 @@
         {
           "name": "Jesus"
         },
-        " had directed them and prepared the Passover."
+        " had directed them and prepared the ",
+        {
+          "name": "Passover"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -15659,7 +15705,11 @@
         {
           "name": "Judah"
         },
-        ", who would betray him, said, “Surely not I, Rabbi?”"
+        ", who would betray him, said, “Surely not I, ",
+        {
+          "name": "Rabbi"
+        },
+        "?”"
       ],
       "classes": [
         "m"
@@ -16070,7 +16120,11 @@
         {
           "name": "Jesus"
         },
-        ", he said, “Greetings, Rabbi!” and kissed him."
+        ", he said, “Greetings, ",
+        {
+          "name": "Rabbi"
+        },
+        "!” and kissed him."
       ],
       "classes": [
         "m"
@@ -17455,7 +17509,11 @@
         {
           "fn": "27-46"
         },
-        " lema sabachthani?” which means, “My God, my God, why have you forsaken me?”",
+        " ",
+        {
+          "name": "lema"
+        },
+        " sabachthani?” which means, “My God, my God, why have you forsaken me?”",
         {
           "fn": "27-46b"
         }
@@ -19444,8 +19502,8 @@
     ],
     "21-9": [
       {
-        "fmt": "fq",
-        "text": "Hosanna"
+        "name": "Hosanna",
+        "fmt": "fq"
       },
       " is a transliteration of the Hebrew ",
       {
@@ -19477,7 +19535,15 @@
       "Or ",
       {
         "fmt": "fqa",
-        "text": "“Hosanna in the highest heaven!”"
+        "text": "“"
+      },
+      {
+        "name": "Hosanna",
+        "fmt": "fqa"
+      },
+      {
+        "fmt": "fqa",
+        "text": " in the highest heaven!”"
       },
       " See ",
       {
@@ -19589,7 +19655,15 @@
       "More literally ",
       {
         "fmt": "fqa",
-        "text": "and to be called ‘Rabbi’ by men"
+        "text": "and to be called ‘"
+      },
+      {
+        "name": "Rabbi",
+        "fmt": "fqa"
+      },
+      {
+        "fmt": "fqa",
+        "text": "’ by men"
       }
     ],
     "23-13": [

@@ -1499,7 +1499,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " says: ‘Did I not clearly reveal myself to your father’s house when they were in Egypt under Pharaoh’s house? ",
+        " says: ‘Did I not clearly reveal myself to your father’s house when they were in Egypt under ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s house? ",
         {
           "c": 2,
           "v": 28
@@ -3016,7 +3020,11 @@
         {
           "fn": "6-6"
         },
-        " your hearts as the Egyptians and Pharaoh hardened theirs? When he afflicted them, did they not send the people out so they could go on their way?"
+        " your hearts as the Egyptians and ",
+        {
+          "name": "Pharaoh"
+        },
+        " hardened theirs? When he afflicted them, did they not send the people out so they could go on their way?"
       ],
       "classes": [
         "m"

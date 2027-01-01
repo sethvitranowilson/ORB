@@ -1615,7 +1615,11 @@
         {
           "name": "John"
         },
-        " (whom he named Boanerges, meaning “Sons of Thunder”), ",
+        " (whom he named ",
+        {
+          "name": "Boanerges"
+        },
+        ", meaning “Sons of Thunder”), ",
         {
           "c": 3,
           "v": 18
@@ -1765,7 +1769,11 @@
         {
           "note": "Accuser"
         },
-        "Satan drive out the Satan? ",
+        "Satan drive out ",
+        {
+          "name": "the Satan"
+        },
+        "? ",
         {
           "c": 3,
           "v": 24
@@ -1780,7 +1788,11 @@
           "c": 3,
           "v": 26
         },
-        "And if the Satan is divided and rises against himself, he cannot stand; his end has come. ",
+        "And if ",
+        {
+          "name": "the Satan"
+        },
+        " is divided and rises against himself, he cannot stand; his end has come. ",
         {
           "c": 3,
           "v": 27
@@ -3109,7 +3121,11 @@
         {
           "name": "Jesus"
         },
-        " said, “Talitha koum!” which means, “Little girl, I say to you, get up!” ",
+        " said, “",
+        {
+          "name": "Talitha"
+        },
+        " koum!” which means, “Little girl, I say to you, get up!” ",
         {
           "c": 5,
           "v": 42
@@ -5327,7 +5343,11 @@
         {
           "name": "Jesus"
         },
-        ", “Rabbi, it is good for us to be here. Let us put up three shelters",
+        ", “",
+        {
+          "name": "Rabbi"
+        },
+        ", it is good for us to be here. Let us put up three shelters",
         {
           "fn": "9-5"
         },
@@ -6959,7 +6979,11 @@
       "type": "p",
       "c": 11,
       "parts": [
-        "“Hosanna!”",
+        "“",
+        {
+          "name": "Hosanna"
+        },
+        "!”",
         {
           "fn": "11-9"
         }
@@ -7006,7 +7030,11 @@
       "type": "p",
       "c": 11,
       "parts": [
-        "“Hosanna in the highest!”",
+        "“",
+        {
+          "name": "Hosanna"
+        },
+        " in the highest!”",
         {
           "fn": "11-10"
         }
@@ -7215,7 +7243,11 @@
         {
           "note": "Rock"
         },
-        "Rock remembered it and said, “Look, Rabbi! The fig tree you cursed has withered.”"
+        "Rock remembered it and said, “Look, ",
+        {
+          "name": "Rabbi"
+        },
+        "! The fig tree you cursed has withered.”"
       ],
       "classes": [
         "m"
@@ -8753,7 +8785,11 @@
           "c": 14,
           "v": 1
         },
-        "Now the Passover and the ",
+        "Now the ",
+        {
+          "name": "Passover"
+        },
+        " and the ",
         {
           "fmt": "add",
           "text": "Feast of"
@@ -8966,6 +9002,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Preparing the ",
+        {
+          "name": "Passover"
+        }
       ]
     },
     {
@@ -8990,11 +9032,19 @@
         {
           "fn": "14-12"
         },
-        " when the Passover lamb was to be sacrificed, ",
+        " when the ",
+        {
+          "name": "Passover"
+        },
+        " lamb was to be sacrificed, ",
         {
           "name": "Jesus"
         },
-        "’ disciples asked him, “Where do you want us to prepare for you to eat the Passover?”"
+        "’ disciples asked him, “Where do you want us to prepare for you to eat the ",
+        {
+          "name": "Passover"
+        },
+        "?”"
       ],
       "classes": [
         "m"
@@ -9013,7 +9063,11 @@
           "c": 14,
           "v": 14
         },
-        "and whichever house he enters, say to the owner, ‘The Teacher asks: Where is my guest room, where I may eat the Passover with my disciples?’ ",
+        "and whichever house he enters, say to the owner, ‘The Teacher asks: Where is my guest room, where I may eat the ",
+        {
+          "name": "Passover"
+        },
+        " with my disciples?’ ",
         {
           "c": 14,
           "v": 15
@@ -9036,7 +9090,11 @@
         {
           "name": "Jesus"
         },
-        " had described. And they prepared the Passover."
+        " had described. And they prepared the ",
+        {
+          "name": "Passover"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -9535,7 +9593,11 @@
         {
           "name": "Jesus"
         },
-        ", he said, “Rabbi!” and kissed him."
+        ", he said, “",
+        {
+          "name": "Rabbi"
+        },
+        "!” and kissed him."
       ],
       "classes": [
         "m"
@@ -10616,7 +10678,11 @@
         {
           "name": "Jesus"
         },
-        " cried out in a loud voice, “Eloi, Eloi, lema sabachthani?” which means, “My God, my God, why have you forsaken me?”",
+        " cried out in a loud voice, “Eloi, Eloi, ",
+        {
+          "name": "lema"
+        },
+        " sabachthani?” which means, “My God, my God, why have you forsaken me?”",
         {
           "fn": "15-34"
         }
@@ -11981,8 +12047,8 @@
     ],
     "11-9": [
       {
-        "fmt": "fq",
-        "text": "Hosanna"
+        "name": "Hosanna",
+        "fmt": "fq"
       },
       " is a transliteration of the Hebrew ",
       {
@@ -12014,7 +12080,15 @@
       "Or ",
       {
         "fmt": "fqa",
-        "text": "“Hosanna in the highest heaven!”"
+        "text": "“"
+      },
+      {
+        "name": "Hosanna",
+        "fmt": "fqa"
+      },
+      {
+        "fmt": "fqa",
+        "text": " in the highest heaven!”"
       },
       " See ",
       {

@@ -251,7 +251,11 @@
           "c": 1,
           "v": 12
         },
-        "What I mean is this: Individuals among you are saying, “I follow Paul,” “I follow Apollos,” “I follow Kepha,”",
+        "What I mean is this: Individuals among you are saying, “I follow Paul,” “I follow Apollos,” “I follow ",
+        {
+          "name": "Kepha"
+        },
+        ",”",
         {
           "fn": "1-12"
         },
@@ -1028,7 +1032,10 @@
           "c": 3,
           "v": 22
         },
-        "whether Paul or Apollos or Kepha",
+        "whether Paul or Apollos or ",
+        {
+          "name": "Kepha"
+        },
         {
           "fn": "3-22"
         },
@@ -1418,7 +1425,11 @@
           "slot": "mashiach",
           "form": "with_one"
         },
-        ", our Passover lamb, has been sacrificed. ",
+        ", our ",
+        {
+          "name": "Passover"
+        },
+        " lamb, has been sacrificed. ",
         {
           "c": 5,
           "v": 8
@@ -2415,7 +2426,11 @@
         {
           "fn": "9-5"
         },
-        " as do the other emissaries and the Lord’s brothers and Kepha?",
+        " as do the other emissaries and the Lord’s brothers and ",
+        {
+          "name": "Kepha"
+        },
+        "?",
         {
           "fn": "9-5b"
         },
@@ -4323,7 +4338,10 @@
           "c": 15,
           "v": 5
         },
-        "and that he appeared to Kepha",
+        "and that he appeared to ",
+        {
+          "name": "Kepha"
+        },
         {
           "fn": "15-5"
         },

@@ -4285,7 +4285,11 @@
           "c": 9,
           "v": 10
         },
-        "You performed signs and wonders against Pharaoh,"
+        "You performed signs and wonders against ",
+        {
+          "name": "Pharaoh"
+        },
+        ","
       ],
       "classes": [
         "q1"

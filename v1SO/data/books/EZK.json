@@ -6628,7 +6628,10 @@
           "c": 17,
           "v": 17
         },
-        "Pharaoh with his mighty army and vast multitude will not help him in battle, when ramps are built and siege walls constructed to destroy many lives. ",
+        {
+          "name": "Pharaoh"
+        },
+        " with his mighty army and vast multitude will not help him in battle, when ramps are built and siege walls constructed to destroy many lives. ",
         {
           "c": 17,
           "v": 18
@@ -15064,6 +15067,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Prophecy against ",
+        {
+          "name": "Pharaoh"
+        }
       ]
     },
     {
@@ -15088,7 +15097,11 @@
           "c": 29,
           "v": 2
         },
-        "“Son of man, set your face against Pharaoh king of Egypt and prophesy against him and against all Egypt. ",
+        "“Son of man, set your face against ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt and prophesy against him and against all Egypt. ",
         {
           "c": 29,
           "v": 3
@@ -15120,7 +15133,11 @@
       "type": "p",
       "c": 29,
       "parts": [
-        "O Pharaoh king of Egypt,"
+        "O ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt,"
       ],
       "classes": [
         "q2"
@@ -16497,6 +16514,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Pharaoh"
+        },
+        "’s Power Broken"
       ]
     },
     {
@@ -16517,7 +16540,11 @@
           "c": 30,
           "v": 21
         },
-        "“Son of man, I have broken the arm of Pharaoh king of Egypt. See, it has not been bound up for healing, or splinted for strength to hold the sword."
+        "“Son of man, I have broken the arm of ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt. See, it has not been bound up for healing, or splinted for strength to hold the sword."
       ],
       "classes": [
         "m"
@@ -16536,7 +16563,11 @@
           "fmt": "nd",
           "text": "GOD"
         },
-        " says: Behold, I am against Pharaoh king of Egypt. I will break his arms, both the strong one and the one already broken, and will make the sword fall from his hand. ",
+        " says: Behold, I am against ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt. I will break his arms, both the strong one and the one already broken, and will make the sword fall from his hand. ",
         {
           "c": 30,
           "v": 23
@@ -16555,12 +16586,20 @@
           "c": 30,
           "v": 24
         },
-        "I will strengthen the arms of Babylon’s king and place my sword in his hand, but I will break the arms of Pharaoh, who will groan before him like a mortally wounded man. ",
+        "I will strengthen the arms of Babylon’s king and place my sword in his hand, but I will break the arms of ",
+        {
+          "name": "Pharaoh"
+        },
+        ", who will groan before him like a mortally wounded man. ",
         {
           "c": 30,
           "v": 25
         },
-        "I will strengthen the arms of Babylon’s king, but Pharaoh’s arms will fall limp."
+        "I will strengthen the arms of Babylon’s king, but ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s arms will fall limp."
       ],
       "classes": [
         "m"
@@ -16624,7 +16663,11 @@
           "c": 31,
           "v": 2
         },
-        "“Son of man, say to Pharaoh king of Egypt and to his multitude:"
+        "“Son of man, say to ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt and to his multitude:"
       ],
       "classes": [
         "m",
@@ -17163,7 +17206,11 @@
           "c": 31,
           "v": 18
         },
-        "Who then is like you in glory and greatness among the trees of Eden? You also will be brought down to the depths of the earth to be with the trees of Eden. You will lie among the uncircumcised, with those slain by the sword. This is Pharaoh and all his multitude, declares the Lord ",
+        "Who then is like you in glory and greatness among the trees of Eden? You also will be brought down to the depths of the earth to be with the trees of Eden. You will lie among the uncircumcised, with those slain by the sword. This is ",
+        {
+          "name": "Pharaoh"
+        },
+        " and all his multitude, declares the Lord ",
         {
           "fmt": "nd",
           "text": "GOD"
@@ -17183,6 +17230,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "A Lament for ",
+        {
+          "name": "Pharaoh"
+        },
+        " King of Egypt"
       ]
     },
     {
@@ -17207,7 +17261,11 @@
           "c": 32,
           "v": 2
         },
-        "“Son of man, take up a lament for Pharaoh king of Egypt and say to him:"
+        "“Son of man, take up a lament for ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt and say to him:"
       ],
       "classes": [
         "m",
@@ -18783,7 +18841,10 @@
           "c": 32,
           "v": 31
         },
-        "Pharaoh will see them"
+        {
+          "name": "Pharaoh"
+        },
+        " will see them"
       ],
       "classes": [
         "q1",
@@ -18804,7 +18865,10 @@
       "type": "p",
       "c": 32,
       "parts": [
-        "Pharaoh and all his army,"
+        {
+          "name": "Pharaoh"
+        },
+        " and all his army,"
       ],
       "classes": [
         "q1"
@@ -18863,7 +18927,11 @@
       "type": "p",
       "c": 32,
       "parts": [
-        "so that Pharaoh and all his multitude"
+        "so that ",
+        {
+          "name": "Pharaoh"
+        },
+        " and all his multitude"
       ],
       "classes": [
         "q1"
@@ -24229,7 +24297,11 @@
           "c": 45,
           "v": 21
         },
-        "On the fourteenth day of the first month you are to observe the Passover, a feast of seven days, during which unleavened bread shall be eaten. ",
+        "On the fourteenth day of the first month you are to observe the ",
+        {
+          "name": "Passover"
+        },
+        ", a feast of seven days, during which unleavened bread shall be eaten. ",
         {
           "c": 45,
           "v": 22

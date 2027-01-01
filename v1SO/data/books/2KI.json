@@ -9984,7 +9984,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " their God, who had brought them out of the land of Egypt from under the hand of Pharaoh king of Egypt. They had worshiped other gods ",
+        " their God, who had brought them out of the land of Egypt from under the hand of ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt. They had worshiped other gods ",
         {
           "c": 17,
           "v": 8
@@ -10951,7 +10955,11 @@
           "c": 18,
           "v": 21
         },
-        "Look now, you are trusting in Egypt, that splintered reed of a staff that will pierce the hand of anyone who leans on it. Such is Pharaoh king of Egypt to all who trust in him. ",
+        "Look now, you are trusting in Egypt, that splintered reed of a staff that will pierce the hand of anyone who leans on it. Such is ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt to all who trust in him. ",
         {
           "c": 18,
           "v": 22
@@ -14392,7 +14400,10 @@
         {
           "name": "Josiah"
         },
-        " Restores the Passover"
+        " Restores the ",
+        {
+          "name": "Passover"
+        }
       ]
     },
     {
@@ -14408,7 +14419,11 @@
           "c": 23,
           "v": 21
         },
-        "The king commanded all the people, “Keep the Passover of ",
+        "The king commanded all the people, “Keep the ",
+        {
+          "name": "Passover"
+        },
+        " of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -14427,7 +14442,11 @@
           "c": 23,
           "v": 22
         },
-        "No such Passover had been observed from the days of the judges who had governed ",
+        "No such ",
+        {
+          "name": "Passover"
+        },
+        " had been observed from the days of the judges who had governed ",
         {
           "name": "Israel"
         },
@@ -14448,7 +14467,11 @@
         {
           "name": "Josiah"
         },
-        "’s reign, this Passover was observed to ",
+        "’s reign, this ",
+        {
+          "name": "Passover"
+        },
+        " was observed to ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -14609,7 +14632,11 @@
         {
           "name": "Josiah"
         },
-        "’s reign, Pharaoh Neco king of Egypt marched up to help the king of Assyria at the Euphrates River. King ",
+        "’s reign, ",
+        {
+          "name": "Pharaoh"
+        },
+        " Neco king of Egypt marched up to help the king of Assyria at the Euphrates River. King ",
         {
           "name": "Josiah"
         },
@@ -14694,7 +14721,11 @@
           "c": 23,
           "v": 33
         },
-        "And Pharaoh Neco imprisoned Jehoahaz at Riblah in the land of Hamath so that he could not reign in Jerusalem, and he imposed on ",
+        "And ",
+        {
+          "name": "Pharaoh"
+        },
+        " Neco imprisoned Jehoahaz at Riblah in the land of Hamath so that he could not reign in Jerusalem, and he imposed on ",
         {
           "name": "Judah"
         },
@@ -14711,7 +14742,11 @@
           "c": 23,
           "v": 34
         },
-        "Then Pharaoh Neco made ",
+        "Then ",
+        {
+          "name": "Pharaoh"
+        },
+        " Neco made ",
         {
           "name": "Eliakim"
         },
@@ -14741,7 +14776,15 @@
           "c": 23,
           "v": 35
         },
-        "So Jehoiakim paid the silver and gold to Pharaoh Neco, but to meet Pharaoh’s demand he taxed the land and exacted the silver and the gold from the people, each according to his wealth."
+        "So Jehoiakim paid the silver and gold to ",
+        {
+          "name": "Pharaoh"
+        },
+        " Neco, but to meet ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s demand he taxed the land and exacted the silver and the gold from the people, each according to his wealth."
       ],
       "classes": [
         "m"

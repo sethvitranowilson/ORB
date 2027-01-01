@@ -1967,7 +1967,11 @@
         {
           "name": "Solomon"
         },
-        " formed an alliance with Pharaoh king of Egypt by marrying his daughter. ",
+        " formed an alliance with ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt by marrying his daughter. ",
         {
           "name": "Solomon"
         },
@@ -4230,7 +4234,11 @@
         {
           "name": "Solomon"
         },
-        " would live, set further back, was of similar construction. He also made a palace like this hall for Pharaoh’s daughter, whom he had married."
+        " would live, set further back, was of similar construction. He also made a palace like this hall for ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s daughter, whom he had married."
       ],
       "classes": [
         "m"
@@ -6580,7 +6588,10 @@
           "c": 9,
           "v": 16
         },
-        "Pharaoh king of Egypt had attacked and captured Gezer. He had set it on fire, killed the Canaanites who lived in the city, and given it as a dowry to his daughter, ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt had attacked and captured Gezer. He had set it on fire, killed the Canaanites who lived in the city, and given it as a dowry to his daughter, ",
         {
           "name": "Solomon"
         },
@@ -6694,7 +6705,11 @@
           "c": 9,
           "v": 24
         },
-        "As soon as Pharaoh’s daughter had come up from the City of ",
+        "As soon as ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s daughter had come up from the City of ",
         {
           "name": "David"
         },
@@ -7272,7 +7287,11 @@
         {
           "name": "Solomon"
         },
-        ", however, loved many foreign women along with the daughter of Pharaoh—women of Moab, Ammon, Edom, and Sidon, as well as Hittite women. ",
+        ", however, loved many foreign women along with the daughter of ",
+        {
+          "name": "Pharaoh"
+        },
+        "—women of Moab, Ammon, Edom, and Sidon, as well as Hittite women. ",
         {
           "c": 11,
           "v": 2
@@ -7563,7 +7582,11 @@
           "c": 11,
           "v": 18
         },
-        "Hadad and his men set out from Midian and went to Paran. They took men from Paran with them and went to Egypt, to Pharaoh king of Egypt, who gave Hadad a house and land and provided him with food."
+        "Hadad and his men set out from Midian and went to Paran. They took men from Paran with them and went to Egypt, to ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt, who gave Hadad a house and land and provided him with food."
       ],
       "classes": [
         "m"
@@ -7577,12 +7600,24 @@
           "c": 11,
           "v": 19
         },
-        "There Hadad found such great favor in the sight of Pharaoh that he gave to him in marriage the sister of Queen Tahpenes, his own wife. ",
+        "There Hadad found such great favor in the sight of ",
+        {
+          "name": "Pharaoh"
+        },
+        " that he gave to him in marriage the sister of Queen Tahpenes, his own wife. ",
         {
           "c": 11,
           "v": 20
         },
-        "And the sister of Tahpenes bore Hadad a son named Genubath. Tahpenes herself weaned him in Pharaoh’s palace, and Genubath lived there among the sons of Pharaoh."
+        "And the sister of Tahpenes bore Hadad a son named Genubath. Tahpenes herself weaned him in ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s palace, and Genubath lived there among the sons of ",
+        {
+          "name": "Pharaoh"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -7600,7 +7635,11 @@
         {
           "name": "David"
         },
-        " had rested with his fathers and that Joab, the commander of the army, was dead, he said to Pharaoh, “Let me go, that I may return to my own country.”"
+        " had rested with his fathers and that Joab, the commander of the army, was dead, he said to ",
+        {
+          "name": "Pharaoh"
+        },
+        ", “Let me go, that I may return to my own country.”"
       ],
       "classes": [
         "m"
@@ -7614,7 +7653,11 @@
           "c": 11,
           "v": 22
         },
-        "But Pharaoh asked him, “What have you lacked here with me that you suddenly want to go back to your own country?”"
+        "But ",
+        {
+          "name": "Pharaoh"
+        },
+        " asked him, “What have you lacked here with me that you suddenly want to go back to your own country?”"
       ],
       "classes": [
         "m"

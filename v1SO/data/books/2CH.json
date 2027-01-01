@@ -3255,7 +3255,11 @@
         {
           "name": "Solomon"
         },
-        " brought the daughter of Pharaoh up from the City of ",
+        " brought the daughter of ",
+        {
+          "name": "Pharaoh"
+        },
+        " up from the City of ",
         {
           "name": "David"
         },
@@ -13111,7 +13115,10 @@
         {
           "name": "Hezekiah"
         },
-        " Proclaims a Passover"
+        " Proclaims a ",
+        {
+          "name": "Passover"
+        }
       ]
     },
     {
@@ -13151,7 +13158,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " in Jerusalem to keep the Passover of ",
+        " in Jerusalem to keep the ",
+        {
+          "name": "Passover"
+        },
+        " of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -13169,7 +13180,11 @@
         {
           "note": "community"
         },
-        "community in Jerusalem had decided to keep the Passover in the second month,",
+        "community in Jerusalem had decided to keep the ",
+        {
+          "name": "Passover"
+        },
+        " in the second month,",
         {
           "fn": "30-2"
         },
@@ -13206,7 +13221,11 @@
         {
           "name": "Dan"
         },
-        ", that the people should come to keep the Passover of ",
+        ", that the people should come to keep the ",
+        {
+          "name": "Passover"
+        },
+        " of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -13395,7 +13414,10 @@
         {
           "name": "Hezekiah"
         },
-        " Celebrates the Passover"
+        " Celebrates the ",
+        {
+          "name": "Passover"
+        }
       ]
     },
     {
@@ -13424,7 +13446,11 @@
           "c": 30,
           "v": 15
         },
-        "And on the fourteenth day of the second month they slaughtered the Passover lamb. The priests and Levites were ashamed, and they consecrated themselves and brought burnt offerings to the house of ",
+        "And on the fourteenth day of the second month they slaughtered the ",
+        {
+          "name": "Passover"
+        },
+        " lamb. The priests and Levites were ashamed, and they consecrated themselves and brought burnt offerings to the house of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -13448,7 +13474,11 @@
           "c": 30,
           "v": 17
         },
-        "Since there were many in the community who had not consecrated themselves, the Levites were in charge of slaughtering the Passover lambs for every impure person to consecrate the lambs to ",
+        "Since there were many in the community who had not consecrated themselves, the Levites were in charge of slaughtering the ",
+        {
+          "name": "Passover"
+        },
+        " lambs for every impure person to consecrate the lambs to ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -13479,7 +13509,11 @@
         {
           "name": "Zebulun"
         },
-        "—had not purified themselves, yet they ate the Passover, contrary to what was written. But ",
+        "—had not purified themselves, yet they ate the ",
+        {
+          "name": "Passover"
+        },
+        ", contrary to what was written. But ",
         {
           "name": "Hezekiah"
         },
@@ -15962,7 +15996,10 @@
         {
           "name": "Josiah"
         },
-        " Restores the Passover"
+        " Restores the ",
+        {
+          "name": "Passover"
+        }
       ]
     },
     {
@@ -15986,12 +16023,20 @@
         {
           "name": "Josiah"
         },
-        " kept the Passover to ",
+        " kept the ",
+        {
+          "name": "Passover"
+        },
+        " to ",
         {
           "fmt": "nd",
           "text": "the LORD"
         },
-        " in Jerusalem, and the Passover lamb was slaughtered on the fourteenth day of the first month. ",
+        " in Jerusalem, and the ",
+        {
+          "name": "Passover"
+        },
+        " lamb was slaughtered on the fourteenth day of the first month. ",
         {
           "c": 35,
           "v": 2
@@ -16086,7 +16131,11 @@
           "c": 35,
           "v": 6
         },
-        "Slaughter the Passover lambs, consecrate yourselves, and make preparations for your fellow countrymen to carry out the word of ",
+        "Slaughter the ",
+        {
+          "name": "Passover"
+        },
+        " lambs, consecrate yourselves, and make preparations for your fellow countrymen to carry out the word of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -16113,7 +16162,11 @@
         {
           "name": "Josiah"
         },
-        " contributed 30,000 lambs and goats plus 3,000 bulls for the Passover offerings for all the people who were present."
+        " contributed 30,000 lambs and goats plus 3,000 bulls for the ",
+        {
+          "name": "Passover"
+        },
+        " offerings for all the people who were present."
       ],
       "classes": [
         "m"
@@ -16131,12 +16184,20 @@
         {
           "name": "Zechariah"
         },
-        ", and Jehiel, the chief officials of the house of God, gave the priests 2,600 Passover offerings and 300 bulls. ",
+        ", and Jehiel, the chief officials of the house of God, gave the priests 2,600 ",
+        {
+          "name": "Passover"
+        },
+        " offerings and 300 bulls. ",
         {
           "c": 35,
           "v": 9
         },
-        "Additionally, Conaniah and his brothers Shemaiah and Nethanel, as well as Hashabiah, Jeiel, and Jozabad, officers of the Levites, contributed to the Levites 5,000 Passover offerings and 500 bulls."
+        "Additionally, Conaniah and his brothers Shemaiah and Nethanel, as well as Hashabiah, Jeiel, and Jozabad, officers of the Levites, contributed to the Levites 5,000 ",
+        {
+          "name": "Passover"
+        },
+        " offerings and 500 bulls."
       ],
       "classes": [
         "m"
@@ -16155,7 +16216,11 @@
           "c": 35,
           "v": 11
         },
-        "And they slaughtered the Passover lambs, while the priests splattered the blood handed to them and the Levites skinned the animals. ",
+        "And they slaughtered the ",
+        {
+          "name": "Passover"
+        },
+        " lambs, while the priests splattered the blood handed to them and the Levites skinned the animals. ",
         {
           "c": 35,
           "v": 12
@@ -16179,7 +16244,11 @@
           "c": 35,
           "v": 13
         },
-        "They roasted the Passover animals on the fire according to the regulation, and they boiled the other holy offerings in pots, kettles, and bowls and quickly brought them to all the people. ",
+        "They roasted the ",
+        {
+          "name": "Passover"
+        },
+        " animals on the fire according to the regulation, and they boiled the other holy offerings in pots, kettles, and bowls and quickly brought them to all the people. ",
         {
           "c": 35,
           "v": 14
@@ -16237,7 +16306,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " was carried out for celebrating the Passover and offering burnt offerings on the altar of ",
+        " was carried out for celebrating the ",
+        {
+          "name": "Passover"
+        },
+        " and offering burnt offerings on the altar of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -16251,7 +16324,11 @@
           "c": 35,
           "v": 17
         },
-        "The Israelites who were present also observed the Passover at that time, as well as the Feast of Unleavened Bread",
+        "The Israelites who were present also observed the ",
+        {
+          "name": "Passover"
+        },
+        " at that time, as well as the Feast of Unleavened Bread",
         {
           "fn": "35-17"
         },
@@ -16260,7 +16337,11 @@
           "c": 35,
           "v": 18
         },
-        "No such Passover had been observed in ",
+        "No such ",
+        {
+          "name": "Passover"
+        },
+        " had been observed in ",
         {
           "name": "Israel"
         },
@@ -16268,7 +16349,11 @@
         {
           "name": "Israel"
         },
-        " ever observed a Passover like the one that ",
+        " ever observed a ",
+        {
+          "name": "Passover"
+        },
+        " like the one that ",
         {
           "name": "Josiah"
         },
@@ -16285,7 +16370,11 @@
         {
           "name": "Josiah"
         },
-        "’s reign, this Passover was observed."
+        "’s reign, this ",
+        {
+          "name": "Passover"
+        },
+        " was observed."
       ],
       "classes": [
         "m"
@@ -17414,7 +17503,11 @@
       }
     ],
     "8-13": [
-      "That is, the seven-day period after the Passover during which no leaven may be eaten; see ",
+      "That is, the seven-day period after the ",
+      {
+        "name": "Passover"
+      },
+      " during which no leaven may be eaten; see ",
       {
         "html": "<a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
       },
@@ -18397,7 +18490,11 @@
       "."
     ],
     "30-13": [
-      "That is, the seven-day period after the Passover during which no leaven may be eaten; see ",
+      "That is, the seven-day period after the ",
+      {
+        "name": "Passover"
+      },
+      " during which no leaven may be eaten; see ",
       {
         "html": "<a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
       },
@@ -18635,7 +18732,11 @@
       }
     ],
     "35-17": [
-      "That is, the seven-day period after the Passover during which no leaven may be eaten; see ",
+      "That is, the seven-day period after the ",
+      {
+        "name": "Passover"
+      },
+      " during which no leaven may be eaten; see ",
       {
         "html": "<a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
       },

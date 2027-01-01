@@ -646,7 +646,15 @@
           "c": 2,
           "v": 13
         },
-        "I know where you live, where the throne of the Satan sits, yet you hold fast to my name. You did not deny your faith in me, even in the days of my faithful witness Antipas, who was killed among you where the Satan dwells."
+        "I know where you live, where the throne of ",
+        {
+          "name": "the Satan"
+        },
+        " sits, yet you hold fast to my name. You did not deny your faith in me, even in the days of my faithful witness Antipas, who was killed among you where ",
+        {
+          "name": "the Satan"
+        },
+        " dwells."
       ],
       "classes": [
         "pmo",
@@ -801,7 +809,11 @@
           "c": 2,
           "v": 24
         },
-        "But I say to the rest of you in Thyatira, who do not hold to her teaching and have not learned the so-called deep things of the Satan: I will place no further burden upon you ",
+        "But I say to the rest of you in Thyatira, who do not hold to her teaching and have not learned the so-called deep things of ",
+        {
+          "name": "the Satan"
+        },
+        ": I will place no further burden upon you ",
         {
           "c": 2,
           "v": 25
@@ -6711,6 +6723,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "the Satan"
+        },
+        " Bound"
       ]
     },
     {
@@ -6809,6 +6827,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "the Satan"
+        },
+        " Cast into the Lake of Fire"
       ]
     },
     {
@@ -6819,7 +6843,11 @@
           "c": 20,
           "v": 7
         },
-        "When the thousand years are complete, the Satan will be released from his prison, ",
+        "When the thousand years are complete, ",
+        {
+          "name": "the Satan"
+        },
+        " will be released from his prison, ",
         {
           "c": 20,
           "v": 8

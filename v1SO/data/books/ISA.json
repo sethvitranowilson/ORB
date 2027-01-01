@@ -15237,7 +15237,10 @@
       "type": "p",
       "c": 19,
       "parts": [
-        "Pharaoh’s wise counselors give senseless advice."
+        {
+          "name": "Pharaoh"
+        },
+        "’s wise counselors give senseless advice."
       ],
       "classes": [
         "q2"
@@ -15247,7 +15250,11 @@
       "type": "p",
       "c": 19,
       "parts": [
-        "How can you say to Pharaoh,"
+        "How can you say to ",
+        {
+          "name": "Pharaoh"
+        },
+        ","
       ],
       "classes": [
         "q1"
@@ -23299,7 +23306,11 @@
       "type": "p",
       "c": 30,
       "parts": [
-        "to seek shelter under Pharaoh’s protection"
+        "to seek shelter under ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s protection"
       ],
       "classes": [
         "q1"
@@ -23323,7 +23334,11 @@
           "c": 30,
           "v": 3
         },
-        "But Pharaoh’s protection will become your shame,"
+        "But ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s protection will become your shame,"
       ],
       "classes": [
         "q1",
@@ -28065,7 +28080,11 @@
           "c": 36,
           "v": 6
         },
-        "Look now, you are trusting in Egypt, that splintered reed of a staff that will pierce the hand of anyone who leans on it. Such is Pharaoh king of Egypt to all who trust in him. ",
+        "Look now, you are trusting in Egypt, that splintered reed of a staff that will pierce the hand of anyone who leans on it. Such is ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt to all who trust in him. ",
         {
           "c": 36,
           "v": 7

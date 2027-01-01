@@ -238,7 +238,11 @@
           "c": 1,
           "v": 11
         },
-        "So the Egyptians appointed taskmasters over the Israelites to oppress them with forced labor. As a result, they built Pithom and Rameses as store cities for Pharaoh. ",
+        "So the Egyptians appointed taskmasters over the Israelites to oppress them with forced labor. As a result, they built Pithom and Rameses as store cities for ",
+        {
+          "name": "Pharaoh"
+        },
+        ". ",
         {
           "c": 1,
           "v": 12
@@ -314,7 +318,11 @@
           "c": 1,
           "v": 19
         },
-        "The midwives answered Pharaoh, “The Hebrew women are not like the Egyptian women, for they are vigorous and give birth before a midwife arrives.”"
+        "The midwives answered ",
+        {
+          "name": "Pharaoh"
+        },
+        ", “The Hebrew women are not like the Egyptian women, for they are vigorous and give birth before a midwife arrives.”"
       ],
       "classes": [
         "m"
@@ -347,7 +355,11 @@
           "c": 1,
           "v": 22
         },
-        "Then Pharaoh commanded all his people: “Every son born to the Hebrews",
+        "Then ",
+        {
+          "name": "Pharaoh"
+        },
+        " commanded all his people: “Every son born to the Hebrews",
         {
           "fn": "1-22"
         },
@@ -432,7 +444,11 @@
           "c": 2,
           "v": 5
         },
-        "Soon the daughter of Pharaoh went down to bathe in the Nile, and her attendants were walking along the riverbank. And when she saw the shrine box among the reeds, she sent her maidservant to retrieve it. ",
+        "Soon the daughter of ",
+        {
+          "name": "Pharaoh"
+        },
+        " went down to bathe in the Nile, and her attendants were walking along the riverbank. And when she saw the shrine box among the reeds, she sent her maidservant to retrieve it. ",
         {
           "c": 2,
           "v": 6
@@ -451,7 +467,11 @@
           "c": 2,
           "v": 7
         },
-        "Then his sister said to Pharaoh’s daughter, “Shall I go and call one of the Hebrew women to nurse the child for you?”"
+        "Then his sister said to ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s daughter, “Shall I go and call one of the Hebrew women to nurse the child for you?”"
       ],
       "classes": [
         "m"
@@ -465,7 +485,11 @@
           "c": 2,
           "v": 8
         },
-        "“Go ahead,” Pharaoh’s daughter told her. And the girl went and called the boy’s mother."
+        "“Go ahead,” ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s daughter told her. And the girl went and called the boy’s mother."
       ],
       "classes": [
         "m"
@@ -479,7 +503,10 @@
           "c": 2,
           "v": 9
         },
-        "Pharaoh’s daughter said to her, “Take this child and nurse him for me, and I will pay your wages.” So the woman took the boy and nursed him."
+        {
+          "name": "Pharaoh"
+        },
+        "’s daughter said to her, “Take this child and nurse him for me, and I will pay your wages.” So the woman took the boy and nursed him."
       ],
       "classes": [
         "m"
@@ -493,7 +520,11 @@
           "c": 2,
           "v": 10
         },
-        "When the child had grown older, she brought him to Pharaoh’s daughter, and he became her son. She named him Moses",
+        "When the child had grown older, she brought him to ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s daughter, and he became her son. She named him Moses",
         {
           "fn": "2-10"
         },
@@ -594,7 +625,15 @@
           "c": 2,
           "v": 15
         },
-        "When Pharaoh heard about this matter, he sought to kill Moses. But Moses fled from Pharaoh and settled in the land of Midian, where he sat down beside a well."
+        "When ",
+        {
+          "name": "Pharaoh"
+        },
+        " heard about this matter, he sought to kill Moses. But Moses fled from ",
+        {
+          "name": "Pharaoh"
+        },
+        " and settled in the land of Midian, where he sat down beside a well."
       ],
       "classes": [
         "m"
@@ -910,7 +949,11 @@
           "c": 3,
           "v": 10
         },
-        "Therefore, go! I am sending you to Pharaoh to bring my people the Israelites out of Egypt.”",
+        "Therefore, go! I am sending you to ",
+        {
+          "name": "Pharaoh"
+        },
+        " to bring my people the Israelites out of Egypt.”",
         {
           "fn": "3-10"
         }
@@ -927,7 +970,11 @@
           "c": 3,
           "v": 11
         },
-        "But Moses asked God, “Who am I, that I should go to Pharaoh and bring the Israelites out of Egypt?”"
+        "But Moses asked God, “Who am I, that I should go to ",
+        {
+          "name": "Pharaoh"
+        },
+        " and bring the Israelites out of Egypt?”"
       ],
       "classes": [
         "m"
@@ -1532,7 +1579,11 @@
           "fmt": "nd",
           "text": "The LORD"
         },
-        " instructed Moses, “When you go back to Egypt, see that you perform before Pharaoh all the wonders that I have put within your power. But I will harden",
+        " instructed Moses, “When you go back to Egypt, see that you perform before ",
+        {
+          "name": "Pharaoh"
+        },
+        " all the wonders that I have put within your power. But I will harden",
         {
           "fn": "4-21"
         },
@@ -1550,7 +1601,11 @@
           "c": 4,
           "v": 22
         },
-        "Then tell Pharaoh that this is what ",
+        "Then tell ",
+        {
+          "name": "Pharaoh"
+        },
+        " that this is what ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -1737,6 +1792,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Pharaoh"
+        },
+        "’s First Refusal"
       ]
     },
     {
@@ -1755,7 +1816,11 @@
         {
           "name": "Aaron"
         },
-        " went to Pharaoh and said, “This is what ",
+        " went to ",
+        {
+          "name": "Pharaoh"
+        },
+        " and said, “This is what ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -1779,7 +1844,11 @@
           "c": 5,
           "v": 2
         },
-        "But Pharaoh replied, “Who is ",
+        "But ",
+        {
+          "name": "Pharaoh"
+        },
+        " replied, “Who is ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -1839,7 +1908,10 @@
           "c": 5,
           "v": 5
         },
-        "Pharaoh also said, “Look, the people of the land are now numerous, and you would be stopping them from their labor.”"
+        {
+          "name": "Pharaoh"
+        },
+        " also said, “Look, the people of the land are now numerous, and you would be stopping them from their labor.”"
       ],
       "classes": [
         "m"
@@ -1863,7 +1935,11 @@
           "c": 5,
           "v": 6
         },
-        "That same day Pharaoh commanded the taskmasters of the people and their foremen: ",
+        "That same day ",
+        {
+          "name": "Pharaoh"
+        },
+        " commanded the taskmasters of the people and their foremen: ",
         {
           "c": 5,
           "v": 7
@@ -1892,7 +1968,11 @@
           "c": 5,
           "v": 10
         },
-        "So the taskmasters and foremen of the people went out and said to them, “This is what Pharaoh says: ‘I am no longer giving you straw. ",
+        "So the taskmasters and foremen of the people went out and said to them, “This is what ",
+        {
+          "name": "Pharaoh"
+        },
+        " says: ‘I am no longer giving you straw. ",
         {
           "c": 5,
           "v": 11
@@ -1930,7 +2010,11 @@
           "c": 5,
           "v": 14
         },
-        "Then the Israelite foremen, whom Pharaoh’s taskmasters had set over the people, were beaten and asked, “Why have you not fulfilled your quota of bricks yesterday or today, as you did before?”"
+        "Then the Israelite foremen, whom ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s taskmasters had set over the people, were beaten and asked, “Why have you not fulfilled your quota of bricks yesterday or today, as you did before?”"
       ],
       "classes": [
         "m"
@@ -1954,7 +2038,11 @@
           "c": 5,
           "v": 15
         },
-        "So the Israelite foremen went and appealed to Pharaoh: “Why are you treating your servants this way? ",
+        "So the Israelite foremen went and appealed to ",
+        {
+          "name": "Pharaoh"
+        },
+        ": “Why are you treating your servants this way? ",
         {
           "c": 5,
           "v": 16
@@ -1973,7 +2061,11 @@
           "c": 5,
           "v": 17
         },
-        "“You are slackers!” Pharaoh replied. “Slackers! That is why you keep saying, ‘Let us go and sacrifice to ",
+        "“You are slackers!” ",
+        {
+          "name": "Pharaoh"
+        },
+        " replied. “Slackers! That is why you keep saying, ‘Let us go and sacrifice to ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -2002,7 +2094,11 @@
           "c": 5,
           "v": 20
         },
-        "When they left Pharaoh, they confronted Moses and ",
+        "When they left ",
+        {
+          "name": "Pharaoh"
+        },
+        ", they confronted Moses and ",
         {
           "name": "Aaron"
         },
@@ -2025,7 +2121,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " look upon you and judge you,” the foremen said, “for you have made us a stench before Pharaoh and his officials; you have placed in their hand a sword to kill us!”"
+        " look upon you and judge you,” the foremen said, “for you have made us a stench before ",
+        {
+          "name": "Pharaoh"
+        },
+        " and his officials; you have placed in their hand a sword to kill us!”"
       ],
       "classes": [
         "m"
@@ -2049,7 +2149,11 @@
           "c": 5,
           "v": 23
         },
-        "Ever since I went to Pharaoh to speak in your name, he has brought trouble on this people, and you have not delivered your people in any way.”"
+        "Ever since I went to ",
+        {
+          "name": "Pharaoh"
+        },
+        " to speak in your name, he has brought trouble on this people, and you have not delivered your people in any way.”"
       ],
       "classes": [
         "m"
@@ -2083,7 +2187,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " said to Moses, “Now you will see what I will do to Pharaoh, for because of my mighty hand he will let the people go; because of my strong hand he will drive them out of his land.”"
+        " said to Moses, “Now you will see what I will do to ",
+        {
+          "name": "Pharaoh"
+        },
+        ", for because of my mighty hand he will let the people go; because of my strong hand he will drive them out of his land.”"
       ],
       "classes": [
         "m",
@@ -2228,7 +2336,11 @@
           "c": 6,
           "v": 11
         },
-        "“Go and tell Pharaoh king of Egypt to let the Israelites go out of his land.”"
+        "“Go and tell ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt to let the Israelites go out of his land.”"
       ],
       "classes": [
         "m"
@@ -2247,7 +2359,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        "’s presence Moses replied, “If the Israelites will not listen to me, then why would Pharaoh listen to me, since I am unskilled in speech?”",
+        "’s presence Moses replied, “If the Israelites will not listen to me, then why would ",
+        {
+          "name": "Pharaoh"
+        },
+        " listen to me, since I am unskilled in speech?”",
         {
           "fn": "6-12"
         }
@@ -2273,7 +2389,11 @@
         {
           "name": "Aaron"
         },
-        " and gave them a charge concerning both the Israelites and Pharaoh king of Egypt, to bring the Israelites out of the land of Egypt."
+        " and gave them a charge concerning both the Israelites and ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt, to bring the Israelites out of the land of Egypt."
       ],
       "classes": [
         "m"
@@ -2612,7 +2732,11 @@
         {
           "name": "Aaron"
         },
-        " were the ones who spoke to Pharaoh king of Egypt in order to bring the Israelites out of Egypt."
+        " were the ones who spoke to ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt in order to bring the Israelites out of Egypt."
       ],
       "classes": [
         "m"
@@ -2641,7 +2765,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        "; tell Pharaoh king of Egypt everything I say to you.”"
+        "; tell ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt everything I say to you.”"
       ],
       "classes": [
         "m"
@@ -2660,7 +2788,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        "’s presence Moses replied, “Since I am unskilled in speech, why would Pharaoh listen to me?”"
+        "’s presence Moses replied, “Since I am unskilled in speech, why would ",
+        {
+          "name": "Pharaoh"
+        },
+        " listen to me?”"
       ],
       "classes": [
         "m"
@@ -2699,7 +2831,11 @@
           "fmt": "nd",
           "text": "The LORD"
         },
-        " answered Moses, “See, I have made you like God to Pharaoh, and your brother ",
+        " answered Moses, “See, I have made you like God to ",
+        {
+          "name": "Pharaoh"
+        },
+        ", and your brother ",
         {
           "name": "Aaron"
         },
@@ -2712,7 +2848,11 @@
         {
           "name": "Aaron"
         },
-        " is to tell Pharaoh to let the Israelites go out of his land."
+        " is to tell ",
+        {
+          "name": "Pharaoh"
+        },
+        " to let the Israelites go out of his land."
       ],
       "classes": [
         "m",
@@ -2727,12 +2867,19 @@
           "c": 7,
           "v": 3
         },
-        "But I will harden Pharaoh’s heart, and though I will multiply my signs and wonders in the land of Egypt, ",
+        "But I will harden ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s heart, and though I will multiply my signs and wonders in the land of Egypt, ",
         {
           "c": 7,
           "v": 4
         },
-        "Pharaoh will not listen to you."
+        {
+          "name": "Pharaoh"
+        },
+        " will not listen to you."
       ],
       "classes": [
         "m"
@@ -2784,7 +2931,11 @@
         {
           "name": "Aaron"
         },
-        " was eighty-three when they spoke to Pharaoh."
+        " was eighty-three when they spoke to ",
+        {
+          "name": "Pharaoh"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -2827,11 +2978,19 @@
           "c": 7,
           "v": 9
         },
-        "“When Pharaoh tells you, ‘Perform a miracle,’ you are to say to ",
+        "“When ",
+        {
+          "name": "Pharaoh"
+        },
+        " tells you, ‘Perform a miracle,’ you are to say to ",
         {
           "name": "Aaron"
         },
-        ", ‘Take your staff and throw it down before Pharaoh,’ and it will become a ",
+        ", ‘Take your staff and throw it down before ",
+        {
+          "name": "Pharaoh"
+        },
+        ",’ and it will become a ",
         {
           "fmt": "add",
           "text": "snake"
@@ -2857,7 +3016,11 @@
         {
           "name": "Aaron"
         },
-        " went to Pharaoh and did just as ",
+        " went to ",
+        {
+          "name": "Pharaoh"
+        },
+        " and did just as ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -2866,7 +3029,11 @@
         {
           "name": "Aaron"
         },
-        " threw his staff down before Pharaoh and his officials, and it became a ",
+        " threw his staff down before ",
+        {
+          "name": "Pharaoh"
+        },
+        " and his officials, and it became a ",
         {
           "fmt": "add",
           "text": "snake"
@@ -2889,7 +3056,11 @@
           "c": 7,
           "v": 11
         },
-        "But Pharaoh called the wise men and sorcerers and magicians of Egypt, and they also did the same things by their magic arts. ",
+        "But ",
+        {
+          "name": "Pharaoh"
+        },
+        " called the wise men and sorcerers and magicians of Egypt, and they also did the same things by their magic arts. ",
         {
           "c": 7,
           "v": 12
@@ -2917,7 +3088,11 @@
           "c": 7,
           "v": 13
         },
-        "Still, Pharaoh’s heart was hardened,",
+        "Still, ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s heart was hardened,",
         {
           "fn": "7-13"
         },
@@ -2955,7 +3130,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " said to Moses, “Pharaoh’s heart is unyielding;",
+        " said to Moses, “",
+        {
+          "name": "Pharaoh"
+        },
+        "’s heart is unyielding;",
         {
           "fn": "7-14"
         },
@@ -2964,7 +3143,11 @@
           "c": 7,
           "v": 15
         },
-        "Go to Pharaoh in the morning as you see him walking out to the water. Wait on the bank of the Nile to meet him, and take in your hand the staff that was changed into a snake. ",
+        "Go to ",
+        {
+          "name": "Pharaoh"
+        },
+        " in the morning as you see him walking out to the water. Wait on the bank of the Nile to meet him, and take in your hand the staff that was changed into a snake. ",
         {
           "c": 7,
           "v": 16
@@ -3040,7 +3223,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " had commanded; in the presence of Pharaoh and his officials, he raised the staff and struck the water of the Nile, and all the water was turned to blood. ",
+        " had commanded; in the presence of ",
+        {
+          "name": "Pharaoh"
+        },
+        " and his officials, he raised the staff and struck the water of the Nile, and all the water was turned to blood. ",
         {
           "c": 7,
           "v": 21
@@ -3059,7 +3246,11 @@
           "c": 7,
           "v": 22
         },
-        "But the magicians of Egypt did the same things by their magic arts. So Pharaoh’s heart was hardened, and he would not listen to Moses and ",
+        "But the magicians of Egypt did the same things by their magic arts. So ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s heart was hardened, and he would not listen to Moses and ",
         {
           "name": "Aaron"
         },
@@ -3073,7 +3264,11 @@
           "c": 7,
           "v": 23
         },
-        "Instead, Pharaoh turned around, went into his palace, and did not take any of this to heart. ",
+        "Instead, ",
+        {
+          "name": "Pharaoh"
+        },
+        " turned around, went into his palace, and did not take any of this to heart. ",
         {
           "c": 7,
           "v": 24
@@ -3131,7 +3326,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " said to Moses, “Go to Pharaoh and tell him that this is what ",
+        " said to Moses, “Go to ",
+        {
+          "name": "Pharaoh"
+        },
+        " and tell him that this is what ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -3221,7 +3420,10 @@
           "c": 8,
           "v": 8
         },
-        "Pharaoh summoned Moses and ",
+        {
+          "name": "Pharaoh"
+        },
+        " summoned Moses and ",
         {
           "name": "Aaron"
         },
@@ -3249,7 +3451,11 @@
           "c": 8,
           "v": 9
         },
-        "Moses said to Pharaoh, “You may have the honor over me. When shall I pray for you and your officials and your people that the frogs (except for those in the Nile) may be taken away from you and your houses?”"
+        "Moses said to ",
+        {
+          "name": "Pharaoh"
+        },
+        ", “You may have the honor over me. When shall I pray for you and your officials and your people that the frogs (except for those in the Nile) may be taken away from you and your houses?”"
       ],
       "classes": [
         "m"
@@ -3263,7 +3469,11 @@
           "c": 8,
           "v": 10
         },
-        "“Tomorrow,” Pharaoh answered."
+        "“Tomorrow,” ",
+        {
+          "name": "Pharaoh"
+        },
+        " answered."
       ],
       "classes": [
         "m"
@@ -3301,12 +3511,20 @@
         {
           "name": "Aaron"
         },
-        " had left Pharaoh, Moses cried out to ",
+        " had left ",
+        {
+          "name": "Pharaoh"
+        },
+        ", Moses cried out to ",
         {
           "fmt": "nd",
           "text": "the LORD"
         },
-        " for help with the frogs that he had brought against Pharaoh. ",
+        " for help with the frogs that he had brought against ",
+        {
+          "name": "Pharaoh"
+        },
+        ". ",
         {
           "c": 8,
           "v": 13
@@ -3335,7 +3553,11 @@
           "c": 8,
           "v": 15
         },
-        "When Pharaoh saw that there was relief, however, he hardened",
+        "When ",
+        {
+          "name": "Pharaoh"
+        },
+        " saw that there was relief, however, he hardened",
         {
           "fn": "8-15"
         },
@@ -3427,7 +3649,15 @@
           "c": 8,
           "v": 19
         },
-        "“This is the finger of God,” the magicians said to Pharaoh. But Pharaoh’s heart was hardened,",
+        "“This is the finger of God,” the magicians said to ",
+        {
+          "name": "Pharaoh"
+        },
+        ". But ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s heart was hardened,",
         {
           "fn": "8-19"
         },
@@ -3465,7 +3695,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " said to Moses, “Get up early in the morning, and when Pharaoh goes out to the water, stand before him and tell him that this is what ",
+        " said to Moses, “Get up early in the morning, and when ",
+        {
+          "name": "Pharaoh"
+        },
+        " goes out to the water, stand before him and tell him that this is what ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -3526,7 +3760,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " did so. Thick swarms of flies poured into Pharaoh’s palace and into the houses of his officials. Throughout Egypt the land was ruined by swarms of flies."
+        " did so. Thick swarms of flies poured into ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s palace and into the houses of his officials. Throughout Egypt the land was ruined by swarms of flies."
       ],
       "classes": [
         "m"
@@ -3540,7 +3778,11 @@
           "c": 8,
           "v": 25
         },
-        "Then Pharaoh summoned Moses and ",
+        "Then ",
+        {
+          "name": "Pharaoh"
+        },
+        " summoned Moses and ",
         {
           "name": "Aaron"
         },
@@ -3587,7 +3829,10 @@
           "c": 8,
           "v": 28
         },
-        "Pharaoh answered, “I will let you go and sacrifice to ",
+        {
+          "name": "Pharaoh"
+        },
+        " answered, “I will let you go and sacrifice to ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -3611,7 +3856,15 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        ", so that tomorrow the swarms of flies will depart from Pharaoh and his officials and his people. But Pharaoh must not act deceitfully again by refusing to let the people go and sacrifice to ",
+        ", so that tomorrow the swarms of flies will depart from ",
+        {
+          "name": "Pharaoh"
+        },
+        " and his officials and his people. But ",
+        {
+          "name": "Pharaoh"
+        },
+        " must not act deceitfully again by refusing to let the people go and sacrifice to ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -3630,7 +3883,11 @@
           "c": 8,
           "v": 30
         },
-        "Then Moses left Pharaoh and prayed to ",
+        "Then Moses left ",
+        {
+          "name": "Pharaoh"
+        },
+        " and prayed to ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -3645,12 +3902,20 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " did as Moses requested. He removed the swarms of flies from Pharaoh and his officials and his people; not one fly remained. ",
+        " did as Moses requested. He removed the swarms of flies from ",
+        {
+          "name": "Pharaoh"
+        },
+        " and his officials and his people; not one fly remained. ",
         {
           "c": 8,
           "v": 32
         },
-        "But Pharaoh hardened his heart this time as well, and he would not let the people go."
+        "But ",
+        {
+          "name": "Pharaoh"
+        },
+        " hardened his heart this time as well, and he would not let the people go."
       ],
       "classes": [
         "m"
@@ -3684,7 +3949,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " said to Moses, “Go to Pharaoh and tell him that this is what ",
+        " said to Moses, “Go to ",
+        {
+          "name": "Pharaoh"
+        },
+        " and tell him that this is what ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -3757,7 +4026,14 @@
           "c": 9,
           "v": 7
         },
-        "Pharaoh sent officials and found that none of the livestock of the Israelites had died. But Pharaoh’s heart was hardened,",
+        {
+          "name": "Pharaoh"
+        },
+        " sent officials and found that none of the livestock of the Israelites had died. But ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s heart was hardened,",
         {
           "fn": "9-7"
         },
@@ -3794,7 +4070,11 @@
         {
           "name": "Aaron"
         },
-        ", “Take handfuls of soot from the furnace; in the sight of Pharaoh, Moses is to toss it into the air. ",
+        ", “Take handfuls of soot from the furnace; in the sight of ",
+        {
+          "name": "Pharaoh"
+        },
+        ", Moses is to toss it into the air. ",
         {
           "c": 9,
           "v": 9
@@ -3813,7 +4093,11 @@
           "c": 9,
           "v": 10
         },
-        "So they took soot from the furnace and stood before Pharaoh. Moses tossed it into the air, and festering boils broke out on man and beast. ",
+        "So they took soot from the furnace and stood before ",
+        {
+          "name": "Pharaoh"
+        },
+        ". Moses tossed it into the air, and festering boils broke out on man and beast. ",
         {
           "c": 9,
           "v": 11
@@ -3841,7 +4125,11 @@
         {
           "fn": "9-12"
         },
-        " Pharaoh’s heart, and he would not listen to them, just as ",
+        " ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s heart, and he would not listen to them, just as ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -3875,7 +4163,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " said to Moses, “Get up early in the morning, stand before Pharaoh, and tell him that this is what ",
+        " said to Moses, “Get up early in the morning, stand before ",
+        {
+          "name": "Pharaoh"
+        },
+        ", and tell him that this is what ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -3958,7 +4250,11 @@
           "c": 9,
           "v": 20
         },
-        "Those among Pharaoh’s officials who feared the word of ",
+        "Those among ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s officials who feared the word of ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -4054,7 +4350,11 @@
           "c": 9,
           "v": 27
         },
-        "Then Pharaoh summoned Moses and ",
+        "Then ",
+        {
+          "name": "Pharaoh"
+        },
+        " summoned Moses and ",
         {
           "name": "Aaron"
         },
@@ -4140,7 +4440,11 @@
           "c": 9,
           "v": 33
         },
-        "Then Moses departed from Pharaoh, went out of the city, and spread out his hands to ",
+        "Then Moses departed from ",
+        {
+          "name": "Pharaoh"
+        },
+        ", went out of the city, and spread out his hands to ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -4159,12 +4463,20 @@
           "c": 9,
           "v": 34
         },
-        "When Pharaoh saw that the rain and hail and thunder had ceased, he sinned again and hardened his heart—he and his officials. ",
+        "When ",
+        {
+          "name": "Pharaoh"
+        },
+        " saw that the rain and hail and thunder had ceased, he sinned again and hardened his heart—he and his officials. ",
         {
           "c": 9,
           "v": 35
         },
-        "So Pharaoh’s heart was hardened, and he would not let the Israelites go, just as ",
+        "So ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s heart was hardened, and he would not let the Israelites go, just as ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -4203,7 +4515,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " said to Moses, “Go to Pharaoh, for I have hardened",
+        " said to Moses, “Go to ",
+        {
+          "name": "Pharaoh"
+        },
+        ", for I have hardened",
         {
           "fn": "10-1"
         },
@@ -4236,7 +4552,11 @@
         {
           "name": "Aaron"
         },
-        " went to Pharaoh and told him, “This is what ",
+        " went to ",
+        {
+          "name": "Pharaoh"
+        },
+        " and told him, “This is what ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -4266,7 +4586,11 @@
       "type": "p",
       "c": 10,
       "parts": [
-        "Then Moses turned and left Pharaoh’s presence."
+        "Then Moses turned and left ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s presence."
       ],
       "classes": [
         "m"
@@ -4280,7 +4604,10 @@
           "c": 10,
           "v": 7
         },
-        "Pharaoh’s officials asked him, “How long will this man be a snare to us? Let the people go, so that they may worship ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s officials asked him, “How long will this man be a snare to us? Let the people go, so that they may worship ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -4303,7 +4630,11 @@
         {
           "name": "Aaron"
         },
-        " were brought back to Pharaoh. “Go, worship ",
+        " were brought back to ",
+        {
+          "name": "Pharaoh"
+        },
+        ". “Go, worship ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -4341,7 +4672,11 @@
           "c": 10,
           "v": 10
         },
-        "Then Pharaoh told them, “May ",
+        "Then ",
+        {
+          "name": "Pharaoh"
+        },
+        " told them, “May ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -4360,7 +4695,11 @@
         {
           "name": "Aaron"
         },
-        " were driven from Pharaoh’s presence."
+        " were driven from ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s presence."
       ],
       "classes": [
         "m"
@@ -4431,7 +4770,10 @@
           "c": 10,
           "v": 16
         },
-        "Pharaoh quickly summoned Moses and ",
+        {
+          "name": "Pharaoh"
+        },
+        " quickly summoned Moses and ",
         {
           "name": "Aaron"
         },
@@ -4464,7 +4806,11 @@
           "c": 10,
           "v": 18
         },
-        "So Moses left Pharaoh’s presence and appealed to ",
+        "So Moses left ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s presence and appealed to ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -4506,7 +4852,11 @@
         {
           "fn": "10-20"
         },
-        " Pharaoh’s heart, and he would not let the Israelites go."
+        " ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s heart, and he would not let the Israelites go."
       ],
       "classes": [
         "m"
@@ -4568,7 +4918,11 @@
           "c": 10,
           "v": 24
         },
-        "Then Pharaoh summoned Moses and said, “Go, worship ",
+        "Then ",
+        {
+          "name": "Pharaoh"
+        },
+        " summoned Moses and said, “Go, worship ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -4626,12 +4980,20 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " hardened Pharaoh’s heart, and he was unwilling to let them go. ",
+        " hardened ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s heart, and he was unwilling to let them go. ",
         {
           "c": 10,
           "v": 28
         },
-        "“Depart from me!” Pharaoh said to Moses. “Make sure you never see my face again, for on the day you see my face, you will die.”"
+        "“Depart from me!” ",
+        {
+          "name": "Pharaoh"
+        },
+        " said to Moses. “Make sure you never see my face again, for on the day you see my face, you will die.”"
       ],
       "classes": [
         "m"
@@ -4679,7 +5041,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " said to Moses, “I will bring upon Pharaoh and Egypt one more plague. After that, he will allow you to leave this place. And when he lets you go, he will drive you out completely. ",
+        " said to Moses, “I will bring upon ",
+        {
+          "name": "Pharaoh"
+        },
+        " and Egypt one more plague. After that, he will allow you to leave this place. And when he lets you go, he will drive you out completely. ",
         {
           "c": 11,
           "v": 2
@@ -4704,7 +5070,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " gave the people favor in the sight of the Egyptians. Moreover, Moses himself was highly regarded in Egypt by Pharaoh’s officials and by the people."
+        " gave the people favor in the sight of the Egyptians. Moreover, Moses himself was highly regarded in Egypt by ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s officials and by the people."
       ],
       "classes": [
         "m"
@@ -4728,7 +5098,11 @@
           "c": 11,
           "v": 5
         },
-        "and every firstborn son in the land of Egypt will die, from the firstborn of Pharaoh who sits on his throne, to the firstborn of the servant girl behind the hand mill, as well as the firstborn of all the cattle. ",
+        "and every firstborn son in the land of Egypt will die, from the firstborn of ",
+        {
+          "name": "Pharaoh"
+        },
+        " who sits on his throne, to the firstborn of the servant girl behind the hand mill, as well as the firstborn of all the cattle. ",
         {
           "c": 11,
           "v": 6
@@ -4775,7 +5149,11 @@
       "type": "p",
       "c": 11,
       "parts": [
-        "And hot with anger, Moses left Pharaoh’s presence."
+        "And hot with anger, Moses left ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s presence."
       ],
       "classes": [
         "m"
@@ -4793,7 +5171,11 @@
           "fmt": "nd",
           "text": "The LORD"
         },
-        " said to Moses, “Pharaoh will not listen to you, so that my wonders may be multiplied in the land of Egypt.”"
+        " said to Moses, “",
+        {
+          "name": "Pharaoh"
+        },
+        " will not listen to you, so that my wonders may be multiplied in the land of Egypt.”"
       ],
       "classes": [
         "m"
@@ -4811,7 +5193,11 @@
         {
           "name": "Aaron"
         },
-        " did all these wonders before Pharaoh, but ",
+        " did all these wonders before ",
+        {
+          "name": "Pharaoh"
+        },
+        ", but ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -4820,7 +5206,11 @@
         {
           "fn": "11-10"
         },
-        " Pharaoh’s heart so that he would not let the Israelites go out of his land."
+        " ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s heart so that he would not let the Israelites go out of his land."
       ],
       "classes": [
         "m"
@@ -4835,6 +5225,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The First ",
+        {
+          "name": "Passover"
+        }
       ]
     },
     {
@@ -4988,7 +5384,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        "’s Passover."
+        "’s ",
+        {
+          "name": "Passover"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -5124,7 +5524,11 @@
         {
           "name": "Israel"
         },
-        " and told them, “Go at once and select for yourselves a lamb for each family, and slaughter the Passover lamb. ",
+        " and told them, “Go at once and select for yourselves a lamb for each family, and slaughter the ",
+        {
+          "name": "Passover"
+        },
+        " lamb. ",
         {
           "c": 12,
           "v": 22
@@ -5191,7 +5595,11 @@
           "c": 12,
           "v": 27
         },
-        "you are to reply, ‘It is the Passover sacrifice to ",
+        "you are to reply, ‘It is the ",
+        {
+          "name": "Passover"
+        },
+        " sacrifice to ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -5249,7 +5657,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " struck down every firstborn male in the land of Egypt, from the firstborn of Pharaoh, who sat on his throne, to the firstborn of the prisoner in the dungeon, as well as all the firstborn among the livestock."
+        " struck down every firstborn male in the land of Egypt, from the firstborn of ",
+        {
+          "name": "Pharaoh"
+        },
+        ", who sat on his throne, to the firstborn of the prisoner in the dungeon, as well as all the firstborn among the livestock."
       ],
       "classes": [
         "m"
@@ -5263,7 +5675,11 @@
           "c": 12,
           "v": 30
         },
-        "During the night Pharaoh got up—he and all his officials and all the Egyptians—and there was loud wailing in Egypt; for there was no house without someone dead."
+        "During the night ",
+        {
+          "name": "Pharaoh"
+        },
+        " got up—he and all his officials and all the Egyptians—and there was loud wailing in Egypt; for there was no house without someone dead."
       ],
       "classes": [
         "m"
@@ -5287,7 +5703,11 @@
           "c": 12,
           "v": 31
         },
-        "Then Pharaoh summoned Moses and ",
+        "Then ",
+        {
+          "name": "Pharaoh"
+        },
+        " summoned Moses and ",
         {
           "name": "Aaron"
         },
@@ -5438,6 +5858,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Instructions for the ",
+        {
+          "name": "Passover"
+        }
       ]
     },
     {
@@ -5457,7 +5883,11 @@
         {
           "name": "Aaron"
         },
-        ", “This is the statute of the Passover: No foreigner is to eat of it. ",
+        ", “This is the statute of the ",
+        {
+          "name": "Passover"
+        },
+        ": No foreigner is to eat of it. ",
         {
           "c": 12,
           "v": 44
@@ -5467,7 +5897,11 @@
           "c": 12,
           "v": 45
         },
-        "A temporary resident or hired hand shall not eat the Passover."
+        "A temporary resident or hired hand shall not eat the ",
+        {
+          "name": "Passover"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -5509,7 +5943,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        "’s Passover, all the males in the household must be circumcised; then he may come near to celebrate it, and he shall be like a native of the land. But no uncircumcised man may eat of it. ",
+        "’s ",
+        {
+          "name": "Passover"
+        },
+        ", all the males in the household must be circumcised; then he may come near to celebrate it, and he shall be like a native of the land. But no uncircumcised man may eat of it. ",
         {
           "c": 12,
           "v": 49
@@ -5769,7 +6207,11 @@
           "c": 13,
           "v": 15
         },
-        "And when Pharaoh stubbornly refused to let us go, ",
+        "And when ",
+        {
+          "name": "Pharaoh"
+        },
+        " stubbornly refused to let us go, ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -5813,7 +6255,11 @@
           "c": 13,
           "v": 17
         },
-        "When Pharaoh let the people go, God did not lead them along the road through the land of the Philistines, though it was shorter. For God said, “If the people face war, they might change their minds and return to Egypt.” ",
+        "When ",
+        {
+          "name": "Pharaoh"
+        },
+        " let the people go, God did not lead them along the road through the land of the Philistines, though it was shorter. For God said, “If the people face war, they might change their minds and return to Egypt.” ",
         {
           "c": 13,
           "v": 18
@@ -5898,6 +6344,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Pharaoh"
+        },
+        " Pursues the Israelites"
       ]
     },
     {
@@ -5937,7 +6389,11 @@
           "c": 14,
           "v": 3
         },
-        "For Pharaoh will say of the Israelites, ‘They are wandering the land in confusion; the wilderness has boxed them in.’ ",
+        "For ",
+        {
+          "name": "Pharaoh"
+        },
+        " will say of the Israelites, ‘They are wandering the land in confusion; the wilderness has boxed them in.’ ",
         {
           "c": 14,
           "v": 4
@@ -5946,7 +6402,15 @@
         {
           "fn": "14-4"
         },
-        " Pharaoh’s heart so that he will pursue them. But I will gain honor by means of Pharaoh and all his army, and the Egyptians will know that I am ",
+        " ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s heart so that he will pursue them. But I will gain honor by means of ",
+        {
+          "name": "Pharaoh"
+        },
+        " and all his army, and the Egyptians will know that I am ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -5975,7 +6439,11 @@
           "c": 14,
           "v": 5
         },
-        "When the king of Egypt was told that the people had fled, Pharaoh and his officials changed their minds about them and said, “What have we done? We have released ",
+        "When the king of Egypt was told that the people had fled, ",
+        {
+          "name": "Pharaoh"
+        },
+        " and his officials changed their minds about them and said, “What have we done? We have released ",
         {
           "name": "Israel"
         },
@@ -5993,7 +6461,11 @@
           "c": 14,
           "v": 6
         },
-        "So Pharaoh prepared his chariot and took his army with him. ",
+        "So ",
+        {
+          "name": "Pharaoh"
+        },
+        " prepared his chariot and took his army with him. ",
         {
           "c": 14,
           "v": 7
@@ -6017,7 +6489,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " hardened the heart of Pharaoh king of Egypt so that he pursued the Israelites, who were marching out defiantly.",
+        " hardened the heart of ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt so that he pursued the Israelites, who were marching out defiantly.",
         {
           "fn": "14-8"
         },
@@ -6026,7 +6502,11 @@
           "c": 14,
           "v": 9
         },
-        "The Egyptians—all Pharaoh’s horses and chariots, horsemen and troops—pursued the Israelites and overtook them as they camped by the sea near Pi-hahiroth, opposite Baal-zephon."
+        "The Egyptians—all ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s horses and chariots, horsemen and troops—pursued the Israelites and overtook them as they camped by the sea near Pi-hahiroth, opposite Baal-zephon."
       ],
       "classes": [
         "m"
@@ -6040,7 +6520,11 @@
           "c": 14,
           "v": 10
         },
-        "As Pharaoh approached, the Israelites looked up and saw the Egyptians marching after them, and they were terrified and cried out to ",
+        "As ",
+        {
+          "name": "Pharaoh"
+        },
+        " approached, the Israelites looked up and saw the Egyptians marching after them, and they were terrified and cried out to ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -6122,7 +6606,11 @@
           "c": 14,
           "v": 17
         },
-        "And I will harden the hearts of the Egyptians so that they will go in after them. Then I will gain honor by means of Pharaoh and all his army and chariots and horsemen. ",
+        "And I will harden the hearts of the Egyptians so that they will go in after them. Then I will gain honor by means of ",
+        {
+          "name": "Pharaoh"
+        },
+        " and all his army and chariots and horsemen. ",
         {
           "c": 14,
           "v": 18
@@ -6132,7 +6620,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " when I am honored through Pharaoh, his chariots, and his horsemen.”"
+        " when I am honored through ",
+        {
+          "name": "Pharaoh"
+        },
+        ", his chariots, and his horsemen.”"
       ],
       "classes": [
         "m"
@@ -6205,7 +6697,11 @@
           "c": 14,
           "v": 23
         },
-        "And the Egyptians chased after them—all Pharaoh’s horses, chariots, and horsemen—and followed them into the sea. ",
+        "And the Egyptians chased after them—all ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s horses, chariots, and horsemen—and followed them into the sea. ",
         {
           "c": 14,
           "v": 24
@@ -6263,7 +6759,11 @@
           "c": 14,
           "v": 28
         },
-        "The waters flowed back and covered the chariots and horsemen—the entire army of Pharaoh that had chased the Israelites into the sea. Not one of them survived."
+        "The waters flowed back and covered the chariots and horsemen—the entire army of ",
+        {
+          "name": "Pharaoh"
+        },
+        " that had chased the Israelites into the sea. Not one of them survived."
       ],
       "classes": [
         "m"
@@ -6495,7 +6995,10 @@
           "c": 15,
           "v": 4
         },
-        "Pharaoh’s chariots and army"
+        {
+          "name": "Pharaoh"
+        },
+        "’s chariots and army"
       ],
       "classes": [
         "q1"
@@ -7131,7 +7634,11 @@
           "c": 15,
           "v": 19
         },
-        "For when Pharaoh’s horses, chariots, and horsemen went into the sea, ",
+        "For when ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s horses, chariots, and horsemen went into the sea, ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -8317,7 +8824,11 @@
         {
           "fn": "18-4"
         },
-        " for Moses had said, “The God of my father was my helper and delivered me from the sword of Pharaoh.”"
+        " for Moses had said, “The God of my father was my helper and delivered me from the sword of ",
+        {
+          "name": "Pharaoh"
+        },
+        ".”"
       ],
       "classes": [
         "m"
@@ -8360,7 +8871,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " had done to Pharaoh and the Egyptians for ",
+        " had done to ",
+        {
+          "name": "Pharaoh"
+        },
+        " and the Egyptians for ",
         {
           "name": "Israel"
         },
@@ -8402,7 +8917,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        ", who has delivered you from the hand of the Egyptians and of Pharaoh, and who has delivered the people from the hand of the Egyptians. ",
+        ", who has delivered you from the hand of the Egyptians and of ",
+        {
+          "name": "Pharaoh"
+        },
+        ", and who has delivered the people from the hand of the Egyptians. ",
         {
           "c": 18,
           "v": 11
@@ -15897,7 +16416,11 @@
           "c": 34,
           "v": 25
         },
-        "Do not offer the blood of a sacrifice to me along with anything leavened, and do not let any of the sacrifice from the Passover Feast remain until morning."
+        "Do not offer the blood of a sacrifice to me along with anything leavened, and do not let any of the sacrifice from the ",
+        {
+          "name": "Passover"
+        },
+        " Feast remain until morning."
       ],
       "classes": [
         "m"
@@ -19663,7 +20186,11 @@
       }
     ],
     "12-17": [
-      "That is, the seven-day period after the Passover during which no leaven may be eaten"
+      "That is, the seven-day period after the ",
+      {
+        "name": "Passover"
+      },
+      " during which no leaven may be eaten"
     ],
     "12-37": [
       {
@@ -20214,7 +20741,11 @@
       }
     ],
     "23-15": [
-      "That is, the seven-day period after the Passover during which no leaven may be eaten; see ",
+      "That is, the seven-day period after the ",
+      {
+        "name": "Passover"
+      },
+      " during which no leaven may be eaten; see ",
       {
         "html": "<a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
       },
@@ -20539,7 +21070,11 @@
       "."
     ],
     "34-18": [
-      "That is, the seven-day period after the Passover during which no leaven may be eaten; see ",
+      "That is, the seven-day period after the ",
+      {
+        "name": "Passover"
+      },
+      " during which no leaven may be eaten; see ",
       {
         "html": "<a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
       },

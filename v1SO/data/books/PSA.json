@@ -72934,7 +72934,11 @@
       "type": "p",
       "c": 135,
       "parts": [
-        "against Pharaoh and all his servants."
+        "against ",
+        {
+          "name": "Pharaoh"
+        },
+        " and all his servants."
       ],
       "classes": [
         "q2"
@@ -73702,7 +73706,11 @@
         {
           "fn": "136-15"
         },
-        " Pharaoh and his army into the Red Sea."
+        " ",
+        {
+          "name": "Pharaoh"
+        },
+        " and his army into the Red Sea."
       ],
       "classes": [
         "q1"

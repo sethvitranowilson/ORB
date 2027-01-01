@@ -3578,7 +3578,11 @@
           "c": 4,
           "v": 18
         },
-        "These were the children of Pharaoh’s daughter Bithiah.",
+        "These were the children of ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s daughter Bithiah.",
         {
           "fn": "4-18"
         }

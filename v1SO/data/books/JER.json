@@ -22471,7 +22471,10 @@
           "c": 25,
           "v": 19
         },
-        "Pharaoh king of Egypt, his officials, his leaders, and all his people; ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt, his officials, his leaders, and all his people; ",
         {
           "c": 25,
           "v": 20
@@ -30528,7 +30531,10 @@
           "c": 37,
           "v": 5
         },
-        "Pharaoh’s army had left Egypt, and when the Chaldeans",
+        {
+          "name": "Pharaoh"
+        },
+        "’s army had left Egypt, and when the Chaldeans",
         {
           "fn": "37-5"
         },
@@ -30573,7 +30579,11 @@
         {
           "name": "Judah"
         },
-        ", who sent you to me: Behold, Pharaoh’s army, which has marched out to help you, will go back to its own land of Egypt. ",
+        ", who sent you to me: Behold, ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s army, which has marched out to help you, will go back to its own land of Egypt. ",
         {
           "c": 37,
           "v": 8
@@ -30632,7 +30642,11 @@
           "c": 37,
           "v": 11
         },
-        "When the Chaldean army withdrew from Jerusalem for fear of Pharaoh’s army, ",
+        "When the Chaldean army withdrew from Jerusalem for fear of ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s army, ",
         {
           "c": 37,
           "v": 12
@@ -32771,7 +32785,11 @@
         {
           "note": "Jews"
         },
-        "Judeans, pick up some large stones and bury them in the clay of the brick pavement at the entrance to Pharaoh’s palace at Tahpanhes."
+        "Judeans, pick up some large stones and bury them in the clay of the brick pavement at the entrance to ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s palace at Tahpanhes."
       ],
       "classes": [
         "m"
@@ -33364,7 +33382,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " says: Behold, I will deliver Pharaoh Hophra king of Egypt into the hands of his enemies who seek his life, just as I delivered Zedekiah king of ",
+        " says: Behold, I will deliver ",
+        {
+          "name": "Pharaoh"
+        },
+        " Hophra king of Egypt into the hands of his enemies who seek his life, just as I delivered Zedekiah king of ",
         {
           "name": "Judah"
         },
@@ -33537,7 +33559,11 @@
           "c": 46,
           "v": 2
         },
-        "concerning Egypt and the army of Pharaoh Neco king of Egypt, which was defeated at Carchemish on the Euphrates River by Nebuchadnezzar king of Babylon in the fourth year of Jehoiakim the son of ",
+        "concerning Egypt and the army of ",
+        {
+          "name": "Pharaoh"
+        },
+        " Neco king of Egypt, which was defeated at Carchemish on the Euphrates River by Nebuchadnezzar king of Babylon in the fourth year of Jehoiakim the son of ",
         {
           "name": "Josiah"
         },
@@ -34201,7 +34227,11 @@
       "type": "p",
       "c": 46,
       "parts": [
-        "‘Pharaoh king of Egypt was all noise;"
+        "‘",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt was all noise;"
       ],
       "classes": [
         "q2"
@@ -34550,7 +34580,15 @@
         {
           "fn": "46-25"
         },
-        " along with Pharaoh, Egypt with her gods and kings, and those who trust in Pharaoh. ",
+        " along with ",
+        {
+          "name": "Pharaoh"
+        },
+        ", Egypt with her gods and kings, and those who trust in ",
+        {
+          "name": "Pharaoh"
+        },
+        ". ",
         {
           "c": 46,
           "v": 26
@@ -34752,7 +34790,11 @@
         {
           "name": "Jeremiah"
         },
-        " the prophet about the Philistines before Pharaoh struck down Gaza. ",
+        " the prophet about the Philistines before ",
+        {
+          "name": "Pharaoh"
+        },
+        " struck down Gaza. ",
         {
           "c": 47,
           "v": 2

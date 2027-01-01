@@ -8944,6 +8944,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Passover"
+        },
+        " and the Feast of Unleavened Bread"
       ]
     },
     {
@@ -8969,7 +8975,11 @@
           "c": 23,
           "v": 5
         },
-        "The Passover to ",
+        "The ",
+        {
+          "name": "Passover"
+        },
+        " to ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -12091,7 +12101,11 @@
       }
     ],
     "23-6": [
-      "That is, the seven-day period after the Passover during which no leaven may be eaten; see ",
+      "That is, the seven-day period after the ",
+      {
+        "name": "Passover"
+      },
+      " during which no leaven may be eaten; see ",
       {
         "html": "<a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
       },

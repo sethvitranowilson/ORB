@@ -3143,7 +3143,11 @@
           "c": 6,
           "v": 21
         },
-        "then you are to tell him, “We were slaves of Pharaoh in Egypt, but ",
+        "then you are to tell him, “We were slaves of ",
+        {
+          "name": "Pharaoh"
+        },
+        " in Egypt, but ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -3158,7 +3162,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " inflicted great and devastating signs and wonders on Egypt, on Pharaoh, and on all his household. ",
+        " inflicted great and devastating signs and wonders on Egypt, on ",
+        {
+          "name": "Pharaoh"
+        },
+        ", and on all his household. ",
         {
           "c": 6,
           "v": 23
@@ -3331,7 +3339,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " loved you and kept the oath he swore to your fathers, he brought you out with a mighty hand and redeemed you from the house of slavery, from the hand of Pharaoh king of Egypt."
+        " loved you and kept the oath he swore to your fathers, he brought you out with a mighty hand and redeemed you from the house of slavery, from the hand of ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt."
       ],
       "classes": [
         "m"
@@ -3466,7 +3478,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " your God did to Pharaoh and all Egypt: ",
+        " your God did to ",
+        {
+          "name": "Pharaoh"
+        },
+        " and all Egypt: ",
         {
           "c": 7,
           "v": 19
@@ -4772,7 +4788,11 @@
           "c": 11,
           "v": 3
         },
-        "the signs and works he did in Egypt to Pharaoh king of Egypt and all his land; ",
+        "the signs and works he did in Egypt to ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt and all his land; ",
         {
           "c": 11,
           "v": 4
@@ -6727,6 +6747,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        {
+          "name": "Passover"
+        },
+        " and the Feast of Unleavened Bread"
       ]
     },
     {
@@ -6750,7 +6776,11 @@
         {
           "fn": "16-1"
         },
-        " and celebrate the Passover to ",
+        " and celebrate the ",
+        {
+          "name": "Passover"
+        },
+        " to ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -6780,7 +6810,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " your God the Passover sacrifice from the herd or flock in the place ",
+        " your God the ",
+        {
+          "name": "Passover"
+        },
+        " sacrifice from the herd or flock in the place ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -6818,7 +6852,11 @@
           "c": 16,
           "v": 5
         },
-        "You are not to sacrifice the Passover animal in any of the towns that ",
+        "You are not to sacrifice the ",
+        {
+          "name": "Passover"
+        },
+        " animal in any of the towns that ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -6828,7 +6866,11 @@
           "c": 16,
           "v": 6
         },
-        "You must only offer the Passover sacrifice at the place ",
+        "You must only offer the ",
+        {
+          "name": "Passover"
+        },
+        " sacrifice at the place ",
         {
           "fmt": "nd",
           "text": "the LORD"
@@ -11938,7 +11980,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " did in Egypt to Pharaoh, to all his officials, and to all his land. ",
+        " did in Egypt to ",
+        {
+          "name": "Pharaoh"
+        },
+        ", to all his officials, and to all his land. ",
         {
           "c": 29,
           "v": 3
@@ -16728,7 +16774,11 @@
           "fmt": "nd",
           "text": "the LORD"
         },
-        " sent Moses to do in the land of Egypt to Pharaoh and to all his officials and all his land, ",
+        " sent Moses to do in the land of Egypt to ",
+        {
+          "name": "Pharaoh"
+        },
+        " and to all his officials and all his land, ",
         {
           "c": 34,
           "v": 12
@@ -17378,7 +17428,11 @@
       "; see footnotes for verse 16."
     ],
     "16-16": [
-      "That is, the seven-day period after the Passover during which no leaven may be eaten; see ",
+      "That is, the seven-day period after the ",
+      {
+        "name": "Passover"
+      },
+      " during which no leaven may be eaten; see ",
       {
         "html": "<a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
       },

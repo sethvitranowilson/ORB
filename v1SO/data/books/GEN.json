@@ -6192,11 +6192,19 @@
           "c": 12,
           "v": 15
         },
-        "When Pharaoh’s officials saw ",
+        "When ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s officials saw ",
         {
           "name": "Sarai"
         },
-        ", they commended her to him, and she was taken into the palace of Pharaoh. ",
+        ", they commended her to him, and she was taken into the palace of ",
+        {
+          "name": "Pharaoh"
+        },
+        ". ",
         {
           "c": 12,
           "v": 16
@@ -6227,7 +6235,11 @@
           "fmt": "nd",
           "text": "The LORD"
         },
-        ", however, afflicted Pharaoh and his household with severe plagues because of ",
+        ", however, afflicted ",
+        {
+          "name": "Pharaoh"
+        },
+        " and his household with severe plagues because of ",
         {
           "name": "Abram"
         },
@@ -6240,7 +6252,11 @@
           "c": 12,
           "v": 18
         },
-        "So Pharaoh summoned ",
+        "So ",
+        {
+          "name": "Pharaoh"
+        },
+        " summoned ",
         {
           "name": "Abram"
         },
@@ -6263,7 +6279,11 @@
           "c": 12,
           "v": 20
         },
-        "Then Pharaoh gave his men orders concerning ",
+        "Then ",
+        {
+          "name": "Pharaoh"
+        },
+        " gave his men orders concerning ",
         {
           "name": "Abram"
         },
@@ -20436,7 +20456,11 @@
         {
           "name": "Potiphar"
         },
-        ", an officer of Pharaoh and captain of the guard."
+        ", an officer of ",
+        {
+          "name": "Pharaoh"
+        },
+        " and captain of the guard."
       ],
       "classes": [
         "m"
@@ -21001,7 +21025,11 @@
         {
           "name": "Potiphar"
         },
-        ", an officer of Pharaoh and captain of the guard, bought him from the Ishmaelites who had taken him there. ",
+        ", an officer of ",
+        {
+          "name": "Pharaoh"
+        },
+        " and captain of the guard, bought him from the Ishmaelites who had taken him there. ",
         {
           "c": 39,
           "v": 2
@@ -21349,7 +21377,10 @@
           "c": 40,
           "v": 2
         },
-        "Pharaoh was angry with his two officers, the chief cupbearer and the chief baker, ",
+        {
+          "name": "Pharaoh"
+        },
+        " was angry with his two officers, the chief cupbearer and the chief baker, ",
         {
           "c": 40,
           "v": 3
@@ -21406,7 +21437,11 @@
           "c": 40,
           "v": 7
         },
-        "So he asked the officials of Pharaoh who were in custody with him in his master’s house, “Why are your faces so downcast today?”"
+        "So he asked the officials of ",
+        {
+          "name": "Pharaoh"
+        },
+        " who were in custody with him in his master’s house, “Why are your faces so downcast today?”"
       ],
       "classes": [
         "m"
@@ -21462,7 +21497,10 @@
           "c": 40,
           "v": 11
         },
-        "Pharaoh’s cup was in my hand, and I took the grapes, squeezed them into his cup, and placed the cup in his hand.”"
+        {
+          "name": "Pharaoh"
+        },
+        "’s cup was in my hand, and I took the grapes, squeezed them into his cup, and placed the cup in his hand.”"
       ],
       "classes": [
         "m"
@@ -21484,12 +21522,24 @@
           "c": 40,
           "v": 13
         },
-        "Within three days Pharaoh will lift up your head and restore your position. You will put Pharaoh’s cup in his hand, just as you did when you were his cupbearer. ",
+        "Within three days ",
+        {
+          "name": "Pharaoh"
+        },
+        " will lift up your head and restore your position. You will put ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s cup in his hand, just as you did when you were his cupbearer. ",
         {
           "c": 40,
           "v": 14
         },
-        "But when it goes well for you, please remember me and show me kindness by mentioning me to Pharaoh, that he might bring me out of this prison. ",
+        "But when it goes well for you, please remember me and show me kindness by mentioning me to ",
+        {
+          "name": "Pharaoh"
+        },
+        ", that he might bring me out of this prison. ",
         {
           "c": 40,
           "v": 15
@@ -21517,7 +21567,11 @@
           "c": 40,
           "v": 17
         },
-        "In the top basket were all sorts of baked goods for Pharaoh, but the birds were eating them out of the basket on my head.”"
+        "In the top basket were all sorts of baked goods for ",
+        {
+          "name": "Pharaoh"
+        },
+        ", but the birds were eating them out of the basket on my head.”"
       ],
       "classes": [
         "m"
@@ -21539,7 +21593,11 @@
           "c": 40,
           "v": 19
         },
-        "Within three days Pharaoh will lift off your head and hang you on a tree.",
+        "Within three days ",
+        {
+          "name": "Pharaoh"
+        },
+        " will lift off your head and hang you on a tree.",
         {
           "fn": "40-19"
         },
@@ -21557,17 +21615,32 @@
           "c": 40,
           "v": 20
         },
-        "On the third day, which was Pharaoh’s birthday, he held a feast for all his officials, and in their presence he lifted up the heads of the chief cupbearer and the chief baker. ",
+        "On the third day, which was ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s birthday, he held a feast for all his officials, and in their presence he lifted up the heads of the chief cupbearer and the chief baker. ",
         {
           "c": 40,
           "v": 21
         },
-        "Pharaoh restored the chief cupbearer to his position, so that he once again placed the cup in Pharaoh’s hand. ",
+        {
+          "name": "Pharaoh"
+        },
+        " restored the chief cupbearer to his position, so that he once again placed the cup in ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s hand. ",
         {
           "c": 40,
           "v": 22
         },
-        "But Pharaoh hanged the chief baker, just as ",
+        "But ",
+        {
+          "name": "Pharaoh"
+        },
+        " hanged the chief baker, just as ",
         {
           "name": "Joseph"
         },
@@ -21607,6 +21680,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Dreams of ",
+        {
+          "name": "Pharaoh"
+        }
       ]
     },
     {
@@ -21621,7 +21700,11 @@
           "c": 41,
           "v": 1
         },
-        "After two full years had passed, Pharaoh had a dream: He was standing beside the Nile, ",
+        "After two full years had passed, ",
+        {
+          "name": "Pharaoh"
+        },
+        " had a dream: He was standing beside the Nile, ",
         {
           "c": 41,
           "v": 2
@@ -21647,7 +21730,11 @@
       "type": "p",
       "c": 41,
       "parts": [
-        "Then Pharaoh woke up, ",
+        "Then ",
+        {
+          "name": "Pharaoh"
+        },
+        " woke up, ",
         {
           "c": 41,
           "v": 5
@@ -21662,7 +21749,11 @@
           "c": 41,
           "v": 7
         },
-        "And the thin heads of grain swallowed up the seven plump, ripe ones. Then Pharaoh awoke and realized it was a dream."
+        "And the thin heads of grain swallowed up the seven plump, ripe ones. Then ",
+        {
+          "name": "Pharaoh"
+        },
+        " awoke and realized it was a dream."
       ],
       "classes": [
         "m"
@@ -21676,7 +21767,11 @@
           "c": 41,
           "v": 8
         },
-        "In the morning his spirit was troubled, so he summoned all the magicians and wise men of Egypt. Pharaoh told them his dreams, but no one could interpret them for him."
+        "In the morning his spirit was troubled, so he summoned all the magicians and wise men of Egypt. ",
+        {
+          "name": "Pharaoh"
+        },
+        " told them his dreams, but no one could interpret them for him."
       ],
       "classes": [
         "m"
@@ -21690,12 +21785,19 @@
           "c": 41,
           "v": 9
         },
-        "Then the chief cupbearer said to Pharaoh, “Today I recall my failures. ",
+        "Then the chief cupbearer said to ",
+        {
+          "name": "Pharaoh"
+        },
+        ", “Today I recall my failures. ",
         {
           "c": 41,
           "v": 10
         },
-        "Pharaoh was once angry with his servants, and he put me and the chief baker in the custody of the captain of the guard. ",
+        {
+          "name": "Pharaoh"
+        },
+        " was once angry with his servants, and he put me and the chief baker in the custody of the captain of the guard. ",
         {
           "c": 41,
           "v": 11
@@ -21729,7 +21831,11 @@
         {
           "name": "Joseph"
         },
-        " Interprets Pharaoh’s Dreams"
+        " Interprets ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s Dreams"
       ]
     },
     {
@@ -21740,11 +21846,19 @@
           "c": 41,
           "v": 14
         },
-        "So Pharaoh sent for ",
+        "So ",
+        {
+          "name": "Pharaoh"
+        },
+        " sent for ",
         {
           "name": "Joseph"
         },
-        ", who was quickly brought out of the dungeon. After he had shaved and changed his clothes, he went in before Pharaoh."
+        ", who was quickly brought out of the dungeon. After he had shaved and changed his clothes, he went in before ",
+        {
+          "name": "Pharaoh"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -21758,7 +21872,10 @@
           "c": 41,
           "v": 15
         },
-        "Pharaoh said to ",
+        {
+          "name": "Pharaoh"
+        },
+        " said to ",
         {
           "name": "Joseph"
         },
@@ -21780,7 +21897,11 @@
         {
           "name": "Joseph"
         },
-        " replied, “but God will give Pharaoh a sound answer.”"
+        " replied, “but God will give ",
+        {
+          "name": "Pharaoh"
+        },
+        " a sound answer.”"
       ],
       "classes": [
         "m"
@@ -21794,7 +21915,11 @@
           "c": 41,
           "v": 17
         },
-        "Then Pharaoh said to ",
+        "Then ",
+        {
+          "name": "Pharaoh"
+        },
+        " said to ",
         {
           "name": "Joseph"
         },
@@ -21870,7 +21995,19 @@
         {
           "name": "Joseph"
         },
-        " said to Pharaoh, “The dreams of Pharaoh are one and the same. God has revealed to Pharaoh what he is about to do. ",
+        " said to ",
+        {
+          "name": "Pharaoh"
+        },
+        ", “The dreams of ",
+        {
+          "name": "Pharaoh"
+        },
+        " are one and the same. God has revealed to ",
+        {
+          "name": "Pharaoh"
+        },
+        " what he is about to do. ",
         {
           "c": 41,
           "v": 26
@@ -21894,7 +22031,15 @@
           "c": 41,
           "v": 28
         },
-        "It is just as I said to Pharaoh: God has shown Pharaoh what he is about to do. ",
+        "It is just as I said to ",
+        {
+          "name": "Pharaoh"
+        },
+        ": God has shown ",
+        {
+          "name": "Pharaoh"
+        },
+        " what he is about to do. ",
         {
           "c": 41,
           "v": 29
@@ -21923,7 +22068,11 @@
           "c": 41,
           "v": 32
         },
-        "Moreover, because the dream was given to Pharaoh in two versions, the matter has been decreed by God, and he will carry it out shortly."
+        "Moreover, because the dream was given to ",
+        {
+          "name": "Pharaoh"
+        },
+        " in two versions, the matter has been decreed by God, and he will carry it out shortly."
       ],
       "classes": [
         "m"
@@ -21937,12 +22086,20 @@
           "c": 41,
           "v": 33
         },
-        "Now, therefore, Pharaoh should look for a discerning and wise man and set him over the land of Egypt. ",
+        "Now, therefore, ",
+        {
+          "name": "Pharaoh"
+        },
+        " should look for a discerning and wise man and set him over the land of Egypt. ",
         {
           "c": 41,
           "v": 34
         },
-        "Let Pharaoh take action and appoint commissioners over the land to take a fifth of the harvest",
+        "Let ",
+        {
+          "name": "Pharaoh"
+        },
+        " take action and appoint commissioners over the land to take a fifth of the harvest",
         {
           "fn": "41-34"
         },
@@ -21951,7 +22108,11 @@
           "c": 41,
           "v": 35
         },
-        "Under the authority of Pharaoh, let them collect all the excess food from these good years, that they may come and lay up the grain to be preserved as food in the cities. ",
+        "Under the authority of ",
+        {
+          "name": "Pharaoh"
+        },
+        ", let them collect all the excess food from these good years, that they may come and lay up the grain to be preserved as food in the cities. ",
         {
           "c": 41,
           "v": 36
@@ -21986,12 +22147,20 @@
           "c": 41,
           "v": 37
         },
-        "This proposal pleased Pharaoh and all his officials. ",
+        "This proposal pleased ",
+        {
+          "name": "Pharaoh"
+        },
+        " and all his officials. ",
         {
           "c": 41,
           "v": 38
         },
-        "So Pharaoh asked them, “Can we find anyone like this man, in whom the Spirit of God",
+        "So ",
+        {
+          "name": "Pharaoh"
+        },
+        " asked them, “Can we find anyone like this man, in whom the Spirit of God",
         {
           "fn": "41-38"
         },
@@ -22009,7 +22178,11 @@
           "c": 41,
           "v": 39
         },
-        "Then Pharaoh said to ",
+        "Then ",
+        {
+          "name": "Pharaoh"
+        },
+        " said to ",
         {
           "name": "Joseph"
         },
@@ -22032,7 +22205,10 @@
           "c": 41,
           "v": 41
         },
-        "Pharaoh also told ",
+        {
+          "name": "Pharaoh"
+        },
+        " also told ",
         {
           "name": "Joseph"
         },
@@ -22041,7 +22217,11 @@
           "c": 41,
           "v": 42
         },
-        "Then Pharaoh removed the signet ring from his finger, put it on ",
+        "Then ",
+        {
+          "name": "Pharaoh"
+        },
+        " removed the signet ring from his finger, put it on ",
         {
           "name": "Joseph"
         },
@@ -22072,11 +22252,19 @@
           "c": 41,
           "v": 44
         },
-        "And Pharaoh declared to ",
+        "And ",
+        {
+          "name": "Pharaoh"
+        },
+        " declared to ",
         {
           "name": "Joseph"
         },
-        ", “I am Pharaoh, but without your permission, no one in all the land of Egypt shall lift his hand or foot.”"
+        ", “I am ",
+        {
+          "name": "Pharaoh"
+        },
+        ", but without your permission, no one in all the land of Egypt shall lift his hand or foot.”"
       ],
       "classes": [
         "m"
@@ -22090,7 +22278,10 @@
           "c": 41,
           "v": 45
         },
-        "Pharaoh gave ",
+        {
+          "name": "Pharaoh"
+        },
+        " gave ",
         {
           "name": "Joseph"
         },
@@ -22134,11 +22325,19 @@
         {
           "name": "Joseph"
         },
-        " was thirty years old when he entered the service of Pharaoh king of Egypt. And ",
+        " was thirty years old when he entered the service of ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt. And ",
         {
           "name": "Joseph"
         },
-        " left Pharaoh’s presence and traveled throughout the land of Egypt."
+        " left ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s presence and traveled throughout the land of Egypt."
       ],
       "classes": [
         "m"
@@ -22255,7 +22454,11 @@
           "c": 41,
           "v": 55
         },
-        "When extreme hunger came to all the land of Egypt and the people cried out to Pharaoh for food, he told all the Egyptians, “Go to ",
+        "When extreme hunger came to all the land of Egypt and the people cried out to ",
+        {
+          "name": "Pharaoh"
+        },
+        " for food, he told all the Egyptians, “Go to ",
         {
           "name": "Joseph"
         },
@@ -22526,12 +22729,20 @@
           "c": 42,
           "v": 15
         },
-        "And this is how you will be tested: As surely as Pharaoh lives, you shall not leave this place unless your youngest brother comes here. ",
+        "And this is how you will be tested: As surely as ",
+        {
+          "name": "Pharaoh"
+        },
+        " lives, you shall not leave this place unless your youngest brother comes here. ",
         {
           "c": 42,
           "v": 16
         },
-        "Send one of your number to get your brother; the rest of you will be confined so that the truth of your words may be tested. If they are untrue, then as surely as Pharaoh lives, you are spies!”"
+        "Send one of your number to get your brother; the rest of you will be confined so that the truth of your words may be tested. If they are untrue, then as surely as ",
+        {
+          "name": "Pharaoh"
+        },
+        " lives, you are spies!”"
       ],
       "classes": [
         "m"
@@ -23620,7 +23831,11 @@
         {
           "name": "Joseph"
         },
-        " and said, “Sir, please let your servant speak personally to my lord. Do not be angry with your servant, for you are equal to Pharaoh himself. ",
+        " and said, “Sir, please let your servant speak personally to my lord. Do not be angry with your servant, for you are equal to ",
+        {
+          "name": "Pharaoh"
+        },
+        " himself. ",
         {
           "c": 44,
           "v": 19
@@ -23867,7 +24082,11 @@
           "c": 45,
           "v": 2
         },
-        "But he wept so loudly that the Egyptians heard him, and Pharaoh’s household soon heard of it."
+        "But he wept so loudly that the Egyptians heard him, and ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s household soon heard of it."
       ],
       "classes": [
         "m"
@@ -23954,7 +24173,11 @@
           "c": 45,
           "v": 8
         },
-        "Therefore it was not you who sent me here, but God, who has made me a father to Pharaoh—lord of all his household and ruler over all the land of Egypt."
+        "Therefore it was not you who sent me here, but God, who has made me a father to ",
+        {
+          "name": "Pharaoh"
+        },
+        "—lord of all his household and ruler over all the land of Egypt."
       ],
       "classes": [
         "m"
@@ -24075,7 +24298,10 @@
         "add"
       ],
       "text_parts": [
-        "Pharaoh Invites ",
+        {
+          "name": "Pharaoh"
+        },
+        " Invites ",
         {
           "name": "Jacob"
         },
@@ -24090,11 +24316,19 @@
           "c": 45,
           "v": 16
         },
-        "When the news reached Pharaoh’s house that ",
+        "When the news reached ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s house that ",
         {
           "name": "Joseph"
         },
-        "’s brothers had come, Pharaoh and his servants were pleased."
+        "’s brothers had come, ",
+        {
+          "name": "Pharaoh"
+        },
+        " and his servants were pleased."
       ],
       "classes": [
         "m"
@@ -24108,7 +24342,10 @@
           "c": 45,
           "v": 17
         },
-        "Pharaoh said to ",
+        {
+          "name": "Pharaoh"
+        },
+        " said to ",
         {
           "name": "Joseph"
         },
@@ -24149,7 +24386,11 @@
         {
           "name": "Joseph"
         },
-        " gave them wagons as Pharaoh had instructed, and he also gave them provisions for their journey. ",
+        " gave them wagons as ",
+        {
+          "name": "Pharaoh"
+        },
+        " had instructed, and he also gave them provisions for their journey. ",
         {
           "c": 45,
           "v": 22
@@ -24405,7 +24646,11 @@
         {
           "name": "Jacob"
         },
-        " in the wagons Pharaoh had sent to carry him, along with their children and wives. ",
+        " in the wagons ",
+        {
+          "name": "Pharaoh"
+        },
+        " had sent to carry him, along with their children and wives. ",
         {
           "c": 46,
           "v": 6
@@ -25083,7 +25328,11 @@
         {
           "name": "Joseph"
         },
-        " said to his brothers and to his father’s household, “I will go up and inform Pharaoh: ‘My brothers and my father’s household from the land of Canaan have come to me. ",
+        " said to his brothers and to his father’s household, “I will go up and inform ",
+        {
+          "name": "Pharaoh"
+        },
+        ": ‘My brothers and my father’s household from the land of Canaan have come to me. ",
         {
           "c": 46,
           "v": 32
@@ -25102,7 +25351,11 @@
           "c": 46,
           "v": 33
         },
-        "When Pharaoh summons you and asks, ‘What is your occupation?’ ",
+        "When ",
+        {
+          "name": "Pharaoh"
+        },
+        " summons you and asks, ‘What is your occupation?’ ",
         {
           "c": 46,
           "v": 34
@@ -25146,7 +25399,11 @@
         {
           "name": "Joseph"
         },
-        " went and told Pharaoh: “My father and my brothers, with their flocks and herds and all they own, have come from the land of Canaan and are now in Goshen.”"
+        " went and told ",
+        {
+          "name": "Pharaoh"
+        },
+        ": “My father and my brothers, with their flocks and herds and all they own, have come from the land of Canaan and are now in Goshen.”"
       ],
       "classes": [
         "m",
@@ -25161,7 +25418,11 @@
           "c": 47,
           "v": 2
         },
-        "And he chose five of his brothers and presented them before Pharaoh."
+        "And he chose five of his brothers and presented them before ",
+        {
+          "name": "Pharaoh"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -25175,7 +25436,11 @@
           "c": 47,
           "v": 3
         },
-        "“What is your occupation?” Pharaoh asked ",
+        "“What is your occupation?” ",
+        {
+          "name": "Pharaoh"
+        },
+        " asked ",
         {
           "name": "Joseph"
         },
@@ -25203,7 +25468,11 @@
           "c": 47,
           "v": 4
         },
-        "Then they said to Pharaoh, “We have come to live in the land for a time, because there is no pasture for the flocks of your servants, since the famine in the land of Canaan has been severe. So now, please allow your servants to settle in the land of Goshen.”"
+        "Then they said to ",
+        {
+          "name": "Pharaoh"
+        },
+        ", “We have come to live in the land for a time, because there is no pasture for the flocks of your servants, since the famine in the land of Canaan has been severe. So now, please allow your servants to settle in the land of Goshen.”"
       ],
       "classes": [
         "m"
@@ -25217,7 +25486,10 @@
           "c": 47,
           "v": 5
         },
-        "Pharaoh said to ",
+        {
+          "name": "Pharaoh"
+        },
+        " said to ",
         {
           "name": "Joseph"
         },
@@ -25248,11 +25520,19 @@
         {
           "name": "Jacob"
         },
-        " and presented him before Pharaoh, and ",
+        " and presented him before ",
+        {
+          "name": "Pharaoh"
+        },
+        ", and ",
         {
           "name": "Jacob"
         },
-        " blessed Pharaoh."
+        " blessed ",
+        {
+          "name": "Pharaoh"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -25266,7 +25546,11 @@
           "c": 47,
           "v": 8
         },
-        "“How many years have you lived?” Pharaoh asked."
+        "“How many years have you lived?” ",
+        {
+          "name": "Pharaoh"
+        },
+        " asked."
       ],
       "classes": [
         "m"
@@ -25306,7 +25590,11 @@
         {
           "name": "Jacob"
         },
-        " blessed Pharaoh and departed from his presence."
+        " blessed ",
+        {
+          "name": "Pharaoh"
+        },
+        " and departed from his presence."
       ],
       "classes": [
         "m"
@@ -25324,7 +25612,11 @@
         {
           "name": "Joseph"
         },
-        " settled his father and brothers in the land of Egypt and gave them property in the best part of the land, the district of Rameses, as Pharaoh had commanded. ",
+        " settled his father and brothers in the land of Egypt and gave them property in the best part of the land, the district of Rameses, as ",
+        {
+          "name": "Pharaoh"
+        },
+        " had commanded. ",
         {
           "c": 47,
           "v": 12
@@ -25364,7 +25656,11 @@
         {
           "name": "Joseph"
         },
-        " collected all the money to be found in the land of Egypt and the land of Canaan in exchange for the grain they were buying, and he brought it into Pharaoh’s palace. ",
+        " collected all the money to be found in the land of Egypt and the land of Canaan in exchange for the grain they were buying, and he brought it into ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s palace. ",
         {
           "c": 47,
           "v": 15
@@ -25419,7 +25715,11 @@
           "c": 47,
           "v": 19
         },
-        "Why should we perish before your eyes—we and our land as well? Purchase us and our land in exchange for food. Then we, along with our land, will be slaves to Pharaoh. Give us seed that we may live and not die, and that the land may not become desolate.”"
+        "Why should we perish before your eyes—we and our land as well? Purchase us and our land in exchange for food. Then we, along with our land, will be slaves to ",
+        {
+          "name": "Pharaoh"
+        },
+        ". Give us seed that we may live and not die, and that the land may not become desolate.”"
       ],
       "classes": [
         "m"
@@ -25437,7 +25737,15 @@
         {
           "name": "Joseph"
         },
-        " acquired for Pharaoh all the land in Egypt; the Egyptians, one and all, sold their fields because the famine was so severe upon them. The land became Pharaoh’s, ",
+        " acquired for ",
+        {
+          "name": "Pharaoh"
+        },
+        " all the land in Egypt; the Egyptians, one and all, sold their fields because the famine was so severe upon them. The land became ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s, ",
         {
           "c": 47,
           "v": 21
@@ -25455,7 +25763,15 @@
           "c": 47,
           "v": 22
         },
-        "However, he did not acquire the priests’ portion of the land, for it had been given to them by Pharaoh. They ate the rations that Pharaoh supplied; so they did not sell their land."
+        "However, he did not acquire the priests’ portion of the land, for it had been given to them by ",
+        {
+          "name": "Pharaoh"
+        },
+        ". They ate the rations that ",
+        {
+          "name": "Pharaoh"
+        },
+        " supplied; so they did not sell their land."
       ],
       "classes": [
         "m"
@@ -25473,12 +25789,20 @@
         {
           "name": "Joseph"
         },
-        " said to the people, “Now that I have acquired you and your land for Pharaoh this day, here is seed for you to sow in the land. ",
+        " said to the people, “Now that I have acquired you and your land for ",
+        {
+          "name": "Pharaoh"
+        },
+        " this day, here is seed for you to sow in the land. ",
         {
           "c": 47,
           "v": 24
         },
-        "At harvest time, you are to give a fifth of it to Pharaoh, and four-fifths will be yours as seed for the field and food for yourselves and your households and children.”"
+        "At harvest time, you are to give a fifth of it to ",
+        {
+          "name": "Pharaoh"
+        },
+        ", and four-fifths will be yours as seed for the field and food for yourselves and your households and children.”"
       ],
       "classes": [
         "m"
@@ -25492,7 +25816,11 @@
           "c": 47,
           "v": 25
         },
-        "“You have saved our lives,” they said. “We have found favor in our lord’s eyes, and we will be Pharaoh’s servants.” ",
+        "“You have saved our lives,” they said. “We have found favor in our lord’s eyes, and we will be ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s servants.” ",
         {
           "c": 47,
           "v": 26
@@ -25501,7 +25829,15 @@
         {
           "name": "Joseph"
         },
-        " established a law that a fifth of the produce belongs to Pharaoh, and it is in effect in the land of Egypt to this day. Only the priests’ land does not belong to Pharaoh."
+        " established a law that a fifth of the produce belongs to ",
+        {
+          "name": "Pharaoh"
+        },
+        ", and it is in effect in the land of Egypt to this day. Only the priests’ land does not belong to ",
+        {
+          "name": "Pharaoh"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -27472,7 +27808,15 @@
         {
           "name": "Joseph"
         },
-        " said to Pharaoh’s court, “If I have found favor in your eyes, please tell Pharaoh that ",
+        " said to ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s court, “If I have found favor in your eyes, please tell ",
+        {
+          "name": "Pharaoh"
+        },
+        " that ",
         {
           "c": 50,
           "v": 5
@@ -27491,7 +27835,10 @@
           "c": 50,
           "v": 6
         },
-        "Pharaoh replied, “Go up and bury your father, as he made you swear to do.”"
+        {
+          "name": "Pharaoh"
+        },
+        " replied, “Go up and bury your father, as he made you swear to do.”"
       ],
       "classes": [
         "m"
@@ -27509,7 +27856,15 @@
         {
           "name": "Joseph"
         },
-        " went to bury his father, and all the servants of Pharaoh accompanied him—the elders of Pharaoh’s household and all the elders of the land of Egypt— ",
+        " went to bury his father, and all the servants of ",
+        {
+          "name": "Pharaoh"
+        },
+        " accompanied him—the elders of ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s household and all the elders of the land of Egypt— ",
         {
           "c": 50,
           "v": 8

@@ -3374,6 +3374,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Returned Exiles Keep the ",
+        {
+          "name": "Passover"
+        }
       ]
     },
     {
@@ -3384,7 +3390,11 @@
           "c": 6,
           "v": 19
         },
-        "On the fourteenth day of the first month, the exiles kept the Passover. ",
+        "On the fourteenth day of the first month, the exiles kept the ",
+        {
+          "name": "Passover"
+        },
+        ". ",
         {
           "c": 6,
           "v": 20
@@ -3404,7 +3414,11 @@
       "type": "p",
       "c": 6,
       "parts": [
-        "And the Levites slaughtered the Passover lamb for all the exiles, for their priestly brothers, and for themselves. ",
+        "And the Levites slaughtered the ",
+        {
+          "name": "Passover"
+        },
+        " lamb for all the exiles, for their priestly brothers, and for themselves. ",
         {
           "c": 6,
           "v": 21
@@ -6097,7 +6111,11 @@
       }
     ],
     "6-22": [
-      "That is, the seven-day period after the Passover during which no leaven may be eaten; see ",
+      "That is, the seven-day period after the ",
+      {
+        "name": "Passover"
+      },
+      " during which no leaven may be eaten; see ",
       {
         "html": "<a href=\"Exodus.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Exodus 12:14–20</a>"
       },

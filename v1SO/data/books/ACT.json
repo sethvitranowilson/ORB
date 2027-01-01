@@ -3154,7 +3154,11 @@
         {
           "name": "Joseph"
         },
-        " favor and wisdom in the sight of Pharaoh king of Egypt, who appointed him ruler over Egypt and all his household."
+        " favor and wisdom in the sight of ",
+        {
+          "name": "Pharaoh"
+        },
+        " king of Egypt, who appointed him ruler over Egypt and all his household."
       ],
       "classes": [
         "m"
@@ -3190,7 +3194,11 @@
         {
           "fn": "7-13"
         },
-        " his brothers, and his family became known to Pharaoh. ",
+        " his brothers, and his family became known to ",
+        {
+          "name": "Pharaoh"
+        },
+        ". ",
         {
           "c": 7,
           "v": 14
@@ -3325,7 +3333,11 @@
           "c": 7,
           "v": 21
         },
-        "When he was set outside, Pharaoh’s daughter took him and brought him up as her own son. ",
+        "When he was set outside, ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s daughter took him and brought him up as her own son. ",
         {
           "c": 7,
           "v": 22
@@ -6334,7 +6346,11 @@
         {
           "name": "Herod"
         },
-        " intended to bring him out to the people after the Passover."
+        " intended to bring him out to the people after the ",
+        {
+          "name": "Passover"
+        },
+        "."
       ],
       "classes": [
         "m"

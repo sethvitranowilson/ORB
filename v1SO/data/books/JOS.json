@@ -1267,6 +1267,13 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "The Circumcision and ",
+        {
+          "name": "Passover"
+        },
+        " at Gilgal"
       ]
     },
     {
@@ -1453,12 +1460,20 @@
           "c": 5,
           "v": 10
         },
-        "On the evening of the fourteenth day of the month, while the Israelites were camped at Gilgal on the plains of Jericho, they kept the Passover. ",
+        "On the evening of the fourteenth day of the month, while the Israelites were camped at Gilgal on the plains of Jericho, they kept the ",
+        {
+          "name": "Passover"
+        },
+        ". ",
         {
           "c": 5,
           "v": 11
         },
-        "The day after the Passover, on that very day, they ate unleavened bread and roasted grain from the produce of the land."
+        "The day after the ",
+        {
+          "name": "Passover"
+        },
+        ", on that very day, they ate unleavened bread and roasted grain from the produce of the land."
       ],
       "classes": [
         "m"

@@ -18,8 +18,1869 @@
       "label": "OT/NT Consistent"
     }
   ],
+  "categories": {
+    "personal": {
+      "Aaron": {
+        "category": "personal",
+        "transliterated": "Aharon",
+        "hyper": "Aharon",
+        "transliterated_yahu_cons": "Aharon",
+        "hyper_yahu_cons": "Aharon",
+        "traditional": "Aaron",
+        "ot_aligned": "Aaron"
+      },
+      "Abba": {
+        "category": "personal",
+        "transliterated": "Abba",
+        "hyper": "Abba",
+        "transliterated_yahu_cons": "Abba",
+        "hyper_yahu_cons": "Abba",
+        "traditional": "Abba",
+        "ot_aligned": "Abba"
+      },
+      "Abel": {
+        "category": "personal",
+        "transliterated": "Habel",
+        "hyper": "Habel",
+        "transliterated_yahu_cons": "Habel",
+        "hyper_yahu_cons": "Habel",
+        "traditional": "Abel",
+        "ot_aligned": "Abel"
+      },
+      "Abiathar": {
+        "category": "personal",
+        "transliterated": "Abiyathar",
+        "hyper": "Abiyatar",
+        "transliterated_yahu_cons": "Abiyathar",
+        "hyper_yahu_cons": "Abiyatar",
+        "traditional": "Abiathar",
+        "ot_aligned": "Abiathar"
+      },
+      "Abihud": {
+        "category": "personal",
+        "transliterated": "Abihud",
+        "hyper": "Abihud",
+        "transliterated_yahu_cons": "Abihud",
+        "hyper_yahu_cons": "Abihud",
+        "traditional": "Abihud",
+        "ot_aligned": "Abihud"
+      },
+      "Abijah": {
+        "category": "personal",
+        "transliterated": "Abiyahu",
+        "hyper": "Abiyahu",
+        "transliterated_yahu_cons": "Abiyahu",
+        "hyper_yahu_cons": "Abiyahu",
+        "traditional": "Abijah",
+        "ot_aligned": "Abijah"
+      },
+      "Abimael": {
+        "category": "personal",
+        "transliterated": "Abimael",
+        "hyper": "Abimaʾel",
+        "transliterated_yahu_cons": "Abimael",
+        "hyper_yahu_cons": "Abimaʾel",
+        "traditional": "Abimael",
+        "ot_aligned": "Abimael"
+      },
+      "Abraham": {
+        "category": "personal",
+        "transliterated": "Abraham",
+        "hyper": "Abraham",
+        "transliterated_yahu_cons": "Abraham",
+        "hyper_yahu_cons": "Abraham",
+        "traditional": "Abraham",
+        "ot_aligned": "Abraham"
+      },
+      "Abram": {
+        "category": "personal",
+        "transliterated": "Abram",
+        "hyper": "Abram",
+        "transliterated_yahu_cons": "Abram",
+        "hyper_yahu_cons": "Abram",
+        "traditional": "Abram",
+        "ot_aligned": "Abram"
+      },
+      "Adam": {
+        "category": "personal",
+        "transliterated": "Adam",
+        "hyper": "Adam",
+        "transliterated_yahu_cons": "Adam",
+        "hyper_yahu_cons": "Adam",
+        "traditional": "Adam",
+        "ot_aligned": "Adam"
+      },
+      "Admah": {
+        "category": "personal",
+        "transliterated": "Admah",
+        "hyper": "Admah",
+        "transliterated_yahu_cons": "Admah",
+        "hyper_yahu_cons": "Admah",
+        "traditional": "Admah",
+        "ot_aligned": "Admah"
+      },
+      "Eleazar": {
+        "category": "personal",
+        "transliterated": "Elazar",
+        "hyper": "Elʿazar",
+        "transliterated_yahu_cons": "Elazar",
+        "hyper_yahu_cons": "Elʿazar",
+        "traditional": "Eleazar",
+        "ot_aligned": "Eleazar"
+      },
+      "Ahaz": {
+        "category": "personal",
+        "transliterated": "Akhaz",
+        "hyper": "Akhaz",
+        "transliterated_yahu_cons": "Akhaz",
+        "hyper_yahu_cons": "Akhaz",
+        "traditional": "Ahaz",
+        "ot_aligned": "Ahaz"
+      },
+      "Alexander": {
+        "category": "personal",
+        "transliterated": "Alexandros",
+        "hyper": "Alexandros",
+        "transliterated_yahu_cons": "Alexandros",
+        "hyper_yahu_cons": "Alexandros",
+        "traditional": "Alexander",
+        "ot_aligned": "Alexander"
+      },
+      "Almodad": {
+        "category": "personal",
+        "transliterated": "Almodad",
+        "hyper": "Almodad",
+        "transliterated_yahu_cons": "Almodad",
+        "hyper_yahu_cons": "Almodad",
+        "traditional": "Almodad",
+        "ot_aligned": "Almodad"
+      },
+      "Alphaeus": {
+        "category": "personal",
+        "transliterated": "Halpi",
+        "hyper": "Ḥalpi",
+        "transliterated_yahu_cons": "Halpi",
+        "hyper_yahu_cons": "Ḥalpi",
+        "traditional": "Alphaeus",
+        "ot_aligned": "Alphaeus"
+      },
+      "Amalek": {
+        "category": "personal",
+        "transliterated": "Amaleq",
+        "hyper": "ʿAmaleḳ",
+        "transliterated_yahu_cons": "Amaleq",
+        "hyper_yahu_cons": "ʿAmaleḳ",
+        "traditional": "Amalek",
+        "ot_aligned": "Amalek"
+      },
+      "Amminadab": {
+        "category": "personal",
+        "transliterated": "Amminadab",
+        "hyper": "ʿAmminadab",
+        "transliterated_yahu_cons": "Amminadab",
+        "hyper_yahu_cons": "ʿAmminadab",
+        "traditional": "Amminadab",
+        "ot_aligned": "Amminadab"
+      },
+      "Amon": {
+        "category": "personal",
+        "transliterated": "Amon",
+        "hyper": "Amon",
+        "transliterated_yahu_cons": "Amon",
+        "hyper_yahu_cons": "Amon",
+        "traditional": "Amon",
+        "ot_aligned": "Amon"
+      },
+      "Amos": {
+        "category": "personal",
+        "transliterated": "Amos",
+        "hyper": "ʿAmos",
+        "transliterated_yahu_cons": "Amos",
+        "hyper_yahu_cons": "ʿAmos",
+        "traditional": "Amos",
+        "ot_aligned": "Amos"
+      },
+      "Amoz": {
+        "category": "personal",
+        "transliterated": "Amotz",
+        "hyper": "Amotz",
+        "transliterated_yahu_cons": "Amotz",
+        "hyper_yahu_cons": "Amotz",
+        "traditional": "Amoz",
+        "ot_aligned": "Amoz"
+      },
+      "Andrew": {
+        "category": "personal",
+        "transliterated": "Andreas",
+        "hyper": "Andreas",
+        "transliterated_yahu_cons": "Andreas",
+        "hyper_yahu_cons": "Andreas",
+        "traditional": "Andrew",
+        "ot_aligned": "Andrew"
+      },
+      "Aner": {
+        "category": "personal",
+        "transliterated": "Aner",
+        "hyper": "ʿAner",
+        "transliterated_yahu_cons": "Aner",
+        "hyper_yahu_cons": "ʿAner",
+        "traditional": "Aner",
+        "ot_aligned": "Aner"
+      },
+      "Archelaus": {
+        "category": "personal",
+        "transliterated": "Archelaus",
+        "hyper": "Arkhelaos",
+        "transliterated_yahu_cons": "Archelaus",
+        "hyper_yahu_cons": "Arkhelaos",
+        "traditional": "Archelaus",
+        "ot_aligned": "Archelaus"
+      },
+      "Arpachshad": {
+        "category": "personal",
+        "transliterated": "Arpakshad",
+        "hyper": "Arpakshad",
+        "transliterated_yahu_cons": "Arpakshad",
+        "hyper_yahu_cons": "Arpakshad",
+        "traditional": "Arpachshad",
+        "ot_aligned": "Arpachshad"
+      },
+      "Asa": {
+        "category": "personal",
+        "transliterated": "Asa",
+        "hyper": "Asa",
+        "transliterated_yahu_cons": "Asa",
+        "hyper_yahu_cons": "Asa",
+        "traditional": "Asa",
+        "ot_aligned": "Asa"
+      },
+      "Asaph": {
+        "category": "personal",
+        "transliterated": "Asap",
+        "hyper": "Asap",
+        "transliterated_yahu_cons": "Asap",
+        "hyper_yahu_cons": "Asap",
+        "traditional": "Asaph",
+        "ot_aligned": "Asaph"
+      },
+      "Asher": {
+        "category": "personal",
+        "transliterated": "Asher",
+        "hyper": "Asher",
+        "transliterated_yahu_cons": "Asher",
+        "hyper_yahu_cons": "Asher",
+        "traditional": "Asher",
+        "ot_aligned": "Asher"
+      },
+      "Athaliah": {
+        "category": "personal",
+        "transliterated": "Ghathalyahu?",
+        "hyper": "(blank)",
+        "transliterated_yahu_cons": "Ghathalyahu?",
+        "hyper_yahu_cons": "(blank)",
+        "traditional": "(blank)",
+        "ot_aligned": "Athaliah"
+      },
+      "Augustus": {
+        "category": "personal",
+        "transliterated": "Augustus",
+        "hyper": "Augustus",
+        "transliterated_yahu_cons": "Augustus",
+        "hyper_yahu_cons": "Augustus",
+        "traditional": "Augustus",
+        "ot_aligned": "Augustus"
+      },
+      "Bar Abba": {
+        "category": "personal",
+        "transliterated": "Bar Abba",
+        "hyper": "Bar Abba",
+        "transliterated_yahu_cons": "Bar Abba",
+        "hyper_yahu_cons": "Bar Abba",
+        "traditional": "Bar Abba",
+        "ot_aligned": "Bar Abba"
+      },
+      "Bartholomew": {
+        "category": "personal",
+        "transliterated": "Bar Talmai",
+        "hyper": "Bar Talmai",
+        "transliterated_yahu_cons": "Bar Talmai",
+        "hyper_yahu_cons": "Bar Talmai",
+        "traditional": "Bartholomew",
+        "ot_aligned": "Bartholomew"
+      },
+      "Benjamin": {
+        "category": "personal",
+        "transliterated": "Benyamin",
+        "hyper": "Benyamin",
+        "transliterated_yahu_cons": "Benyamin",
+        "hyper_yahu_cons": "Benyamin",
+        "traditional": "Benjamin",
+        "ot_aligned": "Benjamin"
+      },
+      "Berechiah": {
+        "category": "personal",
+        "transliterated": "Barakyahu",
+        "hyper": "Barakyahu",
+        "transliterated_yahu_cons": "Barakyahu",
+        "hyper_yahu_cons": "Barakyahu",
+        "traditional": "Berechiah",
+        "ot_aligned": "Berechiah"
+      },
+      "Boaz": {
+        "category": "personal",
+        "transliterated": "Boez",
+        "hyper": "Boʿez",
+        "transliterated_yahu_cons": "Boez",
+        "hyper_yahu_cons": "Boʿez",
+        "traditional": "Boaz",
+        "ot_aligned": "Boaz"
+      },
+      "Caesar": {
+        "category": "personal",
+        "transliterated": "Caesar",
+        "hyper": "Caesar",
+        "transliterated_yahu_cons": "Caesar",
+        "hyper_yahu_cons": "Caesar",
+        "traditional": "Caesar",
+        "ot_aligned": "Caesar"
+      },
+      "Caiaphas": {
+        "category": "personal",
+        "transliterated": "Qayyapa",
+        "hyper": "Ḳayyapa",
+        "transliterated_yahu_cons": "Qayyapa",
+        "hyper_yahu_cons": "Ḳayyapa",
+        "traditional": "Caiaphas",
+        "ot_aligned": "Caiaphas"
+      },
+      "Cain": {
+        "category": "personal",
+        "transliterated": "Qayin",
+        "hyper": "Ḳayin",
+        "transliterated_yahu_cons": "Qayin",
+        "hyper_yahu_cons": "Ḳayin",
+        "traditional": "Cain",
+        "ot_aligned": "Cain"
+      },
+      "Chuza": {
+        "category": "personal",
+        "transliterated": "Khuza",
+        "hyper": "Khuza",
+        "transliterated_yahu_cons": "Khuza",
+        "hyper_yahu_cons": "Khuza",
+        "traditional": "Chuza",
+        "ot_aligned": "Chuza"
+      },
+      "Dan": {
+        "category": "personal",
+        "transliterated": "Dan",
+        "hyper": "Dan",
+        "transliterated_yahu_cons": "Dan",
+        "hyper_yahu_cons": "Dan",
+        "traditional": "Dan",
+        "ot_aligned": "Dan"
+      },
+      "David": {
+        "category": "personal",
+        "transliterated": "David",
+        "hyper": "Dawid",
+        "transliterated_yahu_cons": "David",
+        "hyper_yahu_cons": "Dawid",
+        "traditional": "David",
+        "ot_aligned": "David"
+      },
+      "Eber": {
+        "category": "personal",
+        "transliterated": "Eber",
+        "hyper": "ʿEber",
+        "transliterated_yahu_cons": "Eber",
+        "hyper_yahu_cons": "ʿEber",
+        "traditional": "Eber",
+        "ot_aligned": "Eber"
+      },
+      "Eli": {
+        "category": "personal",
+        "transliterated": "Eli",
+        "hyper": "ʿEli",
+        "transliterated_yahu_cons": "Eli",
+        "hyper_yahu_cons": "ʿEli",
+        "traditional": "Eli",
+        "ot_aligned": "Eli"
+      },
+      "Eliakim": {
+        "category": "personal",
+        "transliterated": "Elyaqim",
+        "hyper": "Elyaḳim",
+        "transliterated_yahu_cons": "Elyaqim",
+        "hyper_yahu_cons": "Elyaḳim",
+        "traditional": "Eliakim",
+        "ot_aligned": "Eliakim"
+      },
+      "Eliezer": {
+        "category": "personal",
+        "transliterated": "Eliezer",
+        "hyper": "Eliʿezer",
+        "transliterated_yahu_cons": "Eliezer",
+        "hyper_yahu_cons": "Eliʿezer",
+        "traditional": "Eliezer",
+        "ot_aligned": "Eliezer"
+      },
+      "Elihud": {
+        "category": "personal",
+        "transliterated": "Elihud",
+        "hyper": "Elihud",
+        "transliterated_yahu_cons": "Elihud",
+        "hyper_yahu_cons": "Elihud",
+        "traditional": "Elihud",
+        "ot_aligned": "Elihud"
+      },
+      "Elijah": {
+        "category": "personal",
+        "transliterated": "Eliyahu",
+        "hyper": "Eliyahu",
+        "transliterated_yahu_cons": "Eliyahu",
+        "hyper_yahu_cons": "Eliyahu",
+        "traditional": "Elijah",
+        "ot_aligned": "Elijah"
+      },
+      "Elisha": {
+        "category": "personal",
+        "transliterated": "Elisha",
+        "hyper": "Elishaʿ",
+        "transliterated_yahu_cons": "Elisha",
+        "hyper_yahu_cons": "Elishaʿ",
+        "traditional": "Elisha",
+        "ot_aligned": "Elisha"
+      },
+      "Elishah": {
+        "category": "personal",
+        "transliterated": "Elishah",
+        "hyper": "Elishah",
+        "transliterated_yahu_cons": "Elishah",
+        "hyper_yahu_cons": "Elishah",
+        "traditional": "Elishah",
+        "ot_aligned": "Elishah"
+      },
+      "Elishua": {
+        "category": "personal",
+        "transliterated": "Elishua",
+        "hyper": "Elishuaʿ",
+        "transliterated_yahu_cons": "Elishua",
+        "hyper_yahu_cons": "Elishuaʿ",
+        "traditional": "Elishua",
+        "ot_aligned": "Elishua"
+      },
+      "Elizabeth": {
+        "category": "personal",
+        "transliterated": "Elisheba",
+        "hyper": "Elishebaʿ",
+        "transliterated_yahu_cons": "Elisheba",
+        "hyper_yahu_cons": "Elishebaʿ",
+        "traditional": "Elizabeth",
+        "ot_aligned": "Elizabeth"
+      },
+      "Elkanah": {
+        "category": "personal",
+        "transliterated": "(blank)",
+        "hyper": "(blank)",
+        "transliterated_yahu_cons": "(blank)",
+        "hyper_yahu_cons": "(blank)",
+        "traditional": "(blank)",
+        "ot_aligned": "Elkanah"
+      },
+      "Ellasar": {
+        "category": "personal",
+        "transliterated": "Ellasar",
+        "hyper": "Ellasar",
+        "transliterated_yahu_cons": "Ellasar",
+        "hyper_yahu_cons": "Ellasar",
+        "traditional": "Ellasar",
+        "ot_aligned": "Ellasar"
+      },
+      "Elmadam": {
+        "category": "personal",
+        "transliterated": "Elmadam",
+        "hyper": "Elmadam",
+        "transliterated_yahu_cons": "Elmadam",
+        "hyper_yahu_cons": "Elmadam",
+        "traditional": "Elmadam",
+        "ot_aligned": "Elmadam"
+      },
+      "Enoch": {
+        "category": "personal",
+        "transliterated": "Hanok",
+        "hyper": "Ḥanok",
+        "transliterated_yahu_cons": "Hanok",
+        "hyper_yahu_cons": "Ḥanok",
+        "traditional": "Enoch",
+        "ot_aligned": "Enoch"
+      },
+      "Enosh": {
+        "category": "personal",
+        "transliterated": "Enosh",
+        "hyper": "Enosh",
+        "transliterated_yahu_cons": "Enosh",
+        "hyper_yahu_cons": "Enosh",
+        "traditional": "Enosh",
+        "ot_aligned": "Enosh"
+      },
+      "Ephraim": {
+        "category": "personal",
+        "transliterated": "(blank)",
+        "hyper": "(blank)",
+        "transliterated_yahu_cons": "(blank)",
+        "hyper_yahu_cons": "(blank)",
+        "traditional": "Ephraim",
+        "ot_aligned": "Ephraim"
+      },
+      "Esau": {
+        "category": "personal",
+        "transliterated": "(blank)",
+        "hyper": "(blank)",
+        "transliterated_yahu_cons": "(blank)",
+        "hyper_yahu_cons": "(blank)",
+        "traditional": "Esau",
+        "ot_aligned": "Esau"
+      },
+      "Eve": {
+        "category": "personal",
+        "transliterated": "Hawa",
+        "hyper": "Ḥawa",
+        "transliterated_yahu_cons": "Hawa",
+        "hyper_yahu_cons": "Ḥawa",
+        "traditional": "Eve",
+        "ot_aligned": "Eve"
+      },
+      "Gabriel": {
+        "category": "personal",
+        "transliterated": "Gabriel",
+        "hyper": "Gabriʾel",
+        "transliterated_yahu_cons": "Gabriel",
+        "hyper_yahu_cons": "Gabriʾel",
+        "traditional": "Gabriel",
+        "ot_aligned": "Gabriel"
+      },
+      "Ham": {
+        "category": "personal",
+        "transliterated": "Ham",
+        "hyper": "Ham",
+        "transliterated_yahu_cons": "Ham",
+        "hyper_yahu_cons": "Ham",
+        "traditional": "Ham",
+        "ot_aligned": "Ham"
+      },
+      "Hananiah": {
+        "category": "personal",
+        "transliterated": "Hananyahu",
+        "hyper": "Ḥananyahu",
+        "transliterated_yahu_cons": "Hananyahu",
+        "hyper_yahu_cons": "Ḥananyahu",
+        "traditional": "Hananiah",
+        "ot_aligned": "Hananiah"
+      },
+      "Annas": {
+        "category": "personal",
+        "transliterated": "Hanna",
+        "hyper": "Ḥanna",
+        "transliterated_yahu_cons": "Hanna",
+        "hyper_yahu_cons": "Ḥanna",
+        "traditional": "Annas",
+        "ot_aligned": "Hanna"
+      },
+      "Hannah": {
+        "category": "personal",
+        "transliterated": "Hannah",
+        "hyper": "Ḥannah",
+        "transliterated_yahu_cons": "Hannah",
+        "hyper_yahu_cons": "Ḥannah",
+        "traditional": "Hannah",
+        "ot_aligned": "Hannah"
+      },
+      "Herod": {
+        "category": "personal",
+        "transliterated": "Herod",
+        "hyper": "Herod",
+        "transliterated_yahu_cons": "Herod",
+        "hyper_yahu_cons": "Herod",
+        "traditional": "Herod",
+        "ot_aligned": "Herod"
+      },
+      "Herodias": {
+        "category": "personal",
+        "transliterated": "Herodias",
+        "hyper": "Herodias",
+        "transliterated_yahu_cons": "Herodias",
+        "hyper_yahu_cons": "Herodias",
+        "traditional": "Herodias",
+        "ot_aligned": "Herodias"
+      },
+      "Heth": {
+        "category": "personal",
+        "transliterated": "Kheth",
+        "hyper": "Khet",
+        "transliterated_yahu_cons": "Kheth",
+        "hyper_yahu_cons": "Khet",
+        "traditional": "Heth",
+        "ot_aligned": "Heth"
+      },
+      "Hezekiah": {
+        "category": "personal",
+        "transliterated": "Hezqiyahu",
+        "hyper": "Ḥezḳiyahu",
+        "transliterated_yahu_cons": "Hezqiyahu",
+        "hyper_yahu_cons": "Ḥezḳiyahu",
+        "traditional": "Hezekiah",
+        "ot_aligned": "Hezekiah"
+      },
+      "Hezron": {
+        "category": "personal",
+        "transliterated": "Hetzron",
+        "hyper": "Ḥetzron",
+        "transliterated_yahu_cons": "Hetzron",
+        "hyper_yahu_cons": "Ḥetzron",
+        "traditional": "Hezron",
+        "ot_aligned": "Hezron"
+      },
+      "Hoshea": {
+        "category": "personal",
+        "transliterated": "Hoshea",
+        "hyper": "Hosheaʿ",
+        "transliterated_yahu_cons": "Hoshea",
+        "hyper_yahu_cons": "Hosheaʿ",
+        "traditional": "Hoshea",
+        "ot_aligned": "Hoshea"
+      },
+      "Hul": {
+        "category": "personal",
+        "transliterated": "Hul",
+        "hyper": "Ḥul",
+        "transliterated_yahu_cons": "Hul",
+        "hyper_yahu_cons": "Ḥul",
+        "traditional": "Hul",
+        "ot_aligned": "Hul"
+      },
+      "Isaac": {
+        "category": "personal",
+        "transliterated": "Yitzhhaq",
+        "hyper": "Yitzḥaḳ",
+        "transliterated_yahu_cons": "Yitzhhaq",
+        "hyper_yahu_cons": "Yitzḥaḳ",
+        "traditional": "Isaac",
+        "ot_aligned": "Isaac"
+      },
+      "Isaiah": {
+        "category": "personal",
+        "transliterated": "Yeshayahu",
+        "hyper": "Yeshaʿyahu",
+        "transliterated_yahu_cons": "Yeshayahu",
+        "hyper_yahu_cons": "Yeshaʿyahu",
+        "traditional": "Isaiah",
+        "ot_aligned": "Isaiah"
+      },
+      "Iscariot": {
+        "category": "personal",
+        "transliterated": "Ish Qaryot",
+        "hyper": "Ish Ḳaryot",
+        "transliterated_yahu_cons": "Ish Qaryot",
+        "hyper_yahu_cons": "Ish Ḳaryot",
+        "traditional": "Iscariot",
+        "ot_aligned": "Iscariot"
+      },
+      "Ishmael": {
+        "category": "personal",
+        "transliterated": "Yishmael",
+        "hyper": "(blank)",
+        "transliterated_yahu_cons": "Yishmael",
+        "hyper_yahu_cons": "(blank)",
+        "traditional": "Ishmael",
+        "ot_aligned": "Ishmael"
+      },
+      "Israel": {
+        "category": "personal",
+        "transliterated": "Yisrael",
+        "hyper": "Yiɬraʾel",
+        "transliterated_yahu_cons": "Yisrael",
+        "hyper_yahu_cons": "Yiɬraʾel",
+        "traditional": "Israel",
+        "ot_aligned": "Israel"
+      },
+      "Jabal": {
+        "category": "personal",
+        "transliterated": "Yobel",
+        "hyper": "Yobel",
+        "transliterated_yahu_cons": "Yobel",
+        "hyper_yahu_cons": "Yobel",
+        "traditional": "Jabal",
+        "ot_aligned": "Jabal"
+      },
+      "Jacob9": {
+        "category": "personal",
+        "transliterated": "Yaqobos",
+        "hyper": "Yakobos",
+        "transliterated_yahu_cons": "Yaqobos",
+        "hyper_yahu_cons": "Yakobos",
+        "traditional": "James",
+        "ot_aligned": "Jacob"
+      },
+      "Jacob": {
+        "category": "personal",
+        "transliterated": "Yaqob",
+        "hyper": "Yaʿḳob",
+        "transliterated_yahu_cons": "Yaqob",
+        "hyper_yahu_cons": "Yaʿḳob",
+        "traditional": "Jacob",
+        "ot_aligned": "Jacob"
+      },
+      "Jair": {
+        "category": "personal",
+        "transliterated": "Yair",
+        "hyper": "Yaʿir",
+        "transliterated_yahu_cons": "Yair",
+        "hyper_yahu_cons": "Yaʿir",
+        "traditional": "Jair",
+        "ot_aligned": "Jair"
+      },
+      "Japheth": {
+        "category": "personal",
+        "transliterated": "Yapeth",
+        "hyper": "Yapet",
+        "transliterated_yahu_cons": "Yapeth",
+        "hyper_yahu_cons": "Yapet",
+        "traditional": "Japheth",
+        "ot_aligned": "Japheth"
+      },
+      "Jared": {
+        "category": "personal",
+        "transliterated": "Yared",
+        "hyper": "Yared",
+        "transliterated_yahu_cons": "Yared",
+        "hyper_yahu_cons": "Yared",
+        "traditional": "Jared",
+        "ot_aligned": "Jared"
+      },
+      "Jeconiah": {
+        "category": "personal",
+        "transliterated": "Yekonyahu",
+        "hyper": "Yekonyahu",
+        "transliterated_yahu_cons": "Yekonyahu",
+        "hyper_yahu_cons": "Yekonyahu",
+        "traditional": "Jeconiah",
+        "ot_aligned": "Jeconiah"
+      },
+      "Jehoram": {
+        "category": "personal",
+        "transliterated": "Yehoram",
+        "hyper": "Yehoram",
+        "transliterated_yahu_cons": "Yahuram",
+        "hyper_yahu_cons": "Yahuram",
+        "traditional": "Jehoram",
+        "ot_aligned": "Jehoram"
+      },
+      "Jehoshaphat": {
+        "category": "personal",
+        "transliterated": "Yehoshapat",
+        "hyper": "Yehoshapaṭ",
+        "transliterated_yahu_cons": "Yahushapat",
+        "hyper_yahu_cons": "Yahushapaṭ",
+        "traditional": "Jehoshaphat",
+        "ot_aligned": "Jehoshaphat"
+      },
+      "Jeremiah": {
+        "category": "personal",
+        "transliterated": "Yeremyahu",
+        "hyper": "Yeremyahu",
+        "transliterated_yahu_cons": "Yeremyahu",
+        "hyper_yahu_cons": "Yeremyahu",
+        "traditional": "Jeremiah",
+        "ot_aligned": "Jeremiah"
+      },
+      "Jesse": {
+        "category": "personal",
+        "transliterated": "Yeshai",
+        "hyper": "Yeshai",
+        "transliterated_yahu_cons": "Yeshai",
+        "hyper_yahu_cons": "Yeshai",
+        "traditional": "Jesse",
+        "ot_aligned": "Jesse"
+      },
+      "Joanna": {
+        "category": "personal",
+        "transliterated": "Yehohhannah",
+        "hyper": "Yahuḥannah",
+        "transliterated_yahu_cons": "Yahuhhannah",
+        "hyper_yahu_cons": "Yahuḥannah",
+        "traditional": "Joanna",
+        "ot_aligned": "Joanna"
+      },
+      "Jobab": {
+        "category": "personal",
+        "transliterated": "Yobab",
+        "hyper": "Yobab",
+        "transliterated_yahu_cons": "Yobab",
+        "hyper_yahu_cons": "Yobab",
+        "traditional": "Jobab",
+        "ot_aligned": "Jobab"
+      },
+      "Joda": {
+        "category": "personal",
+        "transliterated": "Yoda",
+        "hyper": "Yoda",
+        "transliterated_yahu_cons": "Yoda",
+        "hyper_yahu_cons": "Yoda",
+        "traditional": "Joda",
+        "ot_aligned": "Joda"
+      },
+      "Johannan": {
+        "category": "personal",
+        "transliterated": "Yehohhannan",
+        "hyper": "Yehoḥannan",
+        "transliterated_yahu_cons": "Yahuhhannan",
+        "hyper_yahu_cons": "Yahuḥannan",
+        "traditional": "Johannan",
+        "ot_aligned": "Johannan"
+      },
+      "John": {
+        "category": "personal",
+        "transliterated": "Yehohhannan",
+        "hyper": "Yehoḥannan",
+        "transliterated_yahu_cons": "Yahuhhannan",
+        "hyper_yahu_cons": "Yahuḥannan",
+        "traditional": "John",
+        "ot_aligned": "Johannan"
+      },
+      "Joktan": {
+        "category": "personal",
+        "transliterated": "Yeqtan",
+        "hyper": "Yeḳṭan",
+        "transliterated_yahu_cons": "Yeqtan",
+        "hyper_yahu_cons": "Yeḳṭan",
+        "traditional": "Joktan",
+        "ot_aligned": "Joktan"
+      },
+      "Jonah": {
+        "category": "personal",
+        "transliterated": "Yonah",
+        "hyper": "Yonah",
+        "transliterated_yahu_cons": "Yonah",
+        "hyper_yahu_cons": "Yonah",
+        "traditional": "Jonah",
+        "ot_aligned": "Jonah"
+      },
+      "Jonam": {
+        "category": "personal",
+        "transliterated": "Yonam",
+        "hyper": "Yonam",
+        "transliterated_yahu_cons": "Yonam",
+        "hyper_yahu_cons": "Yonam",
+        "traditional": "Jonam",
+        "ot_aligned": "Jonam"
+      },
+      "Joram": {
+        "category": "personal",
+        "transliterated": "Yehoram",
+        "hyper": "Yehoram",
+        "transliterated_yahu_cons": "Yahuram",
+        "hyper_yahu_cons": "Yahuram",
+        "traditional": "Joram",
+        "ot_aligned": "Joram"
+      },
+      "Josech": {
+        "category": "personal",
+        "transliterated": "Yosekh",
+        "hyper": "Yosekh",
+        "transliterated_yahu_cons": "Yosekh",
+        "hyper_yahu_cons": "Yosekh",
+        "traditional": "Josech",
+        "ot_aligned": "Josech"
+      },
+      "Joey": {
+        "category": "personal",
+        "transliterated": "Yose",
+        "hyper": "Yose",
+        "transliterated_yahu_cons": "Yose",
+        "hyper_yahu_cons": "Yose",
+        "traditional": "Joses",
+        "ot_aligned": "Joey"
+      },
+      "Joseph": {
+        "category": "personal",
+        "transliterated": "Yosep",
+        "hyper": "Yosep",
+        "transliterated_yahu_cons": "Yosep",
+        "hyper_yahu_cons": "Yosep",
+        "traditional": "Joseph",
+        "ot_aligned": "Joseph"
+      },
+      "Joshua9": {
+        "category": "personal",
+        "transliterated": "Yeshua",
+        "hyper": "Yeshuʿ",
+        "transliterated_yahu_cons": "Yeshua",
+        "hyper_yahu_cons": "Yeshuʿ",
+        "traditional": "Joshua",
+        "ot_aligned": "Joshua"
+      },
+      "Jesus": {
+        "category": "personal",
+        "transliterated": "Yeshua",
+        "hyper": "Yeshuʿ",
+        "transliterated_yahu_cons": "Yeshua",
+        "hyper_yahu_cons": "Yeshuʿ",
+        "traditional": "Jesus",
+        "ot_aligned": "Joshua"
+      },
+      "Joshua": {
+        "category": "personal",
+        "transliterated": "Yehoshua",
+        "hyper": "Yehoshuʿ",
+        "transliterated_yahu_cons": "Yahushua",
+        "hyper_yahu_cons": "Yahushuʿ",
+        "traditional": "Joshua",
+        "ot_aligned": "Joshua"
+      },
+      "Josiah": {
+        "category": "personal",
+        "transliterated": "Yoshiyahu",
+        "hyper": "Yoshiyahu",
+        "transliterated_yahu_cons": "Yoshiyahu",
+        "hyper_yahu_cons": "Yoshiyahu",
+        "traditional": "Josiah",
+        "ot_aligned": "Josiah"
+      },
+      "Jotham": {
+        "category": "personal",
+        "transliterated": "Yotham",
+        "hyper": "Yotam",
+        "transliterated_yahu_cons": "Yahutham",
+        "hyper_yahu_cons": "Yahutam",
+        "traditional": "Jotham",
+        "ot_aligned": "Jotham"
+      },
+      "Jubal": {
+        "category": "personal",
+        "transliterated": "Yubal",
+        "hyper": "Yubal",
+        "transliterated_yahu_cons": "Yubal",
+        "hyper_yahu_cons": "Yubal",
+        "traditional": "Jubal",
+        "ot_aligned": "Jubal"
+      },
+      "Judah": {
+        "category": "personal",
+        "transliterated": "Yehudah",
+        "hyper": "Yehudah",
+        "transliterated_yahu_cons": "Yehudah",
+        "hyper_yahu_cons": "Yehudah",
+        "traditional": "Judah",
+        "ot_aligned": "Judah"
+      },
+      "Judith": {
+        "category": "personal",
+        "transliterated": "(blank)",
+        "hyper": "(blank)",
+        "transliterated_yahu_cons": "(blank)",
+        "hyper_yahu_cons": "(blank)",
+        "traditional": "Judith",
+        "ot_aligned": "Judith"
+      },
+      "Kenan": {
+        "category": "personal",
+        "transliterated": "Qaynan",
+        "hyper": "Ḳaynan",
+        "transliterated_yahu_cons": "Qaynan",
+        "hyper_yahu_cons": "Ḳaynan",
+        "traditional": "Kenan",
+        "ot_aligned": "Kenan"
+      },
+      "Kham": {
+        "category": "personal",
+        "transliterated": "Kham",
+        "hyper": "Kham",
+        "transliterated_yahu_cons": "Kham",
+        "hyper_yahu_cons": "Kham",
+        "traditional": "Kham",
+        "ot_aligned": "Kham"
+      },
+      "Lamech": {
+        "category": "personal",
+        "transliterated": "Lamek",
+        "hyper": "Lamek",
+        "transliterated_yahu_cons": "Lamek",
+        "hyper_yahu_cons": "Lamek",
+        "traditional": "Lamech",
+        "ot_aligned": "Lamech"
+      },
+      "Levi": {
+        "category": "personal",
+        "transliterated": "Levi",
+        "hyper": "Lewi",
+        "transliterated_yahu_cons": "Levi",
+        "hyper_yahu_cons": "Lewi",
+        "traditional": "Levi",
+        "ot_aligned": "Levi"
+      },
+      "Lot": {
+        "category": "personal",
+        "transliterated": "Lot",
+        "hyper": "Loṭ",
+        "transliterated_yahu_cons": "Lot",
+        "hyper_yahu_cons": "Loṭ",
+        "traditional": "Lot",
+        "ot_aligned": "Lot"
+      },
+      "Mahalalel": {
+        "category": "personal",
+        "transliterated": "Mahalalel",
+        "hyper": "Mahalalel",
+        "transliterated_yahu_cons": "Mahalalel",
+        "hyper_yahu_cons": "Mahalalel",
+        "traditional": "Mahalalel",
+        "ot_aligned": "Mahalalel"
+      },
+      "Manasseh": {
+        "category": "personal",
+        "transliterated": "Manassheh",
+        "hyper": "Manassheh",
+        "transliterated_yahu_cons": "Manassheh",
+        "hyper_yahu_cons": "Manassheh",
+        "traditional": "Manasseh",
+        "ot_aligned": "Manasseh"
+      },
+      "Mattathah": {
+        "category": "personal",
+        "transliterated": "Mattathah",
+        "hyper": "Mattatah",
+        "transliterated_yahu_cons": "Mattathah",
+        "hyper_yahu_cons": "Mattatah",
+        "traditional": "Mattathah",
+        "ot_aligned": "Mattathah"
+      },
+      "Matthan": {
+        "category": "personal",
+        "transliterated": "Matthan",
+        "hyper": "Mattan",
+        "transliterated_yahu_cons": "Matthan",
+        "hyper_yahu_cons": "Mattan",
+        "traditional": "Matthan",
+        "ot_aligned": "Matthan"
+      },
+      "Matthat": {
+        "category": "personal",
+        "transliterated": "Matthat",
+        "hyper": "Mattat",
+        "transliterated_yahu_cons": "Matthat",
+        "hyper_yahu_cons": "Mattat",
+        "traditional": "Matthat",
+        "ot_aligned": "Matthat"
+      },
+      "Matthew": {
+        "category": "personal",
+        "transliterated": "Mattayahu",
+        "hyper": "Mattayahu",
+        "transliterated_yahu_cons": "Mattayahu",
+        "hyper_yahu_cons": "Mattayahu",
+        "traditional": "Matthew",
+        "ot_aligned": "Matthew"
+      },
+      "Mattithiah": {
+        "category": "personal",
+        "transliterated": "Mattathyahu",
+        "hyper": "Mattatyahu",
+        "transliterated_yahu_cons": "Mattathyahu",
+        "hyper_yahu_cons": "Mattatyahu",
+        "traditional": "Mattithiah",
+        "ot_aligned": "Mattithiah"
+      },
+      "Melchi": {
+        "category": "personal",
+        "transliterated": "Melki",
+        "hyper": "Melki",
+        "transliterated_yahu_cons": "Melki",
+        "hyper_yahu_cons": "Melki",
+        "traditional": "Melchi",
+        "ot_aligned": "Melchi"
+      },
+      "Melchizedek": {
+        "category": "personal",
+        "transliterated": "Malkitzedeq",
+        "hyper": "Malkitzedeḳ",
+        "transliterated_yahu_cons": "Malkitzedeq",
+        "hyper_yahu_cons": "Malkitzedeḳ",
+        "traditional": "Melchizedek",
+        "ot_aligned": "Melchizedek"
+      },
+      "Methuselah": {
+        "category": "personal",
+        "transliterated": "Mathushelahh",
+        "hyper": "Metushelaḥ",
+        "transliterated_yahu_cons": "Mathushelahh",
+        "hyper_yahu_cons": "Metushelaḥ",
+        "traditional": "Methuselah",
+        "ot_aligned": "Methuselah"
+      },
+      "Methushael": {
+        "category": "personal",
+        "transliterated": "Mathushael",
+        "hyper": "Metushaʾel",
+        "transliterated_yahu_cons": "Mathushael",
+        "hyper_yahu_cons": "Metushaʾel",
+        "traditional": "Methushael",
+        "ot_aligned": "Methushael"
+      },
+      "Milcah": {
+        "category": "personal",
+        "transliterated": "Melkah",
+        "hyper": "Melkah",
+        "transliterated_yahu_cons": "Melkah",
+        "hyper_yahu_cons": "Melkah",
+        "traditional": "Milcah",
+        "ot_aligned": "Milcah"
+      },
+      "Miriam9": {
+        "category": "personal",
+        "transliterated": "Maryam",
+        "hyper": "Maryam",
+        "transliterated_yahu_cons": "Maryam",
+        "hyper_yahu_cons": "Maryam",
+        "traditional": "Mary",
+        "ot_aligned": "Miriam"
+      },
+      "Naaman": {
+        "category": "personal",
+        "transliterated": "Naiman",
+        "hyper": "Naʿiman",
+        "transliterated_yahu_cons": "Naiman",
+        "hyper_yahu_cons": "Naʿiman",
+        "traditional": "Naaman",
+        "ot_aligned": "Naaman"
+      },
+      "Nahor": {
+        "category": "personal",
+        "transliterated": "Nakhor",
+        "hyper": "Nakhor",
+        "transliterated_yahu_cons": "Nakhor",
+        "hyper_yahu_cons": "Nakhor",
+        "traditional": "Nahor",
+        "ot_aligned": "Nahor"
+      },
+      "Nahshon": {
+        "category": "personal",
+        "transliterated": "Nahhshon",
+        "hyper": "Naḥshon",
+        "transliterated_yahu_cons": "Nahhshon",
+        "hyper_yahu_cons": "Naḥshon",
+        "traditional": "Nahshon",
+        "ot_aligned": "Nahshon"
+      },
+      "Nahum": {
+        "category": "personal",
+        "transliterated": "Nahhum",
+        "hyper": "Naḥum",
+        "transliterated_yahu_cons": "Nahhum",
+        "hyper_yahu_cons": "Naḥum",
+        "traditional": "Nahum",
+        "ot_aligned": "Nahum"
+      },
+      "Naomi": {
+        "category": "personal",
+        "transliterated": "(blank)",
+        "hyper": "(blank)",
+        "transliterated_yahu_cons": "(blank)",
+        "hyper_yahu_cons": "(blank)",
+        "traditional": "Naomi",
+        "ot_aligned": "Naomi"
+      },
+      "Naphtali": {
+        "category": "personal",
+        "transliterated": "Nepthali",
+        "hyper": "Neptali",
+        "transliterated_yahu_cons": "Nepthali",
+        "hyper_yahu_cons": "Neptali",
+        "traditional": "Naphtali",
+        "ot_aligned": "Naphtali"
+      },
+      "Nathan": {
+        "category": "personal",
+        "transliterated": "Nathan",
+        "hyper": "Natan",
+        "transliterated_yahu_cons": "Nathan",
+        "hyper_yahu_cons": "Natan",
+        "traditional": "Nathan",
+        "ot_aligned": "Nathan"
+      },
+      "Neriah": {
+        "category": "personal",
+        "transliterated": "Neriyahu",
+        "hyper": "Neriyahu",
+        "transliterated_yahu_cons": "Neriyahu",
+        "hyper_yahu_cons": "Neriyahu",
+        "traditional": "Neriah",
+        "ot_aligned": "Neriah"
+      },
+      "Nimrod": {
+        "category": "personal",
+        "transliterated": "Nemrod",
+        "hyper": "Nemrod",
+        "transliterated_yahu_cons": "Nemrod",
+        "hyper_yahu_cons": "Nemrod",
+        "traditional": "Nimrod",
+        "ot_aligned": "Nimrod"
+      },
+      "Noah": {
+        "category": "personal",
+        "transliterated": "Noehh",
+        "hyper": "Noeḥ",
+        "transliterated_yahu_cons": "Noehh",
+        "hyper_yahu_cons": "Noeḥ",
+        "traditional": "Noah",
+        "ot_aligned": "Noah"
+      },
+      "Obed": {
+        "category": "personal",
+        "transliterated": "Obed",
+        "hyper": "ʿObed",
+        "transliterated_yahu_cons": "Obed",
+        "hyper_yahu_cons": "ʿObed",
+        "traditional": "Obed",
+        "ot_aligned": "Obed"
+      },
+      "Omri": {
+        "category": "personal",
+        "transliterated": "(blank)",
+        "hyper": "Ghomri?? (https://www.academia.edu/30702040/A_Historical_Research_of_the_Ten_Tribes_Scattered_Into_the_Nations_Part_6)",
+        "transliterated_yahu_cons": "(blank)",
+        "hyper_yahu_cons": "Ghomri?? (https://www.academia.edu/30702040/A_Historical_Research_of_the_Ten_Tribes_Scattered_Into_the_Nations_Part_6)",
+        "traditional": "(blank)",
+        "ot_aligned": "Omri"
+      },
+      "Peleg": {
+        "category": "personal",
+        "transliterated": "Paleg",
+        "hyper": "Paleg",
+        "transliterated_yahu_cons": "Paleg",
+        "hyper_yahu_cons": "Paleg",
+        "traditional": "Peleg",
+        "ot_aligned": "Peleg"
+      },
+      "Penuel": {
+        "category": "personal",
+        "transliterated": "Panuel",
+        "hyper": "Panuʾel",
+        "transliterated_yahu_cons": "Panuel",
+        "hyper_yahu_cons": "Panuʾel",
+        "traditional": "Penuel",
+        "ot_aligned": "Penuel"
+      },
+      "Perez": {
+        "category": "personal",
+        "transliterated": "Paretz",
+        "hyper": "Paretz",
+        "transliterated_yahu_cons": "Paretz",
+        "hyper_yahu_cons": "Paretz",
+        "traditional": "Perez",
+        "ot_aligned": "Perez"
+      },
+      "Philip": {
+        "category": "personal",
+        "transliterated": "Philippos",
+        "hyper": "Philippos",
+        "transliterated_yahu_cons": "Philippos",
+        "hyper_yahu_cons": "Philippos",
+        "traditional": "Philip",
+        "ot_aligned": "Philip"
+      },
+      "Pilate": {
+        "category": "personal",
+        "transliterated": "Pilatus",
+        "hyper": "Pilatus",
+        "transliterated_yahu_cons": "Pilatus",
+        "hyper_yahu_cons": "Pilatus",
+        "traditional": "Pilate",
+        "ot_aligned": "Pilate"
+      },
+      "Pontius": {
+        "category": "personal",
+        "transliterated": "Pontius",
+        "hyper": "Pontius",
+        "transliterated_yahu_cons": "Pontius",
+        "hyper_yahu_cons": "Pontius",
+        "traditional": "Pontius",
+        "ot_aligned": "Pontius"
+      },
+      "Potiphar": {
+        "category": "personal",
+        "transliterated": "(blank)",
+        "hyper": "(blank)",
+        "transliterated_yahu_cons": "(blank)",
+        "hyper_yahu_cons": "(blank)",
+        "traditional": "Potiphar",
+        "ot_aligned": "Potiphar"
+      },
+      "Quirinius": {
+        "category": "personal",
+        "transliterated": "Quirinius",
+        "hyper": "Ḳuirinius",
+        "transliterated_yahu_cons": "Quirinius",
+        "hyper_yahu_cons": "Ḳuirinius",
+        "traditional": "Quirinius",
+        "ot_aligned": "Quirinius"
+      },
+      "Rachel": {
+        "category": "personal",
+        "transliterated": "Rakhel",
+        "hyper": "Rakhel",
+        "transliterated_yahu_cons": "Rakhel",
+        "hyper_yahu_cons": "Rakhel",
+        "traditional": "Rachel",
+        "ot_aligned": "Rachel"
+      },
+      "Rahhab9": {
+        "category": "personal",
+        "transliterated": "Rakhab",
+        "hyper": "Rakhab",
+        "transliterated_yahu_cons": "Rakhab",
+        "hyper_yahu_cons": "Rakhab",
+        "traditional": "Rahab",
+        "ot_aligned": "Rahhab"
+      },
+      "Rahhab": {
+        "category": "personal",
+        "transliterated": "Rahhab",
+        "hyper": "Raḥab",
+        "transliterated_yahu_cons": "Rahhab",
+        "hyper_yahu_cons": "Raḥab",
+        "traditional": "Rahhab",
+        "ot_aligned": "Rahhab"
+      },
+      "Ram": {
+        "category": "personal",
+        "transliterated": "Ram",
+        "hyper": "Ram",
+        "transliterated_yahu_cons": "Ram",
+        "hyper_yahu_cons": "Ram",
+        "traditional": "Ram",
+        "ot_aligned": "Ram"
+      },
+      "Rebekah": {
+        "category": "personal",
+        "transliterated": "(blank)",
+        "hyper": "(blank)",
+        "transliterated_yahu_cons": "(blank)",
+        "hyper_yahu_cons": "(blank)",
+        "traditional": "Rebekah",
+        "ot_aligned": "Rebekah"
+      },
+      "Rehoboam": {
+        "category": "personal",
+        "transliterated": "Rehhobam",
+        "hyper": "Reḥobʿam",
+        "transliterated_yahu_cons": "Rehhobam",
+        "hyper_yahu_cons": "Reḥobʿam",
+        "traditional": "Rehoboam",
+        "ot_aligned": "Rehoboam"
+      },
+      "Resa": {
+        "category": "personal",
+        "transliterated": "Resa",
+        "hyper": "Resa",
+        "transliterated_yahu_cons": "Resa",
+        "hyper_yahu_cons": "Resa",
+        "traditional": "Resa",
+        "ot_aligned": "Resa"
+      },
+      "Reu": {
+        "category": "personal",
+        "transliterated": "Raghu",
+        "hyper": "Raghu",
+        "transliterated_yahu_cons": "Raghu",
+        "hyper_yahu_cons": "Raghu",
+        "traditional": "Reu",
+        "ot_aligned": "Reu"
+      },
+      "Reuben": {
+        "category": "personal",
+        "transliterated": "(blank)",
+        "hyper": "(blank)",
+        "transliterated_yahu_cons": "(blank)",
+        "hyper_yahu_cons": "(blank)",
+        "traditional": "Reuben",
+        "ot_aligned": "Reuben"
+      },
+      "Rufus": {
+        "category": "personal",
+        "transliterated": "Rufus",
+        "hyper": "Rufus",
+        "transliterated_yahu_cons": "Rufus",
+        "hyper_yahu_cons": "Rufus",
+        "traditional": "Rufus",
+        "ot_aligned": "Rufus"
+      },
+      "Ruth": {
+        "category": "personal",
+        "transliterated": "Ruth",
+        "hyper": "Rut",
+        "transliterated_yahu_cons": "Ruth",
+        "hyper_yahu_cons": "Rut",
+        "traditional": "Ruth",
+        "ot_aligned": "Ruth"
+      },
+      "Salmon": {
+        "category": "personal",
+        "transliterated": "Salmon",
+        "hyper": "Ɬalmon",
+        "transliterated_yahu_cons": "Salmon",
+        "hyper_yahu_cons": "Ɬalmon",
+        "traditional": "Salmon",
+        "ot_aligned": "Salmon"
+      },
+      "Sarah": {
+        "category": "personal",
+        "transliterated": "Sarah",
+        "hyper": "Ɬarah",
+        "transliterated_yahu_cons": "Sarah",
+        "hyper_yahu_cons": "Ɬarah",
+        "traditional": "Sarah",
+        "ot_aligned": "Sarah"
+      },
+      "Sarai": {
+        "category": "personal",
+        "transliterated": "Sarai",
+        "hyper": "Ɬarai",
+        "transliterated_yahu_cons": "Sarai",
+        "hyper_yahu_cons": "Ɬarai",
+        "traditional": "Sarai",
+        "ot_aligned": "Sarai"
+      },
+      "Seth": {
+        "category": "personal",
+        "transliterated": "Sheth",
+        "hyper": "Shet",
+        "transliterated_yahu_cons": "Sheth",
+        "hyper_yahu_cons": "Shet",
+        "traditional": "Seth",
+        "ot_aligned": "Seth"
+      },
+      "Salome": {
+        "category": "personal",
+        "transliterated": "Shalomith",
+        "hyper": "Shalomit",
+        "transliterated_yahu_cons": "Shalomith",
+        "hyper_yahu_cons": "Shalomit",
+        "traditional": "Salome",
+        "ot_aligned": "Shalomith"
+      },
+      "Shealtiel": {
+        "category": "personal",
+        "transliterated": "Shaalthiel",
+        "hyper": "Shaʾaltiʾel",
+        "transliterated_yahu_cons": "Shaalthiel",
+        "hyper_yahu_cons": "Shaʾaltiʾel",
+        "traditional": "Shealtiel",
+        "ot_aligned": "Shealtiel"
+      },
+      "Shem": {
+        "category": "personal",
+        "transliterated": "Shem",
+        "hyper": "Shem",
+        "transliterated_yahu_cons": "Shem",
+        "hyper_yahu_cons": "Shem",
+        "traditional": "Shem",
+        "ot_aligned": "Shem"
+      },
+      "Shimei": {
+        "category": "personal",
+        "transliterated": "Shemei",
+        "hyper": "Shemʿi",
+        "transliterated_yahu_cons": "Shemei",
+        "hyper_yahu_cons": "Shemʿi",
+        "traditional": "Shimei",
+        "ot_aligned": "Shimei"
+      },
+      "Simeon": {
+        "category": "personal",
+        "transliterated": "Shimeon",
+        "hyper": "Shimʿon",
+        "transliterated_yahu_cons": "Shimeon",
+        "hyper_yahu_cons": "Shimʿon",
+        "traditional": "Simeon",
+        "ot_aligned": "Simeon"
+      },
+      "Simon": {
+        "category": "personal",
+        "transliterated": "Simon",
+        "hyper": "Simon",
+        "transliterated_yahu_cons": "Simon",
+        "hyper_yahu_cons": "Simon",
+        "traditional": "Simon",
+        "ot_aligned": "Simeon"
+      },
+      "Solomon": {
+        "category": "personal",
+        "transliterated": "Shalomo",
+        "hyper": "Shalomo",
+        "transliterated_yahu_cons": "Shalomo",
+        "hyper_yahu_cons": "Shalomo",
+        "traditional": "Solomon",
+        "ot_aligned": "Solomon"
+      },
+      "Susanna": {
+        "category": "personal",
+        "transliterated": "Shushanna",
+        "hyper": "Shushanna",
+        "transliterated_yahu_cons": "Shushanna",
+        "hyper_yahu_cons": "Shushanna",
+        "traditional": "Susanna",
+        "ot_aligned": "Susanna"
+      },
+      "Tamar": {
+        "category": "personal",
+        "transliterated": "Thamar",
+        "hyper": "Tamar",
+        "transliterated_yahu_cons": "Thamar",
+        "hyper_yahu_cons": "Tamar",
+        "traditional": "Tamar",
+        "ot_aligned": "Tamar"
+      },
+      "Terah": {
+        "category": "personal",
+        "transliterated": "Tarahh",
+        "hyper": "Taraḥ",
+        "transliterated_yahu_cons": "Tarahh",
+        "hyper_yahu_cons": "Taraḥ",
+        "traditional": "Terah",
+        "ot_aligned": "Terah"
+      },
+      "Thaddaeus": {
+        "category": "personal",
+        "transliterated": "Thaddaeus",
+        "hyper": "Thaddaeus",
+        "transliterated_yahu_cons": "Thaddaeus",
+        "hyper_yahu_cons": "Thaddaeus",
+        "traditional": "Thaddaeus",
+        "ot_aligned": "Thaddaeus"
+      },
+      "Theophilus": {
+        "category": "personal",
+        "transliterated": "Theophilos",
+        "hyper": "Theophilos",
+        "transliterated_yahu_cons": "Theophilos",
+        "hyper_yahu_cons": "Theophilos",
+        "traditional": "Theophilus",
+        "ot_aligned": "Theophilus"
+      },
+      "Thomas": {
+        "category": "personal",
+        "transliterated": "Toma",
+        "hyper": "Toma",
+        "transliterated_yahu_cons": "Toma",
+        "hyper_yahu_cons": "Toma",
+        "traditional": "Thomas",
+        "ot_aligned": "Thomas"
+      },
+      "Thomas2": {
+        "category": "personal",
+        "transliterated": "Toma",
+        "hyper": "Toma",
+        "transliterated_yahu_cons": "Toma",
+        "hyper_yahu_cons": "Toma",
+        "traditional": "Thomas",
+        "ot_aligned": "Thomas"
+      },
+      "Tiberius": {
+        "category": "personal",
+        "transliterated": "Tiberius",
+        "hyper": "Tiberius",
+        "transliterated_yahu_cons": "Tiberius",
+        "hyper_yahu_cons": "Tiberius",
+        "traditional": "Tiberius",
+        "ot_aligned": "Tiberius"
+      },
+      "Uriah": {
+        "category": "personal",
+        "transliterated": "Uriyah",
+        "hyper": "Uriyah",
+        "transliterated_yahu_cons": "Uriyah",
+        "hyper_yahu_cons": "Uriyah",
+        "traditional": "Uriah",
+        "ot_aligned": "Uriah"
+      },
+      "Uzziah": {
+        "category": "personal",
+        "transliterated": "Ozziyahu",
+        "hyper": "ʿOzziyahu",
+        "transliterated_yahu_cons": "Ozziyahu",
+        "hyper_yahu_cons": "ʿOzziyahu",
+        "traditional": "Uzziah",
+        "ot_aligned": "Uzziah"
+      },
+      "Zadok": {
+        "category": "personal",
+        "transliterated": "Tzaddoq",
+        "hyper": "Tzaddoḳ",
+        "transliterated_yahu_cons": "Tzaddoq",
+        "hyper_yahu_cons": "Tzaddoḳ",
+        "traditional": "Zadok",
+        "ot_aligned": "Zadok"
+      },
+      "Zebadiah": {
+        "category": "personal",
+        "transliterated": "Zabadyahu",
+        "hyper": "Zabadyahu",
+        "transliterated_yahu_cons": "Zabadyahu",
+        "hyper_yahu_cons": "Zabadyahu",
+        "traditional": "Zebadiah",
+        "ot_aligned": "Zebadiah"
+      },
+      "Zebedee": {
+        "category": "personal",
+        "transliterated": "Zebedi",
+        "hyper": "Zebedi",
+        "transliterated_yahu_cons": "Zebedi",
+        "hyper_yahu_cons": "Zebedi",
+        "traditional": "Zebedee",
+        "ot_aligned": "Zebedee"
+      },
+      "Zebulun": {
+        "category": "personal",
+        "transliterated": "Zabulun",
+        "hyper": "Zabulun",
+        "transliterated_yahu_cons": "Zabulun",
+        "hyper_yahu_cons": "Zabulun",
+        "traditional": "Zebulun",
+        "ot_aligned": "Zebulun"
+      },
+      "Zechariah": {
+        "category": "personal",
+        "transliterated": "Zakaryahu",
+        "hyper": "Zakaryahu",
+        "transliterated_yahu_cons": "Zakaryahu",
+        "hyper_yahu_cons": "Zakaryahu",
+        "traditional": "Zechariah",
+        "ot_aligned": "Zechariah"
+      },
+      "Zerah": {
+        "category": "personal",
+        "transliterated": "Zarahh",
+        "hyper": "Zaraḥ",
+        "transliterated_yahu_cons": "Zarahh",
+        "hyper_yahu_cons": "Zaraḥ",
+        "traditional": "Zerah",
+        "ot_aligned": "Zerah"
+      },
+      "Zerubbabel": {
+        "category": "personal",
+        "transliterated": "Zorobbabel",
+        "hyper": "Zorobbabel",
+        "transliterated_yahu_cons": "Zorobbabel",
+        "hyper_yahu_cons": "Zorobbabel",
+        "traditional": "Zerubbabel",
+        "ot_aligned": "Zerubbabel"
+      },
+      "Azor": {
+        "category": "personal",
+        "transliterated": "Azor",
+        "hyper": "Azor",
+        "transliterated_yahu_cons": "Azor",
+        "hyper_yahu_cons": "Azor",
+        "traditional": "Azor",
+        "ot_aligned": "Azor"
+      },
+      "Immanuel": {
+        "category": "personal",
+        "transliterated": "Immanuel",
+        "hyper": "ʿImmanuʾel",
+        "transliterated_yahu_cons": "Immanuel",
+        "hyper_yahu_cons": "ʿImmanuʾel",
+        "traditional": "Immanuel",
+        "ot_aligned": "Immanuel"
+      },
+      "Malchus": {
+        "category": "personal",
+        "transliterated": "Malkhos",
+        "hyper": "Malkhos",
+        "transliterated_yahu_cons": "Malkhos",
+        "hyper_yahu_cons": "Malkhos",
+        "traditional": "Malchus",
+        "ot_aligned": "Malchus"
+      }
+    },
+    "transliterated": {
+      "Bar Jonah": {
+        "category": "transliterated",
+        "transliterated": "Bar Yonah",
+        "hyper": "Bar Yonah",
+        "transliterated_yahu_cons": "Bar Yonah",
+        "hyper_yahu_cons": "Bar Yonah",
+        "traditional": "Bar Jonah",
+        "ot_aligned": "Bar Jonah"
+      },
+      "Baal Zebub": {
+        "category": "transliterated",
+        "transliterated": "Baal Zebub",
+        "hyper": "Baʿal Zebub",
+        "transliterated_yahu_cons": "Baal Zebub",
+        "hyper_yahu_cons": "Baʿal Zebub",
+        "traditional": "Beelzebub",
+        "ot_aligned": "Baal Zebub"
+      },
+      "Baal Zebul": {
+        "category": "transliterated",
+        "transliterated": "Baal Zebul",
+        "hyper": "Baʿal Zebul",
+        "transliterated_yahu_cons": "Baal Zebul",
+        "hyper_yahu_cons": "Baʿal Zebul",
+        "traditional": "Beelzebul",
+        "ot_aligned": "Baal Zebul"
+      },
+      "Boanerges": {
+        "category": "transliterated",
+        "transliterated": "Boanerges",
+        "hyper": "Boanerges",
+        "transliterated_yahu_cons": "Boanerges",
+        "hyper_yahu_cons": "Boanerges",
+        "traditional": "Boanerges",
+        "ot_aligned": "Boanerges"
+      },
+      "Elohi": {
+        "category": "transliterated",
+        "transliterated": "Elohi",
+        "hyper": "Elohi",
+        "transliterated_yahu_cons": "Elohi",
+        "hyper_yahu_cons": "Elohi",
+        "traditional": "Elohi",
+        "ot_aligned": "Elohi"
+      },
+      "Eppathahh": {
+        "category": "transliterated",
+        "transliterated": "Eppathahh",
+        "hyper": "Eppathaḥ",
+        "transliterated_yahu_cons": "Eppathahh",
+        "hyper_yahu_cons": "Eppathaḥ",
+        "traditional": "Ephphatha",
+        "ot_aligned": "Eppathahh"
+      },
+      "Ge Hinnom": {
+        "category": "transliterated",
+        "transliterated": "Ge Hinnom",
+        "hyper": "Ge Hinnom",
+        "transliterated_yahu_cons": "Ge Hinnom",
+        "hyper_yahu_cons": "Ge Hinnom",
+        "traditional": "Gehenna",
+        "ot_aligned": "Ge Hinnom"
+      },
+      "Hosanna": {
+        "category": "transliterated",
+        "transliterated": "Hoshia na",
+        "hyper": "Hoshiaʿ na",
+        "transliterated_yahu_cons": "Hoshia na",
+        "hyper_yahu_cons": "Hoshiaʿ na",
+        "traditional": "Hosanna",
+        "ot_aligned": "Hosanna"
+      },
+      "Kepha": {
+        "category": "transliterated",
+        "transliterated": "Kepha",
+        "hyper": "Kepha",
+        "transliterated_yahu_cons": "Kepha",
+        "hyper_yahu_cons": "Kepha",
+        "traditional": "Cephas",
+        "ot_aligned": "Kepha"
+      },
+      "qorban": {
+        "category": "transliterated",
+        "transliterated": "qorban",
+        "hyper": "ḳorban",
+        "transliterated_yahu_cons": "qorban",
+        "hyper_yahu_cons": "ḳorban",
+        "traditional": "korban",
+        "ot_aligned": "qorban"
+      },
+      "qum": {
+        "category": "transliterated",
+        "transliterated": "qum",
+        "hyper": "ḳum",
+        "transliterated_yahu_cons": "qum",
+        "hyper_yahu_cons": "ḳum",
+        "traditional": "kum",
+        "ot_aligned": "qum"
+      },
+      "lema": {
+        "category": "transliterated",
+        "transliterated": "lema",
+        "hyper": "lema",
+        "transliterated_yahu_cons": "lema",
+        "hyper_yahu_cons": "lema",
+        "traditional": "lema",
+        "ot_aligned": "lema"
+      },
+      "Pharaoh": {
+        "category": "transliterated",
+        "transliterated": "Pharaoh",
+        "hyper": "Parʿoh",
+        "transliterated_yahu_cons": "Pharaoh",
+        "hyper_yahu_cons": "Parʿoh",
+        "traditional": "Pharaoh",
+        "ot_aligned": "Pharaoh"
+      },
+      "Passover": {
+        "category": "transliterated",
+        "transliterated": "Pasakh",
+        "hyper": "Pasakh",
+        "transliterated_yahu_cons": "Pasakh",
+        "hyper_yahu_cons": "Pasakh",
+        "traditional": "Passover",
+        "ot_aligned": "Passover"
+      },
+      "Rabbi": {
+        "category": "transliterated",
+        "transliterated": "Rabbi",
+        "hyper": "Rabbi",
+        "transliterated_yahu_cons": "Rabbi",
+        "hyper_yahu_cons": "Rabbi",
+        "traditional": "Rabbi",
+        "ot_aligned": "Rabbi"
+      },
+      "shabaqthani": {
+        "category": "transliterated",
+        "transliterated": "shabaqthani",
+        "hyper": "shabaḳthani",
+        "transliterated_yahu_cons": "shabaqthani",
+        "hyper_yahu_cons": "shabaḳthani",
+        "traditional": "shabakthani",
+        "ot_aligned": "shabaqthani"
+      },
+      "Shabbat": {
+        "category": "transliterated",
+        "transliterated": "Shabbat",
+        "hyper": "Shabbat",
+        "transliterated_yahu_cons": "Shabbat",
+        "hyper_yahu_cons": "Shabbat",
+        "traditional": "Shabbat",
+        "ot_aligned": "Shabbat"
+      },
+      "Talitha": {
+        "category": "transliterated",
+        "transliterated": "Talitha",
+        "hyper": "Ṭalitha",
+        "transliterated_yahu_cons": "Talitha",
+        "hyper_yahu_cons": "Ṭalitha",
+        "traditional": "Talitha",
+        "ot_aligned": "Talitha"
+      },
+      "the Satan": {
+        "category": "transliterated",
+        "transliterated": "the Satan",
+        "hyper": "the Ɬaṭan",
+        "transliterated_yahu_cons": "the Satan",
+        "hyper_yahu_cons": "the Ɬaṭan",
+        "traditional": "the Satan",
+        "ot_aligned": "the Satan"
+      }
+    }
+  },
   "names": {
     "Aaron": {
+      "category": "personal",
       "transliterated": "Aharon",
       "hyper": "Aharon",
       "transliterated_yahu_cons": "Aharon",
@@ -28,6 +1889,7 @@
       "ot_aligned": "Aaron"
     },
     "Abba": {
+      "category": "personal",
       "transliterated": "Abba",
       "hyper": "Abba",
       "transliterated_yahu_cons": "Abba",
@@ -36,6 +1898,7 @@
       "ot_aligned": "Abba"
     },
     "Abel": {
+      "category": "personal",
       "transliterated": "Habel",
       "hyper": "Habel",
       "transliterated_yahu_cons": "Habel",
@@ -44,6 +1907,7 @@
       "ot_aligned": "Abel"
     },
     "Abiathar": {
+      "category": "personal",
       "transliterated": "Abiyathar",
       "hyper": "Abiyatar",
       "transliterated_yahu_cons": "Abiyathar",
@@ -52,6 +1916,7 @@
       "ot_aligned": "Abiathar"
     },
     "Abihud": {
+      "category": "personal",
       "transliterated": "Abihud",
       "hyper": "Abihud",
       "transliterated_yahu_cons": "Abihud",
@@ -60,6 +1925,7 @@
       "ot_aligned": "Abihud"
     },
     "Abijah": {
+      "category": "personal",
       "transliterated": "Abiyahu",
       "hyper": "Abiyahu",
       "transliterated_yahu_cons": "Abiyahu",
@@ -68,6 +1934,7 @@
       "ot_aligned": "Abijah"
     },
     "Abimael": {
+      "category": "personal",
       "transliterated": "Abimael",
       "hyper": "Abimaʾel",
       "transliterated_yahu_cons": "Abimael",
@@ -76,6 +1943,7 @@
       "ot_aligned": "Abimael"
     },
     "Abraham": {
+      "category": "personal",
       "transliterated": "Abraham",
       "hyper": "Abraham",
       "transliterated_yahu_cons": "Abraham",
@@ -84,6 +1952,7 @@
       "ot_aligned": "Abraham"
     },
     "Abram": {
+      "category": "personal",
       "transliterated": "Abram",
       "hyper": "Abram",
       "transliterated_yahu_cons": "Abram",
@@ -92,6 +1961,7 @@
       "ot_aligned": "Abram"
     },
     "Adam": {
+      "category": "personal",
       "transliterated": "Adam",
       "hyper": "Adam",
       "transliterated_yahu_cons": "Adam",
@@ -100,6 +1970,7 @@
       "ot_aligned": "Adam"
     },
     "Admah": {
+      "category": "personal",
       "transliterated": "Admah",
       "hyper": "Admah",
       "transliterated_yahu_cons": "Admah",
@@ -108,6 +1979,7 @@
       "ot_aligned": "Admah"
     },
     "Eleazar": {
+      "category": "personal",
       "transliterated": "Elazar",
       "hyper": "Elʿazar",
       "transliterated_yahu_cons": "Elazar",
@@ -116,6 +1988,7 @@
       "ot_aligned": "Eleazar"
     },
     "Ahaz": {
+      "category": "personal",
       "transliterated": "Akhaz",
       "hyper": "Akhaz",
       "transliterated_yahu_cons": "Akhaz",
@@ -124,6 +1997,7 @@
       "ot_aligned": "Ahaz"
     },
     "Alexander": {
+      "category": "personal",
       "transliterated": "Alexandros",
       "hyper": "Alexandros",
       "transliterated_yahu_cons": "Alexandros",
@@ -132,6 +2006,7 @@
       "ot_aligned": "Alexander"
     },
     "Almodad": {
+      "category": "personal",
       "transliterated": "Almodad",
       "hyper": "Almodad",
       "transliterated_yahu_cons": "Almodad",
@@ -140,6 +2015,7 @@
       "ot_aligned": "Almodad"
     },
     "Alphaeus": {
+      "category": "personal",
       "transliterated": "Halpi",
       "hyper": "Ḥalpi",
       "transliterated_yahu_cons": "Halpi",
@@ -148,6 +2024,7 @@
       "ot_aligned": "Alphaeus"
     },
     "Amalek": {
+      "category": "personal",
       "transliterated": "Amaleq",
       "hyper": "ʿAmaleḳ",
       "transliterated_yahu_cons": "Amaleq",
@@ -156,6 +2033,7 @@
       "ot_aligned": "Amalek"
     },
     "Amminadab": {
+      "category": "personal",
       "transliterated": "Amminadab",
       "hyper": "ʿAmminadab",
       "transliterated_yahu_cons": "Amminadab",
@@ -164,6 +2042,7 @@
       "ot_aligned": "Amminadab"
     },
     "Amon": {
+      "category": "personal",
       "transliterated": "Amon",
       "hyper": "Amon",
       "transliterated_yahu_cons": "Amon",
@@ -172,6 +2051,7 @@
       "ot_aligned": "Amon"
     },
     "Amos": {
+      "category": "personal",
       "transliterated": "Amos",
       "hyper": "ʿAmos",
       "transliterated_yahu_cons": "Amos",
@@ -180,6 +2060,7 @@
       "ot_aligned": "Amos"
     },
     "Amoz": {
+      "category": "personal",
       "transliterated": "Amotz",
       "hyper": "Amotz",
       "transliterated_yahu_cons": "Amotz",
@@ -188,6 +2069,7 @@
       "ot_aligned": "Amoz"
     },
     "Andrew": {
+      "category": "personal",
       "transliterated": "Andreas",
       "hyper": "Andreas",
       "transliterated_yahu_cons": "Andreas",
@@ -196,6 +2078,7 @@
       "ot_aligned": "Andrew"
     },
     "Aner": {
+      "category": "personal",
       "transliterated": "Aner",
       "hyper": "ʿAner",
       "transliterated_yahu_cons": "Aner",
@@ -204,6 +2087,7 @@
       "ot_aligned": "Aner"
     },
     "Archelaus": {
+      "category": "personal",
       "transliterated": "Archelaus",
       "hyper": "Arkhelaos",
       "transliterated_yahu_cons": "Archelaus",
@@ -212,6 +2096,7 @@
       "ot_aligned": "Archelaus"
     },
     "Arpachshad": {
+      "category": "personal",
       "transliterated": "Arpakshad",
       "hyper": "Arpakshad",
       "transliterated_yahu_cons": "Arpakshad",
@@ -220,6 +2105,7 @@
       "ot_aligned": "Arpachshad"
     },
     "Asa": {
+      "category": "personal",
       "transliterated": "Asa",
       "hyper": "Asa",
       "transliterated_yahu_cons": "Asa",
@@ -228,6 +2114,7 @@
       "ot_aligned": "Asa"
     },
     "Asaph": {
+      "category": "personal",
       "transliterated": "Asap",
       "hyper": "Asap",
       "transliterated_yahu_cons": "Asap",
@@ -236,6 +2123,7 @@
       "ot_aligned": "Asaph"
     },
     "Asher": {
+      "category": "personal",
       "transliterated": "Asher",
       "hyper": "Asher",
       "transliterated_yahu_cons": "Asher",
@@ -244,6 +2132,7 @@
       "ot_aligned": "Asher"
     },
     "Athaliah": {
+      "category": "personal",
       "transliterated": "Ghathalyahu?",
       "hyper": "(blank)",
       "transliterated_yahu_cons": "Ghathalyahu?",
@@ -252,6 +2141,7 @@
       "ot_aligned": "Athaliah"
     },
     "Augustus": {
+      "category": "personal",
       "transliterated": "Augustus",
       "hyper": "Augustus",
       "transliterated_yahu_cons": "Augustus",
@@ -260,6 +2150,7 @@
       "ot_aligned": "Augustus"
     },
     "Bar Abba": {
+      "category": "personal",
       "transliterated": "Bar Abba",
       "hyper": "Bar Abba",
       "transliterated_yahu_cons": "Bar Abba",
@@ -268,6 +2159,7 @@
       "ot_aligned": "Bar Abba"
     },
     "Bartholomew": {
+      "category": "personal",
       "transliterated": "Bar Talmai",
       "hyper": "Bar Talmai",
       "transliterated_yahu_cons": "Bar Talmai",
@@ -276,6 +2168,7 @@
       "ot_aligned": "Bartholomew"
     },
     "Benjamin": {
+      "category": "personal",
       "transliterated": "Benyamin",
       "hyper": "Benyamin",
       "transliterated_yahu_cons": "Benyamin",
@@ -284,6 +2177,7 @@
       "ot_aligned": "Benjamin"
     },
     "Berechiah": {
+      "category": "personal",
       "transliterated": "Barakyahu",
       "hyper": "Barakyahu",
       "transliterated_yahu_cons": "Barakyahu",
@@ -292,6 +2186,7 @@
       "ot_aligned": "Berechiah"
     },
     "Boaz": {
+      "category": "personal",
       "transliterated": "Boez",
       "hyper": "Boʿez",
       "transliterated_yahu_cons": "Boez",
@@ -300,6 +2195,7 @@
       "ot_aligned": "Boaz"
     },
     "Caesar": {
+      "category": "personal",
       "transliterated": "Caesar",
       "hyper": "Caesar",
       "transliterated_yahu_cons": "Caesar",
@@ -308,6 +2204,7 @@
       "ot_aligned": "Caesar"
     },
     "Caiaphas": {
+      "category": "personal",
       "transliterated": "Qayyapa",
       "hyper": "Ḳayyapa",
       "transliterated_yahu_cons": "Qayyapa",
@@ -316,6 +2213,7 @@
       "ot_aligned": "Caiaphas"
     },
     "Cain": {
+      "category": "personal",
       "transliterated": "Qayin",
       "hyper": "Ḳayin",
       "transliterated_yahu_cons": "Qayin",
@@ -324,6 +2222,7 @@
       "ot_aligned": "Cain"
     },
     "Chuza": {
+      "category": "personal",
       "transliterated": "Khuza",
       "hyper": "Khuza",
       "transliterated_yahu_cons": "Khuza",
@@ -332,6 +2231,7 @@
       "ot_aligned": "Chuza"
     },
     "Dan": {
+      "category": "personal",
       "transliterated": "Dan",
       "hyper": "Dan",
       "transliterated_yahu_cons": "Dan",
@@ -340,6 +2240,7 @@
       "ot_aligned": "Dan"
     },
     "David": {
+      "category": "personal",
       "transliterated": "David",
       "hyper": "Dawid",
       "transliterated_yahu_cons": "David",
@@ -348,6 +2249,7 @@
       "ot_aligned": "David"
     },
     "Eber": {
+      "category": "personal",
       "transliterated": "Eber",
       "hyper": "ʿEber",
       "transliterated_yahu_cons": "Eber",
@@ -356,6 +2258,7 @@
       "ot_aligned": "Eber"
     },
     "Eli": {
+      "category": "personal",
       "transliterated": "Eli",
       "hyper": "ʿEli",
       "transliterated_yahu_cons": "Eli",
@@ -364,6 +2267,7 @@
       "ot_aligned": "Eli"
     },
     "Eliakim": {
+      "category": "personal",
       "transliterated": "Elyaqim",
       "hyper": "Elyaḳim",
       "transliterated_yahu_cons": "Elyaqim",
@@ -372,6 +2276,7 @@
       "ot_aligned": "Eliakim"
     },
     "Eliezer": {
+      "category": "personal",
       "transliterated": "Eliezer",
       "hyper": "Eliʿezer",
       "transliterated_yahu_cons": "Eliezer",
@@ -380,6 +2285,7 @@
       "ot_aligned": "Eliezer"
     },
     "Elihud": {
+      "category": "personal",
       "transliterated": "Elihud",
       "hyper": "Elihud",
       "transliterated_yahu_cons": "Elihud",
@@ -388,6 +2294,7 @@
       "ot_aligned": "Elihud"
     },
     "Elijah": {
+      "category": "personal",
       "transliterated": "Eliyahu",
       "hyper": "Eliyahu",
       "transliterated_yahu_cons": "Eliyahu",
@@ -396,6 +2303,7 @@
       "ot_aligned": "Elijah"
     },
     "Elisha": {
+      "category": "personal",
       "transliterated": "Elisha",
       "hyper": "Elishaʿ",
       "transliterated_yahu_cons": "Elisha",
@@ -404,6 +2312,7 @@
       "ot_aligned": "Elisha"
     },
     "Elishah": {
+      "category": "personal",
       "transliterated": "Elishah",
       "hyper": "Elishah",
       "transliterated_yahu_cons": "Elishah",
@@ -412,6 +2321,7 @@
       "ot_aligned": "Elishah"
     },
     "Elishua": {
+      "category": "personal",
       "transliterated": "Elishua",
       "hyper": "Elishuaʿ",
       "transliterated_yahu_cons": "Elishua",
@@ -420,6 +2330,7 @@
       "ot_aligned": "Elishua"
     },
     "Elizabeth": {
+      "category": "personal",
       "transliterated": "Elisheba",
       "hyper": "Elishebaʿ",
       "transliterated_yahu_cons": "Elisheba",
@@ -428,6 +2339,7 @@
       "ot_aligned": "Elizabeth"
     },
     "Elkanah": {
+      "category": "personal",
       "transliterated": "(blank)",
       "hyper": "(blank)",
       "transliterated_yahu_cons": "(blank)",
@@ -436,6 +2348,7 @@
       "ot_aligned": "Elkanah"
     },
     "Ellasar": {
+      "category": "personal",
       "transliterated": "Ellasar",
       "hyper": "Ellasar",
       "transliterated_yahu_cons": "Ellasar",
@@ -444,6 +2357,7 @@
       "ot_aligned": "Ellasar"
     },
     "Elmadam": {
+      "category": "personal",
       "transliterated": "Elmadam",
       "hyper": "Elmadam",
       "transliterated_yahu_cons": "Elmadam",
@@ -452,6 +2366,7 @@
       "ot_aligned": "Elmadam"
     },
     "Enoch": {
+      "category": "personal",
       "transliterated": "Hanok",
       "hyper": "Ḥanok",
       "transliterated_yahu_cons": "Hanok",
@@ -460,6 +2375,7 @@
       "ot_aligned": "Enoch"
     },
     "Enosh": {
+      "category": "personal",
       "transliterated": "Enosh",
       "hyper": "Enosh",
       "transliterated_yahu_cons": "Enosh",
@@ -468,6 +2384,7 @@
       "ot_aligned": "Enosh"
     },
     "Ephraim": {
+      "category": "personal",
       "transliterated": "(blank)",
       "hyper": "(blank)",
       "transliterated_yahu_cons": "(blank)",
@@ -476,6 +2393,7 @@
       "ot_aligned": "Ephraim"
     },
     "Esau": {
+      "category": "personal",
       "transliterated": "(blank)",
       "hyper": "(blank)",
       "transliterated_yahu_cons": "(blank)",
@@ -484,6 +2402,7 @@
       "ot_aligned": "Esau"
     },
     "Eve": {
+      "category": "personal",
       "transliterated": "Hawa",
       "hyper": "Ḥawa",
       "transliterated_yahu_cons": "Hawa",
@@ -492,6 +2411,7 @@
       "ot_aligned": "Eve"
     },
     "Gabriel": {
+      "category": "personal",
       "transliterated": "Gabriel",
       "hyper": "Gabriʾel",
       "transliterated_yahu_cons": "Gabriel",
@@ -500,6 +2420,7 @@
       "ot_aligned": "Gabriel"
     },
     "Ham": {
+      "category": "personal",
       "transliterated": "Ham",
       "hyper": "Ham",
       "transliterated_yahu_cons": "Ham",
@@ -508,6 +2429,7 @@
       "ot_aligned": "Ham"
     },
     "Hananiah": {
+      "category": "personal",
       "transliterated": "Hananyahu",
       "hyper": "Ḥananyahu",
       "transliterated_yahu_cons": "Hananyahu",
@@ -516,6 +2438,7 @@
       "ot_aligned": "Hananiah"
     },
     "Annas": {
+      "category": "personal",
       "transliterated": "Hanna",
       "hyper": "Ḥanna",
       "transliterated_yahu_cons": "Hanna",
@@ -524,6 +2447,7 @@
       "ot_aligned": "Hanna"
     },
     "Hannah": {
+      "category": "personal",
       "transliterated": "Hannah",
       "hyper": "Ḥannah",
       "transliterated_yahu_cons": "Hannah",
@@ -532,6 +2456,7 @@
       "ot_aligned": "Hannah"
     },
     "Herod": {
+      "category": "personal",
       "transliterated": "Herod",
       "hyper": "Herod",
       "transliterated_yahu_cons": "Herod",
@@ -540,6 +2465,7 @@
       "ot_aligned": "Herod"
     },
     "Herodias": {
+      "category": "personal",
       "transliterated": "Herodias",
       "hyper": "Herodias",
       "transliterated_yahu_cons": "Herodias",
@@ -548,6 +2474,7 @@
       "ot_aligned": "Herodias"
     },
     "Heth": {
+      "category": "personal",
       "transliterated": "Kheth",
       "hyper": "Khet",
       "transliterated_yahu_cons": "Kheth",
@@ -556,6 +2483,7 @@
       "ot_aligned": "Heth"
     },
     "Hezekiah": {
+      "category": "personal",
       "transliterated": "Hezqiyahu",
       "hyper": "Ḥezḳiyahu",
       "transliterated_yahu_cons": "Hezqiyahu",
@@ -564,6 +2492,7 @@
       "ot_aligned": "Hezekiah"
     },
     "Hezron": {
+      "category": "personal",
       "transliterated": "Hetzron",
       "hyper": "Ḥetzron",
       "transliterated_yahu_cons": "Hetzron",
@@ -572,6 +2501,16 @@
       "ot_aligned": "Hezron"
     },
     "Hoshea": {
+      "category": "personal",
+      "transliterated": "Hoshea",
+      "hyper": "Hosheaʿ",
+      "transliterated_yahu_cons": "Hoshea",
+      "hyper_yahu_cons": "Hosheaʿ",
+      "traditional": "Hoshea",
+      "ot_aligned": "Hoshea"
+    },
+    "personal:Hoshea": {
+      "category": "personal",
       "transliterated": "Hoshea",
       "hyper": "Hosheaʿ",
       "transliterated_yahu_cons": "Hoshea",
@@ -580,6 +2519,7 @@
       "ot_aligned": "Hoshea"
     },
     "Hul": {
+      "category": "personal",
       "transliterated": "Hul",
       "hyper": "Ḥul",
       "transliterated_yahu_cons": "Hul",
@@ -588,6 +2528,16 @@
       "ot_aligned": "Hul"
     },
     "Isaac": {
+      "category": "personal",
+      "transliterated": "Yitzhhaq",
+      "hyper": "Yitzḥaḳ",
+      "transliterated_yahu_cons": "Yitzhhaq",
+      "hyper_yahu_cons": "Yitzḥaḳ",
+      "traditional": "Isaac",
+      "ot_aligned": "Isaac"
+    },
+    "personal:Isaac": {
+      "category": "personal",
       "transliterated": "Yitzhhaq",
       "hyper": "Yitzḥaḳ",
       "transliterated_yahu_cons": "Yitzhhaq",
@@ -596,6 +2546,7 @@
       "ot_aligned": "Isaac"
     },
     "Isaiah": {
+      "category": "personal",
       "transliterated": "Yeshayahu",
       "hyper": "Yeshaʿyahu",
       "transliterated_yahu_cons": "Yeshayahu",
@@ -604,6 +2555,7 @@
       "ot_aligned": "Isaiah"
     },
     "Iscariot": {
+      "category": "personal",
       "transliterated": "Ish Qaryot",
       "hyper": "Ish Ḳaryot",
       "transliterated_yahu_cons": "Ish Qaryot",
@@ -612,6 +2564,7 @@
       "ot_aligned": "Iscariot"
     },
     "Ishmael": {
+      "category": "personal",
       "transliterated": "Yishmael",
       "hyper": "(blank)",
       "transliterated_yahu_cons": "Yishmael",
@@ -620,6 +2573,7 @@
       "ot_aligned": "Ishmael"
     },
     "Israel": {
+      "category": "personal",
       "transliterated": "Yisrael",
       "hyper": "Yiɬraʾel",
       "transliterated_yahu_cons": "Yisrael",
@@ -628,6 +2582,7 @@
       "ot_aligned": "Israel"
     },
     "Jabal": {
+      "category": "personal",
       "transliterated": "Yobel",
       "hyper": "Yobel",
       "transliterated_yahu_cons": "Yobel",
@@ -636,6 +2591,7 @@
       "ot_aligned": "Jabal"
     },
     "Jacob9": {
+      "category": "personal",
       "transliterated": "Yaqobos",
       "hyper": "Yakobos",
       "transliterated_yahu_cons": "Yaqobos",
@@ -644,6 +2600,7 @@
       "ot_aligned": "Jacob"
     },
     "Jacob": {
+      "category": "personal",
       "transliterated": "Yaqob",
       "hyper": "Yaʿḳob",
       "transliterated_yahu_cons": "Yaqob",
@@ -652,6 +2609,16 @@
       "ot_aligned": "Jacob"
     },
     "Jair": {
+      "category": "personal",
+      "transliterated": "Yair",
+      "hyper": "Yair",
+      "transliterated_yahu_cons": "Yair",
+      "hyper_yahu_cons": "Yair",
+      "traditional": "Jair",
+      "ot_aligned": "Jair"
+    },
+    "personal:Jair": {
+      "category": "personal",
       "transliterated": "Yair",
       "hyper": "Yaʿir",
       "transliterated_yahu_cons": "Yair",
@@ -660,6 +2627,7 @@
       "ot_aligned": "Jair"
     },
     "Japheth": {
+      "category": "personal",
       "transliterated": "Yapeth",
       "hyper": "Yapet",
       "transliterated_yahu_cons": "Yapeth",
@@ -668,6 +2636,7 @@
       "ot_aligned": "Japheth"
     },
     "Jared": {
+      "category": "personal",
       "transliterated": "Yared",
       "hyper": "Yared",
       "transliterated_yahu_cons": "Yared",
@@ -676,6 +2645,7 @@
       "ot_aligned": "Jared"
     },
     "Jeconiah": {
+      "category": "personal",
       "transliterated": "Yekonyahu",
       "hyper": "Yekonyahu",
       "transliterated_yahu_cons": "Yekonyahu",
@@ -684,6 +2654,7 @@
       "ot_aligned": "Jeconiah"
     },
     "Jehoram": {
+      "category": "personal",
       "transliterated": "Yehoram",
       "hyper": "Yehoram",
       "transliterated_yahu_cons": "Yahuram",
@@ -692,6 +2663,7 @@
       "ot_aligned": "Jehoram"
     },
     "Jehoshaphat": {
+      "category": "personal",
       "transliterated": "Yehoshapat",
       "hyper": "Yehoshapaṭ",
       "transliterated_yahu_cons": "Yahushapat",
@@ -700,6 +2672,7 @@
       "ot_aligned": "Jehoshaphat"
     },
     "Jeremiah": {
+      "category": "personal",
       "transliterated": "Yeremyahu",
       "hyper": "Yeremyahu",
       "transliterated_yahu_cons": "Yeremyahu",
@@ -708,6 +2681,7 @@
       "ot_aligned": "Jeremiah"
     },
     "Jesse": {
+      "category": "personal",
       "transliterated": "Yeshai",
       "hyper": "Yeshai",
       "transliterated_yahu_cons": "Yeshai",
@@ -716,6 +2690,7 @@
       "ot_aligned": "Jesse"
     },
     "Joanna": {
+      "category": "personal",
       "transliterated": "Yehohhannah",
       "hyper": "Yahuḥannah",
       "transliterated_yahu_cons": "Yahuhhannah",
@@ -724,6 +2699,7 @@
       "ot_aligned": "Joanna"
     },
     "Jobab": {
+      "category": "personal",
       "transliterated": "Yobab",
       "hyper": "Yobab",
       "transliterated_yahu_cons": "Yobab",
@@ -732,6 +2708,7 @@
       "ot_aligned": "Jobab"
     },
     "Joda": {
+      "category": "personal",
       "transliterated": "Yoda",
       "hyper": "Yoda",
       "transliterated_yahu_cons": "Yoda",
@@ -740,6 +2717,7 @@
       "ot_aligned": "Joda"
     },
     "Johannan": {
+      "category": "personal",
       "transliterated": "Yehohhannan",
       "hyper": "Yehoḥannan",
       "transliterated_yahu_cons": "Yahuhhannan",
@@ -748,6 +2726,7 @@
       "ot_aligned": "Johannan"
     },
     "John": {
+      "category": "personal",
       "transliterated": "Yehohhannan",
       "hyper": "Yehoḥannan",
       "transliterated_yahu_cons": "Yahuhhannan",
@@ -756,6 +2735,7 @@
       "ot_aligned": "Johannan"
     },
     "Joktan": {
+      "category": "personal",
       "transliterated": "Yeqtan",
       "hyper": "Yeḳṭan",
       "transliterated_yahu_cons": "Yeqtan",
@@ -764,6 +2744,7 @@
       "ot_aligned": "Joktan"
     },
     "Jonah": {
+      "category": "personal",
       "transliterated": "Yonah",
       "hyper": "Yonah",
       "transliterated_yahu_cons": "Yonah",
@@ -772,6 +2753,7 @@
       "ot_aligned": "Jonah"
     },
     "Jonam": {
+      "category": "personal",
       "transliterated": "Yonam",
       "hyper": "Yonam",
       "transliterated_yahu_cons": "Yonam",
@@ -780,6 +2762,7 @@
       "ot_aligned": "Jonam"
     },
     "Joram": {
+      "category": "personal",
       "transliterated": "Yehoram",
       "hyper": "Yehoram",
       "transliterated_yahu_cons": "Yahuram",
@@ -788,6 +2771,7 @@
       "ot_aligned": "Joram"
     },
     "Josech": {
+      "category": "personal",
       "transliterated": "Yosekh",
       "hyper": "Yosekh",
       "transliterated_yahu_cons": "Yosekh",
@@ -796,6 +2780,7 @@
       "ot_aligned": "Josech"
     },
     "Joey": {
+      "category": "personal",
       "transliterated": "Yose",
       "hyper": "Yose",
       "transliterated_yahu_cons": "Yose",
@@ -804,6 +2789,7 @@
       "ot_aligned": "Joey"
     },
     "Joseph": {
+      "category": "personal",
       "transliterated": "Yosep",
       "hyper": "Yosep",
       "transliterated_yahu_cons": "Yosep",
@@ -812,6 +2798,7 @@
       "ot_aligned": "Joseph"
     },
     "Joshua9": {
+      "category": "personal",
       "transliterated": "Yeshua",
       "hyper": "Yeshuʿ",
       "transliterated_yahu_cons": "Yeshua",
@@ -820,6 +2807,7 @@
       "ot_aligned": "Joshua"
     },
     "Jesus": {
+      "category": "personal",
       "transliterated": "Yeshua",
       "hyper": "Yeshuʿ",
       "transliterated_yahu_cons": "Yeshua",
@@ -828,6 +2816,7 @@
       "ot_aligned": "Joshua"
     },
     "Joshua": {
+      "category": "personal",
       "transliterated": "Yehoshua",
       "hyper": "Yehoshuʿ",
       "transliterated_yahu_cons": "Yahushua",
@@ -836,6 +2825,7 @@
       "ot_aligned": "Joshua"
     },
     "Josiah": {
+      "category": "personal",
       "transliterated": "Yoshiyahu",
       "hyper": "Yoshiyahu",
       "transliterated_yahu_cons": "Yoshiyahu",
@@ -844,6 +2834,7 @@
       "ot_aligned": "Josiah"
     },
     "Jotham": {
+      "category": "personal",
       "transliterated": "Yotham",
       "hyper": "Yotam",
       "transliterated_yahu_cons": "Yahutham",
@@ -852,6 +2843,7 @@
       "ot_aligned": "Jotham"
     },
     "Jubal": {
+      "category": "personal",
       "transliterated": "Yubal",
       "hyper": "Yubal",
       "transliterated_yahu_cons": "Yubal",
@@ -860,6 +2852,7 @@
       "ot_aligned": "Jubal"
     },
     "Judah": {
+      "category": "personal",
       "transliterated": "Yehudah",
       "hyper": "Yehudah",
       "transliterated_yahu_cons": "Yehudah",
@@ -868,6 +2861,7 @@
       "ot_aligned": "Judah"
     },
     "Judith": {
+      "category": "personal",
       "transliterated": "(blank)",
       "hyper": "(blank)",
       "transliterated_yahu_cons": "(blank)",
@@ -876,6 +2870,7 @@
       "ot_aligned": "Judith"
     },
     "Kenan": {
+      "category": "personal",
       "transliterated": "Qaynan",
       "hyper": "Ḳaynan",
       "transliterated_yahu_cons": "Qaynan",
@@ -884,6 +2879,7 @@
       "ot_aligned": "Kenan"
     },
     "Kham": {
+      "category": "personal",
       "transliterated": "Kham",
       "hyper": "Kham",
       "transliterated_yahu_cons": "Kham",
@@ -892,6 +2888,7 @@
       "ot_aligned": "Kham"
     },
     "Lamech": {
+      "category": "personal",
       "transliterated": "Lamek",
       "hyper": "Lamek",
       "transliterated_yahu_cons": "Lamek",
@@ -900,6 +2897,7 @@
       "ot_aligned": "Lamech"
     },
     "Levi": {
+      "category": "personal",
       "transliterated": "Levi",
       "hyper": "Lewi",
       "transliterated_yahu_cons": "Levi",
@@ -908,6 +2906,7 @@
       "ot_aligned": "Levi"
     },
     "Lot": {
+      "category": "personal",
       "transliterated": "Lot",
       "hyper": "Loṭ",
       "transliterated_yahu_cons": "Lot",
@@ -916,6 +2915,7 @@
       "ot_aligned": "Lot"
     },
     "Mahalalel": {
+      "category": "personal",
       "transliterated": "Mahalalel",
       "hyper": "Mahalalel",
       "transliterated_yahu_cons": "Mahalalel",
@@ -924,6 +2924,7 @@
       "ot_aligned": "Mahalalel"
     },
     "Manasseh": {
+      "category": "personal",
       "transliterated": "Manassheh",
       "hyper": "Manassheh",
       "transliterated_yahu_cons": "Manassheh",
@@ -932,6 +2933,7 @@
       "ot_aligned": "Manasseh"
     },
     "Mattathah": {
+      "category": "personal",
       "transliterated": "Mattathah",
       "hyper": "Mattatah",
       "transliterated_yahu_cons": "Mattathah",
@@ -940,6 +2942,7 @@
       "ot_aligned": "Mattathah"
     },
     "Matthan": {
+      "category": "personal",
       "transliterated": "Matthan",
       "hyper": "Mattan",
       "transliterated_yahu_cons": "Matthan",
@@ -948,6 +2951,7 @@
       "ot_aligned": "Matthan"
     },
     "Matthat": {
+      "category": "personal",
       "transliterated": "Matthat",
       "hyper": "Mattat",
       "transliterated_yahu_cons": "Matthat",
@@ -956,6 +2960,7 @@
       "ot_aligned": "Matthat"
     },
     "Matthew": {
+      "category": "personal",
       "transliterated": "Mattayahu",
       "hyper": "Mattayahu",
       "transliterated_yahu_cons": "Mattayahu",
@@ -964,6 +2969,7 @@
       "ot_aligned": "Matthew"
     },
     "Mattithiah": {
+      "category": "personal",
       "transliterated": "Mattathyahu",
       "hyper": "Mattatyahu",
       "transliterated_yahu_cons": "Mattathyahu",
@@ -972,6 +2978,7 @@
       "ot_aligned": "Mattithiah"
     },
     "Melchi": {
+      "category": "personal",
       "transliterated": "Melki",
       "hyper": "Melki",
       "transliterated_yahu_cons": "Melki",
@@ -980,6 +2987,7 @@
       "ot_aligned": "Melchi"
     },
     "Melchizedek": {
+      "category": "personal",
       "transliterated": "Malkitzedeq",
       "hyper": "Malkitzedeḳ",
       "transliterated_yahu_cons": "Malkitzedeq",
@@ -988,6 +2996,7 @@
       "ot_aligned": "Melchizedek"
     },
     "Methuselah": {
+      "category": "personal",
       "transliterated": "Mathushelahh",
       "hyper": "Metushelaḥ",
       "transliterated_yahu_cons": "Mathushelahh",
@@ -996,6 +3005,7 @@
       "ot_aligned": "Methuselah"
     },
     "Methushael": {
+      "category": "personal",
       "transliterated": "Mathushael",
       "hyper": "Metushaʾel",
       "transliterated_yahu_cons": "Mathushael",
@@ -1004,6 +3014,7 @@
       "ot_aligned": "Methushael"
     },
     "Milcah": {
+      "category": "personal",
       "transliterated": "Melkah",
       "hyper": "Melkah",
       "transliterated_yahu_cons": "Melkah",
@@ -1012,6 +3023,7 @@
       "ot_aligned": "Milcah"
     },
     "Miriam9": {
+      "category": "personal",
       "transliterated": "Maryam",
       "hyper": "Maryam",
       "transliterated_yahu_cons": "Maryam",
@@ -1020,6 +3032,7 @@
       "ot_aligned": "Miriam"
     },
     "Naaman": {
+      "category": "personal",
       "transliterated": "Naiman",
       "hyper": "Naʿiman",
       "transliterated_yahu_cons": "Naiman",
@@ -1028,6 +3041,7 @@
       "ot_aligned": "Naaman"
     },
     "Nahor": {
+      "category": "personal",
       "transliterated": "Nakhor",
       "hyper": "Nakhor",
       "transliterated_yahu_cons": "Nakhor",
@@ -1036,6 +3050,7 @@
       "ot_aligned": "Nahor"
     },
     "Nahshon": {
+      "category": "personal",
       "transliterated": "Nahhshon",
       "hyper": "Naḥshon",
       "transliterated_yahu_cons": "Nahhshon",
@@ -1044,6 +3059,7 @@
       "ot_aligned": "Nahshon"
     },
     "Nahum": {
+      "category": "personal",
       "transliterated": "Nahhum",
       "hyper": "Naḥum",
       "transliterated_yahu_cons": "Nahhum",
@@ -1052,6 +3068,7 @@
       "ot_aligned": "Nahum"
     },
     "Naomi": {
+      "category": "personal",
       "transliterated": "(blank)",
       "hyper": "(blank)",
       "transliterated_yahu_cons": "(blank)",
@@ -1060,6 +3077,7 @@
       "ot_aligned": "Naomi"
     },
     "Naphtali": {
+      "category": "personal",
       "transliterated": "Nepthali",
       "hyper": "Neptali",
       "transliterated_yahu_cons": "Nepthali",
@@ -1068,6 +3086,7 @@
       "ot_aligned": "Naphtali"
     },
     "Nathan": {
+      "category": "personal",
       "transliterated": "Nathan",
       "hyper": "Natan",
       "transliterated_yahu_cons": "Nathan",
@@ -1076,6 +3095,7 @@
       "ot_aligned": "Nathan"
     },
     "Neriah": {
+      "category": "personal",
       "transliterated": "Neriyahu",
       "hyper": "Neriyahu",
       "transliterated_yahu_cons": "Neriyahu",
@@ -1084,6 +3104,7 @@
       "ot_aligned": "Neriah"
     },
     "Nimrod": {
+      "category": "personal",
       "transliterated": "Nemrod",
       "hyper": "Nemrod",
       "transliterated_yahu_cons": "Nemrod",
@@ -1092,6 +3113,7 @@
       "ot_aligned": "Nimrod"
     },
     "Noah": {
+      "category": "personal",
       "transliterated": "Noehh",
       "hyper": "Noeḥ",
       "transliterated_yahu_cons": "Noehh",
@@ -1100,6 +3122,7 @@
       "ot_aligned": "Noah"
     },
     "Obed": {
+      "category": "personal",
       "transliterated": "Obed",
       "hyper": "ʿObed",
       "transliterated_yahu_cons": "Obed",
@@ -1108,6 +3131,7 @@
       "ot_aligned": "Obed"
     },
     "Omri": {
+      "category": "personal",
       "transliterated": "(blank)",
       "hyper": "Ghomri?? (https://www.academia.edu/30702040/A_Historical_Research_of_the_Ten_Tribes_Scattered_Into_the_Nations_Part_6)",
       "transliterated_yahu_cons": "(blank)",
@@ -1116,6 +3140,7 @@
       "ot_aligned": "Omri"
     },
     "Peleg": {
+      "category": "personal",
       "transliterated": "Paleg",
       "hyper": "Paleg",
       "transliterated_yahu_cons": "Paleg",
@@ -1124,6 +3149,7 @@
       "ot_aligned": "Peleg"
     },
     "Penuel": {
+      "category": "personal",
       "transliterated": "Panuel",
       "hyper": "Panuʾel",
       "transliterated_yahu_cons": "Panuel",
@@ -1132,6 +3158,7 @@
       "ot_aligned": "Penuel"
     },
     "Perez": {
+      "category": "personal",
       "transliterated": "Paretz",
       "hyper": "Paretz",
       "transliterated_yahu_cons": "Paretz",
@@ -1140,6 +3167,7 @@
       "ot_aligned": "Perez"
     },
     "Philip": {
+      "category": "personal",
       "transliterated": "Philippos",
       "hyper": "Philippos",
       "transliterated_yahu_cons": "Philippos",
@@ -1148,6 +3176,7 @@
       "ot_aligned": "Philip"
     },
     "Pilate": {
+      "category": "personal",
       "transliterated": "Pilatus",
       "hyper": "Pilatus",
       "transliterated_yahu_cons": "Pilatus",
@@ -1156,6 +3185,7 @@
       "ot_aligned": "Pilate"
     },
     "Pontius": {
+      "category": "personal",
       "transliterated": "Pontius",
       "hyper": "Pontius",
       "transliterated_yahu_cons": "Pontius",
@@ -1164,6 +3194,7 @@
       "ot_aligned": "Pontius"
     },
     "Potiphar": {
+      "category": "personal",
       "transliterated": "(blank)",
       "hyper": "(blank)",
       "transliterated_yahu_cons": "(blank)",
@@ -1172,6 +3203,7 @@
       "ot_aligned": "Potiphar"
     },
     "Quirinius": {
+      "category": "personal",
       "transliterated": "Quirinius",
       "hyper": "Ḳuirinius",
       "transliterated_yahu_cons": "Quirinius",
@@ -1180,6 +3212,7 @@
       "ot_aligned": "Quirinius"
     },
     "Rachel": {
+      "category": "personal",
       "transliterated": "Rakhel",
       "hyper": "Rakhel",
       "transliterated_yahu_cons": "Rakhel",
@@ -1188,6 +3221,7 @@
       "ot_aligned": "Rachel"
     },
     "Rahhab9": {
+      "category": "personal",
       "transliterated": "Rakhab",
       "hyper": "Rakhab",
       "transliterated_yahu_cons": "Rakhab",
@@ -1196,6 +3230,7 @@
       "ot_aligned": "Rahhab"
     },
     "Rahhab": {
+      "category": "personal",
       "transliterated": "Rahhab",
       "hyper": "Raḥab",
       "transliterated_yahu_cons": "Rahhab",
@@ -1204,6 +3239,7 @@
       "ot_aligned": "Rahhab"
     },
     "Ram": {
+      "category": "personal",
       "transliterated": "Ram",
       "hyper": "Ram",
       "transliterated_yahu_cons": "Ram",
@@ -1212,6 +3248,7 @@
       "ot_aligned": "Ram"
     },
     "Rebekah": {
+      "category": "personal",
       "transliterated": "(blank)",
       "hyper": "(blank)",
       "transliterated_yahu_cons": "(blank)",
@@ -1220,6 +3257,7 @@
       "ot_aligned": "Rebekah"
     },
     "Rehoboam": {
+      "category": "personal",
       "transliterated": "Rehhobam",
       "hyper": "Reḥobʿam",
       "transliterated_yahu_cons": "Rehhobam",
@@ -1228,6 +3266,7 @@
       "ot_aligned": "Rehoboam"
     },
     "Resa": {
+      "category": "personal",
       "transliterated": "Resa",
       "hyper": "Resa",
       "transliterated_yahu_cons": "Resa",
@@ -1236,6 +3275,7 @@
       "ot_aligned": "Resa"
     },
     "Reu": {
+      "category": "personal",
       "transliterated": "Raghu",
       "hyper": "Raghu",
       "transliterated_yahu_cons": "Raghu",
@@ -1244,6 +3284,7 @@
       "ot_aligned": "Reu"
     },
     "Reuben": {
+      "category": "personal",
       "transliterated": "(blank)",
       "hyper": "(blank)",
       "transliterated_yahu_cons": "(blank)",
@@ -1252,6 +3293,7 @@
       "ot_aligned": "Reuben"
     },
     "Rufus": {
+      "category": "personal",
       "transliterated": "Rufus",
       "hyper": "Rufus",
       "transliterated_yahu_cons": "Rufus",
@@ -1260,6 +3302,7 @@
       "ot_aligned": "Rufus"
     },
     "Ruth": {
+      "category": "personal",
       "transliterated": "Ruth",
       "hyper": "Rut",
       "transliterated_yahu_cons": "Ruth",
@@ -1268,6 +3311,16 @@
       "ot_aligned": "Ruth"
     },
     "Salmon": {
+      "category": "personal",
+      "transliterated": "Salmon",
+      "hyper": "Ɬalmon",
+      "transliterated_yahu_cons": "Salmon",
+      "hyper_yahu_cons": "Ɬalmon",
+      "traditional": "Salmon",
+      "ot_aligned": "Salmon"
+    },
+    "personal:Salmon": {
+      "category": "personal",
       "transliterated": "Salmon",
       "hyper": "Ɬalmon",
       "transliterated_yahu_cons": "Salmon",
@@ -1276,6 +3329,7 @@
       "ot_aligned": "Salmon"
     },
     "Sarah": {
+      "category": "personal",
       "transliterated": "Sarah",
       "hyper": "Ɬarah",
       "transliterated_yahu_cons": "Sarah",
@@ -1284,6 +3338,7 @@
       "ot_aligned": "Sarah"
     },
     "Sarai": {
+      "category": "personal",
       "transliterated": "Sarai",
       "hyper": "Ɬarai",
       "transliterated_yahu_cons": "Sarai",
@@ -1292,6 +3347,7 @@
       "ot_aligned": "Sarai"
     },
     "Seth": {
+      "category": "personal",
       "transliterated": "Sheth",
       "hyper": "Shet",
       "transliterated_yahu_cons": "Sheth",
@@ -1300,6 +3356,7 @@
       "ot_aligned": "Seth"
     },
     "Salome": {
+      "category": "personal",
       "transliterated": "Shalomith",
       "hyper": "Shalomit",
       "transliterated_yahu_cons": "Shalomith",
@@ -1308,6 +3365,7 @@
       "ot_aligned": "Shalomith"
     },
     "Shealtiel": {
+      "category": "personal",
       "transliterated": "Shaalthiel",
       "hyper": "Shaʾaltiʾel",
       "transliterated_yahu_cons": "Shaalthiel",
@@ -1316,6 +3374,7 @@
       "ot_aligned": "Shealtiel"
     },
     "Shem": {
+      "category": "personal",
       "transliterated": "Shem",
       "hyper": "Shem",
       "transliterated_yahu_cons": "Shem",
@@ -1324,6 +3383,7 @@
       "ot_aligned": "Shem"
     },
     "Shimei": {
+      "category": "personal",
       "transliterated": "Shemei",
       "hyper": "Shemʿi",
       "transliterated_yahu_cons": "Shemei",
@@ -1332,6 +3392,7 @@
       "ot_aligned": "Shimei"
     },
     "Simeon": {
+      "category": "personal",
       "transliterated": "Shimeon",
       "hyper": "Shimʿon",
       "transliterated_yahu_cons": "Shimeon",
@@ -1340,6 +3401,7 @@
       "ot_aligned": "Simeon"
     },
     "Simon": {
+      "category": "personal",
       "transliterated": "Simon",
       "hyper": "Simon",
       "transliterated_yahu_cons": "Simon",
@@ -1348,6 +3410,7 @@
       "ot_aligned": "Simeon"
     },
     "Solomon": {
+      "category": "personal",
       "transliterated": "Shalomo",
       "hyper": "Shalomo",
       "transliterated_yahu_cons": "Shalomo",
@@ -1356,6 +3419,7 @@
       "ot_aligned": "Solomon"
     },
     "Susanna": {
+      "category": "personal",
       "transliterated": "Shushanna",
       "hyper": "Shushanna",
       "transliterated_yahu_cons": "Shushanna",
@@ -1364,6 +3428,7 @@
       "ot_aligned": "Susanna"
     },
     "Tamar": {
+      "category": "personal",
       "transliterated": "Thamar",
       "hyper": "Tamar",
       "transliterated_yahu_cons": "Thamar",
@@ -1372,6 +3437,7 @@
       "ot_aligned": "Tamar"
     },
     "Terah": {
+      "category": "personal",
       "transliterated": "Tarahh",
       "hyper": "Taraḥ",
       "transliterated_yahu_cons": "Tarahh",
@@ -1380,6 +3446,7 @@
       "ot_aligned": "Terah"
     },
     "Thaddaeus": {
+      "category": "personal",
       "transliterated": "Thaddaeus",
       "hyper": "Thaddaeus",
       "transliterated_yahu_cons": "Thaddaeus",
@@ -1388,6 +3455,7 @@
       "ot_aligned": "Thaddaeus"
     },
     "Theophilus": {
+      "category": "personal",
       "transliterated": "Theophilos",
       "hyper": "Theophilos",
       "transliterated_yahu_cons": "Theophilos",
@@ -1396,6 +3464,7 @@
       "ot_aligned": "Theophilus"
     },
     "Thomas": {
+      "category": "personal",
       "transliterated": "Toma",
       "hyper": "Toma",
       "transliterated_yahu_cons": "Toma",
@@ -1404,6 +3473,7 @@
       "ot_aligned": "Thomas"
     },
     "Thomas2": {
+      "category": "personal",
       "transliterated": "Toma",
       "hyper": "Toma",
       "transliterated_yahu_cons": "Toma",
@@ -1412,6 +3482,7 @@
       "ot_aligned": "Thomas"
     },
     "Tiberius": {
+      "category": "personal",
       "transliterated": "Tiberius",
       "hyper": "Tiberius",
       "transliterated_yahu_cons": "Tiberius",
@@ -1420,6 +3491,7 @@
       "ot_aligned": "Tiberius"
     },
     "Uriah": {
+      "category": "personal",
       "transliterated": "Uriyah",
       "hyper": "Uriyah",
       "transliterated_yahu_cons": "Uriyah",
@@ -1428,6 +3500,7 @@
       "ot_aligned": "Uriah"
     },
     "Uzziah": {
+      "category": "personal",
       "transliterated": "Ozziyahu",
       "hyper": "ʿOzziyahu",
       "transliterated_yahu_cons": "Ozziyahu",
@@ -1436,6 +3509,7 @@
       "ot_aligned": "Uzziah"
     },
     "Zadok": {
+      "category": "personal",
       "transliterated": "Tzaddoq",
       "hyper": "Tzaddoḳ",
       "transliterated_yahu_cons": "Tzaddoq",
@@ -1444,6 +3518,7 @@
       "ot_aligned": "Zadok"
     },
     "Zebadiah": {
+      "category": "personal",
       "transliterated": "Zabadyahu",
       "hyper": "Zabadyahu",
       "transliterated_yahu_cons": "Zabadyahu",
@@ -1452,6 +3527,7 @@
       "ot_aligned": "Zebadiah"
     },
     "Zebedee": {
+      "category": "personal",
       "transliterated": "Zebedi",
       "hyper": "Zebedi",
       "transliterated_yahu_cons": "Zebedi",
@@ -1460,6 +3536,7 @@
       "ot_aligned": "Zebedee"
     },
     "Zebulun": {
+      "category": "personal",
       "transliterated": "Zabulun",
       "hyper": "Zabulun",
       "transliterated_yahu_cons": "Zabulun",
@@ -1468,6 +3545,7 @@
       "ot_aligned": "Zebulun"
     },
     "Zechariah": {
+      "category": "personal",
       "transliterated": "Zakaryahu",
       "hyper": "Zakaryahu",
       "transliterated_yahu_cons": "Zakaryahu",
@@ -1476,6 +3554,7 @@
       "ot_aligned": "Zechariah"
     },
     "Zerah": {
+      "category": "personal",
       "transliterated": "Zarahh",
       "hyper": "Zaraḥ",
       "transliterated_yahu_cons": "Zarahh",
@@ -1484,6 +3563,7 @@
       "ot_aligned": "Zerah"
     },
     "Zerubbabel": {
+      "category": "personal",
       "transliterated": "Zorobbabel",
       "hyper": "Zorobbabel",
       "transliterated_yahu_cons": "Zorobbabel",
@@ -1492,6 +3572,7 @@
       "ot_aligned": "Zerubbabel"
     },
     "Azor": {
+      "category": "personal",
       "transliterated": "Azor",
       "hyper": "Azor",
       "transliterated_yahu_cons": "Azor",
@@ -1500,6 +3581,7 @@
       "ot_aligned": "Azor"
     },
     "Immanuel": {
+      "category": "personal",
       "transliterated": "Immanuel",
       "hyper": "ʿImmanuʾel",
       "transliterated_yahu_cons": "Immanuel",
@@ -1508,12 +3590,184 @@
       "ot_aligned": "Immanuel"
     },
     "Malchus": {
+      "category": "personal",
       "transliterated": "Malkhos",
       "hyper": "Malkhos",
       "transliterated_yahu_cons": "Malkhos",
       "hyper_yahu_cons": "Malkhos",
       "traditional": "Malchus",
       "ot_aligned": "Malchus"
+    },
+    "Bar Jonah": {
+      "category": "transliterated",
+      "transliterated": "Bar Yonah",
+      "hyper": "Bar Yonah",
+      "transliterated_yahu_cons": "Bar Yonah",
+      "hyper_yahu_cons": "Bar Yonah",
+      "traditional": "Bar Jonah",
+      "ot_aligned": "Bar Jonah"
+    },
+    "Baal Zebub": {
+      "category": "transliterated",
+      "transliterated": "Baal Zebub",
+      "hyper": "Baʿal Zebub",
+      "transliterated_yahu_cons": "Baal Zebub",
+      "hyper_yahu_cons": "Baʿal Zebub",
+      "traditional": "Beelzebub",
+      "ot_aligned": "Baal Zebub"
+    },
+    "Baal Zebul": {
+      "category": "transliterated",
+      "transliterated": "Baal Zebul",
+      "hyper": "Baʿal Zebul",
+      "transliterated_yahu_cons": "Baal Zebul",
+      "hyper_yahu_cons": "Baʿal Zebul",
+      "traditional": "Beelzebul",
+      "ot_aligned": "Baal Zebul"
+    },
+    "Boanerges": {
+      "category": "transliterated",
+      "transliterated": "Boanerges",
+      "hyper": "Boanerges",
+      "transliterated_yahu_cons": "Boanerges",
+      "hyper_yahu_cons": "Boanerges",
+      "traditional": "Boanerges",
+      "ot_aligned": "Boanerges"
+    },
+    "Elohi": {
+      "category": "transliterated",
+      "transliterated": "Elohi",
+      "hyper": "Elohi",
+      "transliterated_yahu_cons": "Elohi",
+      "hyper_yahu_cons": "Elohi",
+      "traditional": "Elohi",
+      "ot_aligned": "Elohi"
+    },
+    "Eppathahh": {
+      "category": "transliterated",
+      "transliterated": "Eppathahh",
+      "hyper": "Eppathaḥ",
+      "transliterated_yahu_cons": "Eppathahh",
+      "hyper_yahu_cons": "Eppathaḥ",
+      "traditional": "Ephphatha",
+      "ot_aligned": "Eppathahh"
+    },
+    "Ge Hinnom": {
+      "category": "transliterated",
+      "transliterated": "Ge Hinnom",
+      "hyper": "Ge Hinnom",
+      "transliterated_yahu_cons": "Ge Hinnom",
+      "hyper_yahu_cons": "Ge Hinnom",
+      "traditional": "Gehenna",
+      "ot_aligned": "Ge Hinnom"
+    },
+    "Hosanna": {
+      "category": "transliterated",
+      "transliterated": "Hoshia na",
+      "hyper": "Hoshiaʿ na",
+      "transliterated_yahu_cons": "Hoshia na",
+      "hyper_yahu_cons": "Hoshiaʿ na",
+      "traditional": "Hosanna",
+      "ot_aligned": "Hosanna"
+    },
+    "Kepha": {
+      "category": "transliterated",
+      "transliterated": "Kepha",
+      "hyper": "Kepha",
+      "transliterated_yahu_cons": "Kepha",
+      "hyper_yahu_cons": "Kepha",
+      "traditional": "Cephas",
+      "ot_aligned": "Kepha"
+    },
+    "qorban": {
+      "category": "transliterated",
+      "transliterated": "qorban",
+      "hyper": "ḳorban",
+      "transliterated_yahu_cons": "qorban",
+      "hyper_yahu_cons": "ḳorban",
+      "traditional": "korban",
+      "ot_aligned": "qorban"
+    },
+    "qum": {
+      "category": "transliterated",
+      "transliterated": "qum",
+      "hyper": "ḳum",
+      "transliterated_yahu_cons": "qum",
+      "hyper_yahu_cons": "ḳum",
+      "traditional": "kum",
+      "ot_aligned": "qum"
+    },
+    "lema": {
+      "category": "transliterated",
+      "transliterated": "lema",
+      "hyper": "lema",
+      "transliterated_yahu_cons": "lema",
+      "hyper_yahu_cons": "lema",
+      "traditional": "lema",
+      "ot_aligned": "lema"
+    },
+    "Pharaoh": {
+      "category": "transliterated",
+      "transliterated": "Pharaoh",
+      "hyper": "Parʿoh",
+      "transliterated_yahu_cons": "Pharaoh",
+      "hyper_yahu_cons": "Parʿoh",
+      "traditional": "Pharaoh",
+      "ot_aligned": "Pharaoh"
+    },
+    "Passover": {
+      "category": "transliterated",
+      "transliterated": "Pasakh",
+      "hyper": "Pasakh",
+      "transliterated_yahu_cons": "Pasakh",
+      "hyper_yahu_cons": "Pasakh",
+      "traditional": "Passover",
+      "ot_aligned": "Passover"
+    },
+    "Rabbi": {
+      "category": "transliterated",
+      "transliterated": "Rabbi",
+      "hyper": "Rabbi",
+      "transliterated_yahu_cons": "Rabbi",
+      "hyper_yahu_cons": "Rabbi",
+      "traditional": "Rabbi",
+      "ot_aligned": "Rabbi"
+    },
+    "shabaqthani": {
+      "category": "transliterated",
+      "transliterated": "shabaqthani",
+      "hyper": "shabaḳthani",
+      "transliterated_yahu_cons": "shabaqthani",
+      "hyper_yahu_cons": "shabaḳthani",
+      "traditional": "shabakthani",
+      "ot_aligned": "shabaqthani"
+    },
+    "Shabbat": {
+      "category": "transliterated",
+      "transliterated": "Shabbat",
+      "hyper": "Shabbat",
+      "transliterated_yahu_cons": "Shabbat",
+      "hyper_yahu_cons": "Shabbat",
+      "traditional": "Shabbat",
+      "ot_aligned": "Shabbat"
+    },
+    "Talitha": {
+      "category": "transliterated",
+      "transliterated": "Talitha",
+      "hyper": "Ṭalitha",
+      "transliterated_yahu_cons": "Talitha",
+      "hyper_yahu_cons": "Ṭalitha",
+      "traditional": "Talitha",
+      "ot_aligned": "Talitha"
+    },
+    "the Satan": {
+      "category": "transliterated",
+      "transliterated": "the Satan",
+      "hyper": "the Ɬaṭan",
+      "transliterated_yahu_cons": "the Satan",
+      "hyper_yahu_cons": "the Ɬaṭan",
+      "traditional": "the Satan",
+      "ot_aligned": "the Satan"
     }
   }
 }

@@ -412,7 +412,11 @@
       "type": "p",
       "c": 1,
       "parts": [
-        "to a mare among Pharaoh’s chariots."
+        "to a mare among ",
+        {
+          "name": "Pharaoh"
+        },
+        "’s chariots."
       ],
       "classes": [
         "q2"

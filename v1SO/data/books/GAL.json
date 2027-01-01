@@ -258,7 +258,11 @@
           "c": 1,
           "v": 18
         },
-        "Only after three years did I go up to Jerusalem to confer with Kepha,",
+        "Only after three years did I go up to Jerusalem to confer with ",
+        {
+          "name": "Kepha"
+        },
+        ",",
         {
           "fn": "1-18"
         },
@@ -431,7 +435,11 @@
           "name": "Jacob9",
           "note": "Jacob"
         },
-        ", Kepha,",
+        ", ",
+        {
+          "name": "Kepha"
+        },
+        ",",
         {
           "fn": "2-9"
         },
@@ -458,6 +466,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Paul Confronts ",
+        {
+          "name": "Kepha"
+        }
       ]
     },
     {
@@ -468,7 +482,11 @@
           "c": 2,
           "v": 11
         },
-        "When Kepha came to Antioch, however, I opposed him to his face, because he stood condemned. ",
+        "When ",
+        {
+          "name": "Kepha"
+        },
+        " came to Antioch, however, I opposed him to his face, because he stood condemned. ",
         {
           "c": 2,
           "v": 12
@@ -500,7 +518,11 @@
           "c": 2,
           "v": 14
         },
-        "When I saw that they were not walking in line with the truth of the good news, I said to Kepha in front of them all, “If you, who are a Jew, live like a Gentile and not like a Jew, how can you compel the Gentiles to live like Jews?”",
+        "When I saw that they were not walking in line with the truth of the good news, I said to ",
+        {
+          "name": "Kepha"
+        },
+        " in front of them all, “If you, who are a Jew, live like a Gentile and not like a Jew, how can you compel the Gentiles to live like Jews?”",
         {
           "fn": "2-14"
         }

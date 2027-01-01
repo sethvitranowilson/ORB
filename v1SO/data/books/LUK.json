@@ -2162,7 +2162,11 @@
           "c": 2,
           "v": 41
         },
-        "Every year his parents went to Jerusalem for the Feast of the Passover. ",
+        "Every year his parents went to Jerusalem for the Feast of the ",
+        {
+          "name": "Passover"
+        },
+        ". ",
         {
           "c": 2,
           "v": 42
@@ -15741,7 +15745,11 @@
         {
           "fn": "22-1"
         },
-        " called the Passover, was approaching, ",
+        " called the ",
+        {
+          "name": "Passover"
+        },
+        ", was approaching, ",
         {
           "c": 22,
           "v": 2
@@ -15845,6 +15853,12 @@
       "classes": [
         "center",
         "add"
+      ],
+      "text_parts": [
+        "Preparing the ",
+        {
+          "name": "Passover"
+        }
       ]
     },
     {
@@ -15860,7 +15874,11 @@
           "c": 22,
           "v": 7
         },
-        "Then came the day of Unleavened Bread on which the Passover lamb was to be sacrificed. ",
+        "Then came the day of Unleavened Bread on which the ",
+        {
+          "name": "Passover"
+        },
+        " lamb was to be sacrificed. ",
         {
           "c": 22,
           "v": 8
@@ -15876,7 +15894,11 @@
         {
           "name": "John"
         },
-        ", saying, “Go and make preparations for us to eat the Passover.”"
+        ", saying, “Go and make preparations for us to eat the ",
+        {
+          "name": "Passover"
+        },
+        ".”"
       ],
       "classes": [
         "m"
@@ -15909,7 +15931,11 @@
           "c": 22,
           "v": 11
         },
-        "and say to the owner of that house, ‘The Teacher asks: Where is the guest room, where I may eat the Passover with my disciples?’ ",
+        "and say to the owner of that house, ‘The Teacher asks: Where is the guest room, where I may eat the ",
+        {
+          "name": "Passover"
+        },
+        " with my disciples?’ ",
         {
           "c": 22,
           "v": 12
@@ -15932,7 +15958,11 @@
         {
           "name": "Jesus"
         },
-        " had told them. And they prepared the Passover."
+        " had told them. And they prepared the ",
+        {
+          "name": "Passover"
+        },
+        "."
       ],
       "classes": [
         "m"
@@ -15970,7 +16000,11 @@
           "c": 22,
           "v": 15
         },
-        "And he said to them, “I have eagerly desired to eat this Passover with you before my suffering. ",
+        "And he said to them, “I have eagerly desired to eat this ",
+        {
+          "name": "Passover"
+        },
+        " with you before my suffering. ",
         {
           "c": 22,
           "v": 16
@@ -16175,7 +16209,11 @@
         {
           "name": "Simon"
         },
-        ", the Satan has asked to sift all of you like wheat. ",
+        ", ",
+        {
+          "name": "the Satan"
+        },
+        " has asked to sift all of you like wheat. ",
         {
           "c": 22,
           "v": 32
@@ -18736,7 +18774,11 @@
         "fmt": "tl",
         "text": "daimon"
       },
-      " (the source of our English word “demon”), referred to a minor deity, but Greek-speaking Jews rightly considered these beings to be agents of the Satan. In modern English, to call a demon “impure” is redundant, as it would have been to Luke’s Jewish readers, since all demons are impure. But pagan Gentiles would not have necessarily assumed that a ",
+      " (the source of our English word “demon”), referred to a minor deity, but Greek-speaking Jews rightly considered these beings to be agents of ",
+      {
+        "name": "the Satan"
+      },
+      ". In modern English, to call a demon “impure” is redundant, as it would have been to Luke’s Jewish readers, since all demons are impure. But pagan Gentiles would not have necessarily assumed that a ",
       {
         "fmt": "tl",
         "text": "daimonion"
@@ -18760,7 +18802,11 @@
         "fmt": "tl",
         "text": "daimon"
       },
-      " to refer to evil spiritual beings who serve the Satan."
+      " to refer to evil spiritual beings who serve ",
+      {
+        "name": "the Satan"
+      },
+      "."
     ],
     "4-44": [
       "BYZ and TR ",
