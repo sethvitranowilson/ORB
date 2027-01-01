@@ -1875,6 +1875,15 @@
         "hyper_yahu_cons": "the Ɬaṭan",
         "traditional": "the Satan",
         "ot_aligned": "the Satan"
+      },
+      "Immanuel2": {
+        "category": "transliterated",
+        "transliterated": "Immanuel",
+        "hyper": "ʿImmanuʾel",
+        "transliterated_yahu_cons": "Immanuel",
+        "hyper_yahu_cons": "ʿImmanuʾel",
+        "traditional": "Immanuel",
+        "ot_aligned": "Immanuel"
       }
     }
   },
@@ -3768,6 +3777,15 @@
       "hyper_yahu_cons": "the Ɬaṭan",
       "traditional": "the Satan",
       "ot_aligned": "the Satan"
+    },
+    "Immanuel2": {
+      "category": "transliterated",
+      "transliterated": "Immanuel",
+      "hyper": "ʿImmanuʾel",
+      "transliterated_yahu_cons": "Immanuel",
+      "hyper_yahu_cons": "ʿImmanuʾel",
+      "traditional": "Immanuel",
+      "ot_aligned": "Immanuel"
     }
   }
 }
