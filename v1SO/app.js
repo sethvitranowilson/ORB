@@ -88,6 +88,22 @@ function toSuperscript(value) {
   return String(value).replace(/\d/g, (d) => SUPERSCRIPT_MAP[d] || d) + "\u2060";
 }
 
+function normalizeFmtList(fmt) {
+  if (Array.isArray(fmt)) {
+    return fmt
+      .flatMap((f) => String(f || "").split(/[\s,]+/))
+      .map((f) => f.trim())
+      .filter(Boolean);
+  }
+  if (typeof fmt === "string" && fmt.trim()) {
+    return fmt
+      .split(/[\s,]+/)
+      .map((f) => f.trim())
+      .filter(Boolean);
+  }
+  return [];
+}
+
 function getBookCode() {
   const params = new URLSearchParams(window.location.search);
   return (params.get("book") || "MAT").toUpperCase();
@@ -728,12 +744,11 @@ function renderParts(parts, container, fnState) {
     if (part.name) {
       const span = document.createElement("span");
       span.textContent = resolveName(part.name);
-      const classes = [];
-      if (part.fmt) classes.push(part.fmt);
+      const classes = normalizeFmtList(part.fmt);
       if (prefs.nameStyle !== (namesData.defaultStyle || "transliterated")) {
         classes.push("swapped");
       }
-      if (classes.length) span.className = classes.join(" ");
+      if (classes.length) span.classList.add(...classes);
 
       if (part.note) {
         const a = document.createElement("a");
@@ -770,7 +785,8 @@ function renderParts(parts, container, fnState) {
         continue;
       }
       const span = document.createElement("span");
-      span.className = part.fmt;
+      const classes = normalizeFmtList(part.fmt);
+      if (classes.length) span.classList.add(...classes);
       const text = part.text || "";
       if (text.includes("<")) {
         appendSanitizedHtmlFragment(span, text);
