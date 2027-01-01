@@ -10,6 +10,8 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 
 SFM_EXTENSIONS = {".usfm", ".sfm", ".txt"}
 SUPERSCRIPT_DIGITS = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
+V1_SCRIPTURE_HREF_TEMPLATE = "{file}#{anchor}"
+SCRIPTURE_HREF_TEMPLATE = "index.html#{code}-{anchor}"
 
 VERSE_ID_RE = re.compile(r"^(\d+)-(\d+)$")
 CHAPTER_ID_RE = re.compile(r"^chapter(\d+)$")
@@ -494,34 +496,62 @@ def resolve_book_file(raw_book: str) -> str | None:
     return BOOK_NAME_TO_FILE.get(key)
 
 
-def linkify_verse_refs_in_text(text: str, section_mode: bool = False) -> str:
+def resolve_book_code(raw_book: str) -> str | None:
+    book_file = resolve_book_file(raw_book)
+    if not book_file:
+        return None
+    return FILE_TO_BOOK_CODE.get(book_file.lower())
+
+
+def format_scripture_href(
+    raw_book: str,
+    anchor: str,
+    href_template: str = V1_SCRIPTURE_HREF_TEMPLATE,
+) -> str | None:
+    book_file = resolve_book_file(raw_book)
+    if not book_file:
+        return None
+    book_code = FILE_TO_BOOK_CODE.get(book_file.lower())
+    if book_code:
+        return href_template.format(code=book_code, anchor=anchor, file=book_file)
+    return f"{book_file}#{anchor}"
+
+
+def linkify_verse_refs_in_text(
+    text: str,
+    section_mode: bool = False,
+    href_template: str = V1_SCRIPTURE_HREF_TEMPLATE,
+) -> str:
     if section_mode:
         if re.search(VERSE_REF_PATTERN, text):
             def repl_sec_verse(m: re.Match) -> str:
-                book_file = resolve_book_file(m.group(1))
-                if not book_file:
+                href = format_scripture_href(m.group(1), f"{m.group(2)}-{m.group(3)}", href_template)
+                if not href:
                     return m.group(0)
-                return f'<a href="{book_file}#{m.group(2)}-{m.group(3)}" target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
+                return f'<a href="{href}" target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
             return _replace_outside_tags(text, SECTION_VERSE_RANGE_PATTERN, repl_sec_verse)
 
         def repl_sec_chap(m: re.Match) -> str:
-            book_file = resolve_book_file(m.group(1))
-            if not book_file:
+            href = format_scripture_href(m.group(1), f"chapter{m.group(2)}", href_template)
+            if not href:
                 return m.group(0)
-            return f'<a href="{book_file}#chapter{m.group(2)}" target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
+            return f'<a href="{href}" target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
         return _replace_outside_tags(text, SECTION_CHAPTER_ONLY_PATTERN, repl_sec_chap)
 
     def repl_fn_verse(m: re.Match) -> str:
-        book_file = resolve_book_file(m.group(1))
-        if not book_file:
+        href = format_scripture_href(m.group(1), f"{m.group(2)}-{m.group(3)}", href_template)
+        if not href:
             return m.group(0)
-        return f'<a href="{book_file}#{m.group(2)}-{m.group(3)}" target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
+        return f'<a href="{href}" target="_blank" rel="noopener noreferrer">{m.group(0)}</a>'
     return _replace_outside_tags(text, VERSE_REF_PATTERN, repl_fn_verse)
 
 
-def format_footnote_text(note_text: str) -> str:
+def format_footnote_text(
+    note_text: str,
+    href_template: str = V1_SCRIPTURE_HREF_TEMPLATE,
+) -> str:
     with_bullets = linkify_bullet_notes(note_text)
-    return linkify_verse_refs_in_text(with_bullets, section_mode=False)
+    return linkify_verse_refs_in_text(with_bullets, section_mode=False, href_template=href_template)
 
 
 def append_parsed_html_fragment(parent: Tag, html_fragment: str) -> None:
@@ -530,7 +560,14 @@ def append_parsed_html_fragment(parent: Tag, html_fragment: str) -> None:
         parent.append(child.extract())
 
 
-def tokenize_inline_parts(line: str, chap_num: str, current_verse: str, parts: list, strip_names: bool = False) -> None:
+def tokenize_inline_parts(
+    line: str,
+    chap_num: str,
+    current_verse: str,
+    parts: list,
+    strip_names: bool = False,
+    href_template: str = V1_SCRIPTURE_HREF_TEMPLATE,
+) -> None:
     tokens = re.split(r"(\\v\s+\d+)[ \t]*|(\\f\s+.*?\\f\*)", line)
     for tok in tokens:
         if not tok:
@@ -547,7 +584,7 @@ def tokenize_inline_parts(line: str, chap_num: str, current_verse: str, parts: l
             ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
             raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
             raw_note = normalize_inline_char_markers(raw_note, strip_names=strip_names)
-            note_body = format_footnote_text(raw_note)
+            note_body = format_footnote_text(raw_note, href_template=href_template)
             parts.append(("fn", (chap_num, current_verse or ref_label, ref_label, note_body)))
             continue
         txt = normalize_inline_char_markers(tok, strip_names=strip_names)
@@ -556,7 +593,11 @@ def tokenize_inline_parts(line: str, chap_num: str, current_verse: str, parts: l
             parts.append(("text", txt))
 
 
-def parse_usfm(usfm_text: str, strip_names: bool = False) -> dict:
+def parse_usfm(
+    usfm_text: str,
+    strip_names: bool = False,
+    href_template: str = V1_SCRIPTURE_HREF_TEMPLATE,
+) -> dict:
     picker_book_name = ""
     display_book_name = ""
     chapters: list[dict] = []
@@ -644,7 +685,14 @@ def parse_usfm(usfm_text: str, strip_names: bool = False) -> dict:
             d_raw = re.sub(r"^\\d\s*", "", line)
             if d_raw:
                 d_blk = start_block(marker="descriptivetitle", stanza_break=False)
-                tokenize_inline_parts(d_raw, current_chapter["num"], current_verse, d_blk["parts"], strip_names=strip_names)
+                tokenize_inline_parts(
+                    d_raw,
+                    current_chapter["num"],
+                    current_verse,
+                    d_blk["parts"],
+                    strip_names=strip_names,
+                    href_template=href_template,
+                )
                 current_block = None
             continue
 
@@ -710,7 +758,7 @@ def parse_usfm(usfm_text: str, strip_names: bool = False) -> dict:
                 ft_match = re.search(r"\\ft\s+(.*)$", fn_raw)
                 raw_note = clean_text(ft_match.group(1)) if ft_match else clean_text(fn_raw)
                 raw_note = normalize_inline_char_markers(raw_note, strip_names=strip_names)
-                note_body = format_footnote_text(raw_note)
+                note_body = format_footnote_text(raw_note, href_template=href_template)
                 if current_block is None:
                     current_block = start_block(marker=current_marker, stanza_break=False)
                 current_block["parts"].append(("fn", (current_chapter["num"], current_verse or ref_label, ref_label, note_body)))
@@ -817,7 +865,12 @@ def build_nav_pickers(soup: BeautifulSoup, picker_book_name: str, output_filenam
     return p_picker
 
 
-def render_html(parsed: dict, output_filename: str = "", strip_numbers: bool = True) -> str:
+def render_html(
+    parsed: dict,
+    output_filename: str = "",
+    strip_numbers: bool = True,
+    scripture_href_template: str = V1_SCRIPTURE_HREF_TEMPLATE,
+) -> str:
     book_name = parsed["book_name"]
     picker_book_name = parsed.get("picker_book_name", book_name)
     chapters = parsed["chapters"]
@@ -909,7 +962,11 @@ def render_html(parsed: dict, output_filename: str = "", strip_numbers: bool = T
 
             elif kind == "section_ref":
                 div_ref = soup.new_tag("p", **{"class": "section-reference"})
-                sec_html = linkify_verse_refs_in_text(item["text"], section_mode=True)
+                sec_html = linkify_verse_refs_in_text(
+                    item["text"],
+                    section_mode=True,
+                    href_template=scripture_href_template,
+                )
                 sec_frag = BeautifulSoup(sec_html, "html.parser")
                 for s_node in list(sec_frag.contents):
                     div_ref.append(s_node.extract())
@@ -1568,6 +1625,7 @@ def process_sfm_file(
     bullet_notes_path: Path | None = None,
     no_tag: bool = False,
     footnote_overrides: dict | None = None,
+    scripture_href_template: str = SCRIPTURE_HREF_TEMPLATE,
 ) -> tuple[Path, Path]:
     resolved_bullet_path = resolve_bullet_notes_path(bullet_notes_path, html_dir)
     set_bullet_word_map(load_bullet_notes(resolved_bullet_path))
@@ -1578,12 +1636,13 @@ def process_sfm_file(
     if mapped:
         book_code, html_name, display_title = mapped
     else:
-        probe_parsed = parse_usfm(usfm_text, strip_names=True)
+        probe_parsed = parse_usfm(usfm_text, strip_names=True, href_template=V1_SCRIPTURE_HREF_TEMPLATE)
         html_name = get_output_filename(probe_parsed)
         book_code = infer_book_code(usfm_text, input_path, html_name)
         display_title = probe_parsed.get("book_name") or book_code
 
-    v1_parsed = parse_usfm(usfm_text, strip_names=True)
+    # v1 HTML keeps standalone <Book>.html#<anchor> links.
+    v1_parsed = parse_usfm(usfm_text, strip_names=True, href_template=V1_SCRIPTURE_HREF_TEMPLATE)
     if mapped:
         if not v1_parsed.get("book_name"):
             v1_parsed["book_name"] = display_title
@@ -1591,15 +1650,29 @@ def process_sfm_file(
             v1_parsed["picker_book_name"] = display_title
     html_dir.mkdir(parents=True, exist_ok=True)
     html_out_path = html_dir / html_name
-    html_out_path.write_text(render_html(v1_parsed, output_filename=html_name, strip_numbers=True), encoding="utf-8")
+    html_out_path.write_text(
+        render_html(
+            v1_parsed,
+            output_filename=html_name,
+            strip_numbers=True,
+            scripture_href_template=V1_SCRIPTURE_HREF_TEMPLATE,
+        ),
+        encoding="utf-8",
+    )
 
-    so_parsed = parse_usfm(usfm_text, strip_names=False)
+    # v1SO JSON uses the index.html fragment template.
+    so_parsed = parse_usfm(usfm_text, strip_names=False, href_template=scripture_href_template)
     if mapped:
         if not so_parsed.get("book_name"):
             so_parsed["book_name"] = display_title
         if not so_parsed.get("picker_book_name"):
             so_parsed["picker_book_name"] = display_title
-    numbered_html = render_html(so_parsed, output_filename=html_name, strip_numbers=False)
+    numbered_html = render_html(
+        so_parsed,
+        output_filename=html_name,
+        strip_numbers=False,
+        scripture_href_template=scripture_href_template,
+    )
     book_json = parse_html_to_book_json(numbered_html, book_code)
     final_json = book_json if no_tag else tag_book_data(book_json, rules)
 
@@ -1664,6 +1737,11 @@ def main() -> None:
     parser.add_argument("--html-dir", type=Path, default=None, help="Override HTML output directory (default: <root>/v1)")
     parser.add_argument("--data-dir", type=Path, default=None, help="Override data directory (default: <root>/v1SO/data)")
     parser.add_argument("--bullet-notes-file", type=Path, default=None, help="Optional bulletnotes.json path")
+    parser.add_argument(
+        "--scripture-href-template",
+        default=SCRIPTURE_HREF_TEMPLATE,
+        help="Template for v1SO scripture links (supports {code}, {anchor}, {file}; default: index.html#{code}-{anchor})",
+    )
     parser.add_argument("--no-tag", action="store_true", help="Skip tagging JSON with names.json and lexicon.json")
     args = parser.parse_args()
 
@@ -1689,6 +1767,7 @@ def main() -> None:
                 bullet_path,
                 no_tag=args.no_tag,
                 footnote_overrides=footnote_overrides,
+                scripture_href_template=args.scripture_href_template,
             )
             print(f"Wrote {html_p} and {json_p}")
 
