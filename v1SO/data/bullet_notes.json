@@ -549,7 +549,15 @@
       "heading_parts": [
         "•",
         {
-          "name": "Jacob9"
+          "name": "Jacob"
+        }
+      ],
+      "paragraph_rules": [
+        {
+          "remove": "Traditionally James; ",
+          "hide_styles": [
+            "traditional"
+          ]
         }
       ]
     },
@@ -802,6 +810,14 @@
         "•",
         {
           "name": "Miriam9"
+        }
+      ],
+      "paragraph_rules": [
+        {
+          "remove": "Traditionally Mary. ",
+          "hide_styles": [
+            "traditional"
+          ]
         }
       ]
     },
