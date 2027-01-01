@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"Isaiah.html#7-17\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 7:17–25</a>)"
+      "html": "(<a href=\"index.html#ISA-7-17\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 7:17–25</a>)"
     },
     {
       "type": "p",
@@ -1117,7 +1117,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"Ezekiel.html#13-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 13:1–16</a>)"
+      "html": "(<a href=\"index.html#EZK-13-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 13:1–16</a>)"
     },
     {
       "type": "p",
@@ -1427,7 +1427,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"Micah.html#5-7\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 5:7–15</a>)"
+      "html": "(<a href=\"index.html#MIC-5-7\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 5:7–15</a>)"
     },
     {
       "type": "p",
@@ -2211,7 +2211,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"Isaiah.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 2:1–4</a>)"
+      "html": "(<a href=\"index.html#ISA-2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 2:1–4</a>)"
     },
     {
       "type": "p",
@@ -2532,7 +2532,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"Zechariah.html#8-1\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 8:1–23</a>)"
+      "html": "(<a href=\"index.html#ZEC-8-1\" rel=\"noopener noreferrer\" target=\"_blank\">Zechariah 8:1–23</a>)"
     },
     {
       "type": "p",
@@ -2995,7 +2995,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"Matthew.html#2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 2:1–12</a>)"
+      "html": "(<a href=\"index.html#MAT-2-1\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 2:1–12</a>)"
     },
     {
       "type": "p",
@@ -3400,7 +3400,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"Micah.html#2-12\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 2:12–13</a>)"
+      "html": "(<a href=\"index.html#MIC-2-12\" rel=\"noopener noreferrer\" target=\"_blank\">Micah 2:12–13</a>)"
     },
     {
       "type": "p",
@@ -4523,7 +4523,7 @@
     {
       "type": "ref",
       "c": 7,
-      "html": "(<a href=\"Matthew.html#10-34\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 10:34–39</a>; <a href=\"Luke.html#12-49\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:49–53</a>)"
+      "html": "(<a href=\"index.html#MAT-10-34\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 10:34–39</a>; <a href=\"index.html#LUK-12-49\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:49–53</a>)"
     },
     {
       "type": "p",
@@ -5788,7 +5788,7 @@
     "5-2b": [
       "Cited in ",
       {
-        "html": "<a href=\"Matthew.html#2-6\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 2:6</a>"
+        "html": "<a href=\"index.html#MAT-2-6\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 2:6</a>"
       }
     ],
     "5-5": [
@@ -5829,11 +5829,11 @@
     "7-6": [
       "Cited in ",
       {
-        "html": "<a href=\"Matthew.html#10-35\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 10:35–36</a>"
+        "html": "<a href=\"index.html#MAT-10-35\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 10:35–36</a>"
       },
       "; see also ",
       {
-        "html": "<a href=\"Luke.html#12-53\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:53</a>"
+        "html": "<a href=\"index.html#LUK-12-53\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 12:53</a>"
       },
       "."
     ],

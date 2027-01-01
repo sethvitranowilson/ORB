@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"2_Peter.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 1:1–2</a>)"
+      "html": "(<a href=\"index.html#2PE-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 1:1–2</a>)"
     },
     {
       "type": "p",
@@ -246,7 +246,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"Hebrews.html#12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:14–17</a>)"
+      "html": "(<a href=\"index.html#HEB-12-14\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:14–17</a>)"
     },
     {
       "type": "p",
@@ -354,7 +354,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"Isaiah.html#40-6\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:6–8</a>)"
+      "html": "(<a href=\"index.html#ISA-40-6\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:6–8</a>)"
     },
     {
       "type": "p",
@@ -456,7 +456,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"Isaiah.html#28-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 28:14–22</a>; <a href=\"1_Corinthians.html#3-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 3:10–15</a>; <a href=\"Ephesians.html#2-19\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 2:19–22</a>)"
+      "html": "(<a href=\"index.html#ISA-28-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 28:14–22</a>; <a href=\"index.html#1CO-3-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 3:10–15</a>; <a href=\"index.html#EPH-2-19\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 2:19–22</a>)"
     },
     {
       "type": "p",
@@ -704,7 +704,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"Romans.html#13-1\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 13:1–7</a>)"
+      "html": "(<a href=\"index.html#ROM-13-1\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 13:1–7</a>)"
     },
     {
       "type": "p",
@@ -801,7 +801,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"Isaiah.html#53-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:1–8</a>)"
+      "html": "(<a href=\"index.html#ISA-53-1\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:1–8</a>)"
     },
     {
       "type": "p",
@@ -986,7 +986,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"Song_of_Solomon.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Song 1:1–17</a>; <a href=\"Ephesians.html#5-22\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 5:22–33</a>)"
+      "html": "(<a href=\"index.html#SNG-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Song 1:1–17</a>; <a href=\"index.html#EPH-5-22\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 5:22–33</a>)"
     },
     {
       "type": "p",
@@ -1381,7 +1381,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"1_Corinthians.html#10-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 10:23–33</a>)"
+      "html": "(<a href=\"index.html#1CO-10-23\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 10:23–33</a>)"
     },
     {
       "type": "p",
@@ -1642,7 +1642,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"1_Timothy.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Timothy 3:1–7</a>; <a href=\"Titus.html#1-5\" rel=\"noopener noreferrer\" target=\"_blank\">Titus 1:5–9</a>)"
+      "html": "(<a href=\"index.html#1TI-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Timothy 3:1–7</a>; <a href=\"index.html#TIT-1-5\" rel=\"noopener noreferrer\" target=\"_blank\">Titus 1:5–9</a>)"
     },
     {
       "type": "p",
@@ -1934,11 +1934,11 @@
     ],
     "1-16": [
       {
-        "html": "<a href=\"Leviticus.html#11-44\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 11:44–45</a>"
+        "html": "<a href=\"index.html#LEV-11-44\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 11:44–45</a>"
       },
       "; ",
       {
-        "html": "<a href=\"Leviticus.html#19-2\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:2</a>"
+        "html": "<a href=\"index.html#LEV-19-2\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:2</a>"
       }
     ],
     "1-22": [
@@ -1950,28 +1950,28 @@
     ],
     "1-25": [
       {
-        "html": "<a href=\"Isaiah.html#40-6\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:6–8</a>"
+        "html": "<a href=\"index.html#ISA-40-6\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 40:6–8</a>"
       }
     ],
     "2-6": [
       {
-        "html": "<a href=\"Isaiah.html#28-16\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 28:16</a>"
+        "html": "<a href=\"index.html#ISA-28-16\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 28:16</a>"
       },
       " (see also Septuagint Greek)"
     ],
     "2-7": [
       {
-        "html": "<a href=\"Psalms.html#118-22\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:22</a>"
+        "html": "<a href=\"index.html#PSA-118-22\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 118:22</a>"
       }
     ],
     "2-8": [
       {
-        "html": "<a href=\"Isaiah.html#8-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:14</a>"
+        "html": "<a href=\"index.html#ISA-8-14\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:14</a>"
       }
     ],
     "2-10": [
       {
-        "html": "<a href=\"Hosea.html#2-23\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 2:23</a>"
+        "html": "<a href=\"index.html#HOS-2-23\" rel=\"noopener noreferrer\" target=\"_blank\">Hosea 2:23</a>"
       }
     ],
     "2-17": [
@@ -1990,28 +1990,28 @@
     ],
     "2-22": [
       {
-        "html": "<a href=\"Isaiah.html#53-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:9</a>"
+        "html": "<a href=\"index.html#ISA-53-9\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:9</a>"
       }
     ],
     "2-24": [
       {
-        "html": "<a href=\"Isaiah.html#53-4\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:4</a>"
+        "html": "<a href=\"index.html#ISA-53-4\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:4</a>"
       },
       " (see also Septuagint Greek)"
     ],
     "2-24b": [
       {
-        "html": "<a href=\"Isaiah.html#53-5\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:5</a>"
+        "html": "<a href=\"index.html#ISA-53-5\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:5</a>"
       }
     ],
     "2-25": [
       {
-        "html": "<a href=\"Isaiah.html#53-6\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:6</a>"
+        "html": "<a href=\"index.html#ISA-53-6\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 53:6</a>"
       }
     ],
     "3-12": [
       {
-        "html": "<a href=\"Psalms.html#34-12\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 34:12–16</a>"
+        "html": "<a href=\"index.html#PSA-34-12\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 34:12–16</a>"
       },
       " (see also Septuagint Greek)"
     ],
@@ -2023,7 +2023,7 @@
       },
       " ",
       {
-        "html": "<a href=\"Isaiah.html#8-12\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:12</a>"
+        "html": "<a href=\"index.html#ISA-8-12\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:12</a>"
       }
     ],
     "3-15": [
@@ -2034,7 +2034,7 @@
       },
       ". This sentence may also be included with the quotation from the previous verse; see ",
       {
-        "html": "<a href=\"Isaiah.html#8-13\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:13</a>"
+        "html": "<a href=\"index.html#ISA-8-13\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 8:13</a>"
       },
       "."
     ],
@@ -2068,7 +2068,7 @@
       },
       "; see note at ",
       {
-        "html": "<a href=\"Genesis.html#6-14\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 6:14</a>"
+        "html": "<a href=\"index.html#GEN-6-14\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 6:14</a>"
       },
       "."
     ],
@@ -2097,7 +2097,7 @@
     "4-8": [
       "See ",
       {
-        "html": "<a href=\"Proverbs.html#10-12\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 10:12</a>"
+        "html": "<a href=\"index.html#PRO-10-12\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 10:12</a>"
       }
     ],
     "4-14": [
@@ -2154,7 +2154,7 @@
     ],
     "4-18": [
       {
-        "html": "<a href=\"Proverbs.html#11-31\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 11:31</a>"
+        "html": "<a href=\"index.html#PRO-11-31\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 11:31</a>"
       },
       " (see also Septuagint Greek)"
     ],
@@ -2182,7 +2182,7 @@
     ],
     "5-5": [
       {
-        "html": "<a href=\"Proverbs.html#3-34\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 3:34</a>"
+        "html": "<a href=\"index.html#PRO-3-34\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 3:34</a>"
       },
       " (see also Septuagint Greek)"
     ],

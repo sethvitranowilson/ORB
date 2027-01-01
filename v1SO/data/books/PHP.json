@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"Colossians.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 1:1–2</a>; <a href=\"Philemon.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Philemon 1:1–3</a>)"
+      "html": "(<a href=\"index.html#COL-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 1:1–2</a>; <a href=\"index.html#PHM-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Philemon 1:1–3</a>)"
     },
     {
       "type": "p",
@@ -111,7 +111,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"1_Corinthians.html#1-4\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 1:4–9</a>; <a href=\"Colossians.html#1-3\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 1:3–14</a>)"
+      "html": "(<a href=\"index.html#1CO-1-4\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 1:4–9</a>; <a href=\"index.html#COL-1-3\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 1:3–14</a>)"
     },
     {
       "type": "p",
@@ -230,7 +230,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"James.html#1-2\" rel=\"noopener noreferrer\" target=\"_blank\">James 1:2–12</a>)"
+      "html": "(<a href=\"index.html#JAS-1-2\" rel=\"noopener noreferrer\" target=\"_blank\">James 1:2–12</a>)"
     },
     {
       "type": "p",
@@ -512,7 +512,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"Ephesians.html#2-11\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 2:11–18</a>)"
+      "html": "(<a href=\"index.html#EPH-2-11\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 2:11–18</a>)"
     },
     {
       "type": "p",
@@ -582,7 +582,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"Isaiah.html#52-13\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 52:13–15</a>)"
+      "html": "(<a href=\"index.html#ISA-52-13\" rel=\"noopener noreferrer\" target=\"_blank\">Isaiah 52:13–15</a>)"
     },
     {
       "type": "p",
@@ -822,7 +822,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"Matthew.html#5-13\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 5:13–16</a>)"
+      "html": "(<a href=\"index.html#MAT-5-13\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 5:13–16</a>)"
     },
     {
       "type": "p",
@@ -908,7 +908,7 @@
     {
       "type": "ref",
       "c": 2,
-      "html": "(<a href=\"1_Corinthians.html#16-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 16:10–12</a>)"
+      "html": "(<a href=\"index.html#1CO-16-10\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 16:10–12</a>)"
     },
     {
       "type": "p",
@@ -1036,7 +1036,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"Romans.html#3-21\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:21–31</a>)"
+      "html": "(<a href=\"index.html#ROM-3-21\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 3:21–31</a>)"
     },
     {
       "type": "p",
@@ -1473,7 +1473,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"2_Corinthians.html#8-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 8:1–15</a>)"
+      "html": "(<a href=\"index.html#2CO-8-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 8:1–15</a>)"
     },
     {
       "type": "p",
@@ -1600,7 +1600,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"Ephesians.html#6-21\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 6:21–24</a>; <a href=\"2_Timothy.html#4-19\" rel=\"noopener noreferrer\" target=\"_blank\">2 Timothy 4:19–22</a>)"
+      "html": "(<a href=\"index.html#EPH-6-21\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 6:21–24</a>; <a href=\"index.html#2TI-4-19\" rel=\"noopener noreferrer\" target=\"_blank\">2 Timothy 4:19–22</a>)"
     },
     {
       "type": "p",
@@ -1731,7 +1731,7 @@
     ],
     "2-15": [
       {
-        "html": "<a href=\"Deuteronomy.html#32-5\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:5</a>"
+        "html": "<a href=\"index.html#DEU-32-5\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 32:5</a>"
       }
     ],
     "3-9": [

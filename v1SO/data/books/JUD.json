@@ -22,7 +22,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"James.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">James 1:1</a>)"
+      "html": "(<a href=\"index.html#JAS-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">James 1:1</a>)"
     },
     {
       "type": "p",
@@ -110,7 +110,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"2_Peter.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:1–7</a>)"
+      "html": "(<a href=\"index.html#2PE-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:1–7</a>)"
     },
     {
       "type": "p",
@@ -356,7 +356,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"Hebrews.html#10-19\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:19–39</a>; <a href=\"2_Peter.html#3-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:1–7</a>)"
+      "html": "(<a href=\"index.html#HEB-10-19\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 10:19–39</a>; <a href=\"index.html#2PE-3-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:1–7</a>)"
     },
     {
       "type": "p",
@@ -455,7 +455,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"Romans.html#16-25\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 16:25–27</a>)"
+      "html": "(<a href=\"index.html#ROM-16-25\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 16:25–27</a>)"
     },
     {
       "type": "p",
@@ -548,7 +548,7 @@
     "1-18": [
       "See ",
       {
-        "html": "<a href=\"2_Peter.html#3-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:3</a>"
+        "html": "<a href=\"index.html#2PE-3-3\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:3</a>"
       },
       "."
     ]

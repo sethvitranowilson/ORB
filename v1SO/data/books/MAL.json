@@ -22,7 +22,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"Genesis.html#25-19\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 25:19–28</a>; <a href=\"Romans.html#9-6\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:6–29</a>)"
+      "html": "(<a href=\"index.html#GEN-25-19\" rel=\"noopener noreferrer\" target=\"_blank\">Genesis 25:19–28</a>; <a href=\"index.html#ROM-9-6\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:6–29</a>)"
     },
     {
       "type": "p",
@@ -753,7 +753,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"Matthew.html#11-7\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 11:7–19</a>; <a href=\"Luke.html#7-24\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 7:24–35</a>)"
+      "html": "(<a href=\"index.html#MAT-11-7\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 11:7–19</a>; <a href=\"index.html#LUK-7-24\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 7:24–35</a>)"
     },
     {
       "type": "p",
@@ -1126,7 +1126,7 @@
     {
       "type": "ref",
       "c": 4,
-      "html": "(<a href=\"Zephaniah.html#1-7\" rel=\"noopener noreferrer\" target=\"_blank\">Zephaniah 1:7–18</a>; <a href=\"1_Thessalonians.html#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Thessalonians 5:1–11</a>; <a href=\"2_Peter.html#3-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:8–13</a>)"
+      "html": "(<a href=\"index.html#ZEP-1-7\" rel=\"noopener noreferrer\" target=\"_blank\">Zephaniah 1:7–18</a>; <a href=\"index.html#1TH-5-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Thessalonians 5:1–11</a>; <a href=\"index.html#2PE-3-8\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 3:8–13</a>)"
     },
     {
       "type": "p",
@@ -1254,7 +1254,7 @@
     "1-3": [
       "Cited in ",
       {
-        "html": "<a href=\"Romans.html#9-13\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:13</a>"
+        "html": "<a href=\"index.html#ROM-9-13\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 9:13</a>"
       }
     ],
     "1-3b": [
@@ -1309,15 +1309,15 @@
     "3-1": [
       "Cited in ",
       {
-        "html": "<a href=\"Matthew.html#11-10\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 11:10</a>"
+        "html": "<a href=\"index.html#MAT-11-10\" rel=\"noopener noreferrer\" target=\"_blank\">Matthew 11:10</a>"
       },
       ", ",
       {
-        "html": "<a href=\"Mark.html#1-2\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:2</a>"
+        "html": "<a href=\"index.html#MRK-1-2\" rel=\"noopener noreferrer\" target=\"_blank\">Mark 1:2</a>"
       },
       ", and ",
       {
-        "html": "<a href=\"Luke.html#7-27\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 7:27</a>"
+        "html": "<a href=\"index.html#LUK-7-27\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 7:27</a>"
       }
     ],
     "3-10": [
@@ -1359,7 +1359,7 @@
     "4-6": [
       "Cited in ",
       {
-        "html": "<a href=\"Luke.html#1-17\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 1:17</a>"
+        "html": "<a href=\"index.html#LUK-1-17\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 1:17</a>"
       }
     ]
   },

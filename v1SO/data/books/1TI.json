@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"2_Timothy.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Timothy 1:1–2</a>)"
+      "html": "(<a href=\"index.html#2TI-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">2 Timothy 1:1–2</a>)"
     },
     {
       "type": "p",
@@ -101,7 +101,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"Titus.html#1-10\" rel=\"noopener noreferrer\" target=\"_blank\">Titus 1:10–16</a>)"
+      "html": "(<a href=\"index.html#TIT-1-10\" rel=\"noopener noreferrer\" target=\"_blank\">Titus 1:10–16</a>)"
     },
     {
       "type": "p",
@@ -505,7 +505,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"Titus.html#1-5\" rel=\"noopener noreferrer\" target=\"_blank\">Titus 1:5–9</a>; <a href=\"1_Peter.html#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 5:1–4</a>)"
+      "html": "(<a href=\"index.html#TIT-1-5\" rel=\"noopener noreferrer\" target=\"_blank\">Titus 1:5–9</a>; <a href=\"index.html#1PE-5-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 5:1–4</a>)"
     },
     {
       "type": "p",
@@ -590,7 +590,7 @@
     {
       "type": "ref",
       "c": 3,
-      "html": "(<a href=\"Acts.html#6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 6:1–7</a>)"
+      "html": "(<a href=\"index.html#ACT-6-1\" rel=\"noopener noreferrer\" target=\"_blank\">Acts 6:1–7</a>)"
     },
     {
       "type": "p",
@@ -1040,7 +1040,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"Ruth.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ruth 1:1–5</a>)"
+      "html": "(<a href=\"index.html#RUT-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Ruth 1:1–5</a>)"
     },
     {
       "type": "p",
@@ -1351,7 +1351,7 @@
     {
       "type": "ref",
       "c": 6,
-      "html": "(<a href=\"Ephesians.html#6-5\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 6:5–9</a>; <a href=\"Colossians.html#3-22\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 3:22–25</a>)"
+      "html": "(<a href=\"index.html#EPH-6-5\" rel=\"noopener noreferrer\" target=\"_blank\">Ephesians 6:5–9</a>; <a href=\"index.html#COL-3-22\" rel=\"noopener noreferrer\" target=\"_blank\">Colossians 3:22–25</a>)"
     },
     {
       "type": "p",
@@ -1577,7 +1577,7 @@
     {
       "type": "ref",
       "c": 6,
-      "html": "(<a href=\"Proverbs.html#23-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 23:1–5</a>; <a href=\"James.html#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">James 5:1–6</a>)"
+      "html": "(<a href=\"index.html#PRO-23-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 23:1–5</a>; <a href=\"index.html#JAS-5-1\" rel=\"noopener noreferrer\" target=\"_blank\">James 5:1–6</a>)"
     },
     {
       "type": "p",
@@ -1781,20 +1781,20 @@
     ],
     "5-18": [
       {
-        "html": "<a href=\"Deuteronomy.html#25-4\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 25:4</a>"
+        "html": "<a href=\"index.html#DEU-25-4\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 25:4</a>"
       }
     ],
     "5-18b": [
       {
-        "html": "<a href=\"Luke.html#10-7\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 10:7</a>"
+        "html": "<a href=\"index.html#LUK-10-7\" rel=\"noopener noreferrer\" target=\"_blank\">Luke 10:7</a>"
       },
       "; see also ",
       {
-        "html": "<a href=\"Leviticus.html#19-13\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:13</a>"
+        "html": "<a href=\"index.html#LEV-19-13\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 19:13</a>"
       },
       " and ",
       {
-        "html": "<a href=\"Deuteronomy.html#24-14\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:14–15</a>"
+        "html": "<a href=\"index.html#DEU-24-14\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 24:14–15</a>"
       },
       "."
     ],

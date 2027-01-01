@@ -16,7 +16,7 @@
     {
       "type": "ref",
       "c": 1,
-      "html": "(<a href=\"Proverbs.html#9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 9:1–12</a>)"
+      "html": "(<a href=\"index.html#PRO-9-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 9:1–12</a>)"
     },
     {
       "type": "p",
@@ -3174,7 +3174,7 @@
     {
       "type": "ref",
       "c": 5,
-      "html": "(<a href=\"Leviticus.html#20-10\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 20:10–21</a>; <a href=\"1_Corinthians.html#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 5:1–8</a>)"
+      "html": "(<a href=\"index.html#LEV-20-10\" rel=\"noopener noreferrer\" target=\"_blank\">Leviticus 20:10–21</a>; <a href=\"index.html#1CO-5-1\" rel=\"noopener noreferrer\" target=\"_blank\">1 Corinthians 5:1–8</a>)"
     },
     {
       "type": "p",
@@ -6397,7 +6397,7 @@
     {
       "type": "ref",
       "c": 9,
-      "html": "(<a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1–7</a>)"
+      "html": "(<a href=\"index.html#PRO-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1–7</a>)"
     },
     {
       "type": "p",
@@ -7757,7 +7757,7 @@
     {
       "type": "ref",
       "c": 11,
-      "html": "(<a href=\"Deuteronomy.html#25-13\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 25:13–16</a>; <a href=\"Ezekiel.html#45-10\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 45:10–12</a>)"
+      "html": "(<a href=\"index.html#DEU-25-13\" rel=\"noopener noreferrer\" target=\"_blank\">Deuteronomy 25:13–16</a>; <a href=\"index.html#EZK-45-10\" rel=\"noopener noreferrer\" target=\"_blank\">Ezekiel 45:10–12</a>)"
     },
     {
       "type": "p",
@@ -15623,7 +15623,7 @@
     {
       "type": "ref",
       "c": 21,
-      "html": "(<a href=\"Psalms.html#21-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 21:1–13</a>)"
+      "html": "(<a href=\"index.html#PSA-21-1\" rel=\"noopener noreferrer\" target=\"_blank\">Psalms 21:1–13</a>)"
     },
     {
       "type": "p",
@@ -17303,7 +17303,7 @@
     {
       "type": "ref",
       "c": 23,
-      "html": "(<a href=\"1_Timothy.html#6-17\" rel=\"noopener noreferrer\" target=\"_blank\">1 Timothy 6:17–19</a>; <a href=\"James.html#5-1\" rel=\"noopener noreferrer\" target=\"_blank\">James 5:1–6</a>)"
+      "html": "(<a href=\"index.html#1TI-6-17\" rel=\"noopener noreferrer\" target=\"_blank\">1 Timothy 6:17–19</a>; <a href=\"index.html#JAS-5-1\" rel=\"noopener noreferrer\" target=\"_blank\">James 5:1–6</a>)"
     },
     {
       "type": "p",
@@ -20912,7 +20912,7 @@
     {
       "type": "ref",
       "c": 27,
-      "html": "(<a href=\"James.html#4-13\" rel=\"noopener noreferrer\" target=\"_blank\">James 4:13–17</a>)"
+      "html": "(<a href=\"index.html#JAS-4-13\" rel=\"noopener noreferrer\" target=\"_blank\">James 4:13–17</a>)"
     },
     {
       "type": "p",
@@ -25012,7 +25012,7 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"Hebrews.html#12-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:5</a>"
+        "html": "<a href=\"index.html#HEB-12-5\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:5</a>"
       }
     ],
     "3-12": [
@@ -25023,7 +25023,7 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"Hebrews.html#12-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:6</a>"
+        "html": "<a href=\"index.html#HEB-12-6\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:6</a>"
       }
     ],
     "3-27": [
@@ -25041,11 +25041,11 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"James.html#4-6\" rel=\"noopener noreferrer\" target=\"_blank\">James 4:6</a>"
+        "html": "<a href=\"index.html#JAS-4-6\" rel=\"noopener noreferrer\" target=\"_blank\">James 4:6</a>"
       },
       " and ",
       {
-        "html": "<a href=\"1_Peter.html#5-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 5:5</a>"
+        "html": "<a href=\"index.html#1PE-5-5\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 5:5</a>"
       }
     ],
     "4-7": [
@@ -25068,7 +25068,7 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"Hebrews.html#12-13\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:13</a>"
+        "html": "<a href=\"index.html#HEB-12-13\" rel=\"noopener noreferrer\" target=\"_blank\">Hebrews 12:13</a>"
       }
     ],
     "5-3": [
@@ -25236,7 +25236,7 @@
       },
       "parable and footnote at ",
       {
-        "html": "<a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>"
+        "html": "<a href=\"index.html#PRO-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>"
       }
     ],
     "10-6": [
@@ -25257,7 +25257,7 @@
     "10-12": [
       "See ",
       {
-        "html": "<a href=\"1_Peter.html#4-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:8</a>"
+        "html": "<a href=\"index.html#1PE-4-8\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:8</a>"
       }
     ],
     "11-31": [
@@ -25268,7 +25268,7 @@
       },
       " Cited in ",
       {
-        "html": "<a href=\"1_Peter.html#4-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:18</a>"
+        "html": "<a href=\"index.html#1PE-4-18\" rel=\"noopener noreferrer\" target=\"_blank\">1 Peter 4:18</a>"
       }
     ],
     "13-14": [
@@ -25431,7 +25431,7 @@
       },
       "; see also ",
       {
-        "html": "<a href=\"2_Corinthians.html#9-7\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 9:7</a>"
+        "html": "<a href=\"index.html#2CO-9-7\" rel=\"noopener noreferrer\" target=\"_blank\">2 Corinthians 9:7</a>"
       },
       "."
     ],
@@ -25508,7 +25508,7 @@
       },
       "parable and footnote at ",
       {
-        "html": "<a href=\"Proverbs.html#1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>"
+        "html": "<a href=\"index.html#PRO-1-1\" rel=\"noopener noreferrer\" target=\"_blank\">Proverbs 1:1</a>"
       }
     ],
     "25-7": [
@@ -25533,13 +25533,13 @@
       },
       "; cited in ",
       {
-        "html": "<a href=\"Romans.html#12-20\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 12:20</a>"
+        "html": "<a href=\"index.html#ROM-12-20\" rel=\"noopener noreferrer\" target=\"_blank\">Romans 12:20</a>"
       }
     ],
     "26-11": [
       "Cited in ",
       {
-        "html": "<a href=\"2_Peter.html#2-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 2:22</a>"
+        "html": "<a href=\"index.html#2PE-2-22\" rel=\"noopener noreferrer\" target=\"_blank\">2 Peter 2:22</a>"
       }
     ],
     "26-23": [
