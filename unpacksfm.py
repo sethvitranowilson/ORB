@@ -1512,22 +1512,17 @@ def _tag_string_with_rules(text: str, rules: list) -> list:
             for match in pattern.finditer(seg):
                 if match.start() > pos:
                     next_segments.append(seg[pos:match.start()])
-                next_segments.append(dict(token))
+                matched_text = match.group(0)
+                tagged = dict(token)
+                letters = [ch for ch in matched_text if ch.isalpha()]
+                if len(letters) >= 2 and all(ch.isupper() for ch in letters):
+                    tagged["case"] = "upper"
+                next_segments.append(tagged)
                 pos = match.end()
             if pos < len(seg):
                 next_segments.append(seg[pos:])
         segments = next_segments
     return segments
-
-
-def _merge_fmt(existing_fmt, outer_fmt: str) -> str | list[str]:
-    if not existing_fmt:
-        return outer_fmt
-    existing_list = existing_fmt if isinstance(existing_fmt, list) else [existing_fmt]
-    if outer_fmt in existing_list:
-        return _normalize_fmt_value(existing_list) or outer_fmt
-    merged = [outer_fmt, *existing_list]
-    return _normalize_fmt_value(merged) or outer_fmt
 
 
 def tag_parts(parts: list, rules: list) -> list:
