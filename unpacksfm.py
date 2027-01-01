@@ -11,7 +11,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 SFM_EXTENSIONS = {".usfm", ".sfm", ".txt"}
 SUPERSCRIPT_DIGITS = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
 V1_SCRIPTURE_HREF_TEMPLATE = "{file}#{anchor}"
-SCRIPTURE_HREF_TEMPLATE = "index.html#{code}-{anchor}"
+SCRIPTURE_HREF_TEMPLATE = "index.html?book={code}#{anchor}"
 
 VERSE_ID_RE = re.compile(r"^(\d+)-(\d+)$")
 CHAPTER_ID_RE = re.compile(r"^chapter(\d+)$")
@@ -1660,7 +1660,7 @@ def process_sfm_file(
         encoding="utf-8",
     )
 
-    # v1SO JSON uses the index.html fragment template.
+    # v1SO JSON uses index.html?book={code}#{anchor} links.
     so_parsed = parse_usfm(usfm_text, strip_names=False, href_template=scripture_href_template)
     if mapped:
         if not so_parsed.get("book_name"):
@@ -1740,7 +1740,7 @@ def main() -> None:
     parser.add_argument(
         "--scripture-href-template",
         default=SCRIPTURE_HREF_TEMPLATE,
-        help="Template for v1SO scripture links (supports {code}, {anchor}, {file}; default: index.html#{code}-{anchor})",
+        help="Template for v1SO scripture links (supports {code}, {anchor}, {file}; default: index.html?book={code}#{anchor})",
     )
     parser.add_argument("--no-tag", action="store_true", help="Skip tagging JSON with names.json and lexicon.json")
     args = parser.parse_args()
