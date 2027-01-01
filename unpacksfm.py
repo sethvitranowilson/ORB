@@ -437,19 +437,6 @@ def normalize_inline_char_markers(text: str, strip_names: bool = False) -> str:
     cleaned = re.sub(r"\\\+?x\s+.*?\\\+?x\*", "", text)
     cleaned = re.sub(r"\\\+?fig\s+.*?\\\+?fig\*", "", cleaned)
 
-    cleaned = re.sub(
-        r"\\\+?nd\s+(.*?)\\\+?nd\*",
-        lambda m: f'<span class="nd">{m.group(1).strip()}</span>',
-        cleaned,
-    )
-
-    cleaned = re.sub(
-        r"\\\+?fqa\s+(.+?)(?=\\\+?fqa\*|\\\+?f\*|$)",
-        lambda m: f'<span class="fqa">{m.group(1).strip()}</span>',
-        cleaned,
-    )
-    cleaned = re.sub(r"\\\+?fqa\*", "", cleaned)
-
     def repl_char(m: re.Match) -> str:
         tag = m.group(1)
         inner = m.group(2)
@@ -457,25 +444,25 @@ def normalize_inline_char_markers(text: str, strip_names: bool = False) -> str:
             inner = inner.split("|", 1)[1]
         return f'<span class="{tag}">{inner.strip()}</span>'
 
-    for _ in range(4):
+    # Convert inner markers (including \+nd inside \fqa) before wrapping \fqa.
+    for _ in range(5):
         updated = re.sub(
             rf"\\\+?({CHAR_MARKER_ALT})\s+((?:(?!\\\+?(?:{CHAR_MARKER_ALT})\b|\\[a-z]+\d*\b).)*?)\\\+?\1\*",
             repl_char,
             cleaned,
+            flags=re.DOTALL,
         )
         if updated == cleaned:
             break
         cleaned = updated
 
-    for _ in range(4):
-        updated = re.sub(
-            rf"\\\+?({CHAR_MARKER_ALT})\s+(.*?)\\\+?\1\*",
-            repl_char,
-            cleaned,
-        )
-        if updated == cleaned:
-            break
-        cleaned = updated
+    cleaned = re.sub(
+        r"\\\+?fqa\s+(.*?)\\\+?fqa\*",
+        lambda m: f'<span class="fqa">{m.group(1).strip()}</span>',
+        cleaned,
+        flags=re.DOTALL,
+    )
+    cleaned = re.sub(r"\\\+?fqa\*", "", cleaned)
 
     cleaned = re.sub(
         r"\\\+?nd\s+([^<\\\n]+?)(?=\\\+?nd\*|[.,:;?!]|$)",
@@ -1168,6 +1155,27 @@ def attach_bullet_notes_to_names(parts: list) -> list:
     return out
 
 
+def _normalize_fmt_value(fmt) -> str | list[str] | None:
+    if isinstance(fmt, list):
+        items = [str(x) for x in fmt if x]
+        if not items:
+            return None
+        return items[0] if len(items) == 1 else items
+    if isinstance(fmt, str) and fmt:
+        return fmt
+    return None
+
+
+def _fmt_equal(a, b) -> bool:
+    na = _normalize_fmt_value(a)
+    nb = _normalize_fmt_value(b)
+    if isinstance(na, list) or isinstance(nb, list):
+        la = na if isinstance(na, list) else ([na] if na else [])
+        lb = nb if isinstance(nb, list) else ([nb] if nb else [])
+        return la == lb
+    return na == nb
+
+
 def clean_parts(parts: list) -> list:
     cleaned = []
     for p in parts:
@@ -1184,7 +1192,7 @@ def clean_parts(parts: list) -> list:
             and "text" in p
             and cleaned
             and isinstance(cleaned[-1], dict)
-            and cleaned[-1].get("fmt") == p["fmt"]
+            and _fmt_equal(cleaned[-1].get("fmt"), p["fmt"])
             and set(cleaned[-1].keys()) == {"fmt", "text"}
             and set(p.keys()) == {"fmt", "text"}
         ):
@@ -1276,20 +1284,22 @@ def detect_inline_format(node: Tag) -> str | None:
 def extract_formatted_text_parts(el: Tag) -> list:
     parts = []
 
-    def walk(node, active_fmt: str | None = None):
+    def walk(node, fmt_stack: list[str]):
         if isinstance(node, NavigableString):
             text = str(node).replace("\u2060", "")
             if text:
-                parts.append({"fmt": active_fmt, "text": text} if active_fmt else text)
+                fmt_val = _normalize_fmt_value(fmt_stack)
+                parts.append({"fmt": fmt_val, "text": text} if fmt_val else text)
             return
         if not isinstance(node, Tag):
             return
-        next_fmt = detect_inline_format(node) or active_fmt
+        cls = detect_inline_format(node)
+        next_stack = [*fmt_stack, cls] if (cls and cls not in fmt_stack) else fmt_stack
         for child in node.children:
-            walk(child, next_fmt)
+            walk(child, next_stack)
 
     for child in el.children:
-        walk(child)
+        walk(child, [])
     return clean_parts(parts)
 
 
@@ -1309,18 +1319,19 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
     def make_walker():
         parts = []
 
-        def walk(node, active_fmt: str | None = None):
+        def walk(node, fmt_stack: list[str]):
             nonlocal current_c
             if isinstance(node, NavigableString):
                 text = str(node).replace("\u2060", "")
                 if text:
-                    parts.append({"fmt": active_fmt, "text": text} if active_fmt else text)
+                    fmt_val = _normalize_fmt_value(fmt_stack)
+                    parts.append({"fmt": fmt_val, "text": text} if fmt_val else text)
                 return
 
             if not isinstance(node, Tag):
                 return
 
-            if active_fmt is None and node.name == "b" and node.get_text(strip=True).isdigit():
+            if not fmt_stack and node.name == "b" and node.get_text(strip=True).isdigit():
                 current_c = int(node.get_text(strip=True))
                 parts.append({"c_marker": current_c})
                 return
@@ -1344,9 +1355,10 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
                     parts.append({"fn": fn_id})
                 return
 
-            next_fmt = detect_inline_format(node) or active_fmt
+            cls = detect_inline_format(node)
+            next_stack = [*fmt_stack, cls] if (cls and cls not in fmt_stack) else fmt_stack
             for child in node.children:
-                walk(child, next_fmt)
+                walk(child, next_stack)
 
         return walk, parts
 
@@ -1387,7 +1399,7 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
             for li in el.find_all("li", recursive=False):
                 walk, parts = make_walker()
                 for child in li.children:
-                    walk(child)
+                    walk(child, [])
                 cleaned = clean_parts(parts)
                 if cleaned:
                     items.append(cleaned)
@@ -1409,7 +1421,7 @@ def parse_html_to_book_json(html_text: str, book_code: str, title: str | None = 
 
         walk, parts = make_walker()
         for child in el.children:
-            walk(child)
+            walk(child, [])
         cleaned = clean_parts(parts)
         if cleaned:
             block = {
@@ -1508,6 +1520,16 @@ def _tag_string_with_rules(text: str, rules: list) -> list:
     return segments
 
 
+def _merge_fmt(existing_fmt, outer_fmt: str) -> str | list[str]:
+    if not existing_fmt:
+        return outer_fmt
+    existing_list = existing_fmt if isinstance(existing_fmt, list) else [existing_fmt]
+    if outer_fmt in existing_list:
+        return _normalize_fmt_value(existing_list) or outer_fmt
+    merged = [outer_fmt, *existing_list]
+    return _normalize_fmt_value(merged) or outer_fmt
+
+
 def tag_parts(parts: list, rules: list) -> list:
     if not rules:
         return attach_bullet_notes_to_names(parts or [])
@@ -1521,14 +1543,21 @@ def tag_parts(parts: list, rules: list) -> list:
             continue
         if isinstance(part, dict) and "fmt" in part and isinstance(part.get("text"), str):
             tagged_inner = _tag_string_with_rules(part["text"], rules)
+            fmt_raw = part["fmt"]
+            fmt_list = fmt_raw if isinstance(fmt_raw, list) else ([fmt_raw] if fmt_raw else [])
             if any(isinstance(x, dict) for x in tagged_inner):
-                fmt = part["fmt"]
                 for item in tagged_inner:
                     if isinstance(item, str):
-                        out.append({"fmt": fmt, "text": item})
-                    elif isinstance(item, dict) and "name" in item and fmt in INLINE_FORMAT_CLASSES:
+                        out.append({"fmt": _normalize_fmt_value(fmt_list), "text": item})
+                    elif isinstance(item, dict) and "name" in item:
                         tagged_obj = dict(item)
-                        tagged_obj["fmt"] = fmt
+                        outer = tagged_obj.get("fmt")
+                        combined = []
+                        for f in ([outer] if isinstance(outer, str) and outer else (outer or [])) + fmt_list:
+                            if f in INLINE_FORMAT_CLASSES and f not in combined:
+                                combined.append(f)
+                        if combined:
+                            tagged_obj["fmt"] = _normalize_fmt_value(combined)
                         out.append(tagged_obj)
                     else:
                         out.append(item)
@@ -1542,11 +1571,12 @@ def tokenize_footnote_html(note_html: str, rules: list) -> list:
     soup = BeautifulSoup(note_html, "html.parser")
     parts: list = []
 
-    def walk(node, active_fmt: str | None = None) -> None:
+    def walk(node, fmt_stack: list[str]) -> None:
         if isinstance(node, NavigableString):
             text = str(node).replace("\u2060", "")
             if text:
-                parts.append({"fmt": active_fmt, "text": text} if active_fmt else text)
+                fmt_val = _normalize_fmt_value(fmt_stack)
+                parts.append({"fmt": fmt_val, "text": text} if fmt_val else text)
             return
         if not isinstance(node, Tag):
             return
@@ -1568,12 +1598,13 @@ def tokenize_footnote_html(note_html: str, rules: list) -> list:
             parts.append({"fmt": "br", "text": ""})
             return
 
-        next_fmt = detect_inline_format(node) or active_fmt
+        cls = detect_inline_format(node)
+        next_stack = [*fmt_stack, cls] if (cls and cls not in fmt_stack) else fmt_stack
         for child in node.children:
-            walk(child, next_fmt)
+            walk(child, next_stack)
 
     for child in soup.contents:
-        walk(child)
+        walk(child, [])
 
     cleaned = clean_parts(parts)
     return tag_parts(cleaned, rules) if rules else cleaned
