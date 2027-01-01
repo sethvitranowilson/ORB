@@ -104,6 +104,11 @@ function normalizeFmtList(fmt) {
   return [];
 }
 
+function applyCase(text, caseMode) {
+  if (caseMode === "upper") return String(text).toUpperCase();
+  return String(text);
+}
+
 function getBookCode() {
   const params = new URLSearchParams(window.location.search);
   return (params.get("book") || "MAT").toUpperCase();
@@ -743,8 +748,9 @@ function renderParts(parts, container, fnState) {
     }
     if (part.name) {
       const span = document.createElement("span");
-      span.textContent = resolveName(part.name);
+      span.textContent = applyCase(resolveName(part.name), part.case);
       const classes = normalizeFmtList(part.fmt);
+      if (part.case === "upper") classes.push("allcaps");
       if (prefs.nameStyle !== (namesData.defaultStyle || "transliterated")) {
         classes.push("swapped");
       }
@@ -772,10 +778,13 @@ function renderParts(parts, container, fnState) {
       const defaultKey = slotDef ? Object.keys(slotDef.options || {})[0] : null;
       const chosenKey = prefs.overrides[part.slot] || defaultKey;
       const span = document.createElement("span");
-      span.textContent = resolveSlot(part);
+      span.textContent = applyCase(resolveSlot(part), part.case);
+      const classes = normalizeFmtList(part.fmt);
+      if (part.case === "upper") classes.push("allcaps");
       if (defaultKey && chosenKey !== defaultKey) {
-        span.className = "swapped";
+        classes.push("swapped");
       }
+      if (classes.length) span.classList.add(...classes);
       container.appendChild(span);
       continue;
     }
@@ -786,8 +795,9 @@ function renderParts(parts, container, fnState) {
       }
       const span = document.createElement("span");
       const classes = normalizeFmtList(part.fmt);
+      if (part.case === "upper") classes.push("allcaps");
       if (classes.length) span.classList.add(...classes);
-      const text = part.text || "";
+      const text = applyCase(part.text || "", part.case);
       if (text.includes("<")) {
         appendSanitizedHtmlFragment(span, text);
       } else {
