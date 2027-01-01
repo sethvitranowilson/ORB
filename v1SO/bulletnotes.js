@@ -183,7 +183,6 @@ function applyParagraphRulesToParts(entry, pParts) {
   );
 
   for (const phrase of activePhrases) {
-    // Build a flat character map across strings and formatted objects (e.g., fqa/it)
     const tokens = [];
     for (let i = 0; i < cloned.length; i++) {
       const part = cloned[i];
@@ -205,34 +204,12 @@ function applyParagraphRulesToParts(entry, pParts) {
       const idx = lowerFlat.indexOf(lowerPhrase, searchFrom);
       if (idx === -1) break;
 
-      let start = idx;
+      const start = idx;
       let end = idx + lowerPhrase.length;
 
-      // Expand to absorb leading/trailing punctuation/separators around the removed phrase
-      let before = start - 1;
-      while (before >= 0 && /\s/.test(tokens[before].ch)) before--;
-      const hasLeadingSep = before >= 0 && /[;,.\u2014\u2013-]/.test(tokens[before].ch);
-
-      let after = end;
-      while (after < tokens.length && /\s/.test(tokens[after].ch)) after++;
-      const hasTrailingPunct = after < tokens.length && /[;,.\u2014\u2013-]/.test(tokens[after].ch);
-
-      if (hasTrailingPunct) {
-        // e.g. "Traditionally James;" -> remove ";" and trailing spaces
-        end = after + 1;
-        while (end < tokens.length && /[ \t]/.test(tokens[end].ch)) end++;
-        // If there was a leading separator right before it, drop that too so we don't leave "foo; "
-        if (hasLeadingSep) {
-          start = before;
-        } else {
-          while (start > 0 && /[ \t]/.test(tokens[start - 1].ch)) start--;
-        }
-      } else if (hasLeadingSep) {
-        // e.g. "; Traditionally Mary" -> remove ";" and spaces between them
-        start = before;
-        while (end < tokens.length && /[ \t]/.test(tokens[end].ch)) end++;
-      } else {
-        while (end < tokens.length && /[ \t]/.test(tokens[end].ch)) end++;
+      // Consume spaces immediately after the matched phrase so a paragraph doesn't start with a stray space
+      while (end < tokens.length && /[ \t]/.test(tokens[end].ch)) {
+        end++;
       }
 
       for (let t = start; t < end; t++) {
@@ -244,7 +221,6 @@ function applyParagraphRulesToParts(entry, pParts) {
       searchFrom = end;
     }
 
-    // Write back updated text into each part
     const byPart = new Map();
     for (const tok of tokens) {
       if (tok.kind === "other") continue;
@@ -264,17 +240,11 @@ function applyParagraphRulesToParts(entry, pParts) {
   return cloned
     .map((part) => {
       if (typeof part === "string") {
-        return part
-          .replace(/[ \t]{2,}/g, " ")
-          .replace(/\s+([,.;:!?])/g, "$1")
-          .replace(/^\s*[,;]\s*/gm, "");
+        return part.replace(/[ \t]{2,}/g, " ");
       }
       if (part && typeof part === "object" && typeof part.text === "string") {
-        part.text = part.text
-          .replace(/[ \t]{2,}/g, " ")
-          .replace(/\s+([,.;:!?])/g, "$1")
-          .replace(/^\s*[,;]\s*/gm, "");
-        if (part.text.trim() === "" && part.fmt !== "br") return null;
+        part.text = part.text.replace(/[ \t]{2,}/g, " ");
+        if (part.text === "" && part.fmt !== "br") return null;
         return part;
       }
       return part;
