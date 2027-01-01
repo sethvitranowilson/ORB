@@ -17358,7 +17358,8 @@
       "parts": [
         "THIS IS ",
         {
-          "name": "Jesus"
+          "name": "Jesus",
+          "case": "upper"
         },
         ","
       ],

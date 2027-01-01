@@ -11784,7 +11784,8 @@
       "c": 19,
       "parts": [
         {
-          "name": "Jesus"
+          "name": "Jesus",
+          "case": "upper"
         },
         " OF NAZARETH,"
       ],

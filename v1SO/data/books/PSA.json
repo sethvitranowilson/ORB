@@ -65812,7 +65812,8 @@
       "c": 119,
       "parts": [
         {
-          "name": "Heth"
+          "name": "Heth",
+          "case": "upper"
         }
       ],
       "classes": [
